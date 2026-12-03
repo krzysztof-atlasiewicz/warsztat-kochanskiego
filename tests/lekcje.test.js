@@ -41,14 +41,15 @@ describe.skipIf(!zbudowane)("karty Na lekcję", () => {
     expect(html).toContain("około 15,6");
   });
   it("liczby w odpowiedziach do Listów zgadzają się z danymi przyrządu", () => {
-    expect(listy.length).toBe(37);
+    expect(listy.length).toBe(38);
     expect(listy.filter((l) => l.kier === "KL").length).toBe(24);
-    expect(listy.filter((l) => l.kier === "LK").length).toBe(13);
-    expect(listy.filter((l) => l.status === "wtorne").length).toBe(5);
+    expect(listy.filter((l) => l.kier === "LK").length).toBe(14);
+    expect(listy.filter((l) => l.status === "wtorne").length).toBe(0);
+    expect(listy.find((l) => l.nr === "163")).toMatchObject({ tom: "I,14", s: "278", kier: "KL" });
     const lata = listy.map((l) => l.rok).sort((a, b) => a - b);
     const przerwa = Math.max(...lata.slice(1).map((r, i) => r - lata[i]));
     expect(Math.round(przerwa)).toBe(20);
-    expect(html).toContain("24 Kochańskiego do Leibniza i 13 Leibniza do Kochańskiego");
+    expect(html).toContain("24 Kochańskiego do Leibniza i 14 Leibniza do Kochańskiego");
   });
   it("liczby w odpowiedziach do Perpetuum mobile zgadzają się z modelem", () => {
     expect(Math.round(P.KOLO.m * 9.81 * 2 * P.KOLO.R / 50) * 50).toBe(950);

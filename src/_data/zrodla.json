@@ -126,6 +126,19 @@
     "frazy": [],
     "uwaga": "Opracowanie popularnonaukowe tych samych autorów, co artykuł „Alchemia Adama Kochańskiego SJ” z „Forum Philosophicum” 9 (2004). Mówi wprost, że po wyjeździe do Cieplic w 1695 roku Kochański pracował nad perpetuum mobile — to jest jedyne, do czego serwis się na nie powołuje. Dwa teksty tych samych autorów kładą przy ostatnich latach nacisk na co innego: wcześniejszy na poszukiwania alchemiczne, ten na perpetuum mobile. Pole „frazy” jest puste celowo: artykuł nie ma skanu, do którego trzeba by odsyłać z każdej wzmianki, a odnośnik stoi tam, gdzie serwis się na niego powołuje."
   },
+  "aa-i-14": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 14",
+    "w": "Akademie-Ausgabe",
+    "rok": 1993,
+    "tom": "I,14",
+    "strony": "N. 136, 153, 163, 194, 315, 449: listy z 1697 roku; wstęp, s. LIV",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI14.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom (maj–grudzień 1697, wydany w 1993) w otwartym repozytorium. Daty, numery i strony sześciu listów wzięto ze spisu treści i nagłówków listów. Z listu nr 163 pochodzi cytat o maszynie Kochańskiego do ruchu wiecznego; streszczenie dalszej wymiany jest słowami wydawców ze wstępu."
+  },
   "aa-i-15": {
     "autor": "Gottfried Wilhelm Leibniz",
     "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 15",
@@ -137,7 +150,7 @@
     "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI15.pdf",
     "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
     "frazy": [],
-    "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tomu I,16 nie przejrzano."
+    "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tom I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera."
   },
   "aa-leibniz": {
     "autor": "Gottfried Wilhelm Leibniz",
@@ -163,7 +176,7 @@
     "url": "https://www.rcin.org.pl//Content/127923/PDF/WA35_154846_cz311_t13-Wiadomosc.pdf",
     "licencja": "nieustalona — serwis odsyła do repozytorium",
     "frazy": [],
-    "uwaga": "Pierwszy przegląd tej korespondencji. Serwis bierze z niego miejsca pisania listów Kochańskiego z lat dziewięćdziesiątych (Warszawa do sierpnia 1695, Teplice od grudnia 1695) oraz pięć listów z 1697 roku, których w wydaniu akademickim nie sprawdzono."
+    "uwaga": "Przegląd tej korespondencji z 1896 roku. Serwis bierze z niego miejsca pisania listów Kochańskiego z lat dziewięćdziesiątych (Warszawa do sierpnia 1695, Teplice od grudnia 1695). Pięć listów z 1697 roku, które serwis znał wcześniej tylko z tego przeglądu, sprawdzono w tomie I,14 wydania akademickiego."
   },
   "worcester-1663": {
     "autor": "Edward Somerset, markiz Worcester",
