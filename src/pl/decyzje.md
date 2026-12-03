@@ -1179,5 +1179,5 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Około dwudziestoletnia przerwa się zgadza:** pierwsza seria to cztery listy Kochańskiego z Pragi z lat 1670–1671, a pierwszy list po przerwie napisał on sam, 9 listopada 1691. Tego zdania nie zmieniono. Przegląd nie objął jeszcze tomu I,16 (od października 1698), więc późniejszy list nie jest wykluczony; to zostaje zapisane przy źródle.
 
-**Inwentarz listów** (ok. 35 pozycji, 29 sprawdzonych w spisach treści wydania, reszta tylko z literatury) jest materiałem roboczym przyrządu „Listy” i trafi do serwisu razem z nim.
+**Inwentarz listów** (37 pozycji, 32 sprawdzone w spisach treści wydania, 5 tylko z literatury) jest materiałem roboczym przyrządu „Listy” i trafi do serwisu razem z nim.
 
