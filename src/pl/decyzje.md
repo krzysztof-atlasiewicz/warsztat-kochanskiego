@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -418,4 +418,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** dotąd tekst znany był tylko z zaszumionej warstwy tekstowej skanu, więc serwis streszczał zamiast cytować. Teraz porównano go z obrazem stron 258–262, 268–273 i 288 egzemplarza Wellcome Collection. Streszczenia zgadzały się z drukiem co do sensu. Doprecyzowano jedno: przy pochylni Wilkins pisze, że silny magnes przyciągnie kulę do siebie i nie pozwoli jej wpaść w otwór, a nie, że zatrzyma ją przy otworze.
 
 **Skutek:** wpis Wilkinsa w wykazie źródeł podaje, które strony porównano. Pozycja A12 agendy przechodzi w stan „w toku”: zostają maszyna Solskiego u Schotta i list Kochańskiego z 18 kwietnia 1696 roku.
+
+## 2026-12-03 — Cykl 90: tom I,14 otwarty; Kochański o swojej maszynie do ruchu wiecznego
+
+**Decyzja:** przyrząd „Listy” ma 38 listów zamiast 37 i żadnego punktu pustego. Pięć listów z 1697 roku, znanych dotąd tylko z przeglądu Dicksteina, ma teraz tom, numer i stronę w wydaniu akademickim (t. I,14, nr 136, 163, 194, 315, 449); doszedł list Leibniza z 3/13 czerwca 1697 roku (nr 153). Przy przyrządzie „Perpetuum mobile” stoi po raz pierwszy zdanie samego Kochańskiego o jego maszynie, z listu z 16/26 czerwca 1697 roku (nr 163, s. 279), i opis jego rysunków: ścięty walec z rtęcią o podstawach zmieniających nachylenie.
+
+**Uzasadnienie:** tom I,14 jest w otwartym repozytorium Leibniz-Archiv na licencji CC BY-NC 4.0 i dał się otworzyć. Daty wzięto z nagłówków listów, a streszczenie dalszej wymiany o perpetuum mobile oznaczono jako słowa wydawców ze wstępu (s. LIV), bo samych listów nr 194 i 315 nie czytano w całości. Daty dwóch listów ustalono dokładniej: list przypisany czerwcowi to list z 16/26 czerwca, a grudniowy pochodzi z 4 grudnia, nie z 11. Tom I,16 przejrzano: listów między Kochańskim a Leibnizem w nim nie ma.
+
+**Skutek:** nowy wpis w wykazie źródeł (t. I,14). Wpis o przeglądzie Dicksteina nie nazywa go już pierwszym. Pozycja A11 agendy przechodzi w stan „w toku”: zostaje różnica 38 wobec 39 listów w edycji z 2019 roku, którą może tłumaczyć załącznik o osobnym numerze. Zamknięcie pozycji należy do kierownika projektu. Karta „Na lekcję” do Listów zamiast pytania o punkty puste prowadzi do listu nr 163 i łączy się z przyrządem „Perpetuum mobile”.
 
