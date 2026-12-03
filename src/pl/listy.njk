@@ -1,0 +1,38 @@
+---
+tytul: Listy
+naglowek: Wymienić myśli na odległość
+przyrzad: Listy
+rok: "1670–1698"
+kolejnosc: 5
+modul: listy
+para: listy
+permalink: /pl/listy/
+tagi:
+  - { typ: zrodlo, etykieta: ze źródła, opis: "Oznaczenie mówi, że ze źródła pochodzą daty, numery i strony listów: wzięto je ze spisów treści akademickiego wydania pism i listów Leibniza. Miejsca pisania listów z lat dziewięćdziesiątych i pięć listów z 1697 roku pochodzą z przeglądu Dicksteina z 1896 roku. Odnośniki są w zakładce „Skąd to wiemy”." }
+  - { typ: interpretacja, etykieta: "nasze: skrót tematów", opis: "Nasz jest skrót tematów w kilku słowach. Ułożono go ze wstępów wydawców i z literatury, a nie z lektury samych listów, których przegląd nie objął. Przy wielu listach temat zostaje nieustalony i przyrząd mówi to wprost." }
+rownowaznik: "<p>Przyrząd pokazuje na osi lat trzydzieści siedem listów tej korespondencji: cztery z krótkiej serii praskiej, potem długą przerwę i trzydzieści trzy listy z lat dziewięćdziesiątych, pisane z Warszawy, później z Teplic, a w drugą stronę z Hanoweru. Pełna lista z datami i numerami w wydaniu stoi poniżej.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/listy.njk" %}
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>Korespondencję Leibniza wydaje od stu lat akademickie wydanie krytyczne {% zrodlo "aa-leibniz", "Akademie-Ausgabe" %}. Każdy pełny punkt na osi odpowiada listowi, który stoi w spisie treści któregoś z tomów, z datą tak, jak ją wydrukowano, numerem i stroną. Zapis w rodzaju „8./18.” to data w starym i nowym stylu, bo Hanower liczył jeszcze według kalendarza juliańskiego. Ostatni list w wydaniu napisał Kochański 11 czerwca 1698 roku {% zrodlo "aa-i-15", "t. I,15" %}.</p>
+<p>Miejsca pisania listów Kochańskiego z lat dziewięćdziesiątych, Warszawa do sierpnia 1695 i Teplice od grudnia tego roku, oraz pięć listów z 1697 roku podaje pierwszy przegląd tej korespondencji {% zrodlo "dickstein-1896", "Dickstein 1896" %}. Tych pięciu w wydaniu nie sprawdzono, bo tom, w którym powinny stać, nie dał się otworzyć. Na osi są punktami pustymi, a sprawa stoi w zakładce „Pytania otwarte”.</p>
+{{ rownowaznik | safe }}
+<p class="note uwaga">Tematy listów są naszym skrótem ze wstępów wydawców i z literatury. Samych listów przegląd nie objął, więc przy wielu z nich temat zostaje nieustalony.</p>
+<table class="listy-tabela">
+<caption>Listy w kolejności dat</caption>
+<thead><tr><th scope="col">Data</th><th scope="col">Kto do kogo</th><th scope="col">Miejsce</th><th scope="col">Wydanie</th></tr></thead>
+<tbody>
+{%- for l in listy %}
+<tr><td>{{ l.dataPl }}</td><td>{{ i18n.pl.listy.kierunek[l.kier] }}</td><td>{{ l.miejscePl }}</td><td>{% if l.status == "aa" %}{{ l.tom }}, nr {{ l.nr }}{% else %}tylko w literaturze{% endif %}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/pl/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}

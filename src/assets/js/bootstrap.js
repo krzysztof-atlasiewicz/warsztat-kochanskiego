@@ -2,7 +2,8 @@ const rejestr = {
   cyrkiel: () => import("./modules/cyrkiel.js"),
   rejs: () => import("./modules/rejs.js"),
   szyfr: () => import("./modules/szyfr.js"),
-  gnomon: () => import("./modules/gnomon.js")
+  gnomon: () => import("./modules/gnomon.js"),
+  listy: () => import("./modules/listy.js")
 };
 
 import("./zrodla.js").then((m) => m.default()).catch((e) => console.error("zrodla", e));

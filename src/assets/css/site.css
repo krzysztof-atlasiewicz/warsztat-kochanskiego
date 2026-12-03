@@ -639,3 +639,15 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .odpowiedzi summary{cursor:pointer;font-weight:600}
 .osadzenie-kod label{display:block;font-size:.9rem}
 .osadzenie-kod textarea{width:100%;font:inherit;font-size:.85rem;font-family:monospace}
+.listy-os .list circle{fill:var(--verd);stroke:var(--verd);stroke-width:1.5;cursor:pointer}
+.listy-os .list.LK circle{fill:var(--sun);stroke:var(--sun)}
+.listy-os .list.wtorne circle{fill:var(--plate);stroke-dasharray:2 2}
+.listy-os .list[aria-pressed="true"] circle{stroke:var(--ink);stroke-width:3}
+.listy-os .list:focus{outline:none}
+.listy-os .list:focus-visible circle{stroke:var(--ink);stroke-width:3}
+.listy-os .mala{font-size:11px}
+.listy-os .miejsce{font-style:italic}
+.listy-tabela{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0}
+.listy-tabela th,.listy-tabela td{text-align:left;padding:.25rem .5rem;border-bottom:1px solid var(--rule-soft)}
+.listy-karta dd{font-family:inherit;font-size:1rem;line-height:1.35}
+.listy-karta dd a{color:var(--verd)}

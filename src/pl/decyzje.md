@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1180,4 +1180,20 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Około dwudziestoletnia przerwa się zgadza:** pierwsza seria to cztery listy Kochańskiego z Pragi z lat 1670–1671, a pierwszy list po przerwie napisał on sam, 9 listopada 1691. Tego zdania nie zmieniono. Przegląd nie objął jeszcze tomu I,16 (od października 1698), więc późniejszy list nie jest wykluczony; to zostaje zapisane przy źródle.
 
 **Inwentarz listów** (37 pozycji, 32 sprawdzone w spisach treści wydania, 5 tylko z literatury) jest materiałem roboczym przyrządu „Listy” i trafi do serwisu razem z nim.
+
+## 2026-12-03 — Cykl 83: przyrząd „Listy”
+
+**Piąty przyrząd z zamkniętej listy sześciu, zgodnie z rozstrzygnięciem kierownika projektu z 3 grudnia 2026: najpierw korespondencja z Leibnizem.** Strona [Listy](/pl/listy/) pokazuje na osi lat trzydzieści siedem listów: u góry pisane przez Kochańskiego, u dołu przez Leibniza, z pasem przerwy między serią praską a serią z lat dziewięćdziesiątych. Kliknięcie punktu albo przyciski pokazują, kto pisał, kiedy, skąd, o czym i gdzie list stoi w wydaniu. Wersja angielska pod [/en/letters/](/en/letters/).
+
+**Dane siedzą w jednym pliku** (`src/_data/listy.json`) i z niego powstają zarówno punkty na osi, jak i tabela w zakładce „Skąd to wiemy”, czytelna bez skryptu. Daty stoją w dwóch postaciach: tak, jak je wydrukowano w wydaniu (ze starym i nowym stylem, np. „8./18. Januar 1692”, i z niepewnością oznaczoną przez wydawców), oraz po polsku, według nowego stylu.
+
+**Trzydzieści dwa listy stoją w spisach treści wydania akademickiego, pięć zna tylko przegląd Dicksteina z 1896 roku.** Te pięć to punkty puste. Tom, w którym powinny stać (I,14), nie dał się otworzyć. Sprawa stoi w agendzie jako A11, razem z tym, że edycja z 2019 roku liczy 39 listów, a przyrząd 37.
+
+**Tematy są naszym skrótem,** oznaczonym jako nasze. Ułożono je ze wstępów wydawców i z literatury, nie z lektury listów. Przy dziewiętnastu listach temat zostaje nieustalony i przyrząd mówi to wprost, zamiast zgadywać.
+
+**Miejsca pisania z lat dziewięćdziesiątych** (Warszawa do sierpnia 1695, Teplice od grudnia 1695) podaje Dickstein; w wydaniu ich nie sprawdzano.
+
+**Przy okazji zmieniło się zdanie na stronie głównej:** „cztery przyrządy powyżej” na „pięć przyrządów”. Ten akapit stał w rejestrze przejrzanych i po zmianie brzmienia wraca do przejrzenia przez kierownika projektu. Do tego czasu kontrola pokrycia źródłami zgłasza go jako ostrzeżenie.
+
+**Dziewięć nowych testów i dwa poprawione** (350): dane idą w kolejności dat, każdy list z wydania ma tom, numer, stronę i odnośnik, list spoza wydania nie ma numeru, ostatni list w wydaniu to list z 11 czerwca 1698, między 1672 a 1691 nie ma żadnego listu, każdy list jest punktem i wierszem tabeli. Test paska przyrządów liczy teraz pięć przyrządów i biografię.
 

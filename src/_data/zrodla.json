@@ -138,5 +138,31 @@
     "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
     "frazy": [],
     "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tomu I,16 nie przejrzano."
+  },
+  "aa-leibniz": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I i II",
+    "w": "Akademie-Ausgabe",
+    "rok": "od 1923",
+    "tom": "I,7–I,15; II,1",
+    "strony": "spisy treści tomów; numer i strona każdego listu w przyrządzie „Listy”",
+    "instytucja": "De Gruyter Brill, Leibniz-Archiv Hannover, Leibniz-Forschungsstelle Münster",
+    "url": null,
+    "licencja": "zależnie od tomu: CC BY-NC 4.0 w repozytorium Leibniz-Archiv, gdzie indziej wszelkie prawa zastrzeżone; serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Krytyczne wydanie pism i listów Leibniza. Daty, numery i strony listów wzięto ze spisów treści tomów; tekstów samych listów nie czytano. Każdy list w przyrządzie odsyła do spisu treści swojego tomu. Tomów I,14 (maj–grudzień 1697) i I,16 nie przejrzano."
+  },
+  "dickstein-1896": {
+    "autor": "Samuel Dickstein",
+    "tytul": "Wiadomość o korespondencyi Kochańskiego z Leibnizem",
+    "w": "Rozprawy Wydziału Matematyczno-Przyrodniczego Akademii Umiejętności",
+    "rok": 1896,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Repozytorium Cyfrowe Instytutów Naukowych (RCIN)",
+    "url": "https://www.rcin.org.pl//Content/127923/PDF/WA35_154846_cz311_t13-Wiadomosc.pdf",
+    "licencja": "nieustalona — serwis odsyła do repozytorium",
+    "frazy": [],
+    "uwaga": "Pierwszy przegląd tej korespondencji. Serwis bierze z niego miejsca pisania listów Kochańskiego z lat dziewięćdziesiątych (Warszawa do sierpnia 1695, Teplice od grudnia 1695) oraz pięć listów z 1697 roku, których w wydaniu akademickim nie sprawdzono."
   }
 }

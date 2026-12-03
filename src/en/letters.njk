@@ -1,0 +1,38 @@
+---
+tytul: Letters
+naglowek: Exchanging ideas at a distance
+przyrzad: Letters
+rok: "1670–1698"
+kolejnosc: 5
+modul: listy
+para: listy
+permalink: /en/letters/
+tagi:
+  - { typ: zrodlo, etykieta: from the source, opis: "This label says that the dates, numbers and pages of the letters come from the source: they were taken from the tables of contents of the Academy edition of Leibniz's writings and letters. The places from which the letters of the 1690s were written, and five letters of 1697, come from Dickstein's survey of 1896. Links are in the “How we know” tab." }
+  - { typ: interpretacja, etykieta: "ours: topic summary", opis: "The few-word summary of topics is ours. It was put together from the editors' introductions and from the literature, not from reading the letters themselves, which our survey did not cover. For many letters the topic remains unestablished, and the instrument says so." }
+rownowaznik: "<p>The instrument places thirty-seven letters of this correspondence on a timeline: four from a short series written in Prague, then a long gap, and thirty-three letters from the 1690s, written from Warsaw, later from Teplice, and in the other direction from Hanover. The full list with dates and edition numbers is below.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/listy.njk" %}
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>Leibniz's correspondence has been published for a century in the critical Academy edition {% zrodlo "aa-leibniz", "Akademie-Ausgabe" %}. Each filled point on the timeline is a letter listed in the table of contents of one of its volumes, with the date as printed, its number and page. A date such as “8./18.” gives the old and new style, because Hanover still counted by the Julian calendar. The last letter in the edition was written by Kochański on 11 June 1698 {% zrodlo "aa-i-15", "vol. I,15" %}.</p>
+<p>The places from which Kochański wrote in the 1690s, Warsaw until August 1695 and Teplice from December that year, and five letters of 1697 come from the first survey of this correspondence {% zrodlo "dickstein-1896", "Dickstein 1896" %}. Those five have not been checked in the edition, because the volume where they should stand could not be opened. They appear as hollow points, and the matter is listed under “Open questions”.</p>
+{{ rownowaznik | safe }}
+<p class="note uwaga">The topics of the letters are our summary from the editors' introductions and the literature. The survey did not cover the letters themselves, so for many of them the topic remains unestablished.</p>
+<table class="listy-tabela">
+<caption>Letters in date order</caption>
+<thead><tr><th scope="col">Date</th><th scope="col">From, to</th><th scope="col">Place</th><th scope="col">Edition</th></tr></thead>
+<tbody>
+{%- for l in listy %}
+<tr><td>{{ l.dataEn }}</td><td>{{ i18n.en.listy.kierunek[l.kier] }}</td><td>{{ l.miejsceEn }}</td><td>{% if l.status == "aa" %}{{ l.tom }}, no. {{ l.nr }}{% else %}literature only{% endif %}</td></tr>
+{%- endfor %}
+</tbody>
+</table>
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/en/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}
