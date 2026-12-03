@@ -576,6 +576,24 @@ const KONTROLE = {
     return bledy;
   },
 
+  // Czy licznik cykli zgadza się z rejestrem.
+  //
+  // Przez dwadzieścia jeden cykli nie zgadzał się i nikt tego nie zauważył:
+  // „pdca/stan.json” stał na 53, a rejestr decyzji opisywał cykle do 74.
+  // Numer w rejestrze jest publiczny i pada w komunikatach commitów, więc
+  // rozjechanie się tych dwóch liczb nie jest drobiazgiem porządkowym —
+  // znaczy, że ślad pracy i jej opis mówią co innego.
+  numeracja() {
+    const stanCyklu = JSON.parse(czytaj("pdca/stan.json")).cykl;
+    const numery = [...czytaj("src/pl/decyzje.md").matchAll(/^##\s.*?Cykl\s+(\d+)/gm)]
+      .map((m) => Number(m[1]));
+    if (!numery.length) return ["rejestr decyzji nie zawiera ani jednego nagłówka z numerem cyklu"];
+    const ostatni = Math.max(...numery);
+    if (stanCyklu !== ostatni)
+      return [`licznik w „pdca/stan.json” stoi na ${stanCyklu}, a rejestr decyzji opisuje cykle do ${ostatni}`];
+    return [];
+  },
+
   // Czy twierdzenie o przeszłości ma na czym stać.
   //
   // Szesnaście kontroli pilnowało oznaczeń, statusów, odsyłaczy i wagi stron,

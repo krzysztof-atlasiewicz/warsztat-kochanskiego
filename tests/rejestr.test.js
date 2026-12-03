@@ -121,3 +121,21 @@ describe.skipIf(!zbudowane)("strona rejestru", () => {
     });
   }
 });
+
+describe("licznik cykli kontra rejestr", () => {
+  // Przez dwadzieścia jeden cykli licznik w stanie PDCA nie zgadzał się
+  // z rejestrem decyzji i nie zauważyła tego żadna kontrola. Numer cyklu
+  // pada w komunikatach commitów i w publicznym rejestrze, więc rozjazd
+  // znaczy, że ślad pracy i jej opis mówią co innego.
+  const numery = () => [...readFileSync("src/pl/decyzje.md", "utf8")
+    .matchAll(/^##\s.*?Cykl\s+(\d+)/gm)].map((m) => Number(m[1]));
+
+  it("rejestr ma ponumerowane cykle", () => {
+    expect(numery().length, "rejestr bez numerów cykli").toBeGreaterThan(0);
+  });
+
+  it("licznik w stanie PDCA wskazuje ostatni opisany cykl", () => {
+    const stan = JSON.parse(readFileSync("pdca/stan.json", "utf8"));
+    expect(stan.cykl, "licznik rozszedł się z rejestrem").toBe(Math.max(...numery()));
+  });
+});

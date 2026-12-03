@@ -1086,3 +1086,19 @@ Wady wyszły z przeglądu, który poprzedził cykl 55: serwis podano lokalnie i 
 **Osiem nowych testów** (323 zamiast 315). Polityka ma wymieniać ciasteczka, pamięć przeglądarki i połączenie z archiwum; ma zawierać obietnicę nieujawniania nadawcy — ta akurat jest zaporą wokół decyzji, a nie wokół sformułowania. Regulamin ma mówić, czyje są skany i że serwis nie obiecuje bezbłędności. Obie strony mają być wpięte w stopkę.
 
 **Zastrzeżenie, które należy się czytelnikowi tego rejestru:** teksty obu stron opisują stan faktyczny serwisu i zostały napisane po sprawdzeniu go w kodzie, a nie na podstawie wzorca. Nie są opinią prawną i nie zastępują jej tam, gdzie byłaby potrzebna.
+
+## 2026-10-13 — Cykl 75: A3 zamknięta, licznik zrównany z rejestrem
+
+**Rozstrzygnięcie kierownika projektu: pozycja A3 zamknięta.** Pytanie brzmiało, czy propozycja z 1659 roku dotyczyła sprężyny spiralnej regulującej balans, czy innego rozwiązania. Odpowiedź dała relacja samego autora — *Novum genus Perpendiculi*, „Acta Eruditorum" 1685, s. 428–433, z listu do redakcji z 8 sierpnia 1685. Rok 1659 dotyczy pomysłu wahadła magnetycznego obmyślonego w Moguncji; sprężyna jest w tym samym tekście datowana osobno, na około 1672; twierdzenia o pierwszeństwie wobec Huygensa nie da się utrzymać, bo autor sam się go wyrzeka. Strony poprawiono w cyklu 68, status zamknięto dziś.
+
+**Granica odczytu zapisana razem z rozstrzygnięciem:** przeczytano warstwę tekstową skanu rocznika, bez kolacji obrazów stron. Dla zdania ciągłego to wystarcza; gdyby chodziło o tabelę albo rysunek, nie wystarczyłoby.
+
+**Licznik cykli zrównany z rejestrem i dołożona kontrola, która tego pilnuje.** Plik `pdca/stan.json` stał na 53, a rejestr decyzji opisywał cykle do 74. Rozjazd trwał **dwadzieścia jeden cykli** i nie zauważyła go żadna z osiemnastu kontroli, bo żadna nie porównywała tych dwóch liczb. Wyszedł przy okazji czytania pliku stanu w zupełnie innej sprawie — tak samo jak większość znalezisk tego dnia.
+
+Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatnim numerem cyklu w rejestrze i zgłasza **błąd**, nie ostrzeżenie: to liczba deterministyczna, bez miejsca na ludzki osąd. Numer cyklu pada w komunikatach commitów i w publicznym rejestrze, więc rozjechanie się tych dwóch zapisów nie jest drobiazgiem porządkowym — znaczy, że ślad pracy i jej opis mówią co innego.
+
+**Czego świadomie nie zrobiono: nie dopisano raportów wstecz.** Raport cyklu zawiera wynik kontroli i bramki z chwili uruchomienia. Napisany po fakcie byłby rekonstrukcją podaną jako zapis — dokładnie tym zabiegiem, przed którym broni się reszta tego projektu. Zamiast tego w `pdca/cykle/` stoi notatka mówiąca wprost, że cykli 54–74 nie raportowano, dlaczego liczby się rozeszły i gdzie szukać ich opisu. **Brak jest brakiem i tak został opisany.**
+
+**Przy okazji odnotowano, że pozycja G-2 ma odpowiedź.** Gospodarzem pobytu Kochańskiego w Cieplicach był hrabia Clary-Aldringen, a założenie, że opiekowała się nim osobna hrabina, zostało wycofane. Serwis nigdzie o hrabinie nie mówi, więc nie ma czego poprawiać — była to pozycja kwerendy, nie twierdzenie na stronie.
+
+**Dwa nowe testy** (325 zamiast 323): kontrola numeracji ma wykrywać rozjazd i ma przepuszczać zgodność.

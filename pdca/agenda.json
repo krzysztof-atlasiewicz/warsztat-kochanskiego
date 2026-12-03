@@ -52,9 +52,9 @@
       "id": "A3",
       "pytanie": "Czy propozycja z 1659 roku dotyczyła sprężyny spiralnej regulującej balans, czy innego rozwiązania?",
       "dlaczego": "Od tego zależy siła twierdzenia o pierwszeństwie wobec Huygensa.",
-      "zmieni": "Sformułowania w module rejsu; obecnie celowo ostrożne.",
+      "zmieni": "Akapit otwierający stronę rejsu i trzy wiersze osi czasu w biografii. Zdanie o pierwszeństwie wobec Huygensa usunięto, rok 1659 wrócił do wahadła magnetycznego, a sprężyna dostała własną datę około 1672.",
       "zrodlo": "Opracowania biograficzne, korespondencja",
-      "status": "otwarta",
+      "status": "zamknięta",
       "miejsca": [
         "rejs"
       ],
@@ -64,7 +64,8 @@
         "Sprężyna jest w tym samym tekście datowana osobno i na inny rok: „Consimilis quoque casus me circa annum 1672 deduxerat ad utilitatem elateris, in reddendis uniformibus vibrationibus librilis in horologio portatili”. Wiersz osi czasu „ok. 1672” był więc trafny od początku; błędny był wyłącznie wiersz „1659”.",
         "Wykonanie autor datuje na rok 1667 we Florencji i pisze, że dzieło wystawił do oglądania Ferdynandowi II, wielkiemu księciu Toskanii — „spectandum exhibui”, a nie ofiarował.",
         "Twierdzenia o pierwszeństwie wobec Huygensa nie da się utrzymać, bo autor sam się go wyrzeka: „Quae non idcirco percenseo, ut horum inventorum laudem in me transferre velim”. Zdanie o szesnastu latach usunięto ze strony rejsu i zastąpiono tym cytatem.",
-        "Granica odczytu: przeczytano warstwę tekstową skanu rocznika, bez kolacji obrazów stron. Dla rozstrzygnięcia znaczenia daty 1659 to wystarcza, bo chodzi o zdanie ciągłe, a nie o tabelę ani rysunek. Decyzja o statusie pozycji należy do kierownika projektu."
+        "Granica odczytu: przeczytano warstwę tekstową skanu rocznika, bez kolacji obrazów stron. Dla znaczenia daty 1659 to wystarcza, bo chodzi o zdanie ciągłe, a nie o tabelę ani rysunek.",
+        "Rozstrzygnięta 13 października 2026 na podstawie relacji samego autora: „Novum genus Perpendiculi”, „Acta Eruditorum” 1685, s. 428–433, z listu do redakcji z 8 sierpnia 1685. Rok 1659 dotyczy pomysłu wahadła magnetycznego obmyślonego w Moguncji; sprężyna jest w tym samym tekście datowana osobno na około 1672; twierdzenia o pierwszeństwie wobec Huygensa nie da się utrzymać, bo autor sam się go wyrzeka."
       ]
     },
     {
