@@ -17,6 +17,7 @@
     "http://localhost:8080/pl/gnomon/",
     "http://localhost:8080/pl/metoda/",
     "http://localhost:8080/pl/w-10-minut/",
-    "http://localhost:8080/pl/na-lekcje/"
+    "http://localhost:8080/pl/na-lekcje/",
+    "http://localhost:8080/en/method/"
   ]
 }
