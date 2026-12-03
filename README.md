@@ -18,6 +18,12 @@ Pod Linuksem i macOS:
 
 Cloudflare Workers ze statycznymi zasobami (`wrangler.toml`). Cloudflare kieruje nowe projekty na Workers zamiast Pages — Pages pozostaje wspierane, ale rozwój idzie w Workers.
 
+Wdrożenie prowadzi GitHub Actions (`.github/workflows/wdrozenie.yml`). Startuje samo po zielonym przebiegu `build` na gałęzi `main` i wdraża dokładnie ten commit, który przeszedł kontrole: buduje, ponownie uruchamia testy i kontrole, publikuje przez wranglera, a na końcu sprawdza, czy domena zwraca znacznik tego commita (`/wersja.txt`). Ręcznie: zakładka Actions → `wdrozenie` → Run workflow.
+
+Workflow potrzebuje dwóch sekretów repozytorium: `CLOUDFLARE_API_TOKEN` (token z uprawnieniem do Workers w jednym koncie i strefie `adamandy.pl`) oraz `CLOUDFLARE_ACCOUNT_ID`. Bez nich kończy się błędem `BRAK_SEKRETU`, zanim cokolwiek zbuduje.
+
+Awaryjnie, z własnego komputera, nadal działa:
+
     npm run deploy
 
 Output to czyste pliki statyczne, więc hosting jest decyzją odwracalną: `_site/` można wrzucić na dowolny serwer WWW.
