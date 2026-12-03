@@ -13,6 +13,11 @@ jobs:
       - name: cykl PDCA
         run: npm run cykl
       - name: audyt dostępności
+        # Przeglądarka z obrazu maszyny GitHuba, nie pobierana przez puppeteera:
+        # pobranie zależało od wersji wydanej tego dnia i raz się nie udało.
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: "1"
+          PUPPETEER_EXECUTABLE_PATH: /usr/bin/google-chrome
         run: |
           npx --yes http-server _site -p 8080 --silent &
           sleep 3
