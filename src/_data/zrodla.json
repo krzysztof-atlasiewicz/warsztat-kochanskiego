@@ -191,6 +191,19 @@
     "frazy": [],
     "uwaga": "Pierwsze wydanie, Londyn 1663. Serwis czyta je w dyplomatycznej transkrypcji Text Creation Partnership, sporządzonej z egzemplarza Biblioteki Uniwersytetu w Cambridge; z niej pochodzą cytaty i podział stron. Wolnego skanu druku nie ustalono."
   },
+  "schott-1664-solski": {
+    "autor": "Caspar Schott (list i opis maszyny: Stanisław Solski)",
+    "tytul": "Technica curiosa, sive Mirabilia artis, libris XII comprehensa, księga X, cz. II, rozdz. IV: Machinamentum Polonicum Motus perpetui Artificialis",
+    "w": null,
+    "rok": 1664,
+    "tom": null,
+    "strony": "773–820; list Solskiego i data 1660 s. 773–774, pokaz w Warszawie s. 775, działanie s. 804–805, ocena Schotta s. 818–820",
+    "instytucja": "Getty Research Institute / Internet Archive",
+    "url": "https://archive.org/details/gri_pgasparissch00scho/page/773/mode/2up",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano. Odnośnik otwiera stronę według numeracji skanu, więc otwarcie trzeba sprawdzić wzrokowo. Rozdział V tej samej części (s. 820–828) drukuje drugi projekt, „Paradoxum Mechanicum” bezimiennego Amicusa; jego autorstwo jest pytaniem w agendzie."
+  },
   "wilkins-1648": {
     "autor": "John Wilkins",
     "tytul": "Mathematicall Magick, or, the Wonders that may be performed by Mechanicall Geometry",

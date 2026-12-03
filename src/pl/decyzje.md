@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -435,3 +435,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** nowy wpis w wykazie źródeł. Rozstrzygnięciem byłby skan karty 25r z archiwum zakonu albo wpis w księdze parafialnej z Cieplic; zamknięcie pozycji należy do kierownika projektu.
 
+## 2026-12-03 — Cykl 92: maszyna Solskiego z księgi X Schotta
+
+**Decyzja:** zakładka „Skąd to wiemy” strony perpetuum (PL i EN) opisuje maszynę Stanisława Solskiego, którą Schott drukuje w księdze X „Technica curiosa” (s. 773–820). Przyrząd jej nie liczy: opis stoi obok trzech modeli jako projekt polski z tych samych lat.
+
+**Uzasadnienie:** pozycja A12 agendy pytała, co Schott pisze o Solskim. Z warstwy tekstowej skanu odczytano list Solskiego z Niepołomic, datę wynalazku (22 października 1660), pokaz w Warszawie w 1661 roku, przedstawienie królowi Janowi Kazimierzowi, zasadę działania (wiadro, pompa, rura na 34 piędzi, przeciwwaga) i ocenę Schotta. Zdanie Schotta o chwale dla narodu polskiego jest warunkowe i podane jako jego zdanie, nie nasze, tak jak wymaga bramka GA2. Obrazów stron nie kolacjonowano, co mówi wpis w wykazie źródeł.
+
+**Przy okazji znaleziono drugi projekt.** Rozdział V tej samej części (s. 820–828) drukuje „Paradoxum Mechanicum” bezimiennego Amicusa: prasę hydrauliczną z dźwignią, z własnym zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III, a rozdział III buduje na zegarze z księgi IX (Propositio 35), którą Kochański przypisał sobie w 1685 roku. To przesłanka, nie dowód; czy łączyć projekt z Kochańskim, rozstrzyga kierownik projektu. Do tego czasu strona go nie opisuje.
+
+**Skutek:** nowy wpis w wykazie źródeł. W pozycji A12 zostaje list Kochańskiego z 18 kwietnia 1696 roku; nowa pozycja A13 pyta o autora „Paradoxum Mechanicum”.
