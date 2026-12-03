@@ -41,3 +41,23 @@ describe("filtr rejestru decyzji", () => {
     expect(rejestr).toMatch(/data-filtr-decyzji[^>]*hidden/);
   });
 });
+
+// Ścieżka „W dziesięć minut”: cztery przyrządy, po jednym zadaniu, a przy
+// każdym zadaniu zdanie, co w przyrządzie jest nasze.
+const sciezka = existsSync("_site/pl/w-10-minut/index.html")
+  ? readFileSync("_site/pl/w-10-minut/index.html", "utf8") : "";
+
+describe.skipIf(!sciezka)("ścieżka W dziesięć minut", () => {
+  it("prowadzi do wszystkich czterech przyrządów", () => {
+    for (const a of ["/pl/cyrkiel/", "/pl/wahadlo/", "/pl/szyfr/", "/pl/gnomon/"])
+      expect(sciezka).toContain(`href="${a}"`);
+  });
+  it("każde zadanie mówi, co w przyrządzie jest nasze", () => {
+    const zadania = sciezka.split('class="zadanie"').slice(1).map((z) => z.split("</p>")[0]);
+    expect(zadania.length).toBe(4);
+    for (const z of zadania) expect(z).toMatch(/nasz|uproszczon/);
+  });
+  it("strona główna prowadzi do ścieżki", () => {
+    expect(readFileSync("_site/pl/index.html", "utf8")).toContain('href="/pl/w-10-minut/"');
+  });
+});
