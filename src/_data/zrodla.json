@@ -125,5 +125,18 @@
     "licencja": "nieustalona — serwis odsyła do strony wydawcy i nie przejmuje materiału",
     "frazy": [],
     "uwaga": "Opracowanie popularnonaukowe tych samych autorów, co artykuł „Alchemia Adama Kochańskiego SJ” z „Forum Philosophicum” 9 (2004). Mówi wprost, że po wyjeździe do Cieplic w 1695 roku Kochański pracował nad perpetuum mobile — to jest jedyne, do czego serwis się na nie powołuje. Dwa teksty tych samych autorów kładą przy ostatnich latach nacisk na co innego: wcześniejszy na poszukiwania alchemiczne, ten na perpetuum mobile. Pole „frazy” jest puste celowo: artykuł nie ma skanu, do którego trzeba by odsyłać z każdej wzmianki, a odnośnik stoi tam, gdzie serwis się na niego powołuje."
+  },
+  "aa-i-15": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 15",
+    "w": "Akademie-Ausgabe",
+    "rok": 1998,
+    "tom": "I,15",
+    "strony": "N. 410, s. 634: list Kochańskiego z 11 czerwca 1698",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI15.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tomu I,16 nie przejrzano."
   }
 }
