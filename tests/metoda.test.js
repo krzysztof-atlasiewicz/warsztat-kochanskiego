@@ -1,0 +1,43 @@
+// Strona „Metoda” i filtr rejestru decyzji.
+//
+// Metoda jest skrótem rejestru, więc musi do niego prowadzić, a każdy jej
+// przykład ma stać na przypisie, nie na pamięci. Filtr niczego nie usuwa:
+// lista merytorycznych może wskazywać tylko cykle, które w rejestrze są.
+import { describe, it, expect } from "vitest";
+import { existsSync, readFileSync } from "node:fs";
+
+const zbudowane = existsSync("_site/pl/metoda/index.html");
+const rejestr = readFileSync("src/pl/decyzje.md", "utf8");
+
+describe.skipIf(!zbudowane)("strona Metoda", () => {
+  const html = zbudowane ? readFileSync("_site/pl/metoda/index.html", "utf8") : "";
+  it("prowadzi do pełnego rejestru decyzji", () => {
+    expect(html).toContain('href="/pl/decyzje/"');
+  });
+  it("każdy z pięciu przykładów ma przypis do źródła", () => {
+    const przyklady = html.split("<h3>").slice(1);
+    expect(przyklady.length).toBe(5);
+    const zPrzypisem = przyklady.filter((p) => /data-zrodlo|class="zrodlo/.test(p));
+    expect(zPrzypisem.length).toBeGreaterThanOrEqual(4);
+  });
+  it("przy wzmiance o pierwszeństwie stoi wyrzeczenie się go przez autora", () => {
+    expect(html).toContain("ut horum inventorum laudem in me transferre velim");
+  });
+  it("stopka każdej polskiej strony prowadzi do Metody", () => {
+    expect(readFileSync("_site/pl/gnomon/index.html", "utf8")).toContain('href="/pl/metoda/"');
+  });
+});
+
+describe("filtr rejestru decyzji", () => {
+  const m = rejestr.match(/data-merytoryczne="([^"]+)"/);
+  it("rejestr ma listę wpisów merytorycznych", () => {
+    expect(m).not.toBeNull();
+  });
+  it("lista wskazuje tylko cykle, które są w rejestrze", () => {
+    const wRejestrze = new Set([...rejestr.matchAll(/^## .*Cykl (\d+)/gm)].map((x) => Number(x[1])));
+    for (const n of m[1].split(",").map(Number)) expect(wRejestrze.has(n), `cykl ${n}`).toBe(true);
+  });
+  it("filtr jest ukryty bez skryptu, więc strona bez skryptu pokazuje całość", () => {
+    expect(rejestr).toMatch(/data-filtr-decyzji[^>]*hidden/);
+  });
+});

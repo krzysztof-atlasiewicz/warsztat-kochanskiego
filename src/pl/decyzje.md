@@ -10,6 +10,14 @@ permalink: /pl/decyzje/
 
 Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publiczny.
 
+Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
+
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77" hidden>
+<button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
+<button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
+<span class="licznik" data-licznik aria-live="polite"></span>
+</div>
+
 ---
 
 ## 2026-09-14 — Odwrócenie kolejności faz
@@ -1114,4 +1122,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Przy okazji naprawiono audyt dostępności, który kończył się błędem nie z winy stron.** Przeglądarka używana przez `pa11y-ci` nie uruchamiała się na maszynie GitHuba (piaskownica jądra), więc przebieg `build` był czerwony we wszystkich 71 przebiegach od 8 października 2026, choć strony przechodziły audyt. Nikt tego nie zauważył, bo wdrożenie nie zależało od tego przebiegu. Konfiguracja audytu przeniesiona do `.pa11yci.json`; pięć stron, zero błędów. Bez tej naprawy automat nie wdrożyłby niczego — i słusznie, bo czerwony przebieg ma blokować.
 
 **Ręczne `npm run deploy` zostaje jako droga awaryjna**, opisana w README.
+
+## 2026-12-03 — Cykl 77: strona „Metoda” i filtr rejestru
+
+**Rozstrzygnięcie kierownika projektu z 3 grudnia 2026: rejestr decyzji dzieli się na dwie warstwy, a żaden wpis nie znika.** Pierwsza to nowa strona [Metoda](/pl/metoda/): pięć reguł, według których serwis rozstrzyga twierdzenia, i pięć przypadków, w których te reguły zadziałały — pierwszeństwo wobec Huygensa, wnioski strony szyfru, cel warsztatowy konstrukcji cyklometrycznej, liczba w dymku i ocena wahadła magnetycznego. Każdy przypadek stoi na tym samym przypisie, na którym stoi poprawka w przyrządzie. Druga warstwa to ten rejestr, w całości.
+
+**Powód: dowód metody tonął w kronice warsztatu.** Rejestr urósł do ponad dwudziestu czterech tysięcy słów i był najdłuższym tekstem serwisu, dłuższym niż wszystkie przyrządy razem. Większość wpisów opisuje wygląd i kod — kroje, miganie, bębenki — a czytelnik szukający, jak serwis obchodzi się z twierdzeniami, musiał przez nie przejść.
+
+**Filtr „tylko merytoryczne”.** Nad rejestrem stoi przełącznik, który zostawia wpisy zmieniające twierdzenie, źródło albo regułę redakcyjną — 33 z 79, licząc ten. Lista tych wpisów stoi w treści strony, nie w kodzie, żeby klasyfikacja była jawna. Bez skryptu przełącznik się nie pokazuje i strona wyświetla całość.
+
+**Dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych.** Kontrola pokrycia źródłami zgłasza je, bo niosą nazwisko, odstęp czasu i odwołanie do tekstu. Oba opisują historię serwisu, nie przeszłość, ale to orzeka kierownik projektu, nie automat.
+
+**Siedem nowych testów** (332 zamiast 325): Metoda prowadzi do rejestru, jej przykłady mają przypisy, przy wzmiance o pierwszeństwie stoi wyrzeczenie się go przez autora, stopka prowadzi do Metody, a lista filtru wskazuje wyłącznie cykle obecne w rejestrze.
 

@@ -624,3 +624,6 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 [data-dymek]{cursor:help}
 [data-dymek]:focus-visible{outline:2px solid var(--verd);outline-offset:3px}
 .pole-chwytu{fill:transparent}
+.filtr-decyzji{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:1rem 0}
+.filtr-decyzji button[aria-pressed="true"]{border-color:var(--verd);color:var(--verd)}
+.filtr-decyzji .licznik{font-family:var(--mono);font-size:.75rem;color:var(--ink-soft)}
