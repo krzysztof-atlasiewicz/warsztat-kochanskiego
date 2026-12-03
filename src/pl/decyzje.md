@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1172,4 +1172,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Znalezione przy przeglądzie pod GA2,** czyli przy szukaniu w tekstach stron słów „pierwszy”, „przed”, „wynalazek” i ich angielskich odpowiedników. Kontrola pokrycia źródłami tego zdania nie zgłaszała, bo miało przypis. Przypis był jednak do czegoś innego niż samo pierwszeństwo. To ta sama luka, którą opisuje strona Metoda: kontrola sprawdza, czy podstawa jest, a nie, czy podpiera akurat to zdanie.
 
 **Pełna lista miejsc do przejrzenia pod GA2** trafia do kierownika projektu jako materiał do autorecenzji. Pozostałe trafienia to wzmianki o dawnym twierdzeniu o Huygensie, opisane jako usunięte, oraz słowa „pierwszy” w znaczeniu niezwiązanym z pierwszeństwem.
+
+## 2026-12-03 — Cykl 82: korespondencja z Leibnizem kończy się w 1698 roku
+
+**Biografia mówiła „1691–1700” o wznowionej korespondencji z Leibnizem. Rok 1700 nie miał podstawy.** Kwerenda w akademickim wydaniu pism i listów Leibniza, przygotowana pod przyrząd „Listy”, pokazała, że ostatni znany list Kochańskiego do Leibniza nosi datę 11 czerwca 1698 roku (t. I,15, nr 410), a ostatni list Leibniza do niego 19 (29) maja 1698 roku. Spisy treści tomów z roku 1700 Kochańskiego nie wymieniają. Teraz stoi 1691–1698, z przypisem do tomu I,15, który jest w otwartym repozytorium na licencji CC BY-NC 4.0.
+
+**Około dwudziestoletnia przerwa się zgadza:** pierwsza seria to cztery listy Kochańskiego z Pragi z lat 1670–1671, a pierwszy list po przerwie napisał on sam, 9 listopada 1691. Tego zdania nie zmieniono. Przegląd nie objął jeszcze tomu I,16 (od października 1698), więc późniejszy list nie jest wykluczony; to zostaje zapisane przy źródle.
+
+**Inwentarz listów** (ok. 35 pozycji, 29 sprawdzonych w spisach treści wydania, reszta tylko z literatury) jest materiałem roboczym przyrządu „Listy” i trafi do serwisu razem z nim.
 
