@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -426,4 +426,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** tom I,14 jest w otwartym repozytorium Leibniz-Archiv na licencji CC BY-NC 4.0 i dał się otworzyć. Daty wzięto z nagłówków listów, a streszczenie dalszej wymiany o perpetuum mobile oznaczono jako słowa wydawców ze wstępu (s. LIV), bo samych listów nr 194 i 315 nie czytano w całości. Daty dwóch listów ustalono dokładniej: list przypisany czerwcowi to list z 16/26 czerwca, a grudniowy pochodzi z 4 grudnia, nie z 11. Tom I,16 przejrzano: listów między Kochańskim a Leibnizem w nim nie ma.
 
 **Skutek:** nowy wpis w wykazie źródeł (t. I,14). Wpis o przeglądzie Dicksteina nie nazywa go już pierwszym. Pozycja A11 agendy przechodzi w stan „w toku”: zostaje różnica 38 wobec 39 listów w edycji z 2019 roku, którą może tłumaczyć załącznik o osobnym numerze. Zamknięcie pozycji należy do kierownika projektu. Karta „Na lekcję” do Listów zamiast pytania o punkty puste prowadzi do listu nr 163 i łączy się z przyrządem „Perpetuum mobile”.
+
+## 2026-12-03 — Cykl 91: data śmierci 19 maja, z przypisem do wykazu jezuitów
+
+**Decyzja:** oś czasu w biografii podaje datę śmierci 19 maja 1700 roku z przypisem do wykazu zmarłych jezuitów Fejéra i zdaniem, że część literatury podaje 17 maja. Dotąd stało tam 17 maja bez przypisu, choć pozycja A10 agendy wymagała, by wiersz mówił o dwóch datach.
+
+**Uzasadnienie:** hasło u Fejéra (t. III, s. 71) brzmi „Teplitii 19 maii 1700” i jako jedyne z dotąd znanych świadectw wskazuje swoją podstawę: rękopis ARSI Historia Societatis 49, karta 25r. Opracowania, które podają 17 albo 19 maja, źródła nie wskazują. Wykaz jest jednak tylko repertorium, a samego rękopisu nie oglądano, więc druga data zostaje wymieniona, a pozycja A10 przechodzi w stan „w toku”, nie zamkniętej.
+
+**Skutek:** nowy wpis w wykazie źródeł. Rozstrzygnięciem byłby skan karty 25r z archiwum zakonu albo wpis w księdze parafialnej z Cieplic; zamknięcie pozycji należy do kierownika projektu.
 

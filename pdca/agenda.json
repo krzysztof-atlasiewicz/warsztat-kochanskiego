@@ -188,14 +188,15 @@
       "dlaczego": "Oś czasu w tym serwisie podaje 17 maja. Opracowanie Bogdana Lisiaka i Moniki Szabłowskiej-Zaremby podaje 19 maja. Obie daty krążą po literaturze i żadna ze stron nie wskazuje, skąd ją bierze.",
       "zmieni": "Ostatni wiersz osi czasu w biografii. Do czasu rozstrzygnięcia wiersz ma mówić, że opracowania podają dwie daty — tak samo jak przy dacie przybycia na dwór.",
       "zrodlo": "Nekrologi prowincji jezuickiej (catalogi defunctorum), metryki zgonów parafii w Cieplicach, Polski Słownik Biograficzny, Encyklopedia wiedzy o jezuitach w Polsce",
-      "status": "otwarta",
+      "status": "w toku",
       "miejsca": [
         "biografia"
       ],
       "dotyczy": "wiersz osi czasu z datą śmierci",
       "ustalenia": [
         "Rozbieżność zauważono 13 października przy czytaniu artykułu „Matematyk i konstruktor zegarów” („Forum Akademickie” 2007), który podaje 19 maja. Oś czasu podawała 17 maja od początku i nie miała przy tej dacie przypisu.",
-        "Rozstrzyga zapis zgonu, nie opracowanie. Zakon prowadził nekrologi prowincji, a zgon odnotowywała parafia miejsca — w tym wypadku w czeskich Cieplicach. Dopóki któregoś z tych dwóch nie widziano, mamy dwie daty z drugiej ręki, a nie jedną z pierwszej."
+        "Rozstrzyga zapis zgonu, nie opracowanie. Zakon prowadził nekrologi prowincji, a zgon odnotowywała parafia miejsca — w tym wypadku w czeskich Cieplicach. Dopóki któregoś z tych dwóch nie widziano, mamy dwie daty z drugiej ręki, a nie jedną z pierwszej.",
+        "3 grudnia 2026: wykaz zmarłych jezuitów Fejéra (t. III, Rzym 1988, s. 71) podaje „Teplitii 19 maii 1700” i odsyła do rękopisu ARSI Historia Societatis 49, k. 25r. To pierwsze świadectwo daty, które wskazuje swoje źródło, więc oś czasu podaje teraz 19 maja z przypisem i wzmianką o 17 maja. Rozstrzygnąłby skan karty 25r albo wpis parafialny; zamknięcie pozycji należy do kierownika projektu."
       ]
     },
     {
