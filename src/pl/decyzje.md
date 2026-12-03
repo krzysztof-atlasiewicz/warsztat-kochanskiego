@@ -1102,3 +1102,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Przy okazji odnotowano, że pozycja G-2 ma odpowiedź.** Gospodarzem pobytu Kochańskiego w Cieplicach był hrabia Clary-Aldringen, a założenie, że opiekowała się nim osobna hrabina, zostało wycofane. Serwis nigdzie o hrabinie nie mówi, więc nie ma czego poprawiać — była to pozycja kwerendy, nie twierdzenie na stronie.
 
 **Dwa nowe testy** (325 zamiast 323): kontrola numeracji ma wykrywać rozjazd i ma przepuszczać zgodność.
+
+## 2026-12-03 — Cykl 76: wdrożenie z repozytorium
+
+**Serwis wdraża się z repozytorium, nie z komputera.** Dotąd każdą wersję publikowano poleceniem wydanym ręcznie na jednej maszynie, po przeklejeniu wyników kontroli. Od tego cyklu wdrożenie prowadzi automat w GitHub Actions: startuje po zielonym przebiegu kontroli na gałęzi `main` i publikuje **dokładnie ten commit, który je przeszedł** — nie stan czyjegoś katalogu roboczego.
+
+**Wdrożenie kończy się sprawdzeniem, które potrafi zawieść.** Paczka wdrożeniowa dostaje plik `/wersja.txt` z identyfikatorem commita, a automat po publikacji pyta domenę, co serwuje. Inny identyfikator albo jego brak to błąd, nie sukces. Sama odpowiedź 200 niczego nie dowodzi: serwis odpowiadał 200 także wtedy, gdy stała na nim poprzednia wersja.
+
+**Sekret Cloudflare zna tylko krok wdrożenia.** Przebieg kontroli, uruchamiany przy każdym wypchnięciu, nie dostaje go wcale.
+
+**Przy okazji naprawiono audyt dostępności, który kończył się błędem nie z winy stron.** Przeglądarka używana przez `pa11y-ci` nie uruchamiała się na maszynie GitHuba (piaskownica jądra), więc przebieg `build` był czerwony we wszystkich 71 przebiegach od 8 października 2026, choć strony przechodziły audyt. Nikt tego nie zauważył, bo wdrożenie nie zależało od tego przebiegu. Konfiguracja audytu przeniesiona do `.pa11yci.json`; pięć stron, zero błędów. Bez tej naprawy automat nie wdrożyłby niczego — i słusznie, bo czerwony przebieg ma blokować.
+
+**Ręczne `npm run deploy` zostaje jako droga awaryjna**, opisana w README.
+

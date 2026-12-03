@@ -1,0 +1,73 @@
+name: wdrozenie
+# Wdrożenie na warsztat.adamandy.pl. Startuje samo tylko po zielonym
+# przebiegu "build" dla gałęzi main i wdraża dokładnie ten commit, który
+# przeszedł kontrole. Ręcznie (workflow_dispatch) wdraża bieżący main.
+on:
+  workflow_run:
+    workflows: [build]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: wdrozenie
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  wdroz:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    steps:
+      - name: sekrety na miejscu
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          KONTO: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          [ -n "$TOKEN" ] || { echo "BRAK_SEKRETU=CLOUDFLARE_API_TOKEN"; exit 1; }
+          [ -n "$KONTO" ] || { echo "BRAK_SEKRETU=CLOUDFLARE_ACCOUNT_ID"; exit 1; }
+          echo "SEKRETY=OK"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: "npm" }
+      - run: npm ci
+      - run: npm run build
+      - name: kontrole przed wdrożeniem
+        run: |
+          npm test
+          node sprawdz/kontrole.mjs
+      - name: znacznik wersji
+        # Plik powstaje tylko w paczce wdrożeniowej, nie w repozytorium.
+        run: git rev-parse HEAD > _site/wersja.txt
+      - name: wdrożenie
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
+      - name: sprawdzenie na brzegu
+        # Domena ma zwrócić znacznik dokładnie tego commita. Inny albo brak
+        # znaczy, że na brzegu stoi coś innego niż to, co tu zbudowano.
+        run: |
+          ADRES=https://warsztat.adamandy.pl
+          for p in /pl/ /en/ /pl/gnomon/ /pl/regulamin/; do
+            KOD=$(curl -s -o /dev/null -w "%{http_code}" "$ADRES$p")
+            echo "STRONA $p=$KOD"
+            [ "$KOD" = "200" ] || { echo "WDROZENIE=BLAD"; exit 1; }
+          done
+          OCZEKIWANY=$(cat _site/wersja.txt)
+          for i in 1 2 3 4 5 6; do
+            NA_BRZEGU=$(curl -s "$ADRES/wersja.txt?t=$(date +%s)" | tr -d '[:space:]')
+            [ "$NA_BRZEGU" = "$OCZEKIWANY" ] && break
+            sleep 10
+          done
+          echo "OCZEKIWANY=${OCZEKIWANY:0:7} NA_BRZEGU=${NA_BRZEGU:0:7}"
+          [ "$NA_BRZEGU" = "$OCZEKIWANY" ] || { echo "WDROZENIE=BLAD"; exit 1; }
+          echo "WDROZENIE=OK"
