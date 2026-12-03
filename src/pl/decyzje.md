@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -376,4 +376,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** koncepcja przewidziała perpetuum mobile jako przyrząd etapu drugiego. O maszynie samego Kochańskiego z lat teplickich żadne ze źródeł serwisu nic nie mówi poza samym faktem, który podaje opracowanie Lisiaka; dlatego przyrząd pokazuje projekty, które w jego czasach krążyły w druku, i mówi to wprost w zakładce „Skąd to wiemy”. Modele są oznaczone jako nasze: liczą dzisiejszą mechaniką to, co autorzy opisali słowami. Każdy przegrywa z powodu, który podawali już autorzy z epoki: w kole momenty obu stron różnią się o mniej niż dwa procent i na obrocie dają pracę zerową; magnes dość silny, by wciągnąć kulę, trzyma ją przy otworze; śruba nie podnosi więcej wody, niż spadło na koło. Testy pilnują tych trzech wyników, a nie liczb wpisanych na sztywno.
 
 **Skutek:** nowe wpisy w wykazie źródeł (Worcester 1663, Wilkins 1648), pozycja A12 w agendzie (kolacja Wilkinsa z obrazem stron, maszyna Solskiego u Schotta, list Kochańskiego z 18 kwietnia 1696 roku), zdanie wstępu strony głównej mówi o sześciu przyrządach. Rejestr decyzji w jednym kawałku przekroczył budżet wagi strony, więc wpisy do cyklu 59 przeniesiono bez zmian na osobną stronę archiwum; obie części prowadzą do siebie, a każda ma własny filtr wpisów merytorycznych. Przy trzech wzmiankach o drukach, których pierwsze odesłanie do skanu zostało w archiwum, dodano odnośnik w obecnej części.
+
+## 2026-12-03 — Cykl 85: karty „Na lekcję” dla Listów i Perpetuum mobile
+
+**Decyzja:** strona „Na lekcję” ma sześć kart zamiast czterech. Karta do Listów jest lekcją historii o krytyce źródła: liczenie listów, najdłuższa przerwa w zachowanej korespondencji i różnica między listem wydanym a znanym z literatury. Karta do Perpetuum mobile jest lekcją fizyki o pracy, momencie siły i zasadzie zachowania energii.
+
+**Uzasadnienie:** koncepcja przewidziała karty dla wszystkich przyrządów. W karcie do Listów odpowiedź na pytanie o przerwę mówi wprost, że luka w zachowanym zbiorze nie dowodzi milczenia; tego oś nie rozstrzyga. W karcie do Perpetuum mobile próg siły magnesu podano na umownej skali przyrządu i tak go nazwano.
+
+**Skutek:** wszystkie liczby w odpowiedziach sprawdza test na danych i modelu przyrządów: 37 listów (24 i 13), pięć listów tylko z literatury, przerwa około dwudziestu lat, praca około 950 J, 42 i 32 procent wody, próg magnesu 32.
 

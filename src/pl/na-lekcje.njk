@@ -7,7 +7,7 @@ tylkoJeden: true
 permalink: /pl/na-lekcje/
 ---
 <h1>Na lekcję</h1>
-<p>Cztery karty, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
+<p>Sześć kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
 <p>Przyrządy działają bez instalacji i bez kont, a bez skryptu zostają czytelnym tekstem ze wzorami. Serwis nie zbiera żadnych danych uczniów.</p>
 
 <article class="karta-lekcji" id="cyrkiel">
@@ -96,6 +96,50 @@ permalink: /pl/na-lekcje/
 <p><a href="/pl/gnomon/">Otwórz Gnomon</a></p>
 <p class="osadzenie-kod"><label for="kod-gnomon">Kod osadzenia</label>
 <textarea id="kod-gnomon" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/gnomon/osadzenie/" title="Gnomon, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="listy">
+<h2>Listy: co mówi zachowana korespondencja</h2>
+<p class="lekcja-meta">Historia · krytyka źródła, luka w przekazie · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń czyta oś korespondencji Kochańskiego z Leibnizem jak źródło: liczy listy, znajduje przerwy i odróżnia list wydany drukiem od listu znanego tylko z literatury. Daty i numery listów pochodzą ze spisów treści wydania akademickiego {% zrodlo "aa-leibniz", "Akademie-Ausgabe" %}.</p>
+<ol class="zadania">
+<li>Policz listy w obu kierunkach. Kto pisał częściej?</li>
+<li>Znajdź na osi najdłuższą przerwę. Między którymi listami wypada i ile trwa? Czy z samej osi można wywnioskować, że przez ten czas obaj do siebie nie pisali?</li>
+<li>Ile punktów na osi jest pustych? Czym różni się taki list od listu oznaczonego pełnym punktem i co trzeba zrobić, żeby punkt pusty stał się pełny?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Na osi jest 37 listów: 24 Kochańskiego do Leibniza i 13 Leibniza do Kochańskiego. To liczba listów, które przetrwały i które przegląd odnalazł, a nie wszystkich, jakie napisano.</li>
+<li>Między listem z 18 listopada 1671 roku a listem z 9 listopada 1691 roku mija prawie dwadzieścia lat. Sama oś tego nie rozstrzyga: luka w zachowanym zbiorze może znaczyć milczenie, ale też listy zaginione. To jest dobre miejsce na rozmowę o tym, czego źródło nie mówi.</li>
+<li>Pięć punktów pustych: listy z 1697 roku, które podaje przegląd Dicksteina z 1896 roku, a których w wydaniu nie sprawdzono. Trzeba otworzyć tom wydania, w którym powinny stać; serwis zapisał to jako pytanie otwarte.</li>
+</ol>
+</details>
+<p><a href="/pl/listy/">Otwórz Listy</a></p>
+<p class="osadzenie-kod"><label for="kod-listy">Kod osadzenia</label>
+<textarea id="kod-listy" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/listy/osadzenie/" title="Listy, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="perpetuum">
+<h2>Perpetuum mobile: gdzie ginie energia</h2>
+<p class="lekcja-meta">Fizyka · praca, moment siły, zasada zachowania energii · około 25 minut</p>
+<p><strong>Cel.</strong> Uczeń sprawdza trzy projekty ruchu wiecznego krążące w druku w XVII wieku i dla każdego wskazuje, dlaczego maszyna się zatrzymuje. Liczby koła pochodzą z opisu markiza Worcester {% zrodlo "worcester-1663", "„A Century of Inventions” 1663" %}; same modele, które liczą, są nasze.</p>
+<ol class="zadania">
+<li>Koło ma czterdzieści ciężarów po pięćdziesiąt funtów (około 22,7 kg) i średnicę czternastu stóp (około 4,27 m). Jaką pracę trzeba wykonać, żeby podnieść jeden ciężar z najniższego punktu koła do najwyższego? Popchnij koło w przyrządzie i porównaj momenty obu stron.</li>
+<li>Na pochylni ustaw siłę magnesu tak małą, że kula nie rusza, i zwiększaj ją. Przy jakiej wartości kula zaczyna jechać w górę? Co dzieje się z nią potem?</li>
+<li>W młynie zostaw sprawność koła 60 % i śruby 70 %. Jaka część wody, która spadła na koło, wraca do koryta? Ile wraca po włączeniu mielenia?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi><mi>h</mi><mo>≈</mo><mn>22,7</mn><mo>·</mo><mn>9,81</mn><mo>·</mo><mn>4,27</mn><mo>≈</mo><mn>950</mn></math> J, jeśli pominąć długość ramienia. Momenty obu stron różnią się w każdym położeniu o mniej niż dwa procent, raz na korzyść jednej, raz drugiej, a na pełnym obrocie praca ciężarów wynosi zero. Koło zatrzymuje tarcie.</li>
+<li>Kula rusza przy wartości około 32; skala jest umowna, nasza. Kula wjeżdża do otworu, mija go, wraca i kołysze się przy nim, aż tarcie ją zatrzyma. Pełnego okrążenia nie zrobi przy żadnej sile. Ten zarzut stawiał już John Wilkins w 1648 roku {% zrodlo "wilkins-1648", "„Mathematicall Magick” 1648" %}.</li>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mn>0,6</mn><mo>·</mo><mn>0,7</mn><mo>=</mo><mn>0,42</mn></math>, czyli wraca 42 % wody, a 58 % ubywa w każdym obiegu. Mielenie zabiera w modelu jeszcze 10 punktów procentowych i wraca 32 %. Nawet przy sprawnościach równych 100 % wraca dokładnie tyle, ile spadło, i na mielenie nic nie zostaje.</li>
+</ol>
+</details>
+<p><a href="/pl/perpetuum/">Otwórz Perpetuum mobile</a></p>
+<p class="osadzenie-kod"><label for="kod-perpetuum">Kod osadzenia</label>
+<textarea id="kod-perpetuum" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/perpetuum/osadzenie/" title="Perpetuum mobile, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
 </article>
 
 <h2>Zasady osadzania</h2>
