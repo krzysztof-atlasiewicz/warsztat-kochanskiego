@@ -1,7 +1,7 @@
 {
   "faza": "A",
-  "wersja": "0.9-dev",
-  "cykl": 87,
+  "wersja": "1.0",
+  "cykl": 88,
   "bramka": {
     "id": "GA",
     "warunki": [
@@ -9,8 +9,8 @@
         "id": "GA1",
         "opis": "Redaktor merytoryczny zaakceptował całość tekstu",
         "typ": "ludzki",
-        "spelniony": false,
-        "ostatniWynik": "czeka na człowieka"
+        "spelniony": true,
+        "ostatniWynik": "spełniony: autorecenzja kierownika projektu, potwierdzona 3 grudnia 2026 (cykl 88)"
       },
       {
         "id": "GA2",

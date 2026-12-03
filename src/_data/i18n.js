@@ -1,7 +1,7 @@
 export default {
   pl: {
     opis: 'Cztery przyrządy, nad którymi pracował Adam Adamandy Kochański, do samodzielnego uruchomienia.',
-    status: 'Wersja demonstracyjna 0.9 — model roboczy. Części oznaczone jako nasze dopowiedzenie czekają na uszczegółowienie po kwerendzie źródłowej.',
+    status: 'Wersja 1.0. Części oznaczone jako nasze dopowiedzenie są rekonstrukcją i mogą się zmienić po kwerendzie źródłowej.',
     statusLink: "Zobacz, czego jeszcze nie wiemy",
     agendaUrl: "/pl/agenda/",
     stopka: "Prywatny projekt badawczy dr. Krzysztofa Atłasiewicza. Oznaczenia czyta się parami: <strong>ze źródła</strong> — część, która opiera się na przekazie z epoki; <strong>nasze</strong> — co dopowiadamy od siebie, nazwane wprost przy każdym przyrządzie.",
@@ -220,7 +220,7 @@ export default {
   },
   en: {
     opis: "Four instruments Adam Adamandy Kochański worked on, built to be operated.",
-    status: "Demonstration version 0.9 — a working model. Everything marked as ours awaits refinement once archival research is done.",
+    status: "Version 1.0. Everything marked as ours is a reconstruction and may change once archival research is done.",
     statusLink: "See what we still don't know",
     agendaUrl: "/en/agenda/",
     stopka: "A private research project by dr Krzysztof Atłasiewicz. The labels read in pairs: <strong>from the source</strong> — the part that rests on a period account; <strong>ours</strong> — what we add ourselves, named outright beside each instrument.",

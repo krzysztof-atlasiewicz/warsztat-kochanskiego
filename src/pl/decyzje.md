@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -400,4 +400,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Rozstrzygnięcie kierownika projektu: wstęp strony głównej stoi bez przypisu.** Akapit zmienił się tylko w liczbie przyrządów, z pięciu na sześć, i tak jak w poprzednim brzmieniu jest naszym odczytaniem pracy Kochańskiego, nazwanym w samym zdaniu. Orzeczenie wpisano dla wersji polskiej i angielskiej, a wpisy dla poprzedniego brzmienia usunięto.
 
 **Skutek:** z warunków ludzkich bramki otwarty zostaje tylko GA1, akceptacja całości tekstu przez redaktora merytorycznego, zamykana jawną autorecenzją. Oznaczenie wersji demonstracyjnej zostaje na stronach do zamknięcia GA1.
+
+## 2026-12-03 — Cykl 88: wersja 1.0
+
+**Rozstrzygnięcie kierownika projektu: warunek GA1 bramki wydania jest spełniony.** Warunek brzmi: redaktor merytoryczny zaakceptował całość tekstu. Projekt nie ma zewnętrznego redaktora, więc kierownik projektu postanowił zamknąć go jawną autorecenzją. Przygotowano do niej listę czternastu stron z tym, na co zwrócić uwagę przy każdej, oraz wykaz znanych słabych miejsc. Kierownik projektu potwierdził GA1 i GA2 3 grudnia 2026 roku słowami: „Potwierdzam GA1 i GA2”.
+
+**Decyzja:** serwis wychodzi z wersji demonstracyjnej 0.9 jako wersja 1.0. Linia statusu na każdej stronie zostaje, bo wymaga jej warunek GA5, ale mówi teraz o wersji 1.0 i o tym, że części oznaczone jako nasze są rekonstrukcją i mogą się zmienić. Tak samo zmieniono zdanie na stronie głównej i w regulaminie. Rejestr zmian dostał wpis o wersji 1.0.
+
+**Uzasadnienie:** kierownik projektu postanowił wcześniej, że oznaczenie wersji demonstracyjnej schodzi dopiero po zamknięciu GA1. Wszystkie piętnaście warunków bramki jest teraz spełnionych. Pytania otwarte z agendy nie blokują wydania, bo każde stoi przy stronie, której dotyczy.
+
+**Skutek:** wersja 1.0 na wszystkich stronach. Następne w koncepcji: etap 4 (Wilanów, fundacja, biogram dla Patrona) oraz pytania otwarte A10, A11 i A12, do których potrzebny jest dostęp do skanów.
 
