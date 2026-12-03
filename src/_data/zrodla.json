@@ -126,6 +126,32 @@
     "frazy": [],
     "uwaga": "Opracowanie popularnonaukowe tych samych autorów, co artykuł „Alchemia Adama Kochańskiego SJ” z „Forum Philosophicum” 9 (2004). Mówi wprost, że po wyjeździe do Cieplic w 1695 roku Kochański pracował nad perpetuum mobile — to jest jedyne, do czego serwis się na nie powołuje. Dwa teksty tych samych autorów kładą przy ostatnich latach nacisk na co innego: wcześniejszy na poszukiwania alchemiczne, ten na perpetuum mobile. Pole „frazy” jest puste celowo: artykuł nie ma skanu, do którego trzeba by odsyłać z każdej wzmianki, a odnośnik stoi tam, gdzie serwis się na niego powołuje."
   },
+  "aa-i-12": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 12",
+    "w": "Akademie-Ausgabe",
+    "rok": 1990,
+    "tom": "I,12",
+    "strony": "N. 352, s. 547–554: list Kochańskiego z Teplic z 18 kwietnia 1696; o ruchu wiecznym s. 549–552",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI12.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom w otwartym repozytorium. Cytaty wzięto z warstwy tekstowej pliku: s. 549, w. 6 (zapowiedź rozważań), s. 551, w. 14–16 (wieczny spoczynek), s. 551, w. 23 i 27–28 (własna maszyna, opis zatrzymany), s. 552, w. 1–4 (budowa z mechanikiem z Polski). Wydanie odtwarza też trzy rysunki z autografu (LBr. 487, k. 46)."
+  },
+  "acta-1692-solski": {
+    "autor": "recenzja bez podpisu",
+    "tytul": "Geometra Architekt Polski, sive Geometra et Architectus Polonus, conscriptus a P. Stanislao Solski Soc. Jesu",
+    "w": "Actorum Eruditorum quae Lipsiae publicantur Supplementa",
+    "rok": 1692,
+    "tom": "I, sectio XI",
+    "strony": "545–556; ruch wieczny s. 554–555",
+    "instytucja": "Wellcome Library / Internet Archive",
+    "url": "https://archive.org/details/s1id13206600/page/555/mode/2up",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "Recenzja dzieła Solskiego (Kraków 1683–1690). Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Recenzent pisze, że Solski przytacza maszynę ogłoszoną dawniej w osobnej broszurze i drugą, różną od niej. Opracowania przypisują recenzję Kochańskiemu na podstawie listu Menckego do Leibniza z 1691 roku; tego listu nie czytano, więc strona autora nie podaje."
+  },
   "aa-i-14": {
     "autor": "Gottfried Wilhelm Leibniz",
     "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 14",

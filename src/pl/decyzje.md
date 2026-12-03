@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -441,6 +441,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Uzasadnienie:** pozycja A12 agendy pytała, co Schott pisze o Solskim. Z warstwy tekstowej skanu odczytano list Solskiego z Niepołomic, datę wynalazku (22 października 1660), pokaz w Warszawie w 1661 roku, przedstawienie królowi Janowi Kazimierzowi, zasadę działania (wiadro, pompa, rura na 34 piędzi, przeciwwaga) i ocenę Schotta. Zdanie Schotta o chwale dla narodu polskiego jest warunkowe i podane jako jego zdanie, nie nasze, tak jak wymaga bramka GA2. Obrazów stron nie kolacjonowano, co mówi wpis w wykazie źródeł.
 
-**Przy okazji znaleziono drugi projekt.** Rozdział V tej samej części (s. 820–828) drukuje „Paradoxum Mechanicum” bezimiennego Amicusa: prasę hydrauliczną z dźwignią, z własnym zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III, a rozdział III buduje na zegarze z księgi IX (Propositio 35), którą Kochański przypisał sobie w 1685 roku. To przesłanka, nie dowód; czy łączyć projekt z Kochańskim, rozstrzyga kierownik projektu. Do tego czasu strona go nie opisuje.
+**Przy okazji znaleziono drugi projekt.** Rozdział V tej samej części (s. 820–828) drukuje „Paradoxum Mechanicum” bezimiennego Amicusa: prasę hydrauliczną z dźwignią, z własnym zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III, a rozdział III buduje na zegarze z księgi IX (Propositio XXXIII, „Horometrum Ambidextrum”, s. 693–694), którą Kochański przypisał sobie w 1685 roku. To przesłanka, nie dowód; czy łączyć projekt z Kochańskim, rozstrzyga kierownik projektu. Do tego czasu strona go nie opisuje.
 
 **Skutek:** nowy wpis w wykazie źródeł. W pozycji A12 zostaje list Kochańskiego z 18 kwietnia 1696 roku; nowa pozycja A13 pyta o autora „Paradoxum Mechanicum”.
+
+## 2026-12-03 — Cykl 93: list z 1696 roku i recenzja Solskiego z 1692 roku
+
+**Decyzja:** zakładka „Skąd to wiemy” strony perpetuum (PL i EN) cytuje list Kochańskiego do Leibniza z 18 kwietnia 1696 roku: zapowiedź rozważań *circa Motum perpetuandum*, odrzucenie trzech pomysłów („non Motum, sed Quietem perennem”), zatrzymany opis własnej maszyny i początek jej budowy z mechanikiem z Polski. Akapit o Solskim dostał zdanie o recenzji w „Actorum Eruditorum Supplementa” z 1692 roku, która odrzuca założenie jego rachunku.
+
+**Uzasadnienie:** kierownik projektu zlecił kwerendę zewnętrzną dla domknięcia wątpliwości z pozycji A12 i A13. Jej wyniki sprawdzono u nas przed użyciem. List z 1696 roku odczytano z otwartego tomu AA I,12 (s. 549–552). Wyszło przy tym, że literatura cytowała go niedokładnie: w liście stoi „circa Motum perpetuandum”, a nie „in motu perpetuando”, i fragment jest na s. 549, nie 547. Recenzję z 1692 roku odczytano z warstwy tekstowej skanu (s. 554–555). Opracowania przypisują ją Kochańskiemu, ale opierają się na liście, którego nie czytaliśmy, więc strona autora nie podaje.
+
+**Poprawka do cyklu 92:** wpis odsyłał do zegara z księgi IX jako Propositio 35. Według warstwy tekstowej księgi IX „Horometrum Ambidextrum” to Propositio XXXIII (s. 693–694). Liczbę w odsyłaczu na s. 762 warstwa tekstowa podaje jako 35, a kwerenda zewnętrzna po obejrzeniu obrazu strony jako 33. Wpis cyklu 92 i pozycję A13 poprawiono.
+
+**Skutek:** dwa nowe wpisy w wykazie źródeł (AA I,12 i recenzja z 1692 roku). A12 ma obie odpowiedzi i czeka na zamknięcie przez kierownika projektu. A13 przechodzi w stan „w toku”: doszły epilog księgi IX (s. 727) i świadectwo Bechera z 1682 roku, które z nazwiska łączy Kochańskiego z drukowanym projektem ruchu wiecznego po Solskim. Kwerenda: plik w materiałach projektu z 3 grudnia 2026.
