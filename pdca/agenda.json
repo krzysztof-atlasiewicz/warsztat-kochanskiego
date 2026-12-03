@@ -214,14 +214,26 @@
     {
       "id": "A12",
       "pytanie": "Co dokładnie piszą o ruchu wiecznym Solski u Schotta (1664) i sam Kochański w liście z 18 kwietnia 1696 roku?",
-      "dlaczego": "Schott drukuje w „Technica curiosa” maszynę ruchu wiecznego polskiego jezuity Stanisława Solskiego, pokazaną w Warszawie w 1661 roku, ale jej konstrukcji nie odczytano. Literatura cytuje list Kochańskiego z Teplic z 18 kwietnia 1696 roku o jego staraniach „in motu perpetuando”; listu w wydaniu nie otwierano. Część pytania dotycząca Wilkinsa jest rozstrzygnięta: jego teksty porównano z obrazem stron i przyrząd je cytuje. Wymianę z 1697 roku o maszynie samego Kochańskiego (t. I,14, nr 163, 194, 315) przyrząd już cytuje; listu z 1696 roku to nie zastępuje.",
-      "zmieni": "Może dojść czwarty projekt (Solskiego); przy Kochańskim może stanąć jego własne zdanie zamiast zdania z opracowania.",
-      "zrodlo": "Schott, Technica curiosa 1664, karty skanu ok. 915–962 (Internet Archive); Akademie-Ausgabe I,12 nr 352, s. 547",
+      "dlaczego": "Część o Solskim jest odczytana: Schott drukuje w księdze X „Technica curiosa” (s. 773–820) jego list z Niepołomic, datę wynalazku 22 października 1660, pokaz w Warszawie w 1661 roku, zasadę działania (wiadro, pompa, rura na 34 piędzi, przeciwwaga) i swoją ocenę; strona perpetuum to opisuje. Odczytano warstwę tekstową skanu, bez kolacji z obrazem stron. Zostaje list Kochańskiego z Teplic z 18 kwietnia 1696 roku o jego staraniach „in motu perpetuando”, którego w wydaniu nie otwierano. Wymiana z 1697 roku (t. I,14, nr 163, 194, 315) go nie zastępuje.",
+      "zmieni": "Przy Kochańskim może stanąć jego własne zdanie z 1696 roku zamiast zdania z opracowania.",
+      "zrodlo": "Akademie-Ausgabe I,12 nr 352, s. 547 (Schott: wpis schott-1664-solski)",
       "status": "w toku",
       "miejsca": [
         "perpetuum"
       ],
       "dotyczy": "zdanie o Kochańskim i możliwy czwarty projekt"
+    },
+    {
+      "id": "A13",
+      "pytanie": "Czy autorem „Paradoxum Mechanicum” z księgi X Schotta (1664, s. 820–828) jest Kochański?",
+      "dlaczego": "Schott drukuje w rozdziale V części II księgi X projekt ruchu wiecznego bezimiennego Amicusa: dwie prasy hydrauliczne poruszane opadającymi wiadrami przez dźwignie, z rachunkiem nacisku cieczy i zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III; rozdział III buduje na zegarze z księgi IX (Propositio 35), a księgę IX Kochański przypisał sobie w liście w „Acta Eruditorum” 1685. To przesłanka, nie dowód: na zegarze z księgi IX mógł budować ktoś inny.",
+      "zmieni": "Jeśli tak, strona perpetuum zyska projekt Kochańskiego z 1664 roku, ponad trzydzieści lat przed maszyną z listu z 1697 roku.",
+      "zrodlo": "Schott, Technica curiosa 1664, s. 747–771 i 820–828 (warstwa tekstowa skanu Internet Archive); korespondencja Kochańskiego ze Schottem",
+      "status": "otwarta",
+      "miejsca": [
+        "perpetuum"
+      ],
+      "dotyczy": "możliwy wcześniejszy projekt Kochańskiego"
     }
   ]
 }
