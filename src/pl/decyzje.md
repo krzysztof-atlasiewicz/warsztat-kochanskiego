@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1144,4 +1144,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Każde zadanie kończy się zdaniem, co w przyrządzie jest nasze.** Rachunek błędu w metrach, uproszczona trasa rejsu, szyfr przesuwający zamiast anagramu, ściana dokładnie południowa. Twierdzenia o przeszłości stoją na tych samych przypisach co w przyrządach; ścieżka nie wnosi żadnego nowego.
 
 **Trzy nowe testy** (335 zamiast 332): ścieżka prowadzi do czterech przyrządów, każde zadanie nazywa to, co nasze, a strona główna prowadzi do ścieżki. Drugi test zadziałał od razu: zadanie przy szyfrze w pierwszym brzmieniu nie mówiło, że tarcza jest naszą rekonstrukcją.
+
+## 2026-12-03 — Cykl 79: karty „Na lekcję”
+
+**Drugie z trzech wejść: dla nauczyciela.** Strona [Na lekcję](/pl/na-lekcje/) ma cztery karty, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod osadzenia. Ścieżka „W dziesięć minut” i strona główna prowadzą do kart.
+
+**Odpowiedzi liczbowe policzono tym samym modelem, który liczy w przyrządach,** a nie osobno, żeby uczeń zobaczył na ekranie te same wartości co w kluczu. Jedna z odpowiedzi pokazuje słabość samego modelu: słowo KOT zaszyfrowane z przesunięciem 7 łamie się błędnie, bo trzy litery to za mało dla analizy częstości. To zostaje w karcie jako zadanie, nie jako usterka.
+
+**Karty nie wnoszą twierdzeń o przeszłości poza tymi, które stoją w przyrządach,** i przy każdej odpowiedzi opartej na naszym modelu mówią, że model jest nasz: dzisiejszy wzór na grawitację, porównanie z grubością kreski, ściana dokładnie południowa.
+
+**Sprostowanie do cyklu 77.** Wpis mówił, że dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych. Nie czekają: oba przeredagowano tak, że nie niosą już znamion twierdzenia o przeszłości (zamiast przytoczonej liczby lat jest opis, co strona podawała, a zamiast „opracowania” stoi „literatura”). Treść przypadków się nie zmieniła. Rejestr przejrzanych nie dostał nowych wpisów.
+
+**Od tego cyklu kierownik projektu zatwierdził scalanie i wdrażanie kolejnych etapów koncepcji po zielonych kontrolach,** bez osobnej zgody na każdą stronę. Warunki ludzkie bramki GA i korespondencja z instytucjami zostają przy nim.
 

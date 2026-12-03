@@ -632,3 +632,10 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .sciezka>li{margin:0 0 1.6rem}
 .sciezka h2{margin-top:.4rem}
 .zadanie{border-left:2px solid var(--verd);padding-left:.9rem}
+.karta-lekcji{border-top:1px solid var(--rule-soft);padding-top:1rem;margin-top:2rem}
+.lekcja-meta{font-size:.9rem;color:var(--ink-soft,inherit)}
+.zadania{padding-left:1.4rem}
+.odpowiedzi{border-left:2px solid var(--verd);padding-left:.9rem;margin:1rem 0}
+.odpowiedzi summary{cursor:pointer;font-weight:600}
+.osadzenie-kod label{display:block;font-size:.9rem}
+.osadzenie-kod textarea{width:100%;font:inherit;font-size:.85rem;font-family:monospace}

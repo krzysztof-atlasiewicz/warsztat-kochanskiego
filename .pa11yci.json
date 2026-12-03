@@ -3,7 +3,10 @@
     "standard": "WCAG2AA",
     "timeout": 60000,
     "chromeLaunchConfig": {
-      "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+      "args": [
+        "--no-sandbox",
+        "--disable-setuid-sandbox"
+      ]
     }
   },
   "urls": [
@@ -11,6 +14,9 @@
     "http://localhost:8080/pl/cyrkiel/",
     "http://localhost:8080/pl/wahadlo/",
     "http://localhost:8080/pl/szyfr/",
-    "http://localhost:8080/pl/gnomon/"
+    "http://localhost:8080/pl/gnomon/",
+    "http://localhost:8080/pl/metoda/",
+    "http://localhost:8080/pl/w-10-minut/",
+    "http://localhost:8080/pl/na-lekcje/"
   ]
 }
