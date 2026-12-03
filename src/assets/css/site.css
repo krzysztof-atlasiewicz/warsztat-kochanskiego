@@ -627,3 +627,8 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .filtr-decyzji{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin:1rem 0}
 .filtr-decyzji button[aria-pressed="true"]{border-color:var(--verd);color:var(--verd)}
 .filtr-decyzji .licznik{font-family:var(--mono);font-size:.75rem;color:var(--ink-soft)}
+.wejscie a{font-weight:600}
+.sciezka{padding-left:1.4rem}
+.sciezka>li{margin:0 0 1.6rem}
+.sciezka h2{margin-top:.4rem}
+.zadanie{border-left:2px solid var(--verd);padding-left:.9rem}

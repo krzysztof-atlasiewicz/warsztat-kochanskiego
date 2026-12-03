@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1134,4 +1134,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych.** Kontrola pokrycia źródłami zgłasza je, bo niosą nazwisko, odstęp czasu i odwołanie do tekstu. Oba opisują historię serwisu, nie przeszłość, ale to orzeka kierownik projektu, nie automat.
 
 **Siedem nowych testów** (332 zamiast 325): Metoda prowadzi do rejestru, jej przykłady mają przypisy, przy wzmiance o pierwszeństwie stoi wyrzeczenie się go przez autora, stopka prowadzi do Metody, a lista filtru wskazuje wyłącznie cykle obecne w rejestrze.
+
+## 2026-12-03 — Cykl 78: ścieżka „W dziesięć minut”
+
+**Rozstrzygnięcie kierownika projektu z 3 grudnia 2026: serwis ma trzy wejścia — dla czytelnika, który jest tu pierwszy raz, dla nauczyciela i dla badacza.** Ten cykl buduje pierwsze z nich. Strona [W dziesięć minut](/pl/w-10-minut/) prowadzi przez cztery przyrządy, po jednym zadaniu w każdym, a strona główna kieruje do niej zaraz pod pierwszym akapitem.
+
+**Powód: nowy czytelnik dostawał cztery pulpity bez opowieści, która je łączy.** Biografia jest celowo poboczna, a przyrządy są osobnymi narzędziami. Ścieżka niczego nie zastępuje: mówi, od czego zacząć i co zrobić w każdym przyrządzie.
+
+**Każde zadanie kończy się zdaniem, co w przyrządzie jest nasze.** Rachunek błędu w metrach, uproszczona trasa rejsu, szyfr przesuwający zamiast anagramu, ściana dokładnie południowa. Twierdzenia o przeszłości stoją na tych samych przypisach co w przyrządach; ścieżka nie wnosi żadnego nowego.
+
+**Trzy nowe testy** (335 zamiast 332): ścieżka prowadzi do czterech przyrządów, każde zadanie nazywa to, co nasze, a strona główna prowadzi do ścieżki. Drugi test zadziałał od razu: zadanie przy szyfrze w pierwszym brzmieniu nie mówiło, że tarcza jest naszą rekonstrukcją.
 
