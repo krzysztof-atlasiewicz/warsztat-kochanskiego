@@ -1,0 +1,27 @@
+{% set s = i18n[jezyk] %}
+<div class="pm-tryby" role="group" aria-label="{{ s.pm.wybor }}" data-pm='{{ s.pm | dump }}'>
+<button type="button" data-tryb-pm="kolo" aria-pressed="true">{{ s.pm.kolo }}</button>
+<button type="button" data-tryb-pm="magnes" aria-pressed="false">{{ s.pm.magnes }}</button>
+<button type="button" data-tryb-pm="sruba" aria-pressed="false">{{ s.pm.sruba }}</button>
+</div>
+<div class="stage">
+<svg id="pmRys" class="duza" viewBox="0 0 420 330" role="img" aria-describedby="o-pm"><desc id="o-pm">{{ s.pm.opis }}</desc></svg>
+</div>
+<p class="kroki-sterowanie"><button id="pmPusc" type="button">{{ s.pm.pusc }}</button></p>
+<div data-panel-pm="kolo"><p class="dim małe">{{ s.pm.opisKola }}</p></div>
+<div data-panel-pm="magnes" hidden>
+<p class="dim małe">{{ s.pm.opisMagnesu }}</p>
+<div class="ctl"><label for="pmSila">{{ s.pm.sila }}</label><input type="range" id="pmSila" min="5" max="100" step="1" value="50"><output id="pmSilaO">50</output></div>
+</div>
+<div data-panel-pm="sruba" hidden>
+<p class="dim małe">{{ s.pm.opisSruby }}</p>
+<div class="ctl"><label for="pmKolo">{{ s.pm.sprKola }}</label><input type="range" id="pmKolo" min="10" max="100" step="1" value="60"><output id="pmKoloO">60 %</output></div>
+<div class="ctl"><label for="pmSruba">{{ s.pm.sprSruby }}</label><input type="range" id="pmSruba" min="10" max="100" step="1" value="70"><output id="pmSrubaO">70 %</output></div>
+<div class="ctl"><label for="pmMiel">{{ s.pm.mielenie }}</label><input type="checkbox" id="pmMiel"></div>
+</div>
+<dl class="read" aria-live="polite">
+<div><dt id="pmAt">—</dt><dd id="pmA">—</dd></div>
+<div><dt id="pmBt">—</dt><dd id="pmB">—</dd></div>
+<div><dt id="pmBilansT">—</dt><dd id="pmBilans">—</dd></div>
+<div><dt id="pmStanT">—</dt><dd id="pmStan">—</dd></div>
+</dl>

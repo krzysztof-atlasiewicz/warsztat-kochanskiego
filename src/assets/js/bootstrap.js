@@ -3,7 +3,8 @@ const rejestr = {
   rejs: () => import("./modules/rejs.js"),
   szyfr: () => import("./modules/szyfr.js"),
   gnomon: () => import("./modules/gnomon.js"),
-  listy: () => import("./modules/listy.js")
+  listy: () => import("./modules/listy.js"),
+  perpetuum: () => import("./modules/perpetuum.js")
 };
 
 import("./zrodla.js").then((m) => m.default()).catch((e) => console.error("zrodla", e));

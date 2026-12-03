@@ -277,7 +277,7 @@ describe("projekt nie opisuje narzędzi, którymi go zrobiono", () => {
 
 describe("rejestr decyzji nie opisuje narzędzi", () => {
   it("rejestr decyzji mówi bezosobowo o tym, czego nie rozstrzyga się bez decyzji", () => {
-    const rejestr = readFileSync("src/pl/decyzje.md", "utf8");
+    const rejestr = readFileSync("src/pl/decyzje.md", "utf8") + readFileSync("src/pl/decyzje-archiwum.md", "utf8");
     // Jak w kontroli: łącznik nie jest tu granicą słowa, bo rejestr ma prawo
     // mówić o polu „User-agent" w robots.txt.
     for (const slowo of [/(?<![-\w])agent(a|owi|em|ach|ów|y)?\b/i, /sztuczn\w* inteligencj/i, /\bClaude\b/i])

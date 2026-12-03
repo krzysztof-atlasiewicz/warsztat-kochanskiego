@@ -164,5 +164,31 @@
     "licencja": "nieustalona — serwis odsyła do repozytorium",
     "frazy": [],
     "uwaga": "Pierwszy przegląd tej korespondencji. Serwis bierze z niego miejsca pisania listów Kochańskiego z lat dziewięćdziesiątych (Warszawa do sierpnia 1695, Teplice od grudnia 1695) oraz pięć listów z 1697 roku, których w wydaniu akademickim nie sprawdzono."
+  },
+  "worcester-1663": {
+    "autor": "Edward Somerset, markiz Worcester",
+    "tytul": "A Century of the Names and Scantlings of such Inventions, as at present I can call to mind to have tried and perfected",
+    "w": null,
+    "rok": 1663,
+    "tom": null,
+    "strony": "36–38, wynalazek nr 56",
+    "instytucja": "Text Creation Partnership (EEBO-TCP A67033)",
+    "url": "https://raw.githubusercontent.com/textcreationpartnership/A67033/master/A67033.xml",
+    "licencja": "transkrypcja TCP w domenie publicznej (CC0)",
+    "frazy": [],
+    "uwaga": "Pierwsze wydanie, Londyn 1663. Serwis czyta je w dyplomatycznej transkrypcji Text Creation Partnership, sporządzonej z egzemplarza Biblioteki Uniwersytetu w Cambridge; z niej pochodzą cytaty i podział stron. Wolnego skanu druku nie ustalono."
+  },
+  "wilkins-1648": {
+    "autor": "John Wilkins",
+    "tytul": "Mathematicall Magick, or, the Wonders that may be performed by Mechanicall Geometry",
+    "w": null,
+    "rok": 1648,
+    "tom": null,
+    "strony": "księga II, rozdz. XIII–XV, s. 257–288",
+    "instytucja": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/works/xprf8je6",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "Egzemplarz Wellcome Collection (b30323915). Rozdziały XIII–XV księgi II omawiają ruch wieczny magnesem, ciężarami stałymi w kole i wodą. Treść odczytano z warstwy tekstowej skanu, która jest zaszumiona; dlatego serwis streszcza, a nie cytuje, dopóki tekst nie zostanie porównany z obrazem stron (agenda A12)."
   }
 }

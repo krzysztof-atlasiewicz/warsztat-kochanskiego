@@ -1,0 +1,30 @@
+---
+tytul: Perpetuum mobile
+naglowek: Looking for motion that never stops
+przyrzad: Perpetuum mobile
+rok: 1663
+kolejnosc: 6
+modul: perpetuum
+para: perpetuum
+permalink: /en/perpetual/
+tagi:
+  - { typ: zrodlo, etykieta: from the source, opis: "This label says that the designs themselves come from the source: the weighted wheel described by the Marquess of Worcester in 1663, and the magnet ramp and screw mill discussed by John Wilkins in 1648. Links are in the “How we know” tab." }
+  - { typ: rekonstrukcja, etykieta: "ours: physical models", opis: "The models that calculate are ours: arm lengths, stops, magnet strength, wheel and screw efficiency. The period authors described the machines in words and engravings; the instrument computes them with present-day mechanics. Kochański does not appear in these designs." }
+rownowaznik: "<p>The instrument has three perpetual-motion designs: a wheel with hinged weights, a ramp up which a magnet pulls a steel ball, and a mill in which a water wheel turns a screw that lifts the water back. In the wheel the arms swung outward give no advantage: the moments of the two sides differ by less than two per cent in every position, now one way, now the other, and over a full turn the work of the weights is zero. On the ramp, a magnet strong enough to pull the ball up then holds it at the hole, and over the whole circuit the work of gravity and the magnet is zero. In the mill the screw never lifts more water than fell on the wheel. In all three, friction takes the rest.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/perpetuum.njk" %}
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>After moving to Teplice in 1695 Kochański worked on a perpetuum mobile {% zrodlo "lisiak-2007", "Lisiak and Szabłowska-Zaremba" %}. None of the site's sources describes his machine, so the instrument shows designs that circulated in print in his time, not his own.</p>
+<p>The weighted wheel was described in 1663 by the Marquess of Worcester as invention no. 56: <q>To provide and make that all the Weights of the descending side of a Wheel shall be perpetually further from the Centre, then those of the mounting side, and yet equal in number and heft to the one side as the other</q> {% zrodlo "worcester-1663", "<em>A Century of Inventions</em> 1663" %}. He adds that <q>The Wheel was 14. Foot over, and 40. Weights of 50. pounds apiece</q>. The instrument takes these numbers. Worcester does not say the wheel turned by itself.</p>
+<p>The magnet ramp, the weighted wheel and the Archimedean screw mill are discussed by John Wilkins in three chapters of the second book of his <em>Mathematicall Magick</em> {% zrodlo "wilkins-1648", "<em>Mathematicall Magick</em> 1648" %}. For the ramp he points out the flaw himself: a magnet strong enough to draw the ball up will hold it at the hole. He takes the wheel apart with the rule of the lever. Of the mill he writes that he tried it and found it insufficient. These three sentences are a summary, not a quotation, because the text was read from the scan's text layer and has not yet been compared with the page images.</p>
+{{ rownowaznik | safe }}
+<p class="note uwaga">The models in the instrument are our reconstruction: they compute with present-day mechanics what the authors described in words. The principle they rest on, conservation of energy, was formulated long after these designs. The period authors rejected them with arguments of their own, as Wilkins did with the rule of the lever.</p>
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/en/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}

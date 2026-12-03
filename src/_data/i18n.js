@@ -17,6 +17,22 @@ export default {
     },
     dalejPrzyrzad: "Następny przyrząd",
     wsteczPrzyrzad: "Poprzedni przyrząd",
+    pm: {
+      wybor: "Wybór projektu", kolo: "Koło z ciężarami", magnes: "Pochylnia z magnesem", sruba: "Młyn ze śrubą",
+      opis: "Rysunek wybranego projektu: koło z ciężarami na przegubach, pochylnia z magnesem i rynną powrotną albo górne koryto z kołem wodnym.",
+      pusc: "Puść w ruch",
+      opisKola: "Czterdzieści ciężarów po pięćdziesiąt funtów na kole o średnicy czternastu stóp. Po stronie opadającej ramiona odchylają się na zewnątrz. Popchnij koło i patrz, ile ciężarów jest po każdej stronie i jakie dają momenty.",
+      opisMagnesu: "Magnes u szczytu ciągnie kulę w górę pochylni, kula wpada w otwór i rynną wraca do podnóża. Zmieniaj siłę magnesu i patrz, czy kula obiegnie drogę choć raz.",
+      opisSruby: "Woda z górnego koryta spada na koło, koło kręci śrubą, a śruba podnosi wodę z powrotem. Ustaw sprawność koła i śruby, dołóż mielenie zboża.",
+      sila: "Siła magnesu", sprKola: "Sprawność koła", sprSruby: "Sprawność śruby", mielenie: "Mielenie zboża",
+      obrMin: "obr./min", stoi: "stoi", toczySie: "toczy się", pusto: "koryto puste", plynie: "płynie",
+      przecinek: true,
+      etykiety: {
+        kolo: { pmAt: "Ciężary: lewa / prawa", pmBt: "Momenty: lewa / prawa", pmBilansT: "Praca ciężarów na obrót", pmStanT: "Prędkość koła" },
+        magnes: { pmAt: "Pełne okrążenia", pmBt: "Energia zabrana przez tarcie", pmBilansT: "Praca sił na okrążenie", pmStanT: "Kula" },
+        sruba: { pmAt: "Woda wraca na obieg", pmBt: "Woda w korycie", pmBilansT: "Strata na obieg", pmStanT: "Młyn" }
+      }
+    },
     listy: {
       osOpis: "Oś korespondencji: listy jako punkty na osi lat, u góry pisane z Pragi, Warszawy i Teplic, u dołu z Hanoweru",
       opis: "Punkty pełne to listy znalezione w spisach treści wydania akademickiego, punkty puste to listy znane tylko z literatury. Pas między obiema seriami to przerwa w korespondencji.",
@@ -220,6 +236,22 @@ export default {
     },
     dalejPrzyrzad: "Next instrument",
     wsteczPrzyrzad: "Previous instrument",
+    pm: {
+      wybor: "Choose a design", kolo: "Weighted wheel", magnes: "Magnet ramp", sruba: "Screw mill",
+      opis: "Drawing of the chosen design: a wheel with hinged weights, a ramp with a magnet and a return chute, or an upper trough with a water wheel.",
+      pusc: "Set it going",
+      opisKola: "Forty weights of fifty pounds on a wheel fourteen feet across. On the descending side the arms swing outward. Push the wheel and watch how many weights are on each side and what moments they give.",
+      opisMagnesu: "A magnet at the top pulls a ball up the ramp; the ball drops through a hole and returns down a chute to the foot. Change the magnet's strength and see whether the ball completes the circuit even once.",
+      opisSruby: "Water from the upper trough falls on the wheel, the wheel turns a screw, and the screw lifts the water back. Set the efficiency of wheel and screw, add grinding corn.",
+      sila: "Magnet strength", sprKola: "Wheel efficiency", sprSruby: "Screw efficiency", mielenie: "Grinding corn",
+      obrMin: "rpm", stoi: "at rest", toczySie: "rolling", pusto: "trough empty", plynie: "running",
+      przecinek: false,
+      etykiety: {
+        kolo: { pmAt: "Weights: left / right", pmBt: "Moments: left / right", pmBilansT: "Work of the weights per turn", pmStanT: "Wheel speed" },
+        magnes: { pmAt: "Full circuits", pmBt: "Energy taken by friction", pmBilansT: "Work of the forces per circuit", pmStanT: "Ball" },
+        sruba: { pmAt: "Water returned per cycle", pmBt: "Water in the trough", pmBilansT: "Loss per cycle", pmStanT: "Mill" }
+      }
+    },
     listy: {
       osOpis: "Timeline of the correspondence: letters as points along the years, above those written from Prague, Warsaw and Teplice, below those from Hanover",
       opis: "Filled points are letters found in the tables of contents of the Academy edition; hollow points are letters known only from the literature. The band between the two series is the gap in the correspondence.",
