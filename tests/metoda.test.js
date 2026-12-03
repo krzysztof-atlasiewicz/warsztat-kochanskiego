@@ -61,3 +61,16 @@ describe.skipIf(!sciezka)("ścieżka W dziesięć minut", () => {
     expect(readFileSync("_site/pl/index.html", "utf8")).toContain('href="/pl/w-10-minut/"');
   });
 });
+
+describe.skipIf(!existsSync("_site/en/method/index.html"))("Method in English", () => {
+  const html = existsSync("_site/en/method/index.html") ? readFileSync("_site/en/method/index.html", "utf8") : "";
+  it("has the same five cases as the Polish page, with footnotes", () => {
+    const cases = html.split("<h3>").slice(1);
+    expect(cases.length).toBe(5);
+    expect(cases.filter((p) => /data-zrodlo|class="zrodlo/.test(p)).length).toBeGreaterThanOrEqual(4);
+    expect(html).toContain("ut horum inventorum laudem in me transferre velim");
+  });
+  it("the English footer links to it", () => {
+    expect(readFileSync("_site/en/gnomon/index.html", "utf8")).toContain('href="/en/method/"');
+  });
+});

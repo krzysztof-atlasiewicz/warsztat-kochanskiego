@@ -1157,3 +1157,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Od tego cyklu kierownik projektu zatwierdził scalanie i wdrażanie kolejnych etapów koncepcji po zielonych kontrolach,** bez osobnej zgody na każdą stronę. Warunki ludzkie bramki GA i korespondencja z instytucjami zostają przy nim.
 
+## 2026-12-03 — Cykl 80: „Metoda” po angielsku
+
+**Strona [Method](/en/method/) jest przekładem strony Metoda,** z tymi samymi pięcioma regułami, pięcioma przypadkami i tymi samymi przypisami. Angielska stopka prowadzi do niej, a obie wersje są teraz parą językową, więc przełącznik języka działa w obie strony.
+
+**Rejestr decyzji zostaje po polsku.** Strona angielska mówi to wprost przy pierwszym odsyłaczu do rejestru. Przekład dwudziestu czterech tysięcy słów kroniki nie byłby wart kosztu, a dowód metody stoi w pięciu przypadkach, które przełożono w całości.
+
+**Przekład nie wnosi twierdzeń,** których nie ma po polsku. Dwa nowe testy (341): angielska strona ma pięć przypadków z przypisami i cytat, w którym autor wyrzeka się pierwszeństwa, a stopka prowadzi do niej.
+
