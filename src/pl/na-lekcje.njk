@@ -1,0 +1,102 @@
+---
+tytul: Na lekcję
+layout: layouts/base.njk
+jezyk: pl
+para: lekcje
+tylkoJeden: true
+permalink: /pl/na-lekcje/
+---
+<h1>Na lekcję</h1>
+<p>Cztery karty, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
+<p>Przyrządy działają bez instalacji i bez kont, a bez skryptu zostają czytelnym tekstem ze wzorami. Serwis nie zbiera żadnych danych uczniów.</p>
+
+<article class="karta-lekcji" id="cyrkiel">
+<h2>Cyrkiel: obwód koła jako odcinek</h2>
+<p class="lekcja-meta">Matematyka · liczba π, błąd bezwzględny i względny · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń wykonuje konstrukcję przybliżającą połowę obwodu okręgu, oblicza jej błąd i ocenia, do jakich zastosowań taka dokładność wystarcza. Konstrukcję ogłoszono w 1685 roku pod nagłówkiem mówiącym o użytkach mechanicznych {% zrodlo "acta-1685", "„Acta Eruditorum” 1685" %}.</p>
+<ol class="zadania">
+<li>Przejdź w przyrządzie konstrukcję krok po kroku dla okręgu o promieniu 1. Jaką długość ma otrzymany odcinek i o ile różni się od π?</li>
+<li>Ile wynosi błąd dla koła o promieniu 1 m, a ile dla okręgu o promieniu Ziemi (6371 km)?</li>
+<li>Dla jakich promieni błąd jest mniejszy niż grubość kreski rysika, około 0,1 mm? Co z tego wynika dla warsztatu, a co dla astronomii?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Odcinek ma długość <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mfrac><mn>40</mn><mn>3</mn></mfrac><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></msqrt><mo>≈</mo><mn>3,141533</mn></math>. Jest krótszy od π ≈ 3,141593 o około 0,0000593, czyli błąd względny wynosi mniej więcej jedną pięćdziesięciotrzytysięczną.</li>
+<li>Dla promienia 1 m odcinek jest krótszy od połowy obwodu o około 0,06 mm. Dla promienia Ziemi ten sam błąd względny daje już około 378 m.</li>
+<li>Błąd przekracza 0,1 mm dopiero przy promieniu około 1,7 m, więc w tarczach zegarów i kołach maszyn jest niewidoczny. W skali Ziemi i nieba przestaje wystarczać. To porównanie jest nasze, a samo przeznaczenie konstrukcji stoi w druku.</li>
+</ol>
+</details>
+<p><a href="/pl/cyrkiel/">Otwórz Cyrkiel</a></p>
+<p class="osadzenie-kod"><label for="kod-cyrkiel">Kod osadzenia</label>
+<textarea id="kod-cyrkiel" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/cyrkiel/osadzenie/" title="Cyrkiel, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="wahadlo">
+<h2>Wahadło: czas na morzu</h2>
+<p class="lekcja-meta">Fizyka · okres wahadła, przyspieszenie ziemskie · około 25 minut</p>
+<p><strong>Cel.</strong> Uczeń wyznacza długość wahadła sekundowego ze wzoru na okres, sprawdza, jak zależy ona od szerokości geograficznej, i wyjaśnia, dlaczego zegar wahadłowy myli się w podróży. Punktem wyjścia jest pomiar Jeana Richera w Kajennie {% zrodlo "richer-1729", "relacja Richera" %}.</p>
+<ol class="zadania">
+<li>Wahadło sekundowe wykonuje jedno wahnięcie w sekundę, czyli ma okres 2 s. Ze wzoru <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>T</mi><mo>=</mo><mn>2</mn><mi>π</mi><msqrt><mfrac><mi>l</mi><mi>g</mi></mfrac></msqrt></math> wyznacz jego długość w Paryżu (<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>≈</mo><mn>9,8097</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mo>/</mo><msup><mi mathvariant="normal">s</mi><mn>2</mn></msup></math>) i w Kajennie (<math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi><mo>≈</mo><mn>9,7807</mn></math> <math xmlns="http://www.w3.org/1998/Math/MathML"><mi mathvariant="normal">m</mi><mo>/</mo><msup><mi mathvariant="normal">s</mi><mn>2</mn></msup></math>). O ile się różnią?</li>
+<li>Zegar wyregulowany w Paryżu zabrano do Kajenny bez skracania wahadła. Ile sekund na dobę się spóźni?</li>
+<li>Wyślij w przyrządzie okręt w rejs i porównaj zegar z wahadłem z zegarem ze sprężyną. Który błąd zależy od grawitacji, a który od temperatury i kołysania?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><mi>l</mi><mo>=</mo><mfrac><mi>g</mi><msup><mi>π</mi><mn>2</mn></msup></mfrac></math>. W Paryżu wychodzi około 0,9939 m, w Kajennie około 0,9910 m, różnica około 2,9 mm. Richer zmierzył jedną linię i ćwierć, czyli około 2,8 mm, a więc niemal tyle samo.</li>
+<li>Okres rośnie w stosunku <math xmlns="http://www.w3.org/1998/Math/MathML"><msqrt><mfrac><mn>9,8097</mn><mn>9,7807</mn></mfrac></msqrt></math>, więc zegar traci około 128 s, czyli ponad dwie minuty na dobę. Wartości g pochodzą z dzisiejszego wzoru na grawitację, nie z epoki.</li>
+<li>Wahadło myli się przez zmianę g i przez kołysanie statku. Sprężyna nie zależy od grawitacji, ale zmienia sprężystość z temperaturą. Model trasy i temperatury jest nasz, a daty i porty pochodzą z relacji.</li>
+</ol>
+</details>
+<p><a href="/pl/wahadlo/">Otwórz Wahadło</a></p>
+<p class="osadzenie-kod"><label for="kod-wahadlo">Kod osadzenia</label>
+<textarea id="kod-wahadlo" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/wahadlo/osadzenie/" title="Wahadło, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="szyfr">
+<h2>Szyfr: wynalazek ukryty w literach</h2>
+<p class="lekcja-meta">Informatyka albo matematyka · szyfr przesuwający, analiza częstości · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń szyfruje i odszyfrowuje wiadomość szyfrem przesuwającym, łamie go analizą częstości liter i wyjaśnia, dlaczego krótkie wiadomości są odporniejsze. Historycznym tłem jest zapis w księdze IX dzieła Schotta {% zrodlo "technica-curiosa", "<em>Technica curiosa</em>" %}, a tarcza w przyrządzie to nasza rekonstrukcja metody z epoki, nie sam anagram.</p>
+<ol class="zadania">
+<li>Zaszyfruj słowo WILANOW z przesunięciem 3.</li>
+<li>Złam szyfrogram THNULZ WYGFJPHNH GLSHGV przyciskiem „Złam szyfr”. Jakie było przesunięcie i co mówi wiadomość?</li>
+<li>Zaszyfruj z przesunięciem 7 słowo KOT, a potem słowo WAHADLO, i za każdym razem złam szyfr. Dlaczego przy jednym słowie metoda się myli?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>ZLODQRZ.</li>
+<li>Przesunięcie 7. Wiadomość to MAGNES PRZYCIAGA ZELAZO.</li>
+<li>KOT daje RVA, a łamanie wskazuje przesunięcie 13 zamiast 7. WAHADLO daje DHOHKSV i łamie się poprawnie. Trzy litery to za mało, żeby częstości przypominały język polski, a siedem już wystarcza.</li>
+</ol>
+</details>
+<p><a href="/pl/szyfr/">Otwórz Szyfr</a></p>
+<p class="osadzenie-kod"><label for="kod-szyfr">Kod osadzenia</label>
+<textarea id="kod-szyfr" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/szyfr/osadzenie/" title="Szyfr, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="gnomon">
+<h2>Gnomon: trzy godziny tej samej chwili</h2>
+<p class="lekcja-meta">Geografia albo fizyka · ruch pozorny Słońca, rachuba czasu · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń odczytuje z jednego cienia trzy rachuby czasu i wyjaśnia, skąd biorą się różnice między nimi w ciągu roku. Zegar z trzema tarczami na pałacu w Wilanowie opisuje opracowanie muzealne {% zrodlo "milewska-2010", "opracowanie muzealne" %}.</p>
+<ol class="zadania">
+<li>Ustaw datę równonocy, około 21 marca, i godzinę, w której środkowa tarcza wskazuje dwunastą. Którą godzinę pokazują trzy tarcze: równa, włoska (od zachodu Słońca) i babilońska (od wschodu)?</li>
+<li>Powtórz odczyt w południe w dniu przesilenia letniego. Jak zmieniły się godziny włoska i babilońska?</li>
+<li>Dodaj w obu dniach godzinę włoską do babilońskiej. Co wychodzi i dlaczego?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Godzina równa 12, włoska około 18, babilońska około 6. W równonoc Słońce zachodzi około szóstej wieczorem i wschodzi około szóstej rano.</li>
+<li>W przesilenie letnie Słońce zachodzi w Wilanowie około 20.23 czasu słonecznego, a wschodzi około 3.37. W południe godzina włoska wynosi więc około 15,6, a babilońska około 8,4.</li>
+<li>W obu dniach suma wynosi 24. Dzień jest symetryczny względem południa, więc to, o ile wcześniej wzeszło Słońce, wyrównuje to, o ile później zaszło poprzedniego dnia. Ściana dokładnie południowa i jeden pręt zamiast trzech rzeźbionych wskazówek to nasze uproszczenia.</li>
+</ol>
+</details>
+<p><a href="/pl/gnomon/">Otwórz Gnomon</a></p>
+<p class="osadzenie-kod"><label for="kod-gnomon">Kod osadzenia</label>
+<textarea id="kod-gnomon" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/gnomon/osadzenie/" title="Gnomon, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<h2>Zasady osadzania</h2>
+<p>Przyrząd osadzony na innej stronie musi zachować oznaczenia mówiące, co pochodzi ze źródła, a co jest naszym dopowiedzeniem. Pełne warunki stoją w <a href="/pl/regulamin/">regulaminie</a>. Błąd w karcie albo w przyrządzie można zgłosić tak samo jak każde sprostowanie, przez <a href="/pl/agenda/">agendę</a>.</p>
