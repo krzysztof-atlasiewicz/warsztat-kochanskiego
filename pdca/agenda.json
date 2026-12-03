@@ -197,6 +197,18 @@
         "Rozbieżność zauważono 13 października przy czytaniu artykułu „Matematyk i konstruktor zegarów” („Forum Akademickie” 2007), który podaje 19 maja. Oś czasu podawała 17 maja od początku i nie miała przy tej dacie przypisu.",
         "Rozstrzyga zapis zgonu, nie opracowanie. Zakon prowadził nekrologi prowincji, a zgon odnotowywała parafia miejsca — w tym wypadku w czeskich Cieplicach. Dopóki któregoś z tych dwóch nie widziano, mamy dwie daty z drugiej ręki, a nie jedną z pierwszej."
       ]
+    },
+    {
+      "id": "A11",
+      "pytanie": "Jakie listy z korespondencji z Leibnizem stoją w tomach I,14 i I,16 wydania akademickiego?",
+      "dlaczego": "Pięć listów z 1697 roku przyrząd „Listy” zna tylko z przeglądu Dicksteina z 1896 roku, a jedna z dat (4 czy 11 grudnia) jest tam niepewna. Edycja z 2019 roku liczy 39 listów, przyrząd ma 37. Tomu I,16 (od października 1698) nie przejrzano, więc późniejszy list nie jest wykluczony.",
+      "zmieni": "Punkty puste w przyrządzie „Listy” staną się pełne albo znikną, dojdą brakujące listy, a koniec korespondencji w biografii może się przesunąć.",
+      "zrodlo": "Akademie-Ausgabe, Reihe I, tomy 14 i 16 (repozytorium Leibniz-Archiv, CC BY-NC 4.0)",
+      "status": "otwarta",
+      "miejsca": [
+        "listy"
+      ],
+      "dotyczy": "punkty puste na osi i liczba listów"
     }
   ]
 }

@@ -17,6 +17,17 @@ export default {
     },
     dalejPrzyrzad: "Następny przyrząd",
     wsteczPrzyrzad: "Poprzedni przyrząd",
+    listy: {
+      osOpis: "Oś korespondencji: listy jako punkty na osi lat, u góry pisane z Pragi, Warszawy i Teplic, u dołu z Hanoweru",
+      opis: "Punkty pełne to listy znalezione w spisach treści wydania akademickiego, punkty puste to listy znane tylko z literatury. Pas między obiema seriami to przerwa w korespondencji.",
+      przerwa: "przerwa", odKochanskiego: "Kochański → Leibniz", odLeibniza: "Leibniz → Kochański",
+      kierunek: { KL: "Kochański do Leibniza", LK: "Leibniz do Kochańskiego" },
+      poprzedni: "← Poprzedni list", nastepny: "Następny list →",
+      legenda: "Kliknij punkt albo przechodź strzałkami między listami. Punkt pełny: list w wydaniu akademickim. Punkt pusty: list znany tylko z literatury.",
+      kto: "Kto do kogo", data: "Data", skad: "Miejsce pisania", tematy: "Tematy", wydanie: "Wydanie",
+      aa: "Akademie-Ausgabe", druk: "w druku", tylkoLiteratura: "tylko w literaturze (Dickstein 1896); w wydaniu nie sprawdzony",
+      bezTematu: "w przeglądzie nie ustalono"
+    },
     cyrkiel: {
       cofnij: "← Cofnij", dalej: "Dalej →",
       krok: ["Krok 1 z 5 — okrąg o promieniu r i średnica AB.",
@@ -209,6 +220,17 @@ export default {
     },
     dalejPrzyrzad: "Next instrument",
     wsteczPrzyrzad: "Previous instrument",
+    listy: {
+      osOpis: "Timeline of the correspondence: letters as points along the years, above those written from Prague, Warsaw and Teplice, below those from Hanover",
+      opis: "Filled points are letters found in the tables of contents of the Academy edition; hollow points are letters known only from the literature. The band between the two series is the gap in the correspondence.",
+      przerwa: "gap", odKochanskiego: "Kochański → Leibniz", odLeibniza: "Leibniz → Kochański",
+      kierunek: { KL: "Kochański to Leibniz", LK: "Leibniz to Kochański" },
+      poprzedni: "← Previous letter", nastepny: "Next letter →",
+      legenda: "Click a point or step through the letters with the buttons. Filled point: letter in the Academy edition. Hollow point: letter known only from the literature.",
+      kto: "From, to", data: "Date", skad: "Written at", tematy: "Topics", wydanie: "Edition",
+      aa: "Akademie-Ausgabe", druk: "as printed", tylkoLiteratura: "only in the literature (Dickstein 1896); not checked in the edition",
+      bezTematu: "not established in our survey"
+    },
     cyrkiel: {
       cofnij: "← Back", dalej: "Next →",
       krok: ["Step 1 of 5 — a circle of radius r with diameter AB.",

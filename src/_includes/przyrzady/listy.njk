@@ -1,0 +1,35 @@
+{% set s = i18n[jezyk] %}
+{% set L = "Pl" if jezyk == "pl" else "En" %}
+{%- macro xr(r) -%}{{ (40 + (r - 1670) * 50) if r < 1673 else (240 + (r - 1691) * 60) }}{%- endmacro -%}
+<div class="stage listy-stage">
+<svg id="listySvg" class="duza listy-os" viewBox="0 0 740 250" role="group" aria-label="{{ s.listy.osOpis }}">
+<desc>{{ s.listy.opis }}</desc>
+<rect x="190" y="40" width="30" height="170" fill="var(--rule-soft)" opacity="0.35"/>
+<text class="t mala" x="205" y="230" text-anchor="middle">{{ s.listy.przerwa }}</text>
+<line x1="30" y1="125" x2="190" y2="125" stroke="var(--rule)" stroke-width="1"/>
+<line x1="220" y1="125" x2="730" y2="125" stroke="var(--rule)" stroke-width="1"/>
+{%- for r in [1670, 1671, 1672] %}<line x1="{{ xr(r) }}" y1="120" x2="{{ xr(r) }}" y2="130" stroke="var(--rule)"/><text class="t mala" x="{{ xr(r) }}" y="145" text-anchor="middle">{{ r }}</text>{% endfor %}
+{%- for r in [1691, 1692, 1693, 1694, 1695, 1696, 1697, 1698, 1699] %}<line x1="{{ xr(r) }}" y1="120" x2="{{ xr(r) }}" y2="130" stroke="var(--rule)"/><text class="t mala" x="{{ xr(r) }}" y="145" text-anchor="middle">{{ r }}</text>{% endfor %}
+<text class="t mala" x="30" y="58">{{ s.listy.odKochanskiego }}</text>
+<text class="t mala" x="30" y="222">{{ s.listy.odLeibniza }}</text>
+<text class="t mala miejsce" x="{{ xr(1670.9) }}" y="36" text-anchor="middle">{{ "Praga" if jezyk == "pl" else "Prague" }}</text>
+<text class="t mala miejsce" x="{{ xr(1693.3) }}" y="36" text-anchor="middle">{{ "Warszawa" if jezyk == "pl" else "Warsaw" }}</text>
+<text class="t mala miejsce" x="{{ xr(1697) }}" y="36" text-anchor="middle">Teplice</text>
+<line x1="{{ xr(1695.8) }}" y1="28" x2="{{ xr(1695.8) }}" y2="100" stroke="var(--rule-soft)" stroke-dasharray="3 3"/>
+<text class="t mala miejsce" x="{{ xr(1694.5) }}" y="240" text-anchor="middle">{{ "Hanower" if jezyk == "pl" else "Hanover" }}</text>
+{%- for l in listy %}
+<g class="list {{ l.kier }} {{ l.status }}" id="{{ l.id }}" tabindex="0" role="button" aria-pressed="false" aria-label="{{ l['data' + L] }}, {{ s.listy.kierunek[l.kier] }}">
+<circle cx="{{ l.x }}" cy="{{ (85 if l.kier == 'KL' else 172) + l.dy }}" r="7"/>
+</g>
+{%- endfor %}
+</svg>
+</div>
+<p class="kroki-sterowanie"><button id="lPoprzedni" type="button">{{ s.listy.poprzedni }}</button> <button id="lNastepny" type="button">{{ s.listy.nastepny }}</button></p>
+<p class="dim małe">{{ s.listy.legenda }}</p>
+<dl class="read listy-karta" aria-live="polite" data-listy='{{ listy | dump }}' data-etykiety='{{ s.listy | dump }}' data-jezyk="{{ jezyk }}">
+<div><dt>{{ s.listy.kto }}</dt><dd id="lKier">—</dd></div>
+<div><dt>{{ s.listy.data }}</dt><dd id="lData">—</dd></div>
+<div><dt>{{ s.listy.skad }}</dt><dd id="lMiejsce">—</dd></div>
+<div><dt>{{ s.listy.tematy }}</dt><dd id="lTematy">—</dd></div>
+<div><dt>{{ s.listy.wydanie }}</dt><dd id="lWydanie">—</dd></div>
+</dl>

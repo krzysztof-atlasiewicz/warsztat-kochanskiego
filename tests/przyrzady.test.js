@@ -10,7 +10,9 @@ const STRONY = [
   { plik: "_site/pl/szyfr/index.html", modul: "szyfr", sprawdz: ["szyfrogram"] },
   { plik: "_site/en/cipher/index.html", modul: "szyfr", sprawdz: ["szyfrogram"] },
   { plik: "_site/pl/gnomon/index.html", modul: "gnomon", sprawdz: ["rowne", "wloskie", "babilonskie"] },
-  { plik: "_site/en/gnomon/index.html", modul: "gnomon", sprawdz: ["rowne", "wloskie", "babilonskie"] }
+  { plik: "_site/en/gnomon/index.html", modul: "gnomon", sprawdz: ["rowne", "wloskie", "babilonskie"] },
+  { plik: "_site/pl/listy/index.html", modul: "listy", sprawdz: ["lKier", "lData", "lMiejsce", "lWydanie"] },
+  { plik: "_site/en/letters/index.html", modul: "listy", sprawdz: ["lKier", "lData", "lMiejsce", "lWydanie"] }
 ];
 
 const zbudowane = existsSync("_site");
@@ -608,8 +610,8 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
     it(`${plik} — biografia stoi w rzędzie przyrządów z latami życia`, () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
-      expect(pozycje.length, "pasek ma mieć cztery przyrządy i biografię").toBe(5);
-      const z = pozycje[4];
+      expect(pozycje.length, "pasek ma mieć pięć przyrządów i biografię").toBe(6);
+      const z = pozycje.at(-1);
       expect(z.textContent.trim(), "ostatnia pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");
       expect(document.querySelector("footer a[href$='/biografia/']"), "odnośnik w stopce się dublował").toBeFalsy();
