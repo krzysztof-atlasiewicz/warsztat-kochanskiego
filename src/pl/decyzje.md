@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -392,4 +392,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** przegląd stron pod kątem twierdzeń o pierwszeństwie (bramka GA2) znalazł to słowo jako ostatnie bez pokrycia. Żeby nazwać przegląd pierwszym, trzeba wiedzieć, co ogłoszono przed nim, a takiego zestawienia serwis nie ma. Sam przypis poświadcza tylko, że przegląd istnieje i co podaje.
 
 **Skutek:** na stronach serwisu nie zostało twierdzenie o pierwszeństwie bez zastrzeżenia. Jedyne, które stoi, dotyczy wahadła i stoi razem z wyrzeczeniem się pierwszeństwa przez samego autora.
+
+## 2026-12-03 — Cykl 87: warunek GA2 spełniony; wstęp strony głównej przejrzany
+
+**Rozstrzygnięcie kierownika projektu: warunek GA2 bramki wydania jest spełniony.** Warunek brzmi: żadne twierdzenie o pierwszeństwie bez zastrzeżenia. Podstawą jest przegląd stron polskich i angielskich pod kątem słów o pierwszeństwie; trzy takie twierdzenia poprawiono wcześniej (cykle 68, 81 i 86), a jedyne, które zostało, stoi na stronie wahadła razem z wyrzeczeniem się pierwszeństwa przez samego autora.
+
+**Rozstrzygnięcie kierownika projektu: wstęp strony głównej stoi bez przypisu.** Akapit zmienił się tylko w liczbie przyrządów, z pięciu na sześć, i tak jak w poprzednim brzmieniu jest naszym odczytaniem pracy Kochańskiego, nazwanym w samym zdaniu. Orzeczenie wpisano dla wersji polskiej i angielskiej, a wpisy dla poprzedniego brzmienia usunięto.
+
+**Skutek:** z warunków ludzkich bramki otwarty zostaje tylko GA1, akceptacja całości tekstu przez redaktora merytorycznego, zamykana jawną autorecenzją. Oznaczenie wersji demonstracyjnej zostaje na stronach do zamknięcia GA1.
 

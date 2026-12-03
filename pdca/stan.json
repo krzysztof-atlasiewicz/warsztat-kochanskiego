@@ -1,7 +1,7 @@
 {
   "faza": "A",
   "wersja": "0.9-dev",
-  "cykl": 86,
+  "cykl": 87,
   "bramka": {
     "id": "GA",
     "warunki": [
@@ -16,8 +16,8 @@
         "id": "GA2",
         "opis": "Żadne twierdzenie o pierwszeństwie bez zastrzeżenia",
         "typ": "ludzki",
-        "spelniony": false,
-        "ostatniWynik": "czeka na człowieka"
+        "spelniony": true,
+        "ostatniWynik": "spełniony: potwierdzenie kierownika projektu, 3 grudnia 2026 (cykl 87)"
       },
       {
         "id": "GA3",
