@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -410,4 +410,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** kierownik projektu postanowił wcześniej, że oznaczenie wersji demonstracyjnej schodzi dopiero po zamknięciu GA1. Wszystkie piętnaście warunków bramki jest teraz spełnionych. Pytania otwarte z agendy nie blokują wydania, bo każde stoi przy stronie, której dotyczy.
 
 **Skutek:** wersja 1.0 na wszystkich stronach. Następne w koncepcji: etap 4 (Wilanów, fundacja, biogram dla Patrona) oraz pytania otwarte A10, A11 i A12, do których potrzebny jest dostęp do skanów.
+
+## 2026-12-03 — Cykl 89: Wilkins cytowany z obrazu stron
+
+**Decyzja:** w zakładce „Skąd to wiemy” przyrządu „Perpetuum mobile” trzy streszczenia z Wilkinsa zastąpiono cytatami ze stronami: zarzut wobec pochylni z magnesem (s. 262), uznanie koła z ciężarami za złudne i rachunek, z którego wychodzi równowaga obu stron (s. 271–272), oraz wynik próby młyna ze śrubą (s. 288). Tak samo w wersji angielskiej.
+
+**Uzasadnienie:** dotąd tekst znany był tylko z zaszumionej warstwy tekstowej skanu, więc serwis streszczał zamiast cytować. Teraz porównano go z obrazem stron 258–262, 268–273 i 288 egzemplarza Wellcome Collection. Streszczenia zgadzały się z drukiem co do sensu. Doprecyzowano jedno: przy pochylni Wilkins pisze, że silny magnes przyciągnie kulę do siebie i nie pozwoli jej wpaść w otwór, a nie, że zatrzyma ją przy otworze.
+
+**Skutek:** wpis Wilkinsa w wykazie źródeł podaje, które strony porównano. Pozycja A12 agendy przechodzi w stan „w toku”: zostają maszyna Solskiego u Schotta i list Kochańskiego z 18 kwietnia 1696 roku.
 

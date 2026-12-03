@@ -212,15 +212,15 @@
     },
     {
       "id": "A12",
-      "pytanie": "Co dokładnie piszą o ruchu wiecznym Wilkins (1648), Solski u Schotta (1664) i sam Kochański w liście z 18 kwietnia 1696 roku?",
-      "dlaczego": "Przyrząd „Perpetuum mobile” streszcza Wilkinsa z zaszumionej warstwy tekstowej skanu, bez cytatów. Schott drukuje w „Technica curiosa” maszynę ruchu wiecznego polskiego jezuity Stanisława Solskiego, pokazaną w Warszawie w 1661 roku, ale jej konstrukcji nie odczytano. Literatura cytuje list Kochańskiego z Teplic z 18 kwietnia 1696 roku o jego staraniach „in motu perpetuando”; listu w wydaniu nie otwierano.",
-      "zmieni": "Streszczenia Wilkinsa staną się cytatami z podaniem stron; może dojść czwarty projekt (Solskiego); przy Kochańskim może stanąć jego własne zdanie zamiast zdania z opracowania.",
-      "zrodlo": "Wilkins 1648, s. 257–288 (obraz stron, Wellcome Collection); Schott, Technica curiosa 1664, karty skanu ok. 915–962 (Internet Archive); Akademie-Ausgabe I,12 nr 352, s. 547",
-      "status": "otwarta",
+      "pytanie": "Co dokładnie piszą o ruchu wiecznym Solski u Schotta (1664) i sam Kochański w liście z 18 kwietnia 1696 roku?",
+      "dlaczego": "Schott drukuje w „Technica curiosa” maszynę ruchu wiecznego polskiego jezuity Stanisława Solskiego, pokazaną w Warszawie w 1661 roku, ale jej konstrukcji nie odczytano. Literatura cytuje list Kochańskiego z Teplic z 18 kwietnia 1696 roku o jego staraniach „in motu perpetuando”; listu w wydaniu nie otwierano. Część pytania dotycząca Wilkinsa jest rozstrzygnięta: jego teksty porównano z obrazem stron i przyrząd je cytuje.",
+      "zmieni": "Może dojść czwarty projekt (Solskiego); przy Kochańskim może stanąć jego własne zdanie zamiast zdania z opracowania.",
+      "zrodlo": "Schott, Technica curiosa 1664, karty skanu ok. 915–962 (Internet Archive); Akademie-Ausgabe I,12 nr 352, s. 547",
+      "status": "w toku",
       "miejsca": [
         "perpetuum"
       ],
-      "dotyczy": "streszczenia projektów i zdanie o Kochańskim"
+      "dotyczy": "zdanie o Kochańskim i możliwy czwarty projekt"
     }
   ]
 }
