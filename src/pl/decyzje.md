@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1164,4 +1164,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Rejestr decyzji zostaje po polsku.** Strona angielska mówi to wprost przy pierwszym odsyłaczu do rejestru. Przekład dwudziestu czterech tysięcy słów kroniki nie byłby wart kosztu, a dowód metody stoi w pięciu przypadkach, które przełożono w całości.
 
 **Przekład nie wnosi twierdzeń,** których nie ma po polsku. Dwa nowe testy (341): angielska strona ma pięć przypadków z przypisami i cytat, w którym autor wyrzeka się pierwszeństwa, a stopka prowadzi do niej.
+
+## 2026-12-03 — Cykl 81: pierwszeństwo, którego nikt nie sprawdził
+
+**Ze strony szyfru wypadło zdanie, że księga IX dzieła Schotta to „pierwszy systematyczny wykład zegarmistrzostwa w Europie”.** To twierdzenie o pierwszeństwie, a bramka GA2 dopuszcza takie tylko z zastrzeżeniem. Zdanie stało przy przypisie do samej *Technica curiosa*, a książka nie może poświadczyć, że jest pierwsza: do tego trzeba przeglądu tego, co było przed nią. Takiego przeglądu serwis nie ma. Zostało to, co widać w druku: księga IX jest wykładem zegarmistrzostwa. Tak samo w wersji angielskiej.
+
+**Znalezione przy przeglądzie pod GA2,** czyli przy szukaniu w tekstach stron słów „pierwszy”, „przed”, „wynalazek” i ich angielskich odpowiedników. Kontrola pokrycia źródłami tego zdania nie zgłaszała, bo miało przypis. Przypis był jednak do czegoś innego niż samo pierwszeństwo. To ta sama luka, którą opisuje strona Metoda: kontrola sprawdza, czy podstawa jest, a nie, czy podpiera akurat to zdanie.
+
+**Pełna lista miejsc do przejrzenia pod GA2** trafia do kierownika projektu jako materiał do autorecenzji. Pozostałe trafienia to wzmianki o dawnym twierdzeniu o Huygensie, opisane jako usunięte, oraz słowa „pierwszy” w znaczeniu niezwiązanym z pierwszeństwem.
 
