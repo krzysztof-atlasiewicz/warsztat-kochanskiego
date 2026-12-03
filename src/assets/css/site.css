@@ -651,3 +651,5 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .listy-tabela th,.listy-tabela td{text-align:left;padding:.25rem .5rem;border-bottom:1px solid var(--rule-soft)}
 .listy-karta dd{font-family:inherit;font-size:1rem;line-height:1.35}
 .listy-karta dd a{color:var(--verd)}
+.pm-tryby{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
+.pm-tryby button[aria-pressed="true"]{background:var(--verd);color:var(--plate);border-color:var(--verd)}

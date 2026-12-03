@@ -19,6 +19,8 @@
     "http://localhost:8080/pl/w-10-minut/",
     "http://localhost:8080/pl/na-lekcje/",
     "http://localhost:8080/en/method/",
-    "http://localhost:8080/pl/listy/"
+    "http://localhost:8080/pl/listy/",
+    "http://localhost:8080/pl/perpetuum/",
+    "http://localhost:8080/pl/decyzje/archiwum/"
   ]
 }
