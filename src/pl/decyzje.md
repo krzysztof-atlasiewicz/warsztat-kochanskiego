@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -384,4 +384,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** koncepcja przewidziała karty dla wszystkich przyrządów. W karcie do Listów odpowiedź na pytanie o przerwę mówi wprost, że luka w zachowanym zbiorze nie dowodzi milczenia; tego oś nie rozstrzyga. W karcie do Perpetuum mobile próg siły magnesu podano na umownej skali przyrządu i tak go nazwano.
 
 **Skutek:** wszystkie liczby w odpowiedziach sprawdza test na danych i modelu przyrządów: 37 listów (24 i 13), pięć listów tylko z literatury, przerwa około dwudziestu lat, praca około 950 J, 42 i 32 procent wody, próg magnesu 32.
+
+## 2026-12-03 — Cykl 86: przegląd korespondencji z 1896 roku już nie „pierwszy”
+
+**Decyzja:** w zakładce „Skąd to wiemy” przyrządu „Listy” przegląd korespondencji Kochańskiego z Leibnizem z 1896 roku nie jest już nazywany pierwszym, tylko ogłoszonym w 1896 roku. Tak samo w wersji angielskiej.
+
+**Uzasadnienie:** przegląd stron pod kątem twierdzeń o pierwszeństwie (bramka GA2) znalazł to słowo jako ostatnie bez pokrycia. Żeby nazwać przegląd pierwszym, trzeba wiedzieć, co ogłoszono przed nim, a takiego zestawienia serwis nie ma. Sam przypis poświadcza tylko, że przegląd istnieje i co podaje.
+
+**Skutek:** na stronach serwisu nie zostało twierdzenie o pierwszeństwie bez zastrzeżenia. Jedyne, które stoi, dotyczy wahadła i stoi razem z wyrzeczeniem się pierwszeństwa przez samego autora.
 
