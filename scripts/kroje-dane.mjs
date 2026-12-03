@@ -7,6 +7,8 @@
 // z relacji Richera i cytatu nie wolno przepisać inaczej, niż stoi w druku. Kontrola „kroje" sprawdza, czy na zbudowanych
 // Ligatury „Æ" i „æ" dopisane w cyklu 61 z tego samego powodu: tak stoi
 // w tytule rozprawy Kochańskiego z 1685 roku i w nagłówku nad konstrukcją.
+// Znak „ß" dopisany w cyklu 93: stoi w tytule książki Bechera z 1682 roku
+// („Närrische Weißheit”), cytowanej w agendzie.
 // Kontrola „kroje" sprawdza, czy na zbudowanych
 // stronach nie pojawił się znak spoza tej listy.
 export const ZNAKI = [
@@ -15,7 +17,7 @@ export const ZNAKI = [
   "abcdefghijklmnopqrstuvwxyz{|}~",
   "ĄĆĘŁŃÓŚŹŻąćęłńóśźż",
   "ÀÁÂÄÇÈÉÊËÎÏÔÖÙÛÜàáâäçèéêëîïôöùûü",
-  "°±·×÷µ−≈≠≤≥½Ææ",
+  "°±·×÷µ−≈≠≤≥½Ææß",
   "–—‘’‚“”„†‡…§¶",
   "←→↑↓π"
 ].join("");
