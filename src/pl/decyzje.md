@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -516,3 +516,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Co to zmienia w A13:** nic nie rozstrzyga; autor dalej nienazwany.
 
 **Skutek:** akapit na stronie perpetuum, uwaga w wykazie źródeł (schott-1664-amicus), uzupełnienie A13.
+
+## 2026-12-04 — Cykl 101: gdzie szukać oceny Schotta
+
+**Decyzja:** akapit o zapisie z s. 827 (PL i EN) mówi, że kwerenda z 3 grudnia 2026 nie znalazła opublikowanego rozwiązania, oraz że zapowiedzianej w „Monitio” oceny Schotta nie ma w dwóch jego późniejszych drukach, które przeszukaliśmy.
+
+**Uzasadnienie:** Schott obiecuje ogłosić swoje zdanie „alio in Opere, si DEUS vitam dabit”; zmarł w 1666 roku. Przeszukano warstwę tekstową skanów „Cursus mathematicus” (wyd. 1677) i „Organum mathematicum” (1668) pod kątem Solskiego, paradoksu, Sfinksa i Edypa oraz liter zapisu; trafień brak. „Schola steganographica” (1665), naturalne miejsce dla rozwiązania szyfru, nie jest w otwartym repozytorium, z którego korzystamy.
+
+**Skutek:** dwa zdania na stronie perpetuum, uzupełnienie A13.
