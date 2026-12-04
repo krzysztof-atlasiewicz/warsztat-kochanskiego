@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -490,3 +490,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Co to zmienia w A13:** nic nie rozstrzyga. Tekst nie łączy Kochańskiego z projektem Amicusa z księgi X, ale pokazuje, że cztery lata przed „Technica curiosa” pisał do Schotta o ruchu wiecznym i zapowiadał dalsze pomysły. Zapisu zagadkowego z s. 827 nie odczytano: warstwa tekstowa jest w tym miejscu zniekształcona, potrzebny jest obraz strony.
 
 **Skutek:** nowy wpis w wykazie źródeł (schott-analecta), akapit na stronie perpetuum, uzupełnienie A13.
+
+## 2026-12-04 — Cykl 98: chronologia pobytów za Grzebieniem (1978)
+
+**Decyzja:** oś biografii (PL i EN) zamiast ogólnego „lata 60. i 70.” podaje pobyty z lat 1655–1676 z latami: Würzburg i spotkanie ze Schottem (1655), Molsheim, Moguncja, Ettlingen, Bamberg, Florencja, Praga, Ołomuniec, Wrocław. Dzień urodzin (5 sierpnia 1631) i szkoła w Toruniu wchodzą na oś. Przybycie na dwór: jesień 1680.
+
+**Uzasadnienie:** artykuł Ludwika Grzebienia „Kochański and the Jesuits” (Organon 14, 1978) opiera się na katalogach i korespondencji zakonu i podaje sygnatury archiwalne. Czytano PDF przysłany przez kierownika projektu, bo repozytorium nie otwiera się z sieci, z której pracujemy. Würzburg znika z listy miejsc wykładów: według Grzebienia Kochański był tam tylko przejazdem w 1655 roku. Tekst popularny Małgorzaty Mikołajczyk (2013), który kierownik projektu też przysłał, podaje inną chronologię (Würzburg 1656, Molsheim 1657, Moguncja 1658–1664, Florencja 1665–1670, Wrocław do 1680) bez źródeł archiwalnych; serwis go nie cytuje.
+
+**Skutek:** nowy wpis w wykazie źródeł (grzebien-1978). A5: Grzebień daje jesień 1680 na podstawie katalogu z października 1680; pozycja czeka na zamknięcie przez kierownika projektu. A10: Grzebień też podaje 19 maja.
