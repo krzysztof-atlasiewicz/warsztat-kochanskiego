@@ -180,6 +180,66 @@
       "plik": "src/en/terms.njk",
       "opiera": "opis serwisu, nie twierdzenie o przeszłości — zdanie mówi, czym jest ta strona, a praca Kochańskiego ma własne oznaczenia i źródła przy każdym przyrządzie",
       "przejrzal": "kierownik projektu, 13 października 2026"
+    },
+    "93be37af1c51": {
+      "akapit": "Dwa prawdziwe zapisy z 1664 roku",
+      "plik": "src/_data/i18n.js",
+      "opiera": "rok wydania „Technica curiosa” (1664); opiera się na „technica-curiosa”, przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "2afa362f4a44": {
+      "akapit": "Księga IX, s. 692",
+      "plik": "src/_data/i18n.js",
+      "opiera": "miejsce zapisu; opiera się na „technica-curiosa” (zapis na s. 692), przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "59d6fb37aabf": {
+      "akapit": "Zapis Kochańskiego przy zegarze z wahadłem. Klucz podał on s",
+      "plik": "src/_data/i18n.js",
+      "opiera": "opiera się na „acta-1685-perpendiculum”, przypisanym na tej samej stronie w zakładce „Skąd to wiemy”",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "7a50a7950e4f": {
+      "akapit": "Per magnetis tractionem — przez przyciąganie magnesu. Klucz ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "opiera się na „acta-1685-perpendiculum”, przypisanym na tej samej stronie; rachunek w testach serwisu",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "8c063b578cac": {
+      "akapit": "Księga X, s. 827",
+      "plik": "src/_data/i18n.js",
+      "opiera": "miejsce zapisu; opiera się na „schott-1664-amicus” (s. 820–828), przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "f8525c4304de": {
+      "akapit": "Two real cryptograms of 1664",
+      "plik": "src/_data/i18n.js",
+      "opiera": "rok wydania „Technica curiosa” (1664); opiera się na „technica-curiosa”, przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "310544739d50": {
+      "akapit": "Book IX, p. 692",
+      "plik": "src/_data/i18n.js",
+      "opiera": "miejsce zapisu; opiera się na „technica-curiosa” (zapis na s. 692), przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "ccf8ac93b48a": {
+      "akapit": "Kochański’s cryptogram beside the pendulum clock. He gave th",
+      "plik": "src/_data/i18n.js",
+      "opiera": "opiera się na „acta-1685-perpendiculum”, przypisanym na tej samej stronie w zakładce „Skąd to wiemy”",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "1185e0cc05fe": {
+      "akapit": "Per magnetis tractionem — by the attraction of a magnet. Koc",
+      "plik": "src/_data/i18n.js",
+      "opiera": "opiera się na „acta-1685-perpendiculum”, przypisanym na tej samej stronie; rachunek w testach serwisu",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "45f2ea28dcb4": {
+      "akapit": "Book X, p. 827",
+      "plik": "src/_data/i18n.js",
+      "opiera": "miejsce zapisu; opiera się na „schott-1664-amicus” (s. 820–828), przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 4 grudnia 2026"
     }
   }
 }
