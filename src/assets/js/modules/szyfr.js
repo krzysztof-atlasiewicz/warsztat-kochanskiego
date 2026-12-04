@@ -1,5 +1,6 @@
 import { ALFABET, KLUCZ, JAWNY, CZESTOSCI, przesun, uprosc, szyfruj, odszyfruj,
-  ocenyPrzesuniec, najlepszePrzesuniecie } from "./matematyka.js";
+  ocenyPrzesuniec, najlepszePrzesuniecie,
+  ZAPIS_692, ZAPIS_827, coTrzeciWolny, wspakPrzeplot } from "./matematyka.js";
 
 const NS = "http://www.w3.org/2000/svg";
 const SZYFROGRAM_1664 = przesun(JAWNY, KLUCZ);
@@ -267,4 +268,70 @@ export default function init(root) {
   $("szyfrogram").value = zHasza || SZYFROGRAM_1664;
   if (zHasza) powiedz(n.zOdnosnika || "");
   odswiezWszystko();
+  epoka(root);
+}
+
+// ── dwa prawdziwe zapisy z „Technica curiosa” ───────────────────────────────
+// Przestawianie liter krok po kroku: podświetla literę w zapisie i miejsce,
+// na które trafia w wiadomości. Działa bez tarczy, samymi przyciskami.
+const ZAPISY = {
+  "692": { litery: ZAPIS_692, rozwiaz: coTrzeciWolny },
+  "827": { litery: ZAPIS_827, rozwiaz: wspakPrzeplot }
+};
+
+function epoka(root) {
+  const sekcja = root.querySelector(".epoka");
+  if (!sekcja) return;
+  const t = JSON.parse(sekcja.dataset.epoka || "{}");
+  const $ = (id) => sekcja.querySelector(`#${id}`);
+  const podstaw = (wzor, dane) => String(wzor || "").replace(/\{(\w+)\}/g, (_, k) => dane[k] ?? "");
+  let klucz = "692", krok = 0, kroki = [], litery = "";
+
+  const komorki = (pojemnik, ile, tekst) => {
+    pojemnik.replaceChildren();
+    for (let i = 0; i < ile; i += 1) {
+      const c = document.createElement("span");
+      c.setAttribute("role", "listitem");
+      c.textContent = tekst ? tekst[i] : "\u00a0";
+      c.title = String(i + 1);
+      pojemnik.append(c);
+    }
+  };
+
+  const rysuj = () => {
+    const zap = [...$("epokaZapis").children], wyn = [...$("epokaWynik").children];
+    zap.forEach((c) => c.classList.remove("teraz", "zuzyta"));
+    wyn.forEach((c, i) => { c.classList.remove("teraz"); c.textContent = "\u00a0"; c.setAttribute("aria-label", String(i + 1)); });
+    kroki.slice(0, krok).forEach((k, i) => {
+      zap[k.skad].classList.add("zuzyta");
+      wyn[k.dokad].textContent = litery[k.skad];
+      wyn[k.dokad].setAttribute("aria-label", `${k.dokad + 1}: ${litery[k.skad]}`);
+      if (i === krok - 1) { zap[k.skad].classList.add("teraz"); wyn[k.dokad].classList.add("teraz"); }
+    });
+    const k = kroki[krok - 1];
+    $("epokaStan").textContent = krok === 0 ? "" : krok === kroki.length ? t.gotowe :
+      podstaw(t.stan, { i: krok, n: kroki.length, z: litery[k.skad], a: k.skad + 1, b: k.dokad + 1 });
+    $("epokaOdczyt").classList.toggle("hide", krok < kroki.length);
+    $("epokaKrok").disabled = $("epokaWszystko").disabled = krok >= kroki.length;
+  };
+
+  const wybierz = (k) => {
+    klucz = k;
+    const z = ZAPISY[k];
+    litery = z.litery;
+    kroki = z.rozwiaz(litery).kroki;
+    krok = 0;
+    for (const b of sekcja.querySelectorAll("[data-zapis]")) b.setAttribute("aria-pressed", String(b.dataset.zapis === k));
+    $("epokaOpis").textContent = t["z" + k]?.opis || "";
+    $("epokaOdczyt").textContent = t["z" + k]?.odczyt || "";
+    komorki($("epokaZapis"), litery.length, litery);
+    komorki($("epokaWynik"), litery.length, null);
+    rysuj();
+  };
+
+  for (const b of sekcja.querySelectorAll("[data-zapis]")) b.addEventListener("click", () => wybierz(b.dataset.zapis));
+  $("epokaKrok").addEventListener("click", () => { if (krok < kroki.length) krok += 1; rysuj(); });
+  $("epokaWszystko").addEventListener("click", () => { krok = kroki.length; rysuj(); });
+  $("epokaOdNowa").addEventListener("click", () => wybierz(klucz));
+  wybierz("692");
 }

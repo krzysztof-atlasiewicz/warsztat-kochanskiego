@@ -144,3 +144,23 @@ describe("klucz anagramu z „Technica curiosa”", () => {
     expect(rozmiesc(LITERY).tekst).toContain("MAGNETIS");
   });
 });
+
+describe("przyrząd: dwa zapisy z „Technica curiosa”", async () => {
+  const m = await import("../src/assets/js/modules/matematyka.js");
+  it("s. 692: funkcja przyrządu daje to samo co instrukcja z 1685 roku", () => {
+    expect(m.coTrzeciWolny(m.ZAPIS_692).tekst).toBe("PERMAGNETISTRACTIONEM");
+    expect(m.coTrzeciWolny(m.ZAPIS_692).kroki.map((k) => k.dokad + 1))
+      .toEqual([3, 6, 9, 12, 15, 18, 21, 4, 8, 13, 17, 1, 7, 14, 20, 10, 19, 11, 5, 16, 2]);
+  });
+  // Test wartości historycznej: litery przepisano z obrazu s. 827 egzemplarza
+  // ETH Zürich (Rar 1182): „Etp. npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”
+  it("s. 827: zapis ma trzydzieści dziewięć liter i daje łacińskie zdanie", () => {
+    expect(m.ZAPIS_827).toHaveLength(39);
+    expect(m.wspakPrzeplot(m.ZAPIS_827).tekst).toBe("PERMACHINAMQUAMPAPPENHEIMIANAMAPPELLANT");
+  });
+  it("s. 827: każda litera zapisu zostaje użyta dokładnie raz", () => {
+    const { kroki } = m.wspakPrzeplot(m.ZAPIS_827);
+    expect(new Set(kroki.map((k) => k.skad)).size).toBe(39);
+    expect(new Set(kroki.map((k) => k.dokad)).size).toBe(39);
+  });
+});

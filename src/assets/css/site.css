@@ -653,3 +653,10 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .listy-karta dd a{color:var(--verd)}
 .pm-tryby{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}
 .pm-tryby button[aria-pressed="true"]{background:var(--verd);color:var(--plate);border-color:var(--verd)}
+.epoka{border-top:1px solid var(--rule-soft);margin-top:2rem;padding-top:1rem}
+.epoka-wybor button[aria-pressed="true"]{border-color:var(--verd);color:var(--verd)}
+.epoka-litery{display:flex;flex-wrap:wrap;gap:.2rem;margin:.3rem 0 1rem;min-height:2rem}
+.epoka-litery span{display:inline-flex;align-items:center;justify-content:center;width:1.6rem;height:2rem;border:1px solid var(--rule-soft);background:var(--plate);font-variant-numeric:tabular-nums}
+.epoka-litery span.zuzyta{opacity:.35}
+.epoka-litery span.teraz{border-color:var(--verd);outline:2px solid var(--verd)}
+.epoka-litery span.przerwa{width:.6rem;border:0;background:none}
