@@ -202,26 +202,31 @@
     {
       "id": "A11",
       "pytanie": "Jakie listy z korespondencji z Leibnizem stoją w tomach I,14 i I,16 wydania akademickiego?",
-      "dlaczego": "Tom I,14 przejrzano: stoi w nim pięć listów z 1697 roku, które przyrząd znał tylko z przeglądu Dicksteina, i szósty, list Leibniza z 3/13 czerwca 1697 roku. Tom I,16 listów między nimi nie zawiera. Przyrząd ma teraz 38 listów, edycja z 2019 roku liczy 39. Różnicę może tłumaczyć załącznik do listu z 4 grudnia 1697 roku (pytania o Chiny dla Bouveta), który w wydaniu ma osobny numer 450, ale tego nie sprawdzono.",
-      "zmieni": "Jeśli edycja z 2019 roku liczy załącznik osobno, rozbieżność zniknie; jeśli nie, dojdzie jeszcze jeden list.",
-      "zrodlo": "Edycja korespondencji z 2019 roku (spis listów); Akademie-Ausgabe I,14 nr 449–450",
+      "dlaczego": "Tom I,14 przejrzano: stoi w nim pięć listów z 1697 roku, które przyrząd znał tylko z przeglądu Dicksteina, i szósty, list Leibniza z 3/13 czerwca 1697 roku. Tom I,16 listów między nimi nie zawiera. Przyrząd ma 38 listów, a edycja z 2019 roku 39 (24 Kochańskiego, 15 Leibniza). Kwerenda zewnętrzna z 3 grudnia 2026 ustaliła, że załącznik nr 450 (pytania o Chiny) należy do listu Kochańskiego, nie Leibniza, więc różnicy nie tłumaczy. Według opracowań brakującym listem jest koncept Leibniza z 1680 roku (AA III,3 nr 91; Heinekamp 1978, s. 101–103). Tom III,3 nie jest w otwartym repozytorium. Decyzja kierownika projektu z 4 grudnia 2026: strona Listy opisuje to wyjaśnienie, ale punktu na osi nie dodaje.",
+      "zmieni": "Po sprawdzeniu konceptu w tomie III,3 na osi może stanąć 39. list.",
+      "zrodlo": "Akademie-Ausgabe III,3 nr 91; Heinekamp, Organon 14 (1978), s. 101–103; wydanie z 2019 roku",
       "status": "w toku",
       "miejsca": [
         "listy"
       ],
-      "dotyczy": "punkty puste na osi i liczba listów"
+      "dotyczy": "liczba listów i 39. list"
     },
     {
       "id": "A12",
       "pytanie": "Co dokładnie piszą o ruchu wiecznym Solski u Schotta (1664) i sam Kochański w liście z 18 kwietnia 1696 roku?",
-      "dlaczego": "Obie części odczytane. Solski: Schott, księga X (s. 773–820), i recenzja w „Actorum Eruditorum Supplementa” 1692, s. 555; strona perpetuum to opisuje. List Kochańskiego z 18 kwietnia 1696 (AA I,12 nr 352) odczytano z otwartego tomu: rozważania o ruchu wiecznym są na s. 549–552, a zwrot brzmi „circa Motum perpetuandum”, nie „in motu perpetuando”, jak podawała literatura. Kochański odrzuca w nim trzy pomysły, opis własnej maszyny zatrzymuje i zaczyna ją budować z mechanikiem z Polski. Strona perpetuum cytuje list. Pozycja czeka na zamknięcie przez kierownika projektu.",
+      "dlaczego": "Obie części odczytane. Solski: Schott, księga X (s. 773–820), i recenzja w „Actorum Eruditorum Supplementa” 1692, s. 555; strona perpetuum to opisuje. List Kochańskiego z 18 kwietnia 1696 (AA I,12 nr 352) odczytano z otwartego tomu: rozważania o ruchu wiecznym są na s. 549–552, a zwrot brzmi „circa Motum perpetuandum”, nie „in motu perpetuando”, jak podawała literatura. Kochański odrzuca w nim trzy pomysły, opis własnej maszyny zatrzymuje i zaczyna ją budować z mechanikiem z Polski. Strona perpetuum cytuje list.",
       "zmieni": "Nic więcej: obie odpowiedzi są już na stronie.",
       "zrodlo": "Akademie-Ausgabe I,12 nr 352, s. 549–552 (wpis aa-i-12); Schott (wpis schott-1664-solski); Acta Suppl. 1692 (wpis acta-1692-solski)",
-      "status": "w toku",
+      "status": "zamknięta",
       "miejsca": [
         "perpetuum"
       ],
-      "dotyczy": "zdanie o Kochańskim i możliwy czwarty projekt"
+      "dotyczy": "zdanie o Kochańskim i możliwy czwarty projekt",
+      "ustalenia": [
+        "Maszynę Solskiego drukuje Schott w księdze X „Technica curiosa” (1664, s. 773–820): list z Niepołomic, wynalazek datowany na 22 października 1660, pokaz w Warszawie w 1661, zasada działania i ocena Schotta. Krytykę założenia podaje recenzja w „Actorum Eruditorum Supplementa” (1692, s. 555).",
+        "List Kochańskiego z 18 kwietnia 1696 (AA I,12 nr 352, s. 549–552) mówi „circa Motum perpetuandum”: Kochański odrzuca trzy pomysły, opis własnej maszyny zatrzymuje i zaczyna ją budować z mechanikiem z Polski.",
+        "Rozstrzygnięta 4 grudnia 2026 decyzją kierownika projektu: obie odpowiedzi są na stronie perpetuum (cykle 92 i 93)."
+      ]
     },
     {
       "id": "A13",

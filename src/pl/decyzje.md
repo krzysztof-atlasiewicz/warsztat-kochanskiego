@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -464,3 +464,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Co strona liczy sama:** reguła z późniejszego listu autora, przytoczona przez Schotta na s. 828, zastosowana do liczb z jego własnego przykładu (stosunek podstaw 36 do 1, słup cieczy w rurze 10 funtów) daje opór około 360 funtów wobec 180 funtów siły wiadra. To nasz rachunek na jego liczbach. Że autor tę regułę przyjął jako odwołanie paradoksu, tego tekst wprost nie mówi; strona tego nie twierdzi. Odwołanie zgłasza tylko Becher, i strona podaje to jako jego słowa.
 
 **Skutek:** dwa nowe wpisy w wykazie źródeł. Pozycja A13 zostaje w stanie „w toku” z rozstrzygnięciem i listą tego, co otwarte; zamknięcie należy do kierownika projektu.
+
+## 2026-12-04 — Cykl 95: rozstrzygnięcia agendy A10–A13 i 39. list
+
+**Rozstrzygnięcia kierownika projektu z 4 grudnia 2026:** A12 zamknięta, bo obie odpowiedzi (Solski u Schotta i list z 1696 roku) są na stronie perpetuum. A13 zostaje w toku: projekt stoi na stronie jako wnioskowanie, a podpis albo list do Schotta mogą je jeszcze potwierdzić lub obalić. A10 zostaje w toku do skanu karty ARSI Hist. Soc. 49, k. 25r. W sprawie A11: strona Listy opisuje, skąd bierze się różnica 38 i 39 listów, ale punktu na osi nie dodaje.
+
+**Uzasadnienie dla A11:** według kwerendy zewnętrznej polskie wydanie z 2019 roku liczy 24 listy Kochańskiego i 15 Leibniza, a piętnastym jest koncept Leibniza z 1680 roku, ogłoszony przez Heinekampa w 1978 roku i wydany w tomie III,3 wydania akademickiego. Tom III,3 nie jest w otwartym repozytorium, a artykuł Heinekampa nie otwiera się z sieci, z której pracujemy. Obie pozycje w wykazie źródeł mówią, że ich nie czytano. Załącznik nr 450, którym dotąd próbowano tłumaczyć różnicę, należy do listu Kochańskiego, więc niczego nie wyjaśnia; poprawiono to w agendzie.
+
+**Skutek:** dwa nowe wpisy w wykazie źródeł bez odnośników. Akapit na stronie Listy (PL i EN), zmiany w agendzie.
