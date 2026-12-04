@@ -163,7 +163,20 @@
     "url": "https://archive.org/details/gri_pgasparissch00scho/page/820/mode/2up",
     "licencja": "domena publiczna",
     "frazy": [],
-    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). Na s. 827 stoi zapis zagadkowy z rozwiązaniem drugiego paradoksu; odczytano go z obrazu strony przysłanego przez kierownika projektu 4 XII 2026, rozwiązania nie znamy."
+    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). Na s. 827 stoi zapis zagadkowy z rozwiązaniem drugiego paradoksu. Jego litery („Etp. npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”) porównano z obrazem strony w egzemplarzu ETH-Bibliothek Zürich (Rar 1182, e-rara) i z obrazem przysłanym przez kierownika projektu 4 XII 2026. Odczyt „Per machinam quam Pappenheimianam appellant” (odwrócenie ciągu, potem litery z miejsc nieparzystych i parzystych) dała kwerenda zewnętrzna z 4 XII 2026; powtórzono go u nas. Dawnej publikacji rozwiązania nie znamy."
+  },
+  "schott-1666-joco": {
+    "autor": "Caspar Schott",
+    "tytul": "Ioco-seriorum naturae et artis, sive Magiae naturalis centuriae tres",
+    "w": null,
+    "rok": 1666,
+    "tom": null,
+    "strony": "centuria II, propositio VII, s. 111–112; o Kochańskim s. 112",
+    "instytucja": "ETH-Bibliothek Zürich (Rar 1180) / e-rara",
+    "url": "https://www.e-rara.ch/zut/content/titleinfo/4110938",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Druk bez daty na karcie tytułowej, datowany katalogowo na 1666 (VD17 3:308608S); część tekstu pochodzi z ok. 1661, bo s. 114 nazywa 1660 „rokiem poprzednim”. Zdanie o Kochańskim przepisano z obrazu s. 112 dostarczonego przez kwerendę zewnętrzną z 4 XII 2026, która potwierdziła też adres; z naszej sieci e-rara się nie otwiera."
   },
   "schott-analecta": {
     "autor": "Adam Adamandy Kochański (wstęp Caspara Schotta)",
@@ -190,6 +203,19 @@
     "licencja": "nieustalona — serwis odsyła do biblioteki",
     "frazy": [],
     "uwaga": "Pierwodruk: Frankfurt 1682, egzemplarz Herzog August Bibliothek (sygn. xb-6616-2s). Zdanie o Kochańskim porównał z obrazem s. 159 kierownik projektu 4 grudnia 2026; brzmi ono: „Als ich nun einen andern Jesuiter P. Cochansky, welcher eben auff dergleichen Weiß/ seinem Landsmann nachfolgen wolte/ und auch seinen Abriß drucken ließ/ demonstrirte, was für ein grosser paralogismus in dieser Invention stecke/ P. Schottens Buch aber bereits gedruckt war/ hat er dennoch zum Anfang eine höfliche revocation gemacht”. To samo zdanie stoi w wydaniu z 1725 roku na s. 161 (Internet Archive, 11436660bsb). Becher krytykuje maszynę Solskiego i relację Schotta (s. 158–160); tytułu ani rozdziału Schotta przy Kochańskim nie podaje."
+  },
+  "reuleaux-1868": {
+    "autor": "Franz Reuleaux",
+    "tytul": "Ueber die Kapselräder",
+    "w": "Polytechnisches Journal",
+    "rok": 1868,
+    "tom": "189",
+    "strony": "434 i nast.; o pompie Pappenheima s. 436",
+    "instytucja": "Berlin-Brandenburgische Akademie der Wissenschaften (Dingler online)",
+    "url": "https://dingler.bbaw.de/articles/ar189108.html",
+    "licencja": "nieustalona — serwis odsyła do edycji",
+    "frazy": [],
+    "uwaga": "Opracowanie z XIX wieku, nie źródło z epoki. W części „Die Pappenheim’sche Pumpe” opisuje pompę z dwoma zazębionymi kołami w obudowie pod nazwą Machina Pappenheimiana; pochodzenie nazwy zostawia otwarte. Adres i stronę potwierdziła kwerenda zewnętrzna z 4 XII 2026; z naszej sieci serwis się nie otwiera."
   },
   "sienko-2019": {
     "autor": "Adam Adamandy Kochański, Gottfried Wilhelm Leibniz; tłumaczenie, wstęp i przypisy Dorota Sieńko",
