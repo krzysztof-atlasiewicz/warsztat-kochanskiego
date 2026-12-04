@@ -4,7 +4,8 @@ const rejestr = {
   szyfr: () => import("./modules/szyfr.js"),
   gnomon: () => import("./modules/gnomon.js"),
   listy: () => import("./modules/listy.js"),
-  perpetuum: () => import("./modules/perpetuum.js")
+  perpetuum: () => import("./modules/perpetuum.js"),
+  kwadraty: () => import("./modules/kwadraty.js")
 };
 
 import("./zrodla.js").then((m) => m.default()).catch((e) => console.error("zrodla", e));

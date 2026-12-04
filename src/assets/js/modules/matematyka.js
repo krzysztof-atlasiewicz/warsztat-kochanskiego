@@ -274,3 +274,39 @@ export function wspakPrzeplot(ciag) {
   const kroki = kolejnosc.map((skad, dokad) => ({ skad, dokad }));
   return { kroki, tekst: kolejnosc.map((i) => ciag[i]).join("") };
 }
+
+// ── kwadraty magiczne: dodawanie i odejmowanie Kochańskiego (1686) ──────────
+// Linie kwadratu: wiersze („trabes”), kolumny i dwie przekątne.
+export function linieKwadratu(kw) {
+  const n = kw.length;
+  const wiersze = kw.map((w) => [...w]);
+  const kolumny = [...Array(n).keys()].map((j) => kw.map((w) => w[j]));
+  const przekatne = [kw.map((w, i) => w[i]), kw.map((w, i) => w[n - 1 - i])];
+  return { wiersze, kolumny, przekatne };
+}
+// Reguła z „Acta Eruditorum” 1686: liczby linii ustawić od najmniejszej do
+// największej; najmniejszą odjąć od następnej, resztę od kolejnej i tak dalej.
+// Ostatnia reszta to „residuum”. Dla pięciu liczb 4, 6, 11, 19, 23 wychodzi
+// (4 + 11 + 23) − (6 + 19) = 13, jak w przykładzie Kochańskiego.
+export function resztaKochanskiego(liczby) {
+  const s = [...liczby].sort((a, b) => a - b);
+  return s.reduce((reszta, x, i) => (i === 0 ? x : x - reszta), 0);
+}
+export function ocenKwadrat(kw) {
+  const { wiersze, kolumny, przekatne } = linieKwadratu(kw);
+  const wszystkie = [...wiersze, ...kolumny, ...przekatne];
+  const sumy = wszystkie.map((l) => l.reduce((a, b) => a + b, 0));
+  const reszty = wszystkie.map(resztaKochanskiego);
+  const rowne = (t) => t.every((x) => x === t[0]);
+  return {
+    sumy, reszty,
+    dodawanie: rowne(sumy) ? sumy[0] : null,
+    odejmowanie: rowne(reszty) ? reszty[0] : null,
+    // reszty bez przekątnych — Kochański dopuszcza osobną resztę przekątnych
+    odejmowanieBezPrzekatnych: rowne(reszty.slice(0, 2 * kw.length)) ? reszty[0] : null
+  };
+}
+export function kolejneLiczby(kw) {
+  const p = kw.flat().sort((a, b) => a - b);
+  return p.every((x, i) => x === i + 1);
+}

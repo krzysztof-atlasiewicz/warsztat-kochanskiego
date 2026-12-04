@@ -218,10 +218,14 @@ const KONTROLE = {
       if (p.includes("/zrodla/") || p.includes("/sources/")) continue;
       const t = czytaj(p);
       const tekst = t.replace(/<[^>]+>/g, " ");
+      // Tytuł czasopisma („Acta Eruditorum”) dzieli kilka roczników: wzmianka jest
+      // w porządku, gdy strona prowadzi do któregokolwiek rocznika z tą frazą.
+      const zLinkiem = (fraza) => Object.values(zrodla).some((z) =>
+        z.url && z.frazy?.includes(fraza) && t.includes(bezStrony(z.url)));
       for (const [id, z] of Object.entries(zrodla)) {
         if (!z.url || !z.frazy?.length) continue;
         for (const fraza of z.frazy)
-          if (tekst.includes(fraza) && !t.includes(bezStrony(z.url)))
+          if (tekst.includes(fraza) && !zLinkiem(fraza))
             bledy.push(`${p}: wzmianka „${fraza}" bez odnośnika do źródła ${id}`);
       }
     }
