@@ -318,5 +318,18 @@
     "licencja": "nieustalona — serwis odsyła do strony archiwum",
     "frazy": [],
     "uwaga": "Wykaz zmarłych członków zakonu, wydany w Rzymie w 1988 roku na prawach rękopisu. Hasło podaje: Teplitii 19 maii 1700, prowincja litewska, i odsyła do rękopisu ARSI Historia Societatis 49, k. 25r. Samego rękopisu nie oglądano."
+  },
+  "grzebien-1978": {
+    "autor": "Ludwik Grzebień SJ",
+    "tytul": "Kochański and the Jesuits",
+    "w": "Organon",
+    "rok": 1978,
+    "tom": 14,
+    "strony": "51–59",
+    "instytucja": "Instytut Historii Nauki PAN / Biblioteka Wirtualna Nauki (bazhum)",
+    "url": "https://bazhum.muzhp.pl/media/texts/organon/1978-tom-14/organon-r1978-t14-s51-59.pdf",
+    "licencja": "nieustalona — serwis odsyła do repozytorium i nie przejmuje materiału",
+    "frazy": [],
+    "uwaga": "Artykuł z tomu „La science baroque et Wilanów”, oparty na katalogach i korespondencji zakonu (ARSI, Archiwum Uniwersytetu Gregoriańskiego, archiwum bawarskie). Czytano PDF z bazhum, który kierownik projektu pobrał i przysłał 4 grudnia 2026; repozytorium nie otwiera się z sieci, z której pracujemy. Serwis bierze z niego chronologię pobytów 1652–1680, dzień urodzin, datę przyjazdu do Warszawy (jesień 1680, katalog z października 1680) i datę śmierci 19 maja 1700. Przypisy podają sygnatury archiwalne; samych archiwaliów nie widzieliśmy."
   }
 }
