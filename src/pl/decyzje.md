@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -542,3 +542,9 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** tarcza pokazuje szyfr przesuwny na tekście odtworzonym, a oba zapisy z druku są przestawieniami liter. Dla s. 692 przyrząd wykonuje klucz Kochańskiego z 1685 roku (co trzeci wolny punkt), dla s. 827 regułę odczytu z cyklu 102 (wspak, potem miejsca nieparzyste i parzyste). Przy s. 827 przyrząd mówi wprost, że odczyt jest nasz, z 2026 roku. Obie funkcje mają testy wartości historycznej.
 
 **Skutek:** nowa część przyrządu (PL i EN), dwie funkcje w module obliczeń, testy, zdanie w zastrzeżeniu pod tarczą.
+
+## 2026-12-04 — Cykl 104: napisy przyrządu Szyfr przejrzane
+
+**Rozstrzygnięcie kierownika projektu z 4 grudnia 2026:** dziesięć napisów nowej części przyrządu Szyfr (po pięć w PL i EN), które kontrola pokrycia zgłosiła jako twierdzenia bez własnego przypisu, jest przejrzanych. Tytuł i etykiety opierają się na „technica-curiosa” i „schott-1664-amicus”, opis i odczyt zapisu ze s. 692 na „acta-1685-perpendiculum”; wszystkie te źródła są przypisane na tej samej stronie.
+
+**Skutek:** dziesięć wpisów w rejestrze przejrzanych akapitów; kontrola pokrycia bez ostrzeżeń.
