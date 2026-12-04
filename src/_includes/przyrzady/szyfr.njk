@@ -92,3 +92,24 @@
 <div id="rozwiazane" class="hide">
 <p class="note">{{ s.szyfr.rozwiazane }}</p>
 </div>
+
+<section class="epoka" aria-labelledby="epoka-tytul" data-epoka='{{ s.szyfr.epoka | dump }}'>
+<h3 id="epoka-tytul">{{ s.szyfr.epoka.tytul }}</h3>
+<p class="dim">{{ s.szyfr.epoka.wstep }}</p>
+<div class="row epoka-wybor" role="group" aria-label="{{ s.szyfr.epoka.wybor }}">
+  <button type="button" data-zapis="692" aria-pressed="true">{{ s.szyfr.epoka.z692.etykieta }}</button>
+  <button type="button" data-zapis="827" aria-pressed="false">{{ s.szyfr.epoka.z827.etykieta }}</button>
+</div>
+<p id="epokaOpis" class="epoka-opis"></p>
+<p class="dim małe">{{ s.szyfr.epoka.druk }}</p>
+<div id="epokaZapis" class="epoka-litery ciph" role="list" aria-label="{{ s.szyfr.epoka.druk }}"></div>
+<p class="dim małe">{{ s.szyfr.epoka.wiadomosc }}</p>
+<div id="epokaWynik" class="epoka-litery" role="list" aria-label="{{ s.szyfr.epoka.wiadomosc }}"></div>
+<div class="row">
+  <button type="button" id="epokaKrok">{{ s.szyfr.epoka.krok }}</button>
+  <button type="button" id="epokaWszystko">{{ s.szyfr.epoka.wszystko }}</button>
+  <button type="button" id="epokaOdNowa">{{ s.szyfr.epoka.odNowa }}</button>
+</div>
+<p id="epokaStan" class="dim" aria-live="polite"></p>
+<p id="epokaOdczyt" class="note hide"></p>
+</section>

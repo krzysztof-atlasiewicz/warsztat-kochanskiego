@@ -236,3 +236,41 @@ export function godzinaZKierunku(fi, wysiegPreta, dekl, kat, krok = 0.02) {
   }
   return naj ? naj.t : null;
 }
+
+// ── dwa prawdziwe zapisy z „Technica curiosa” (1664) ────────────────────────
+// Oba są przestawieniami liter, nie podstawieniem: litery zapisu są literami
+// wiadomości, tylko w innej kolejności. Funkcje zwracają kroki w postaci
+// { skad, dokad } — skąd w zapisie bierze się litera i na które miejsce
+// wiadomości trafia — żeby przyrząd mógł pokazać je jeden po drugim.
+
+// Księga IX, s. 692. Klucz podał Kochański w „Acta Eruditorum” 1685, s. 428:
+// „si dispositis 21 punctis, tertio cuique, inchoata a primo numeratione,
+// characteres, ut jacent, adscribantur”.
+export const ZAPIS_692 = "RGTTCOMMERIPNAEINSATE";
+export function coTrzeciWolny(ciag, krok = 3) {
+  const n = ciag.length;
+  const wolne = [...Array(n).keys()];
+  const kroki = [];
+  let poz = krok - 1;
+  for (let i = 0; i < n; i += 1) {
+    if (i > 0) poz = (poz + krok) % wolne.length;
+    kroki.push({ skad: i, dokad: wolne.splice(poz, 1)[0] });
+    poz -= 1;
+    if (wolne.length) poz = ((poz % wolne.length) + wolne.length) % wolne.length;
+  }
+  const wynik = Array(n);
+  for (const k of kroki) wynik[k.dokad] = ciag[k.skad];
+  return { kroki, tekst: wynik.join("") };
+}
+
+// Księga X, s. 827. Rozwiązania druk nie podaje. Odczyt jest nasz (kwerenda
+// z 4 grudnia 2026): odwrócić ciąg, wziąć litery z miejsc nieparzystych,
+// potem z parzystych.
+export const ZAPIS_827 = "ETPNPAALPLMEAPUPQAMMAANNIAHICMAIMERHENP";
+export function wspakPrzeplot(ciag) {
+  const n = ciag.length;
+  const wspak = [...Array(n).keys()].reverse();
+  const kolejnosc = [...wspak.filter((_, i) => i % 2 === 0), ...wspak.filter((_, i) => i % 2 === 1)];
+  const kroki = kolejnosc.map((skad, dokad) => ({ skad, dokad }));
+  return { kroki, tekst: kolejnosc.map((i) => ciag[i]).join("") };
+}

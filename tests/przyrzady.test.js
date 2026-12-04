@@ -652,6 +652,23 @@ describe.skipIf(!zbudowane)("stan początkowy i wznawianie", () => {
         "puste pole nie podpowiada, co zrobić").toMatch(/\S/);
     });
 
+    it(`${plik} — prawdziwe zapisy z 1664 roku dają się przestawić krok po kroku`, async () => {
+      const root = wczytaj(plik);
+      const m = await import("../src/assets/js/modules/szyfr.js");
+      m.default(root);
+      const tekst = (id) => [...root.querySelector(id).children].map((c) => c.textContent).join("");
+      expect(tekst("#epokaZapis")).toBe("RGTTCOMMERIPNAEINSATE");
+      root.querySelector("#epokaKrok").click();
+      expect(tekst("#epokaWynik").replace(/\u00a0/g, "")).toBe("R");
+      root.querySelector("#epokaWszystko").click();
+      expect(tekst("#epokaWynik")).toBe("PERMAGNETISTRACTIONEM");
+      root.querySelector('[data-zapis="827"]').click();
+      expect(tekst("#epokaZapis")).toBe("ETPNPAALPLMEAPUPQAMMAANNIAHICMAIMERHENP");
+      root.querySelector("#epokaWszystko").click();
+      expect(tekst("#epokaWynik")).toBe("PERMACHINAMQUAMPAPPENHEIMIANAMAPPELLANT");
+      expect(root.querySelector("#epokaOdczyt").textContent, "brak zastrzeżenia, że odczyt jest nasz").toMatch(/2026/);
+    });
+
     it(`${plik} — wpis w wiadomość szyfruje, wpis w zapis odszyfrowuje`, async () => {
       const root = wczytaj(plik);
       const m = await import("../src/assets/js/modules/szyfr.js");

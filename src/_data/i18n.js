@@ -133,6 +133,26 @@ export default {
         odnosnik: "Kopiuje adres tej strony z wpisanym zapisem. Odbiorca zobaczy szyfrogram, ale nie klucz — ten trzeba przekazać osobno.",
         historyczny: "Wstawia zapis odtwarzający ten, który Kochański ukrył w księdze IX z 1664 roku, i ustawia obrót na zero."
       },
+      epoka: {
+        tytul: "Dwa prawdziwe zapisy z 1664 roku",
+        wstep: "Tarcza wyżej pokazuje metodę z epoki na tekście odtworzonym. Tu stoją litery wydrukowane naprawdę w „Technica curiosa”. Oba zapisy są przestawieniami: litery zapisu to litery wiadomości, tylko w innej kolejności. Przestawiaj je krok po kroku.",
+        wybor: "Wybór zapisu",
+        druk: "Litery z druku",
+        wiadomosc: "Wiadomość",
+        krok: "Następny krok", wszystko: "Wszystkie kroki", odNowa: "Od nowa",
+        stan: "Krok {i} z {n}: litera {z} z miejsca {a} zapisu idzie na miejsce {b} wiadomości.",
+        gotowe: "Wszystkie litery na miejscach.",
+        z692: {
+          etykieta: "Księga IX, s. 692",
+          opis: "Zapis Kochańskiego przy zegarze z wahadłem. Klucz podał on sam w 1685 roku: rozmieścić dwadzieścia jeden punktów i wpisywać litery tak, jak leżą, w co trzeci wolny punkt, licząc od pierwszego.",
+          odczyt: "Per magnetis tractionem — przez przyciąganie magnesu. Klucz i rozwiązanie opublikował Kochański w „Acta Eruditorum” w 1685 roku."
+        },
+        z827: {
+          etykieta: "Księga X, s. 827",
+          opis: "Zapis bezimiennego Amicusa przy drugim paradoksie hydraulicznym. Klucza druk nie podaje. Reguła: odwrócić ciąg, wziąć litery z miejsc nieparzystych, potem z parzystych.",
+          odczyt: "Per machinam quam Pappenheimianam appellant — za pomocą maszyny, którą nazywają pappenheimowską. Uwaga: ten odczyt jest nasz, z 2026 roku; dawnej publikacji rozwiązania nie znamy. Reguła wykonana wstecz odtwarza dokładnie litery druku."
+        }
+      },
       krokiTytul: "Jak to odszyfrować bez klucza — krok po kroku",
       krokiPuste: "Wpisz dłuższy zapis, żeby analiza częstości miała na czym pracować. Przy kilku literach wynik jest przypadkowy.",
       krok1: "Policz litery w zapisie. Jest ich {liter}, a najczęstsza to {c} — pojawia się {n} razy.",
@@ -351,6 +371,26 @@ export default {
         kopiuj: "Copies the cipher text alone to the clipboard — no message, no key.",
         odnosnik: "Copies this page's address with the cipher text in it. The recipient sees the cipher but not the key; that has to travel separately.",
         historyczny: "Inserts a record reconstructing the one Kochański hid in book IX of 1664, and sets the rotation to zero."
+      },
+      epoka: {
+        tytul: "Two real cryptograms of 1664",
+        wstep: "The dial above shows a period method on a reconstructed text. Here are the letters actually printed in the “Technica curiosa”. Both are transpositions: the letters of the cryptogram are the letters of the message, only in a different order. Move them step by step.",
+        wybor: "Choice of cryptogram",
+        druk: "Letters as printed",
+        wiadomosc: "Message",
+        krok: "Next step", wszystko: "All steps", odNowa: "Start again",
+        stan: "Step {i} of {n}: letter {z} from position {a} of the cryptogram goes to position {b} of the message.",
+        gotowe: "All letters in place.",
+        z692: {
+          etykieta: "Book IX, p. 692",
+          opis: "Kochański’s cryptogram beside the pendulum clock. He gave the key himself in 1685: set out twenty-one points and write the letters, as they lie, into every third free point, counting from the first.",
+          odczyt: "Per magnetis tractionem — by the attraction of a magnet. Kochański published the key and the solution in the “Acta Eruditorum” in 1685."
+        },
+        z827: {
+          etykieta: "Book X, p. 827",
+          opis: "The cryptogram of the anonymous Amicus beside the second hydraulic paradox. The print gives no key. The rule: reverse the string, take the letters in odd positions, then those in even positions.",
+          odczyt: "Per machinam quam Pappenheimianam appellant — by means of the machine they call the Pappenheim machine. Note: this reading is ours, from 2026; we know of no early publication of the solution. Run backwards, the rule gives back exactly the printed letters."
+        }
       },
       krokiTytul: "How to read it without the key — step by step",
       krokiPuste: "Type a longer cipher text so that frequency analysis has something to work on. With a handful of letters the result is random.",
