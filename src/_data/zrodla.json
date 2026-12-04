@@ -152,6 +152,32 @@
     "frazy": [],
     "uwaga": "Recenzja dzieła Solskiego (Kraków 1683–1690). Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Recenzent pisze, że Solski przytacza maszynę ogłoszoną dawniej w osobnej broszurze i drugą, różną od niej. Opracowania przypisują recenzję Kochańskiemu na podstawie listu Menckego do Leibniza z 1691 roku; tego listu nie czytano, więc strona autora nie podaje."
   },
+  "schott-1664-amicus": {
+    "autor": "Caspar Schott (projekty bezimiennego Amicusa; utożsamienie z Kochańskim jest wnioskowaniem serwisu)",
+    "tytul": "Technica curiosa, sive Mirabilia artis, libris XII comprehensa, księga X, cz. I, rozdz. II–III, i cz. II, rozdz. V: Machinamentum Polonicum alterum Motus perpetui pure Artificialis",
+    "w": null,
+    "rok": 1664,
+    "tom": null,
+    "strony": "746–771 (rozdz. II–III), 820–828 (rozdz. V: rachunek s. 825–827, list autora s. 828); epilog księgi IX s. 727",
+    "instytucja": "Getty Research Institute / Internet Archive",
+    "url": "https://archive.org/details/gri_pgasparissch00scho/page/820/mode/2up",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). Na s. 827 stoi zapis zagadkowy zapowiadający inny paradoks; rozwiązania nie znamy."
+  },
+  "becher-1682": {
+    "autor": "Johann Joachim Becher",
+    "tytul": "Närrische Weißheit und weise Narrheit",
+    "w": null,
+    "rok": 1682,
+    "tom": null,
+    "strony": "cz. II, rozdz. 38; w wydaniu z 1725 roku s. 160–162, o Kochańskim s. 161",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/11436660bsb/page/161/mode/2up",
+    "licencja": "domena publiczna (druk z 1725 roku)",
+    "frazy": [],
+    "uwaga": "Pierwodruk: Frankfurt 1682. Czytano wydanie z 1725 roku, z warstwy tekstowej skanu; obrazów stron nie kolacjonowano. Becher krytykuje maszynę Solskiego i relację Schotta, a o Kochańskim pisze, że poszedł za rodakiem, dał wydrukować rysunek i po jego krytyce się odwołał. Tytułu ani rozdziału Schotta przy Kochańskim nie podaje."
+  },
   "aa-i-14": {
     "autor": "Gottfried Wilhelm Leibniz",
     "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 14",

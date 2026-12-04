@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -454,3 +454,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Poprawka do cyklu 92:** wpis odsyłał do zegara z księgi IX jako Propositio 35. Według warstwy tekstowej księgi IX „Horometrum Ambidextrum” to Propositio XXXIII (s. 693–694). Liczbę w odsyłaczu na s. 762 warstwa tekstowa podaje jako 35, a kwerenda zewnętrzna po obejrzeniu obrazu strony jako 33. Wpis cyklu 92 i pozycję A13 poprawiono.
 
 **Skutek:** dwa nowe wpisy w wykazie źródeł (AA I,12 i recenzja z 1692 roku). A12 ma obie odpowiedzi i czeka na zamknięcie przez kierownika projektu. A13 przechodzi w stan „w toku”: doszły epilog księgi IX (s. 727) i świadectwo Bechera z 1682 roku, które z nazwiska łączy Kochańskiego z drukowanym projektem ruchu wiecznego po Solskim. Kwerenda: plik w materiałach projektu z 3 grudnia 2026.
+
+## 2026-12-04 — Cykl 94: „Paradoxum Mechanicum” jako projekt Kochańskiego, z oznaczeniem wnioskowania
+
+**Rozstrzygnięcie kierownika projektu:** projekt bezimiennego Amicusa z księgi X Schotta (s. 820–828) strona pokazuje jako Kochańskiego, z wyraźnym zastrzeżeniem, że to wnioskowanie, nie podpis. Decyzja z 4 grudnia 2026, po kwerendzie zewnętrznej i sprawdzeniu jej wyników u nas.
+
+**Uzasadnienie:** trzy świadectwa, wszystkie odczytane z warstwy tekstowej skanów. Schott pisze, że autor rozdziału V to ten sam Amicus co w rozdziałach II i III, a te budują na zegarze z księgi IX. Epilog księgi IX (s. 727) zapowiada w księdze X dwa projekty ruchu wiecznego wyprowadzone z jej materiałów, a całą księgę IX Kochański przypisał sobie w 1685 roku. Becher (1682; czytano wydanie z 1725, s. 161) nazywa Kochańskiego z nazwiska jako tego, który poszedł za Solskim i dał wydrukować swój rysunek. Żadne z nich nie łączy nazwiska z tytułem „Paradoxum Mechanicum”, dlatego strona mówi o wnioskowaniu.
+
+**Co strona liczy sama:** reguła z późniejszego listu autora, przytoczona przez Schotta na s. 828, zastosowana do liczb z jego własnego przykładu (stosunek podstaw 36 do 1, słup cieczy w rurze 10 funtów) daje opór około 360 funtów wobec 180 funtów siły wiadra. To nasz rachunek na jego liczbach. Że autor tę regułę przyjął jako odwołanie paradoksu, tego tekst wprost nie mówi; strona tego nie twierdzi. Odwołanie zgłasza tylko Becher, i strona podaje to jako jego słowa.
+
+**Skutek:** dwa nowe wpisy w wykazie źródeł. Pozycja A13 zostaje w stanie „w toku” z rozstrzygnięciem i listą tego, co otwarte; zamknięcie należy do kierownika projektu.
