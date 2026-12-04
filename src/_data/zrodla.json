@@ -165,6 +165,19 @@
     "frazy": [],
     "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). Na s. 827 stoi zapis zagadkowy zapowiadający inny paradoks; rozwiązania nie znamy."
   },
+  "schott-analecta": {
+    "autor": "Adam Adamandy Kochański (wstęp Caspara Schotta)",
+    "tytul": "Analecta. Theoreses mechanicae novae. De natura Machinarum fundamentalium; et novo motionum machinalium Principio Universali et Unico; de Motus artificialis perpetui possibilitate",
+    "w": "Caspar Schott, Cursus mathematicus, wydanie z 1677 roku",
+    "rok": 1677,
+    "tom": null,
+    "strony": "623–655; wstęp Schotta i początek listu s. 623–624, ruch wieczny s. 648–655, data i podpis na końcu",
+    "instytucja": "Google Books / Internet Archive",
+    "url": "https://archive.org/details/bub_gb_6NQasVP4_CUC/page/n1/mode/2up",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "List Kochańskiego do Schotta, datowany w Moguncji w 1660 roku. Pierwsze wydanie „Cursus mathematicus” ukazało się w 1661 roku; czytano wydanie z 1677 roku, które według kwerendy zewnętrznej ma tę samą paginację. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano. Numery stron odczytano z żywej paginy w warstwie tekstowej, a odnośnik otwiera początek skanu, nie konkretną stronę. Rok próby z kółkiem magnetycznym jest w warstwie tekstowej nieczytelny, dlatego strona go nie podaje."
+  },
   "becher-1682": {
     "autor": "Johann Joachim Becher",
     "tytul": "Närrische Weißheit und weise Narrheit",

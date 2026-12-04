@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -480,3 +480,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** skan pierwodruku w Herzog August Bibliothek nie otwiera się z sieci, z której pracujemy. Kierownik projektu obejrzał w przeglądarce obrazy stron 158, 159 i 160 i przysłał zrzuty. Na s. 159 stoi zdanie o „P. Cochansky”, który chciał pójść za swoim rodakiem, dał wydrukować swój rysunek i „zum Anfang eine höfliche revocation gemacht”. Brzmi ono tak samo jak w wydaniu z 1725 roku, z którego cytowaliśmy dotąd. Wpis w wykazie źródeł przytacza całe zdanie i podaje obie paginacje.
 
 **Skutek:** wpis becher-1682 wskazuje teraz egzemplarz z Wolfenbüttel. W pozycji A13 z listy otwartych spraw wypadł pierwodruk Bechera.
+
+## 2026-12-04 — Cykl 97: „Analecta” Kochańskiego o ruchu wiecznym (1660)
+
+**Decyzja:** strona perpetuum (PL i EN) opisuje własny tekst Kochańskiego o ruchu wiecznym: „Analecta”, list do Schotta datowany w Moguncji w 1660 roku i wydrukowany na końcu „Cursus mathematicus”.
+
+**Uzasadnienie:** tekst wskazała kwerenda zewnętrzna z 3 grudnia 2026. Serwis MATEO, w którym kwerenda go czytała, nie otwiera się z sieci, z której pracujemy, więc odczytano warstwę tekstową skanu wydania z 1677 roku w Internet Archive. Tekst jest podpisany przez Kochańskiego i ma w tytule „de Motus artificialis perpetui possibilitate”. Kochański najpierw wykazuje, że proste układy ciężarów ruchu nie podtrzymają, potem szkicuje trzy maszyny, które według niego zdają się to umożliwiać, i zostawia ocenę Schottowi. Strona podaje tylko to, co stoi w tekście. Roku próby z kółkiem magnetycznym nie podaje, bo w warstwie tekstowej jest nieczytelny.
+
+**Co to zmienia w A13:** nic nie rozstrzyga. Tekst nie łączy Kochańskiego z projektem Amicusa z księgi X, ale pokazuje, że cztery lata przed „Technica curiosa” pisał do Schotta o ruchu wiecznym i zapowiadał dalsze pomysły. Zapisu zagadkowego z s. 827 nie odczytano: warstwa tekstowa jest w tym miejscu zniekształcona, potrzebny jest obraz strony.
+
+**Skutek:** nowy wpis w wykazie źródeł (schott-analecta), akapit na stronie perpetuum, uzupełnienie A13.
