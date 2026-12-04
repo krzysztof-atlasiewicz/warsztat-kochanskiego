@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -506,3 +506,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** Grzebień (1978, s. 56–57) opiera datę na katalogu prowincji z października 1680, który wymienia Kochańskiego wśród profesorów kolegium warszawskiego, i wyjaśnia, że 1678 to rok prośby króla i decyzji o powrocie. Oś biografii podaje jesień 1680 od cyklu 98.
 
 **Skutek:** A5 w agendzie ma status „zamknięta”.
+
+## 2026-12-04 — Cykl 100: zapis zagadkowy z s. 827
+
+**Decyzja:** strona perpetuum (PL i EN) dostaje akapit o drugim paradoksie Amicusa i jego zaszyfrowanym rozwiązaniu oraz o „Monitio ad Lectorem” Schotta. Zapis podajemy dosłownie jako nieodczytany.
+
+**Uzasadnienie:** kierownik projektu przysłał obraz s. 825–828 „Technica curiosa”. Na s. 827 autor zapowiada paradoks „Ad datam altitudinem quodvis Grave Liquidum, nullâ ipsius inter evehendum resistentiâ attollere” i ukrywa rozwiązanie w zapisie „Erp, npa. alplme, apuppa. mma. anniah, icmaim. erb. enp.” (39 liter, siedem „p”, brak „o”, „s” i „t”). Proste szyfry przesuwne, odwrócony alfabet i czytanie wspak nie dają łaciny. W „Monitio” (s. 828) Schott pisze, że swoje zdanie przekazał autorowi listownie, że autorowi brakowało środków na doświadczenie i że przy prawdziwości reguły autora maszynie Solskiego nie należy się przewaga.
+
+**Co to zmienia w A13:** nic nie rozstrzyga; autor dalej nienazwany.
+
+**Skutek:** akapit na stronie perpetuum, uwaga w wykazie źródeł (schott-1664-amicus), uzupełnienie A13.
