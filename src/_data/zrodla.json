@@ -113,6 +113,22 @@
     "uwaga": "List Kochańskiego do redakcji „Acta Eruditorum” z 8 sierpnia 1685, ogłoszony w części wrześniowej rocznika. Ten sam skan, co przy „Observationes cyclometricae”, tylko otwarty dalej. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano. Egzemplarz ma odnotowany błąd paginacji w dalszej części tomu, więc otwarcie odnośnika trzeba sprawdzić wzrokowo. Tekst rozstrzyga dwie rzeczy, co do których strona szyfru twierdziła wcześniej co innego, i datuje pomysł regulatora magnetycznego na 1659 rok, a sprężynę osobno na około 1672.",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/428/mode/2up"
   },
+  "acta-1686-kwadraty": {
+    "autor": "Adam Adamandy Kochański",
+    "tytul": "Considerationes quaedam circa Quadrata & Cubos Magicos, nec non aliquot Problemata, omnibus Arithmophilis ad investigandum proposita",
+    "w": "Acta Eruditorum",
+    "rok": 1686,
+    "tom": 5,
+    "strony": "391–395 (zeszyt sierpniowy); reguła odejmowania i kwadraty 4×4 s. 394, zadania i kwadraty z rokiem 1686 s. 394–395",
+    "instytucja": "Wellcome Library / Internet Archive",
+    "url": "https://archive.org/details/s1id13206520/page/391/mode/2up",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [
+      "Quadrata & Cubos Magicos",
+      "Acta Eruditorum"
+    ],
+    "uwaga": "List do wydawców, podpisany „Serenissimi Poloniarum Regis Mathematicus”. Początek artykułu na s. 391 według indeksu rocznika. Tekst czytano w warstwie tekstowej dwóch skanów Internet Archive (s1id13206520, bub_gb_mDJkNTHAF10C); s. 394–395 i indeks porównano z obrazami stron przysłanymi przez kierownika projektu 4 XII 2026. Cztery kwadraty 4×4 ze s. 394 odczytano z obrazu i sprawdzono rachunkiem. Tabel ze s. 391–393 i kwadratów z rokiem 1686 nie odczytano pewnie."
+  },
   "lisiak-2007": {
     "autor": "Bogdan Lisiak, Monika Szabłowska-Zaremba",
     "tytul": "Matematyk i konstruktor zegarów",

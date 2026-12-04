@@ -164,3 +164,25 @@ describe("przyrząd: dwa zapisy z „Technica curiosa”", async () => {
     expect(new Set(kroki.map((k) => k.dokad)).size).toBe(39);
   });
 });
+
+describe("kwadraty magiczne Kochańskiego (1686)", async () => {
+  const m = await import("../src/assets/js/modules/matematyka.js");
+  const k = await import("../src/assets/js/modules/kwadraty.js");
+  it("przykład z artykułu: 4, 6, 11, 19, 23 zostawia 13", () => {
+    expect(m.resztaKochanskiego([4, 6, 11, 19, 23])).toBe(13);
+    expect(m.resztaKochanskiego([23, 19, 4, 11, 6])).toBe(13);
+  });
+  // Test wartości historycznej: liczby przepisane z obrazu s. 394.
+  it("cztery kwadraty ze s. 394: reszta 8 w wierszach i kolumnach, 4 na przekątnych", () => {
+    for (const kw of k.KWADRATY_1686) {
+      const o = m.ocenKwadrat(kw);
+      expect(m.kolejneLiczby(kw)).toBe(true);
+      expect(o.reszty.slice(0, 8)).toEqual(Array(8).fill(8));
+      expect(o.reszty.slice(8)).toEqual([4, 4]);
+    }
+  });
+  it("nasze rozwiązanie zadania I: liczby 1–36, reszta 18 w każdej linii", () => {
+    expect(m.kolejneLiczby(k.ROZWIAZANIE_6)).toBe(true);
+    expect(m.ocenKwadrat(k.ROZWIAZANIE_6).odejmowanie).toBe(18);
+  });
+});

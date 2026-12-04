@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -548,3 +548,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Rozstrzygnięcie kierownika projektu z 4 grudnia 2026:** dziesięć napisów nowej części przyrządu Szyfr (po pięć w PL i EN), które kontrola pokrycia zgłosiła jako twierdzenia bez własnego przypisu, jest przejrzanych. Tytuł i etykiety opierają się na „technica-curiosa” i „schott-1664-amicus”, opis i odczyt zapisu ze s. 692 na „acta-1685-perpendiculum”; wszystkie te źródła są przypisane na tej samej stronie.
 
 **Skutek:** dziesięć wpisów w rejestrze przejrzanych akapitów; kontrola pokrycia bez ostrzeżeń.
+
+## 2026-12-04 — Cykl 105: siódmy przyrząd — kwadraty magiczne
+
+**Podstawa:** list Kochańskiego „Considerationes quaedam circa Quadrata & Cubos Magicos” w „Acta Eruditorum” z sierpnia 1686 roku, s. 391–395 (nowe źródło „acta-1686-kwadraty”, skan archive.org). Kierownik projektu przesłał zrzuty s. 394–395 i spisu treści tomu.
+
+**Rozstrzygnięcie:** nowy przyrząd „Kwadraty magiczne” (/pl/kwadraty/, /en/magic-squares/). Liczy sumy wierszy, kolumn i przekątnych oraz resztę według reguły odejmowania Kochańskiego (liczby w linii porządkuje się rosnąco i odejmuje na przemian). Pokazuje cztery kwadraty odejmowania 4×4 ze s. 394, sprawdzone liczbowo, i zadanie z kwadratem 6×6. Rozwiązanie 6×6 z resztą 18 jest nasze, znalezione komputerowo w 2026 roku, i tak jest oznaczone na stronie. Kwadraty z liczbą roku 1686 ze s. 395 nie weszły, bo zrzut jest za mało wyraźny, żeby odczytać wszystkie liczby.
+
+**Kontrola źródeł:** tytuł czasopisma „Acta Eruditorum” dzieli kilka roczników, więc wzmianka jest w porządku, gdy strona prowadzi do któregokolwiek z nich.
+
+**Skutek:** siedem przyrządów; nowy punkt agendy A14 (czy ktoś odpowiedział na zadania z 1686 roku). Nowe akapity czekają na przegląd pokrycia źródłami.
+

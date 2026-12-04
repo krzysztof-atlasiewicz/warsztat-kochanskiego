@@ -1,0 +1,27 @@
+{% set s = i18n[jezyk] %}
+<div class="kw" data-kw='{{ s.kw | dump }}'>
+<div class="row kw-wybor" role="group" aria-label="{{ s.kw.wybor }}">
+  <button type="button" data-kw-zestaw="przyklad" aria-pressed="true">{{ s.kw.przyklad }}</button>
+  <button type="button" data-kw-zestaw="zadanie" aria-pressed="false">{{ s.kw.zadanie }}</button>
+  <button type="button" data-kw-zestaw="wlasny" aria-pressed="false">{{ s.kw.wlasny }}</button>
+</div>
+<p id="kwOpis" class="dim"></p>
+<div class="ctl"><label for="kwKtory">{{ s.kw.ktory }}</label>
+  <select id="kwKtory"><option value="0">1</option><option value="1">2</option><option value="2">3</option><option value="3">4</option></select></div>
+<div class="ctl kw-rozmiar"><label for="kwBok">{{ s.kw.bok }}</label>
+  <select id="kwBok"><option>3</option><option selected>4</option><option>5</option><option>6</option></select></div>
+<div class="stage kw-stage">
+  <table id="kwSiatka" class="kw-siatka" aria-describedby="kwOpis"></table>
+</div>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.kw.dodawanie }}</dt><dd id="kwDod">—</dd></div>
+<div><dt>{{ s.kw.odejmowanie }}</dt><dd id="kwOdj">—</dd></div>
+<div><dt>{{ s.kw.liczby }}</dt><dd id="kwLiczby">—</dd></div>
+</dl>
+<details class="wyprowadzenie" id="kwLinieBox" open>
+  <summary>{{ s.kw.linieTytul }}</summary>
+  <table class="kw-linie"><thead><tr><th>{{ s.kw.linia }}</th><th>{{ s.kw.suma }}</th><th>{{ s.kw.reszta }}</th></tr></thead><tbody id="kwLinie"></tbody></table>
+</details>
+<p class="row"><button type="button" id="kwRozwiazanie" hidden>{{ s.kw.pokazRozwiazanie }}</button></p>
+<p id="kwKomunikat" class="note hide" aria-live="polite"></p>
+</div>

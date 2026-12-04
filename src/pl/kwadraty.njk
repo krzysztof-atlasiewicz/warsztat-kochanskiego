@@ -1,0 +1,30 @@
+---
+tytul: Kwadraty magiczne
+naglowek: Odejmować tam, gdzie wszyscy dodawali
+przyrzad: Kwadraty
+rok: 1686
+kolejnosc: 7
+modul: kwadraty
+para: kwadraty
+permalink: /pl/kwadraty/
+tagi:
+  - { typ: zrodlo, etykieta: ze źródła, opis: "Ze źródła pochodzą reguła odejmowania, cztery kwadraty 4×4 i zadanie z kwadratem 6×6: Kochański ogłosił je pod własnym nazwiskiem w „Acta Eruditorum” w sierpniu 1686 roku. Odnośnik jest w zakładce „Skąd to wiemy”." }
+  - { typ: rekonstrukcja, etykieta: "nasze: rozwiązanie zadania", opis: "Nasze jest rozwiązanie zadania 6×6, które przyrząd pokazuje na życzenie: znalazł je komputer w 2026 roku. Rozwiązania z epoki nie znamy." }
+rownowaznik: "<p>Przyrząd ma siatkę kwadratu i sprawdza ją dwiema regułami. Dodawanie: suma każdego wiersza, każdej kolumny i obu przekątnych. Odejmowanie według Kochańskiego: liczby linii ustawia się od najmniejszej, najmniejszą odejmuje od następnej, resztę od kolejnej i tak do końca; ostatnia reszta powinna być wszędzie ta sama. Cztery kwadraty 4×4 z jego artykułu dają w wierszach i kolumnach resztę 8, a na przekątnych 4. Zadanie I prosi o kwadrat 6×6 z liczb od 1 do 36, który daje resztę 18 we wszystkich wierszach, kolumnach i obu przekątnych.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/kwadraty.njk" %}
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>W sierpniu 1686 roku „Acta Eruditorum” drukują list Kochańskiego do wydawców, podpisany jako matematyk króla polskiego: <q lang="la">Considerationes quaedam circa Quadrata &amp; Cubos Magicos, nec non aliquot Problemata, omnibus Arithmophilis ad investigandum proposita</q>, uwagi o kwadratach i sześcianach magicznych oraz kilka zadań dla wszystkich miłośników arytmetyki {% zrodlo "acta-1686-kwadraty", "„Acta Eruditorum” 1686, s. 391–395" %}. Kochański wylicza poprzedników, od Kirchera i Fermata po Stifela i Faulhabera, za „Deliciae” Schwentera. Pisze, że już w młodości chciał ułatwić układanie takich kwadratów, nad którym Kircher w „Arithmologii” trudził się z małym skutkiem.</p>
+<p>Nowością artykułu są kwadraty odejmowania. W zwykłym kwadracie magicznym każdy wiersz, kolumna i przekątna dają tę samą sumę. U Kochańskiego liczby linii ustawia się od najmniejszej do największej, najmniejszą odejmuje od następnej, resztę od kolejnej i tak do końca, a ostatnia reszta ma być wszędzie ta sama. Przykład z artykułu: kolumna 4, 6, 11, 19, 23 daje (4 + 11 + 23) − (6 + 19) = 38 − 25 = 13 {% zrodlo "acta-1686-kwadraty", "s. 394" %}. W kwadracie 4×4 reszta wynosi 8, połowę z szesnastu. Jeśli od przekątnych żąda się tylko reszty równej bokowi, czyli 4, odmian jest dwa razy więcej, dziewięćdziesiąt sześć. Kochański drukuje cztery takie kwadraty; przyrząd ma je wszystkie i każdy rzeczywiście daje 8 w wierszach i kolumnach, a 4 na przekątnych.</p>
+<p>Dla kwadratów o boku 6, 10, 14 odejmowanie sprawia, jak pisze, szczególne trudności, więc wyzywa ludzi, którym nie brak ani rozumu, ani wolnego czasu. Zadanie I: liczby od 1 do 36 rozmieścić w kwadracie 6×6 tak, żeby odejmowanie zostawiało 18 we wszystkich kolumnach, wierszach i obu przekątnych {% zrodlo "acta-1686-kwadraty", "s. 394–395" %}. Zadania II i III dotyczą sześcianów, w których ta sama liczba ma wychodzić i z dodawania, i z odejmowania. Prosi, by ten, kto znajdzie rozwiązanie, dał mu znać prywatnie albo publicznie. Na koniec dokłada kwadraty o boku 4 i 5, które dodawaniem albo odejmowaniem dają bieżący rok, 1686.</p>
+<p class="note uwaga">Rozwiązanie zadania I, które przyrząd pokazuje na życzenie, jest nasze: znalazł je komputer w 2026 roku. Nie znamy rozwiązania z epoki ani odpowiedzi czytelników na wezwanie Kochańskiego. Kwadratów z rokiem 1686 przyrząd jeszcze nie ma: tabel nie udało się dotąd odczytać na tyle pewnie, żeby każda liczba się zgadzała.</p>
+{{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/pl/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}

@@ -14,7 +14,9 @@ const STRONY = [
   { plik: "_site/pl/listy/index.html", modul: "listy", sprawdz: ["lKier", "lData", "lMiejsce", "lWydanie"] },
   { plik: "_site/en/letters/index.html", modul: "listy", sprawdz: ["lKier", "lData", "lMiejsce", "lWydanie"] },
   { plik: "_site/pl/perpetuum/index.html", modul: "perpetuum", sprawdz: ["pmA", "pmB", "pmBilans", "pmStan"] },
-  { plik: "_site/en/perpetual/index.html", modul: "perpetuum", sprawdz: ["pmA", "pmB", "pmBilans", "pmStan"] }
+  { plik: "_site/en/perpetual/index.html", modul: "perpetuum", sprawdz: ["pmA", "pmB", "pmBilans", "pmStan"] },
+  { plik: "_site/pl/kwadraty/index.html", modul: "kwadraty", sprawdz: ["kwDod", "kwOdj", "kwLiczby"] },
+  { plik: "_site/en/magic-squares/index.html", modul: "kwadraty", sprawdz: ["kwDod", "kwOdj", "kwLiczby"] }
 ];
 
 const zbudowane = existsSync("_site");
@@ -612,7 +614,7 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
     it(`${plik} — biografia stoi w rzędzie przyrządów z latami życia`, () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
-      expect(pozycje.length, "pasek ma mieć sześć przyrządów i biografię").toBe(7);
+      expect(pozycje.length, "pasek ma mieć siedem przyrządów i biografię").toBe(8);
       const z = pozycje.at(-1);
       expect(z.textContent.trim(), "ostatnia pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");
