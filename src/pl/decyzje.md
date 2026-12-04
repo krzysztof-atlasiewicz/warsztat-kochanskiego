@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -524,3 +524,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Uzasadnienie:** Schott obiecuje ogłosić swoje zdanie „alio in Opere, si DEUS vitam dabit”; zmarł w 1666 roku. Przeszukano warstwę tekstową skanów „Cursus mathematicus” (wyd. 1677) i „Organum mathematicum” (1668) pod kątem Solskiego, paradoksu, Sfinksa i Edypa oraz liter zapisu; trafień brak. „Schola steganographica” (1665), naturalne miejsce dla rozwiązania szyfru, nie jest w otwartym repozytorium, z którego korzystamy.
 
 **Skutek:** dwa zdania na stronie perpetuum, uzupełnienie A13.
+
+## 2026-12-04 — Cykl 102: zapis z s. 827 odczytany
+
+**Decyzja:** strona perpetuum (PL i EN) podaje poprawną transkrypcję zapisu z s. 827 i jego odczyt „Per machinam quam Pappenheimianam appellant”, z wyraźnym oznaczeniem, że odczyt jest nasz, a nie dawny. Strona szyfru dostaje akapit o tym zapisie i zdanie Schotta z „Ioco-seriorum” (s. 112) o kryptograficznym pomyśle Kochańskiego. Dwa nowe źródła: schott-1666-joco i reuleaux-1868.
+
+**Uzasadnienie:** kwerenda zewnętrzna z 4 grudnia 2026, zlecona przez kierownika projektu, porównała zapis z obrazem strony w egzemplarzu ETH Zürich i wykazała trzy błędy w naszej transkrypcji z cyklu 100 („Erp”, „apuppa”, „erb” zamiast „Etp”, „apupqa”, „erh”). Z poprawionymi literami odwrócony ciąg czytany najpierw po miejscach nieparzystych, potem parzystych daje łacińskie zdanie; operację wstecz powtórzono u nas i odtwarza ona wszystkie 39 liter. Obraz s. 112 „Ioco-seriorum” obejrzano. Nazwę „Machina Pappenheimiana” jako pompę zębatą podaje Reuleaux (1868) — to opracowanie, nie źródło z epoki, więc na stronie stoi „prawdopodobnie”. Wpis z cyklu 100 („nie umiemy go odczytać”, „raczej nie anagram”) przestaje obowiązywać.
+
+**Co to zmienia w A13:** wzmacnia, nie rozstrzyga. Schott poświadcza, że Kochański w Moguncji wymyślał szyfry z myślą o „Technica curiosa”, ale nie wskazuje zapisu z s. 827. A9 dostaje ustalenia tej samej kwerendy (rysunek Uniechowskiego bez wzorca z epoki) i zostaje otwarta.
+
+**Skutek:** akapity na stronach perpetuum i szyfru, dwa źródła, uzupełnienie A9 i A13.
