@@ -181,6 +181,23 @@ describe("kwadraty magiczne Kochańskiego (1686)", async () => {
       expect(o.reszty.slice(8)).toEqual([4, 4]);
     }
   });
+  // Test wartości historycznej: każdy kwadrat z artykułu daje to, co Kochański
+  // pisze pod tabelą („Aggregatum ubique est 34”, „Residuum in omnibus est 13”…).
+  it("wszystkie kwadraty z artykułu dają wynik podany pod tabelą", () => {
+    const oczekiwane = { dod4: ["dodawanie", 34], dod5: ["dodawanie", 65], odj4: ["odejmowanie", 8],
+      odj5: ["odejmowanie", 13], przek: ["odejmowanieBezPrzekatnych", 8] };
+    expect(k.ARTYKUL.length).toBe(22);
+    for (const { grupa, kw } of k.ARTYKUL) {
+      const o = m.ocenKwadrat(kw);
+      if (grupa === "rok") {
+        expect([o.dodawanie, o.odejmowanie]).toContain(1686);
+        continue;
+      }
+      expect(m.kolejneLiczby(kw)).toBe(true);
+      const [pole, wynik] = oczekiwane[grupa];
+      expect(o[pole], grupa).toBe(wynik);
+    }
+  });
   it("nasze rozwiązanie zadania I: liczby 1–36, reszta 18 w każdej linii", () => {
     expect(m.kolejneLiczby(k.ROZWIAZANIE_6)).toBe(true);
     expect(m.ocenKwadrat(k.ROZWIAZANIE_6).odejmowanie).toBe(18);

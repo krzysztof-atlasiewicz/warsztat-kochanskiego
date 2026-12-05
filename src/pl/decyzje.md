@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -558,4 +558,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Kontrola źródeł:** tytuł czasopisma „Acta Eruditorum” dzieli kilka roczników, więc wzmianka jest w porządku, gdy strona prowadzi do któregokolwiek z nich.
 
 **Skutek:** siedem przyrządów; nowy punkt agendy A14 (czy ktoś odpowiedział na zadania z 1686 roku). Nowe akapity czekają na przegląd pokrycia źródłami.
+
+## 2026-12-05 — Cykl 106: wszystkie kwadraty z artykułu w przyrządzie
+
+**Podstawa:** wyraźniejsze zrzuty tabel z „Acta Eruditorum” 1686 przesłane przez kierownika projektu 5 grudnia 2026 („Quadrata Additionis”, „Quadrata Subtractionis”, kwadraty z przekątnymi 4 i kwadraty z liczbą 1686).
+
+**Rozstrzygnięcie:** przyrząd pokazuje 22 kwadraty z artykułu w kolejności druku: po cztery kwadraty dodawania 4×4 (suma 34) i 5×5 (suma 65), po cztery kwadraty odejmowania 4×4 (reszta 8) i 5×5 (reszta 13), cztery kwadraty z resztą 8 w wierszach i kolumnach i 4 na przekątnych oraz dwa kwadraty z liczbą 1686 (dodawania 4×4 i odejmowania 5×5). Każdy przepisaliśmy ze zrzutu i sprawdziliśmy rachunkiem; test pilnuje, że każdy daje wynik podany przez Kochańskiego pod tabelą.
+
+**Pominięte:** kwadrat dodawania 5×5 i kwadrat odejmowania 4×4 z ułamkami, oba z liczbą 1686. W naszym odczycie ich linie nie dają równych wyników (sumy wierszy 5×5 od 1680 do 1692), a żadna pojedyncza poprawka cyfry tego nie naprawia. Nie rozstrzygamy, czy to błąd odczytu, czy druku; strona mówi o tym wprost.
+
+**Skutek:** opisy przyrządu (PL i EN) zmienione; czekają na przegląd pokrycia źródłami.
 

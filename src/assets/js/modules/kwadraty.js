@@ -25,6 +25,33 @@ export const KWADRATY_1686 = [
   [[1, 8, 2, 15], [6, 3, 13, 4], [5, 12, 14, 11], [10, 7, 9, 16]]
 ];
 
+// Wszystkie kwadraty z artykułu, które dają się sprawdzić rachunkiem, w kolejności
+// druku. Odczytane ze zrzutów stron skanu (s. 392–395); każdy test sprawdza,
+// że linie dają to, co pisze Kochański pod tabelą. „grupa” to klucz napisu
+// w i18n.kw.grupy. Dwa kwadraty z liczbą 1686 (5×5 dodawania i 4×4 odejmowania
+// z ułamkami) pominięte: w naszym odczycie linie nie dają równych wyników.
+export const ARTYKUL = [
+  { grupa: "dod4", kw: [[1, 15, 14, 4], [12, 6, 7, 9], [8, 10, 11, 5], [13, 3, 2, 16]] },
+  { grupa: "dod4", kw: [[11, 8, 5, 10], [14, 1, 4, 15], [2, 13, 16, 3], [7, 12, 9, 6]] },
+  { grupa: "dod4", kw: [[12, 6, 7, 9], [1, 15, 14, 4], [13, 3, 2, 16], [8, 10, 11, 5]] },
+  { grupa: "dod4", kw: [[16, 13, 2, 3], [4, 1, 14, 15], [5, 8, 11, 10], [9, 12, 7, 6]] },
+  { grupa: "dod5", kw: [[11, 24, 7, 20, 3], [4, 12, 25, 8, 16], [17, 5, 13, 21, 9], [10, 18, 1, 14, 22], [23, 6, 19, 2, 15]] },
+  { grupa: "dod5", kw: [[11, 17, 24, 5, 8], [7, 14, 20, 23, 1], [4, 10, 13, 16, 22], [25, 3, 6, 12, 19], [18, 21, 2, 9, 15]] },
+  { grupa: "dod5", kw: [[12, 21, 20, 9, 3], [1, 15, 24, 18, 7], [10, 4, 13, 22, 16], [19, 8, 2, 11, 25], [23, 17, 6, 5, 14]] },
+  { grupa: "dod5", kw: [[15, 4, 7, 16, 23], [24, 12, 1, 8, 20], [17, 21, 13, 5, 9], [6, 18, 25, 14, 2], [3, 10, 19, 22, 11]] },
+  { grupa: "odj4", kw: [[1, 6, 13, 2], [10, 5, 14, 9], [7, 12, 11, 16], [8, 3, 4, 15]] },
+  { grupa: "odj4", kw: [[1, 15, 8, 2], [5, 11, 12, 14], [10, 16, 7, 9], [6, 4, 3, 13]] },
+  { grupa: "odj4", kw: [[7, 10, 9, 16], [8, 1, 2, 15], [3, 6, 13, 4], [12, 5, 14, 11]] },
+  { grupa: "odj4", kw: [[11, 7, 16, 12], [13, 1, 2, 6], [4, 8, 15, 3], [14, 10, 9, 5]] },
+  { grupa: "odj5", kw: [[11, 24, 9, 16, 3], [4, 12, 25, 8, 20], [19, 5, 13, 21, 7], [6, 18, 1, 14, 22], [23, 10, 17, 2, 15]] },
+  { grupa: "odj5", kw: [[8, 24, 5, 20, 12], [22, 3, 17, 15, 10], [1, 19, 13, 7, 25], [16, 11, 9, 23, 4], [14, 6, 21, 2, 18]] },
+  { grupa: "odj5", kw: [[12, 21, 16, 7, 3], [1, 15, 24, 18, 9], [6, 4, 13, 22, 20], [17, 8, 2, 11, 25], [23, 19, 10, 5, 14]] },
+  { grupa: "odj5", kw: [[15, 4, 9, 20, 23], [24, 12, 1, 8, 16], [19, 21, 13, 5, 7], [10, 18, 25, 14, 2], [3, 6, 17, 22, 11]] },
+  ...KWADRATY_1686.map((kw) => ({ grupa: "przek", kw })),
+  { grupa: "rok", kw: [[423, 421, 418, 424], [428, 414, 417, 427], [416, 426, 429, 415], [419, 425, 422, 420]] },
+  { grupa: "rok", kw: [[1406, 2526, 426, 3366, 986], [1126, 1826, 2106, 286, 2806], [3226, 706, 1686, 2666, 146], [566, 3086, 1266, 1546, 2246], [2386, 6, 2946, 846, 1966]] }
+];
+
 export function rachunekReszty(liczby) {
   const s = [...liczby].sort((a, b) => a - b);
   const kroki = [];
@@ -111,7 +138,10 @@ export default function init(root) {
     $("kwOpis").textContent = t["opis_" + z] || "";
     $("kwRozwiazanie").hidden = z !== "zadanie";
     $("kwKtory").hidden = z !== "przyklad";
-    if (z === "przyklad") { $("kwBok").value = "4"; siatka(4, KWADRATY_1686[Number($("kwKtory").value)]); }
+    if (z === "przyklad") {
+      const kw = ARTYKUL[Number($("kwKtory").value)].kw;
+      $("kwBok").value = String(kw.length); siatka(kw.length, kw);
+    }
     else if (z === "zadanie") { $("kwBok").value = "6"; siatka(6, null); }
     else siatka(Number($("kwBok").value), null);
     przelicz();
