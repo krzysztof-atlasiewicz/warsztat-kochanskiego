@@ -18,8 +18,9 @@ export default {
     dalejPrzyrzad: "Następny przyrząd",
     wsteczPrzyrzad: "Poprzedni przyrząd",
     kw: {
+      grupy: { dod4: "Dodawanie 4×4, suma 34", dod5: "Dodawanie 5×5, suma 65", odj4: "Odejmowanie 4×4, reszta 8", odj5: "Odejmowanie 5×5, reszta 13", przek: "Odejmowanie 4×4, przekątne 4", rok: "Liczba 1686" },
       wybor: "Wybór kwadratu", przyklad: "Kwadraty z artykułu", ktory: "Kwadrat", zadanie: "Zadanie I: kwadrat 6×6", wlasny: "Własny kwadrat",
-      opis_przyklad: "Cztery kwadraty odejmowania 4×4, które Kochański wydrukował w swoim artykule. Sprawdź je obiema regułami, a potem zmień dowolną liczbę i patrz, jak zmieniają się sumy i reszty.",
+      opis_przyklad: "Kwadraty dodawania i odejmowania, które Kochański wydrukował w swoim artykule, w kolejności druku. Sprawdź je obiema regułami, a potem zmień dowolną liczbę i patrz, jak zmieniają się sumy i reszty.",
       opis_zadanie: "Rozmieść liczby od 1 do 36 tak, żeby reguła odejmowania dawała tę samą resztę 18 we wszystkich wierszach, kolumnach i obu przekątnych. To pierwsze z zadań, które Kochański postawił czytelnikom.",
       opis_wlasny: "Wybierz bok i wpisz własny kwadrat. Przyrząd sprawdzi go dodawaniem i odejmowaniem.",
       bok: "Bok kwadratu",
@@ -275,8 +276,9 @@ export default {
     dalejPrzyrzad: "Next instrument",
     wsteczPrzyrzad: "Previous instrument",
     kw: {
+      grupy: { dod4: "Addition 4×4, sum 34", dod5: "Addition 5×5, sum 65", odj4: "Subtraction 4×4, remainder 8", odj5: "Subtraction 5×5, remainder 13", przek: "Subtraction 4×4, diagonals 4", rok: "The number 1686" },
       wybor: "Choice of square", przyklad: "Squares from the article", ktory: "Square", zadanie: "Problem I: the 6×6 square", wlasny: "Your own square",
-      opis_przyklad: "The four 4×4 subtraction squares Kochański printed in his article. Check them by both rules, then change any number and watch the sums and remainders change.",
+      opis_przyklad: "The addition and subtraction squares Kochański printed in his article, in the order of printing. Check them by both rules, then change any number and watch the sums and remainders change.",
       opis_zadanie: "Place the numbers 1 to 36 so that the subtraction rule leaves the same remainder 18 in every row, every column and both diagonals. This is the first of the problems Kochański set his readers.",
       opis_wlasny: "Choose the side and enter your own square. The instrument checks it by addition and by subtraction.",
       bok: "Side of the square",

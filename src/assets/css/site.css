@@ -662,7 +662,7 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .epoka-litery span.przerwa{width:.6rem;border:0;background:none}
 .kw-siatka{border-collapse:collapse;margin:0 auto}
 .kw-siatka td{border:1px solid var(--rule);padding:0}
-.kw-siatka input{width:2.8rem;height:2.6rem;text-align:center;font-size:1.05rem;background:var(--plate);color:var(--ink);border:0;font-variant-numeric:tabular-nums}
+.kw-siatka input{width:3.2rem;height:2.6rem;text-align:center;font-size:1.05rem;background:var(--plate);color:var(--ink);border:0;font-variant-numeric:tabular-nums}
 .kw-siatka input:focus{outline:2px solid var(--verd)}
 .kw-linie{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.92rem}
 .kw-linie th,.kw-linie td{padding:.15rem .7rem;text-align:left;border-bottom:1px solid var(--rule-soft)}
