@@ -1,10 +1,10 @@
 export default {
   pl: {
     opis: 'Cztery przyrządy, nad którymi pracował Adam Adamandy Kochański, do samodzielnego uruchomienia.',
-    status: 'Wersja 1.0. Części oznaczone jako nasze dopowiedzenie są rekonstrukcją i mogą się zmienić po kwerendzie źródłowej.',
+    status: 'Wersja 1.0. Oznaczenie „nasze dopowiedzenie” wskazuje rekonstrukcję. Nowe źródła mogą zmienić jej szczegóły.',
     statusLink: "Zobacz, czego jeszcze nie wiemy",
     agendaUrl: "/pl/agenda/",
-    stopka: "Prywatny projekt badawczy dr. Krzysztofa Atłasiewicza. Oznaczenia czyta się parami: <strong>ze źródła</strong> — część, która opiera się na przekazie z epoki; <strong>nasze</strong> — co dopowiadamy od siebie, nazwane wprost przy każdym przyrządzie.",
+    stopka: "Prywatny projekt badawczy dr. Krzysztofa Atłasiewicza. Przy każdym przyrządzie <strong>ze źródła</strong> oznacza informacje poświadczone w przekazie z epoki, a <strong>nasze</strong> wskazuje współczesne uzupełnienia.",
     zrodlaLink: "Skąd to wiemy i czego nie wiemy",
     rownowaznikNaglowek: "Opis tekstowy przyrządu",
     zakladki: {
@@ -259,10 +259,10 @@ export default {
   },
   en: {
     opis: "Four instruments Adam Adamandy Kochański worked on, built to be operated.",
-    status: "Version 1.0. Everything marked as ours is a reconstruction and may change once archival research is done.",
+    status: "Version 1.0. The label “ours” marks a reconstruction. New evidence may change some details.",
     statusLink: "See what we still don't know",
     agendaUrl: "/en/agenda/",
-    stopka: "A private research project by dr Krzysztof Atłasiewicz. The labels read in pairs: <strong>from the source</strong> — the part that rests on a period account; <strong>ours</strong> — what we add ourselves, named outright beside each instrument.",
+    stopka: "A private research project by Dr Krzysztof Atłasiewicz. On each instrument, <strong>from the source</strong> marks details attested in a period account. <strong>Ours</strong> marks modern additions.",
     zrodlaLink: "How we know this, and what we don't",
     rownowaznikNaglowek: "Text description of the instrument",
     zakladki: {

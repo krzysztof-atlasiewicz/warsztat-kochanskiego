@@ -6,7 +6,7 @@ para: agenda
 permalink: /en/agenda/
 ---
 <h1>What we still don't know</h1>
-<p>This site is a working model. Each of the questions below changes something specific on a specific page, and the list is public because that is what work on the past actually looks like — and because showing the gaps is more honest than filling them with guesswork. Settled items stay on the list together with whatever settled them: striking them out would erase the trail, and the trail is part of the content here.</p>
+<p>Each question identifies the instrument or passage it concerns. When a question is settled, the entry stays here with the evidence and an account of what it establishes.</p>
 <p>Every change made in response to a source goes into the <a href="/en/changes/">public change log</a>.</p>
 
 {%- set otwarte = agenda.pozycje | agendaOtwarte %}
@@ -50,4 +50,4 @@ permalink: /en/agenda/
   <p class="agenda-miejsca">{%- for m in p.miejsca %}{% for s in collections.all %}{% if s.data.para == m and s.data.jezyk == jezyk %}<a href="{{ s.url }}">See it where it applies: {{ s.data.tytul }}</a> {% endif %}{% endfor %}{% endfor %}</p>
 </div>
 {%- endfor %}
-<p class="note uwaga">The agenda is maintained in Polish; an English rendering of each item is pending translation.</p>
+<p class="note uwaga">The detailed research notes are in Polish.</p>

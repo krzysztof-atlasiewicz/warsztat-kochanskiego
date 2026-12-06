@@ -31,7 +31,7 @@
 <link rel="stylesheet" href="/assets/css/site.css?v={{ "/assets/css/site.css" | odcisk }}">
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">{{ "Skip to content" if jezyk == "en" else "Przejdź do treści" }}</a>
 <div class="wrap">
 {% if not goly %}
 <header class="szyld">

@@ -353,7 +353,7 @@ describe("serwis mówi, czyj jest", () => {
   it("informacja o autorze stoi też w stopce, czyli na każdej stronie", () => {
     const i18n = readFileSync("src/_data/i18n.js", "utf8");
     expect(i18n, "polska stopka nie nazywa autora").toMatch(/stopka: "Prywatny projekt badawczy dr/);
-    expect(i18n, "angielska stopka nie nazywa autora").toMatch(/stopka: "A private research project by dr/);
+    expect(i18n, "angielska stopka nie nazywa autora").toMatch(/stopka: "A private research project by [dD]r/);
   });
 
   it.skipIf(!existsSync("_site/pl/index.html"))("nie przypisuje projektu instytucji, której nie ma", () => {
