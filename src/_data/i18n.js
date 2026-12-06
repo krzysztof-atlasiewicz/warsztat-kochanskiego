@@ -18,7 +18,10 @@ export default {
     dalejPrzyrzad: "Następny przyrząd",
     wsteczPrzyrzad: "Poprzedni przyrząd",
     kw: {
-      grupy: { dod4: "Dodawanie 4×4, suma 34", dod5: "Dodawanie 5×5, suma 65", odj4: "Odejmowanie 4×4, reszta 8", odj5: "Odejmowanie 5×5, reszta 13", przek: "Odejmowanie 4×4, przekątne 4", rok: "Liczba 1686" },
+      grupy: { dod4: "Dodawanie 4×4, suma 34", dod5: "Dodawanie 5×5, suma 65", odj4: "Odejmowanie 4×4, reszta 8", odj5: "Odejmowanie 5×5, reszta 13", przek: "Odejmowanie 4×4, przekątne 4", rok: "Liczba 1686", rokA: "Liczba 1686: błędny kwadrat 5×5" },
+      etykiety: { rokA: ["Tak, jak wydrukowano", "Poprawka Pawlikowskiej (1969)"] },
+      uwagaDruk: "Tak ten kwadrat wydrukowano w 1686 roku. Kochański pisze pod nim „Summa ubique est 1686”, a sumy wierszy i kolumn wynoszą od 1680 do 1692. Za to odejmowanie daje wszędzie 338.",
+      uwagaPawlikowska: "Poprawka Zofii Pawlikowskiej z 1969 roku: sześć liczb zmienionych, wszystkie sumy wynoszą 1686. Autorka zastrzega, że nie wiadomo, czy tak wyglądał kwadrat Kochańskiego.",
       wybor: "Wybór kwadratu", przyklad: "Kwadraty z artykułu", ktory: "Kwadrat", zadanie: "Zadanie I: kwadrat 6×6", wlasny: "Własny kwadrat",
       opis_przyklad: "Kwadraty dodawania i odejmowania, które Kochański wydrukował w swoim artykule, w kolejności druku. Sprawdź je obiema regułami, a potem zmień dowolną liczbę i patrz, jak zmieniają się sumy i reszty.",
       opis_zadanie: "Rozmieść liczby od 1 do 36 tak, żeby reguła odejmowania dawała tę samą resztę 18 we wszystkich wierszach, kolumnach i obu przekątnych. To pierwsze z zadań, które Kochański postawił czytelnikom.",
@@ -34,7 +37,7 @@ export default {
       niepelny: "uzupełnij wszystkie pola",
       pokazRozwiazanie: "Pokaż jedno rozwiązanie",
       zadanieRozwiazane: "Zadanie rozwiązane: liczby od 1 do 36, reszta 18 w każdej linii.",
-      naszeRozwiazanie: "To rozwiązanie jest nasze: znalazł je komputer w 2026 roku. Nie znamy rozwiązania z epoki."
+      naszeRozwiazanie: "To rozwiązanie jest nasze: znalazł je komputer w 2026 roku. Rozwiązania z epoki nie znamy; współczesne opublikował Henryk Fukś w 2017 roku."
     },
     pm: {
       wybor: "Wybór projektu", kolo: "Koło z ciężarami", magnes: "Pochylnia z magnesem", sruba: "Młyn ze śrubą",
@@ -276,7 +279,10 @@ export default {
     dalejPrzyrzad: "Next instrument",
     wsteczPrzyrzad: "Previous instrument",
     kw: {
-      grupy: { dod4: "Addition 4×4, sum 34", dod5: "Addition 5×5, sum 65", odj4: "Subtraction 4×4, remainder 8", odj5: "Subtraction 5×5, remainder 13", przek: "Subtraction 4×4, diagonals 4", rok: "The number 1686" },
+      grupy: { dod4: "Addition 4×4, sum 34", dod5: "Addition 5×5, sum 65", odj4: "Subtraction 4×4, remainder 8", odj5: "Subtraction 5×5, remainder 13", przek: "Subtraction 4×4, diagonals 4", rok: "The number 1686", rokA: "The number 1686: the faulty 5×5 square" },
+      etykiety: { rokA: ["As printed", "Pawlikowska’s correction (1969)"] },
+      uwagaDruk: "This is the square as printed in 1686. Below it Kochański writes “Summa ubique est 1686”, yet the rows and columns add up to anything from 1680 to 1692. Subtraction, on the other hand, leaves 338 everywhere.",
+      uwagaPawlikowska: "Zofia Pawlikowska’s correction of 1969: six numbers changed, all sums equal 1686. She notes that it is not known whether this is how Kochański’s square looked.",
       wybor: "Choice of square", przyklad: "Squares from the article", ktory: "Square", zadanie: "Problem I: the 6×6 square", wlasny: "Your own square",
       opis_przyklad: "The addition and subtraction squares Kochański printed in his article, in the order of printing. Check them by both rules, then change any number and watch the sums and remainders change.",
       opis_zadanie: "Place the numbers 1 to 36 so that the subtraction rule leaves the same remainder 18 in every row, every column and both diagonals. This is the first of the problems Kochański set his readers.",
@@ -292,7 +298,7 @@ export default {
       niepelny: "fill in every cell",
       pokazRozwiazanie: "Show one solution",
       zadanieRozwiazane: "Problem solved: the numbers 1 to 36, remainder 18 in every line.",
-      naszeRozwiazanie: "This solution is ours: a computer found it in 2026. We know of no solution from the period."
+      naszeRozwiazanie: "This solution is ours: a computer found it in 2026. We know of no solution from the period; a modern one was published by Henryk Fukś in 2017."
     },
     pm: {
       wybor: "Choose a design", kolo: "Weighted wheel", magnes: "Magnet ramp", sruba: "Screw mill",

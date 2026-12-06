@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -577,3 +577,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Rozstrzygnięcie:** teksty stron głównych, biografii, agendy, regulaminu, źródeł i szyfru (PL i EN) przeredagowane bez zmiany twierdzeń. Angielskie strony mają „Skip to content” zamiast polskiego odnośnika. Akapit wprowadzający nadal nazywa tezę odczytaniem serwisu („Ten serwis czyta…”). W dawnych wpisach rejestru, zgodnie z decyzją kierownika projektu, zmieniono tylko zwroty do osoby zatwierdzającej i pierwszą osobę wykonawcy; daty, numery cykli i ustalenia zostały bez zmian.
 
 **Skutek:** przeredagowane akapity kalendarium i strony głównej czekają na przegląd pokrycia źródłami.
+
+## 2026-12-06 — Cykl 108: kwadraty z liczbą 1686 po kwerendzie
+
+**Podstawa:** kwerenda zewnętrzna z 5 grudnia 2026, przekazana przez kierownika projektu. Porównała s. 395 w dwóch egzemplarzach rocznika 1686 (Madryt, Wellcome) i wskazała opracowania: Z. Pawlikowska 1969 i H. Fukś 2015, 2017. Rekord artykułu Pawlikowskiej i preprint Fukśa sprawdziliśmy sami; wszystkie liczby sprawdziliśmy rachunkiem.
+
+**Rozstrzygnięcie:**
+- Kwadrat odejmowania 4×4 z ułamkami jest w druku poprawny; błąd był w naszym odczycie czterech ułamków. Wchodzi do przyrządu.
+- Kwadrat dodawania 5×5 z liczbą 1686 jest błędny w obu egzemplarzach (po poprawieniu dwóch naszych odczytów: 332 i 342). Przyrząd pokazuje go tak, jak wydrukowano, i obok poprawkę Pawlikowskiej z 1969 roku, z jej zastrzeżeniem. Odejmowanie daje w nim wszędzie 338.
+- Nowy akapit o błędzie i o rozwiązaniu zadania I przez H. Fukśa (2017). Nowe źródła „pawlikowska-1969” i „fuks-2017”.
+- Pole przyrządu przyjmuje ćwiartki (1690 1/4).
+- Punkt A14 uzupełniony; zostaje otwarty do decyzji kierownika projektu.
+
+**Skutek:** 25 układów w przyrządzie. Nowe akapity i napisy czekają na przegląd pokrycia źródłami.
+

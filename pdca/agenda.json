@@ -247,7 +247,7 @@
     {
       "id": "A14",
       "pytanie": "Czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach i sześcianach magicznych z 1686 roku?",
-      "dlaczego": "Kochański kończy artykuł w „Acta Eruditorum” (sierpień 1686, s. 391–395) wezwaniem do rozwiązania trzech zadań: kwadratu odejmowania 6×6 z liczb od 1 do 36 z resztą 18 oraz dwóch rodzajów sześcianów, w których ta sama liczba wychodzi z dodawania i odejmowania. Prosi o wiadomość prywatną albo publiczną. Nie wiemy, czy ktoś odpowiedział, ani czy Kochański ogłosił zapowiedziane reguły ogólne. Rozwiązanie zadania I w przyrządzie jest nasze (komputer, 2026).",
+      "dlaczego": "Kochański kończy artykuł w „Acta Eruditorum” (sierpień 1686, s. 391–395) wezwaniem do rozwiązania trzech zadań: kwadratu odejmowania 6×6 z liczb od 1 do 36 z resztą 18 oraz dwóch rodzajów sześcianów, w których ta sama liczba wychodzi z dodawania i odejmowania. Prosi o wiadomość prywatną albo publiczną. Odpowiedzi z epoki nie znamy, nie znamy też zapowiedzianych reguł ogólnych. Zadanie I rozwiązał współcześnie Henryk Fukś (2017); rozwiązania zadań II i III kwerenda zewnętrzna z 5 XII 2026 nie potwierdziła. Przejrzane bez wyniku: indeksy „Acta” z 1693 roku, „Supplementa” II, recenzje w „Acta” 1690 i 1692, część tomów wydania akademickiego Leibniza i wydanie Dicksteina.",
       "zmieni": "Odpowiedź z epoki trafiłaby na stronę jako źródło obok naszego rozwiązania; jej brak pozwoli napisać stanowczo, że zadania zostały bez odpowiedzi.",
       "zrodlo": "Kolejne roczniki „Acta Eruditorum” i ich indeksy; korespondencja Kochańskiego z Leibnizem; opracowania historii kwadratów magicznych",
       "status": "otwarta",
