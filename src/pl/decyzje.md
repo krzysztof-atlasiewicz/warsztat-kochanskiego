@@ -162,7 +162,7 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Osiem nowych testów** (300 zamiast 292), z czego sześć to zapory. Wiersz „1659" musi mówić o wahadle magnetycznym i nie może wymieniać sprężyny; obie strony rejsu mają przytaczać wyrzeczenie się zasługi; żadna z czterech stron nie może wrócić do „szesnastu lat przed". Dwie zapory sprawdzono na próbę — podstawienie sprężyny do wiersza 1659 i wstawienie zdania o pierwszeństwie psują je tak, jak mają psuć.
 
-**A3 pozostaje otwarta do Twojej decyzji.** Odpowiedź na pytanie pozycji — czego dotyczyła propozycja z 1659 roku — jest w ustaleniach wraz z cytatami i granicą odczytu: przeczytano warstwę tekstową skanu, bez kolacji obrazów stron. Dla zdania ciągłego to wystarcza, ale status zamyka człowiek, nie kontrola.
+**A3 pozostaje otwarta do decyzji kierownika projektu.** Odpowiedź na pytanie pozycji — czego dotyczyła propozycja z 1659 roku — jest w ustaleniach wraz z cytatami i granicą odczytu: przeczytano warstwę tekstową skanu, bez kolacji obrazów stron. Dla zdania ciągłego to wystarcza, ale status zamyka kierownik projektu, nie kontrola.
 
 **Granica, która zostaje.** Pozycja GA2 bramki — „żadne twierdzenie o pierwszeństwie bez zastrzeżenia" — była naruszona od pierwszego dnia i nie zauważyła tego żadna kontrola. Znalazł to dopiero przegląd pokrycia źródłami z cyklu 65, i to nie wprost: kontrola zgłosiła akapit bez przypisu, a dopiero czytanie źródła pokazało, że rzecz jest gorsza niż brak przypisu.
 
@@ -569,3 +569,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** opisy przyrządu (PL i EN) zmienione; czekają na przegląd pokrycia źródłami.
 
+
+## 2026-12-06 — Cykl 107: przegląd językowy stron
+
+**Podstawa:** przegląd języka publicznych serwisów z 6 grudnia 2026 roku, przekazany przez kierownika projektu (propozycje A015–A034, A094–A118).
+
+**Rozstrzygnięcie:** teksty stron głównych, biografii, agendy, regulaminu, źródeł i szyfru (PL i EN) przeredagowane bez zmiany twierdzeń. Angielskie strony mają „Skip to content” zamiast polskiego odnośnika. Akapit wprowadzający nadal nazywa tezę odczytaniem serwisu („Ten serwis czyta…”). W dawnych wpisach rejestru, zgodnie z decyzją kierownika projektu, zmieniono tylko zwroty do osoby zatwierdzającej i pierwszą osobę wykonawcy; daty, numery cykli i ustalenia zostały bez zmian.
+
+**Skutek:** przeredagowane akapity kalendarium i strony głównej czekają na przegląd pokrycia źródłami.
