@@ -668,3 +668,4 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .kw-linie th,.kw-linie td{padding:.15rem .7rem;text-align:left;border-bottom:1px solid var(--rule-soft)}
 .kw-linie td.zle{color:var(--alarm,#a33)}
 .kw-wybor button[aria-pressed="true"]{border-color:var(--verd);color:var(--verd)}
+.kw-stage{overflow-x:auto}

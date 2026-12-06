@@ -186,9 +186,18 @@ describe("kwadraty magiczne Kochańskiego (1686)", async () => {
   it("wszystkie kwadraty z artykułu dają wynik podany pod tabelą", () => {
     const oczekiwane = { dod4: ["dodawanie", 34], dod5: ["dodawanie", 65], odj4: ["odejmowanie", 8],
       odj5: ["odejmowanie", 13], przek: ["odejmowanieBezPrzekatnych", 8] };
-    expect(k.ARTYKUL.length).toBe(22);
-    for (const { grupa, kw } of k.ARTYKUL) {
+    expect(k.ARTYKUL.length).toBe(25);
+    for (const { grupa, kw, uwaga } of k.ARTYKUL) {
       const o = m.ocenKwadrat(kw);
+      if (grupa === "rokA") {
+        // druk: sumy od 1680 do 1692, odejmowanie wszędzie 338; poprawka Pawlikowskiej: sumy 1686
+        if (uwaga === "uwagaDruk") {
+          expect(o.dodawanie).toBe(null);
+          expect([...new Set(o.sumy)].sort()).toEqual([1680, 1684, 1686, 1688, 1692]);
+          expect(o.odejmowanie).toBe(338);
+        } else expect(o.dodawanie).toBe(1686);
+        continue;
+      }
       if (grupa === "rok") {
         expect([o.dodawanie, o.odejmowanie]).toContain(1686);
         continue;
@@ -197,6 +206,14 @@ describe("kwadraty magiczne Kochańskiego (1686)", async () => {
       const [pole, wynik] = oczekiwane[grupa];
       expect(o[pole], grupa).toBe(wynik);
     }
+  });
+  it("ćwiartki zapisane jak w druku i odczytane z pola", () => {
+    expect(k.zapisLiczby(1690.25)).toBe("1690 1/4");
+    expect(k.zapisLiczby(3165.5)).toBe("3165 2/4");
+    expect(k.zapisLiczby(215)).toBe("215");
+    expect(k.czytajLiczbe("2111 3/4")).toBe(2111.75);
+    expect(k.czytajLiczbe("4,25")).toBe(4.25);
+    expect(Number.isNaN(k.czytajLiczbe(""))).toBe(true);
   });
   it("nasze rozwiązanie zadania I: liczby 1–36, reszta 18 w każdej linii", () => {
     expect(m.kolejneLiczby(k.ROZWIAZANIE_6)).toBe(true);

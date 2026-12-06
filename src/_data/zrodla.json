@@ -127,7 +127,32 @@
       "Quadrata & Cubos Magicos",
       "Acta Eruditorum"
     ],
-    "uwaga": "List do wydawców, podpisany „Serenissimi Poloniarum Regis Mathematicus”. Początek artykułu na s. 391 według indeksu rocznika. Tekst czytano w warstwie tekstowej dwóch skanów Internet Archive (s1id13206520, bub_gb_mDJkNTHAF10C); s. 394–395 i indeks porównano z obrazami stron przysłanymi przez kierownika projektu 4 XII 2026. Cztery kwadraty 4×4 ze s. 394 odczytano z obrazu i sprawdzono rachunkiem. Tabel ze s. 391–393 i kwadratów z rokiem 1686 nie odczytano pewnie."
+    "uwaga": "List do wydawców, podpisany „Serenissimi Poloniarum Regis Mathematicus”. Początek artykułu na s. 391 według indeksu rocznika. Tekst czytano w warstwie tekstowej dwóch skanów Internet Archive (s1id13206520, bub_gb_mDJkNTHAF10C); s. 394–395 i indeks porównano z obrazami stron przysłanymi przez kierownika projektu 4 XII 2026. Cztery kwadraty 4×4 ze s. 394 odczytano z obrazu i sprawdzono rachunkiem. Wszystkie tabele ze s. 392–395 przepisano ze zrzutów przysłanych 5 XII 2026 i sprawdzono rachunkiem; ułamki kwadratu odejmowania 4×4 z rokiem 1686 poprawiono 6 XII 2026 według kwerendy zewnętrznej, która porównała egzemplarze madrycki i Wellcome. Kwadrat dodawania 5×5 z rokiem 1686 jest błędny w obu egzemplarzach."
+  },
+  "pawlikowska-1969": {
+    "autor": "Zofia Pawlikowska",
+    "tytul": "Adam Adamandy Kochański i jego prace matematyczne",
+    "w": "Wiadomości Matematyczne",
+    "rok": 1969,
+    "tom": "11, nr 1",
+    "strony": "19–48; o kwadratach z rokiem 1686 s. 43–45",
+    "instytucja": "Polskie Towarzystwo Matematyczne (rekord: Geodesic, mathdoc.fr)",
+    "url": "https://geodesic.mathdoc.fr/articles/10.14708/wm.v11i1.2100/",
+    "licencja": "nieustalona — serwis odsyła do rekordu",
+    "frazy": [],
+    "uwaga": "Opracowanie, nie źródło z epoki. DOI 10.14708/wm.v11i1.2100; rekord sprawdzony 6 XII 2026. Omówienie błędnego kwadratu 5×5 (s. 44) i poprawkę (rys. 21) podała kwerenda zewnętrzna z 5 XII 2026; tekstu artykułu sami nie czytaliśmy, poprawkę sprawdziliśmy rachunkiem."
+  },
+  "fuks-2017": {
+    "autor": "Henryk Fukś",
+    "tytul": "Magic Squares of Subtraction of Adam Adamandy Kochański",
+    "w": "Research in History and Philosophy of Mathematics: The CSHPM 2016 Annual Meeting (red. M. Zack, D. Schlimm), Birkhäuser",
+    "rok": 2017,
+    "strony": "81–95",
+    "instytucja": "arXiv (preprint 2002.08915, 2020)",
+    "url": "https://arxiv.org/abs/2002.08915",
+    "licencja": "nieustalona — serwis odsyła do arXiv",
+    "frazy": [],
+    "uwaga": "Opracowanie współczesne. Streszczenie preprintu (sprawdzone 6 XII 2026) zapowiada przykład kwadratu rzędu 6, którego szukał Kochański; autor pisze, że wyszukiwanie komputerowe dało miliony takich kwadratów i że pytanie można uznać za rozstrzygnięte. Dane wydania książkowego według kwerendy zewnętrznej z 5 XII 2026."
   },
   "lisiak-2007": {
     "autor": "Bogdan Lisiak, Monika Szabłowska-Zaremba",
