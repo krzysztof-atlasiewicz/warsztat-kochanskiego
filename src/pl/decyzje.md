@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -664,4 +664,12 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Linię wody obniżono pod pokład, a amplitudę fal zmniejszono do około 0,65 m w sztormie, więc grzbiet fali nie sięga burty nawet przy przechyle 14 stopni.
 
 **Skutek:** zmiana dotyczy tylko widoku 3D; rachunek przyrządu jest bez zmian.
+
+## 2026-12-08 — Cykl 115: napis na przycisku żaglowca 3D
+
+**Podstawa:** zrzut ekranu kierownika projektu z 8 grudnia 2026: pod rysunkiem okrętu pusty prostokąt.
+
+**Rozstrzygnięcie:** przycisk „Pokaż żaglowiec 3D” brał napis z niewłaściwej gałęzi słownika i wyświetlał się pusty. Napis jest przywrócony, a test pilnuje, żeby przycisk nie został bez tekstu.
+
+**Skutek:** brak zmian w treści merytorycznej.
 
