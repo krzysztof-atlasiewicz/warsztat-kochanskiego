@@ -45,6 +45,9 @@ export async function uruchom(pole, { opis = "", kolysanieStop = 11 } = {}) {
     color: 0x2f5866, roughness: 0.35, metalness: 0.05, flatShading: true
   }));
   scene.add(morze);
+  const POZIOM = -0.25;                              // linia wody w układzie modelu
+  const fala = (x, z, wys, w, t) =>
+    wys * Math.sin(z * 0.32 - w * t) + wys * 0.35 * Math.sin(x * 0.21 + z * 0.12 - w * 0.7 * t);
   const ciemny = document.documentElement.dataset.theme === "dark" ||
     (document.documentElement.dataset.theme !== "light" && window.matchMedia?.("(prefers-color-scheme: dark)").matches);
   scene.fog = new THREE.Fog(ciemny ? 0x1c2429 : 0xc9d3d6, 25, 70);
@@ -100,14 +103,16 @@ export async function uruchom(pole, { opis = "", kolysanieStop = 11 } = {}) {
     if (!widoczny || document.hidden) return;
     if (!ruchOgraniczony) t += dt;
 
-    // fale: wysokość od 0,15 m przy gładkim morzu do około 1,5 m w sztormie
-    const wys = 0.15 + kolysanie * 0.1;
+    // fale: amplituda od 0,1 m przy gładkim morzu do około 0,65 m w sztormie.
+    // Kadłub ma około 2,7 m od stępki do pokładu, a linia wody leży na
+    // wysokości POZIOM, więc nawet grzbiet sztormowej fali nie sięga burty.
+    const wys = 0.1 + kolysanie * 0.04;
     const okres = Math.max(2.5, 9 - kolysanie * 0.46);   // jak fale na rysunku
     const w = (2 * Math.PI) / okres;
     const p = morzeGeo.attributes.position.array;
     for (let i = 0; i < p.length; i += 3) {
       const x = baza[i], z = baza[i + 2];
-      p[i + 1] = wys * Math.sin(z * 0.32 - w * t) + wys * 0.35 * Math.sin(x * 0.21 + z * 0.12 - w * 0.7 * t);
+      p[i + 1] = POZIOM + fala(x, z, wys, w, t);
     }
     morzeGeo.attributes.position.needsUpdate = true;
     morzeGeo.computeVertexNormals();
@@ -116,7 +121,9 @@ export async function uruchom(pole, { opis = "", kolysanieStop = 11 } = {}) {
     const przechyl = (kolysanie * Math.PI) / 180;
     okret.rotation.x = przechyl * Math.sin(w * t - 0.6);
     okret.rotation.z = przechyl * 0.15 * Math.sin(w * 0.7 * t);
-    okret.position.y = wys * 0.4 * Math.sin(w * t);
+    // Okręt unosi się razem z wodą pod sobą (dotąd szedł w przeciwfazie
+    // i wyglądał, jakby tonął), z lekkim opóźnieniem jak ciało pływające.
+    okret.position.y = 0.85 * fala(srodek.x, srodek.z, wys, w, t - 0.15);
 
     // wahadło: łuk 3° + przechył, okres jednej sekundy; od progu stoi
     if (wahadlo) {
