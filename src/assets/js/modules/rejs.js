@@ -1,7 +1,7 @@
-import { przebiegRejsu, dataDnia, REJS, TRASA } from "./matematyka.js";
+import { przebiegRejsu, dataDnia, REJS, TRASA, PUNKTY, KOLYSANIE_STOP } from "./matematyka.js";
 
 const NS = "http://www.w3.org/2000/svg";
-const PROG = 56;                                    // pół stopnia długości geograficznej
+const PROG = 56;                                    // pół stopnia długości: próg z brytyjskiej ustawy z 1714 roku, tylko punkt odniesienia
 const M = { x0: 40, x1: 720, y0: 40, y1: 370, lonA: -64, lonB: 6, latA: 52, latB: -4 };
 const WSK_MAX = 400;                                // górna granica podziałki wskaźników
 
@@ -34,7 +34,7 @@ export default function init(root) {
       g.append(el("line", { x1: M.x0, y1: my(lat), x2: M.x1, y2: my(lat), stroke: "var(--rule-soft)", "stroke-width": "0.6" }));
       g.append(el("text", { class: "t napis-karty", x: M.x0 - 8, y: my(lat) + 4, "text-anchor": "end" }, `${lat}°N`));
     }
-    const r = $("roza"), cx = mx(-18), cy = my(28);
+    const r = $("roza"), cx = mx(-36), cy = my(32);
     for (let i = 0; i < 16; i++) {
       const a = (i * 22.5 * Math.PI) / 180;
       r.append(el("line", {
@@ -68,6 +68,12 @@ export default function init(root) {
         class: "t napis-karty port", x: mx(lon) + (kot === "start" ? -8 : 8), y: my(lat) - 8,
         "text-anchor": kot === "start" ? "end" : "start"
       }, nazwa || ""));
+    }
+    // Dwa punkty pośrednie potwierdzone przez Richera: pusty krążek, bo okręt
+    // tam nie zawijał. Teneryfa bez daty, Cap Blanc z datą obserwacji komety.
+    for (const [pt, nazwa] of [[PUNKTY.teneryfa, n.teneryfa], [PUNKTY.capBlanc, n.capBlanc]]) {
+      p.append(el("circle", { cx: mx(pt.lon), cy: my(pt.lat), r: 3.5, fill: "var(--plate)", stroke: "var(--ink)", "stroke-width": "1.4" }));
+      p.append(el("text", { class: "t napis-karty port", x: mx(pt.lon) + 8, y: my(pt.lat) + 4, "text-anchor": "start" }, nazwa || ""));
     }
   })();
 
@@ -178,15 +184,17 @@ export default function init(root) {
     fale(kolysanie);
     root.querySelector(".okret")?.style.setProperty("--rk", String(Math.max(0.5, kolysanie)));
     root.querySelector(".wahadlo")?.style.setProperty("--sw", String(3 + kolysanie));
-    $("stop").classList.toggle("hide", kolysanie < 11);
+    $("stop").classList.toggle("hide", kolysanie < KOLYSANIE_STOP);
+    const stoi = p.wahadloStoi;
 
     // przyrządy
     $("slupek").setAttribute("y", (180 - (p.temperatura / 35) * 150).toFixed(1));
     $("slupek").setAttribute("height", ((p.temperatura / 35) * 150 + 16).toFixed(1));
     $("termOdczyt").textContent = `${d1(p.temperatura)} °C`;
-    igla("igla1", p.dryfWahadlo);
+    if (stoi) $("igla1").replaceChildren(); else igla("igla1", p.dryfWahadlo);
     igla("igla2", p.dryfSprezyna);
-    $("dw").textContent = `${sgn(p.dryfWahadlo)} s`;
+    // Zegar, który stanął, nie mierzy niczego: brak odczytu, brak pozycji.
+    $("dw").textContent = stoi ? (n.brakOdczytu || "—") : `${sgn(p.dryfWahadlo)} s`;
     $("ds").textContent = `${sgn(p.dryfSprezyna)} s`;
 
     // karta kursowa: pozycja prawdziwa i dwie policzone z zegarów
@@ -213,11 +221,11 @@ export default function init(root) {
       const lon = Math.min(q.dlugosc + q[pole] / kmSt, M.lonB - 0.5);
       return `${mx(lon).toFixed(1)},${my(q.szerokosc).toFixed(1)}`;
     }).join(" ");
-    for (const [pole, kolor] of [["kmWahadlo", "var(--sun)"], ["kmSprezyna", "var(--verd)"]])
+    for (const [pole, kolor] of [["kmWahadlo", "var(--sun)"], ["kmSprezyna", "var(--verd)"]].filter(([q]) => !(stoi && q === "kmWahadlo")))
       g.append(el("polyline", { points: slad(pole), fill: "none", stroke: kolor,
         "stroke-width": "1.4", opacity: "0.85", class: "slad-bledu" }));
 
-    znacznik(p.kmWahadlo, "var(--sun)", `${n.wahadlo}: ${pl(p.kmWahadlo)} km`, -8);
+    if (!stoi) znacznik(p.kmWahadlo, "var(--sun)", `${n.wahadlo}: ${pl(p.kmWahadlo)} km`, -8);
     znacznik(p.kmSprezyna, "var(--verd)", `${n.sprezyna}: ${pl(p.kmSprezyna)} km`, 16);
     g.append(el("circle", { cx: mx(p.dlugosc), cy: my(p.szerokosc), r: 5, fill: "var(--ink)" }));
     // Podpis „tu jesteś" ustępuje nazwie portu: w La Rochelle i w Kajennie
@@ -231,7 +239,8 @@ export default function init(root) {
     // Odczyty stoją przy przyrządach, które je dają: szerokość pod kartą,
     // błąd pozycji pod wskaźnikiem tego zegara, z którego wynika.
     $("szer").innerHTML = `${d1(p.szerokosc)} <small>°N</small>`;
-    $("kw").innerHTML = `${pl(p.kmWahadlo)} <small>km</small>`;
+    if (stoi) $("kw").textContent = n.brakOdczytu || "—";
+    else $("kw").innerHTML = `${pl(p.kmWahadlo)} <small>km</small>`;
     $("ks").innerHTML = `${pl(p.kmSprezyna)} <small>km</small>`;
 
     rachunek(bieg, dzien, kmNaStopien);
@@ -241,6 +250,7 @@ export default function init(root) {
     const lista = $("rachunekLista");
     lista.replaceChildren();
     const dodaj = (tekst) => lista.append(Object.assign(document.createElement("li"), { textContent: tekst }));
+    if (bieg[dzien].wahadloStoi) { dodaj(n.rachunekStoi || ""); return; }
     if (dzien === 0) { dodaj(n.rachunek0 || ""); return; }
     let suma = 0;
     for (let i = 0; i < dzien; i++) suma += bieg[i].dryfWahadlo;

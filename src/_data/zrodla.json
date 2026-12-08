@@ -410,5 +410,89 @@
     "licencja": "dane katalogowe muzeum — serwis tylko odsyła, nie przejmuje fotografii",
     "frazy": [],
     "uwaga": "Zabytek, nie źródło o wyprawie Richera. Katalog (sprawdzony 8 XII 2026): tarcza z napisem THVRET A PARIS, wahadło sekundowe zawieszone między dwoma łukami cykloidalnymi, skrzynka prawdopodobnie nie oryginalna. Wzór dla modelu 3D; nie wiadomo, czy to jeden z zegarów Richera."
+  },
+  "richer-1679": {
+    "autor": "Jean Richer",
+    "tytul": "Observations astronomiques et physiques faites en l'isle de Caïenne",
+    "w": "pierwsze wydanie, Paryż, Imprimerie Royale",
+    "rok": 1679,
+    "strony": "s. 3 (dwa zegary Thureta), s. 66 (długość wahadła sekundowego w Kajennie)",
+    "instytucja": "e-rara",
+    "url": "https://www.e-rara.ch/i3f/v20/1951487/full/!1100,1500/0/default.jpg",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Pierwsze wydanie relacji. Strony 3 i 66 odczytał z obrazów skanu kierownik projektu 8 grudnia 2026: na s. 3 dwa zegary wahadłowe Isaaca Thureta, jeden wybijający sekundy, drugi półsekundy; na s. 66 wahadło sekundowe krótsze w Kajennie niż w Paryżu. Serwer e-rara nie wpuszcza naszych narzędzi, więc odnośnik do obrazu s. 3 podajemy za kierownikiem projektu; obraz s. 66: https://www.e-rara.ch/i3f/v20/1951550/full/!1100,1500/0/default.jpg"
+  },
+  "richer-1672-cassini": {
+    "autor": "Jean Richer",
+    "tytul": "Lettre de Richer à Cassini I, Cayenne le 4 mai 1672",
+    "w": "rękopis, Bibliothèque de l'Observatoire de Paris, sygn. B4/11 bis (70)",
+    "rok": 1672,
+    "strony": null,
+    "instytucja": "Bibliothèque numérique de l'Observatoire de Paris",
+    "url": "https://bibnum.obspm.fr/ark:/11287/206BS",
+    "licencja": "warunki biblioteki — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Rekord biblioteki sprawdzony 8 XII 2026 (opis, data, adresat). Treść według odczytu kierownika projektu: okręt minął Teneryfę w odległości około trzech małych mil (lieues), Richer proponował kapitanowi 30 pistoli za krótki postój, kapitan odmówił, bo spieszył ku rzece Senegal. List nie potwierdza postoju w Senegalu ani nie podaje nazwy statku."
+  },
+  "ihnpan-zegar-wilanow": {
+    "autor": "Instytut Historii Nauki PAN",
+    "tytul": "Zegar słoneczny pionowy z Chronosem",
+    "w": "Inventarium — inwentarz zabytkowych przyrządów naukowych",
+    "rok": null,
+    "strony": null,
+    "instytucja": "Instytut Historii Nauki PAN",
+    "url": "https://inventarium.ihnpan.pl/przyrzad/zegar-sloneczny-pionowy-z-chronosem",
+    "licencja": "dane inwentarza — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026. W uwagach: „Locci Augustyn kompozycja plastyczna, Kochański Adam Adamandy wykreślił założenie zegara, Heweliusz Jan ?”, datowanie ok. 1684. Znak zapytania przy Heweliuszu stoi w rekordzie."
+  },
+  "fijalkowski-nowe-spojrzenie": {
+    "autor": "Wojciech Fijałkowski",
+    "tytul": "Nowe spojrzenie na sprawę wystroju artystycznego elewacji pałacowych w Wilanowie w XVII stuleciu",
+    "w": "Studia Wilanowskie",
+    "rok": null,
+    "strony": "s. 25",
+    "instytucja": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "url": "https://skhep.wilanow-palac.pl/pliki-do-pobrania/pobierz/ede837dd-0f2a-4429-a49e-a83fb9045d78#page=11",
+    "licencja": "skan udostępniony przez muzeum — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026. Na s. 25 autor referuje pogląd Karoliny Targosz („Jan III Sobieski mecenasem nauk i uczonych”, 1991): konsultantem Kochańskiego przy zegarze był nie Heweliusz, „jak sądziliśmy dotąd”, lecz ks. Stanisław Solski, a rysunek zegara wzorowano na wykresie z „Geometry polskiego”. Rok tomu nie jest czytelny w warstwie tekstowej skanu."
+  },
+  "huygens-1675": {
+    "autor": "Christiaan Huygens",
+    "tytul": "List do J. Gallois, luty 1675 (Oeuvres complètes, t. VII, nr 2014)",
+    "w": "Oeuvres complètes de Christiaan Huygens, t. VII, w bibliotece cyfrowej DBNL",
+    "rok": 1675,
+    "strony": null,
+    "instytucja": "DBNL",
+    "url": "https://www.dbnl.org/tekst/huyg003oeuv07_01/huyg003oeuv07_01_0223.php",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026. Opis regulatora z płaską sprężyną spiralną („un ressort tourné en spirale”); wydawca notuje, że list ogłoszono w „Journal des Sçavans” 25 lutego 1675."
+  },
+  "ustawa-1714": {
+    "autor": "Parlament Wielkiej Brytanii",
+    "tytul": "An Act for Providing a Publick Reward for such Person or Persons as shall Discover the Longitude at Sea (Longitude Act)",
+    "w": "tekst na stronie Royal Observatory Greenwich",
+    "rok": 1714,
+    "strony": null,
+    "instytucja": "royalobservatorygreenwich.org",
+    "url": "https://www.royalobservatorygreenwich.org/articles.php?article=1312",
+    "licencja": "tekst ustawy — domena publiczna",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026. Nagrody: 10 000 funtów za jeden stopień, 15 000 za dwie trzecie stopnia, 20 000 za pół stopnia. Ustawa jest o 42 lata późniejsza od rejsu Richera; serwis używa progu pół stopnia tylko jako punktu odniesienia."
+  },
+  "rmg-astronomer-royal": {
+    "autor": "Royal Museums Greenwich",
+    "tytul": "The Astronomer Royal",
+    "w": "Royal Museums Greenwich, Stories",
+    "rok": null,
+    "strony": null,
+    "instytucja": "Royal Museums Greenwich",
+    "url": "https://www.rmg.co.uk/stories/space-astronomy/astronomer-royal",
+    "licencja": "tekst muzeum — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026. Opisuje metodę odległości księżycowych (Maskelyne, „Nautical Almanac”) jako astronomiczny sposób wyznaczania długości na morzu."
   }
 }
