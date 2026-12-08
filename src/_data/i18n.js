@@ -11,12 +11,26 @@ export default {
       opis: "Części strony przyrządu",
       przyrzad: "Przyrząd",
       konstrukcja: "Konstrukcja",
+      modele: "Modele 3D",
       wiemy: "Skąd to wiemy",
       pytania: "Pytania otwarte",
       rejestr: "Zobacz pełny rejestr pytań ze wszystkich przyrządów"
     },
     dalejPrzyrzad: "Następny przyrząd",
     wsteczPrzyrzad: "Poprzedni przyrząd",
+    m3d: {
+      wybor: "Wybór modelu", zegary: "Dwa zegary Thureta", okret: "Żaglowiec z dwoma zegarami",
+      opis_zegary: "Zegar sekundowy i półsekundowy z wahadłami, wychwytem i wskazówkami. Wybierz miejsce i temperaturę: wahadła chodzą tak, jak liczy dzisiejszy wzór.",
+      opis_okret: "Poglądowy żaglowiec z kabiną rufową, w której stoją zegar wahadłowy i zegar z balansem i sprężyną. Obróć model albo przybliż kabinę.",
+      start: "Wczytaj model 3D (kilka megabajtów)", wczytywanie: "Wczytuję model…", blad: "Nie udało się wczytać modelu w tej przeglądarce. Potrzebna jest obsługa WebGL.",
+      scenaOpis: "Trójwymiarowy model wybrany powyżej. Opis słowny jest w tekście pod przyrządem.",
+      obsluga: "Przeciągnij, żeby obrócić; kółko albo dwa palce przybliżają; prawy przycisk przesuwa.",
+      pauza: "Zatrzymaj ruch", wznow: "Wznów ruch",
+      miejsce: "Miejsce", paryz: "Paryż (tu wyregulowano zegary)", kajenna: "Kajenna",
+      temperatura: "Temperatura", wnetrze: "Pokaż mechanizm",
+      chodS: "Zegar sekundowy: chód na dobę", chodP: "Zegar półsekundowy: chód na dobę",
+      przecinek: true
+    },
     kw: {
       grupy: { dod4: "Dodawanie 4×4, suma 34", dod5: "Dodawanie 5×5, suma 65", odj4: "Odejmowanie 4×4, reszta 8", odj5: "Odejmowanie 5×5, reszta 13", przek: "Odejmowanie 4×4, przekątne 4", rok: "Liczba 1686", rokA: "Liczba 1686: błędny kwadrat 5×5" },
       etykiety: { rokA: ["Tak, jak wydrukowano", "Poprawka Pawlikowskiej (1969)"] },
@@ -272,12 +286,26 @@ export default {
       opis: "Parts of the instrument page",
       przyrzad: "Instrument",
       konstrukcja: "Construction",
+      modele: "3D models",
       wiemy: "How we know",
       pytania: "Open questions",
       rejestr: "See the full register of questions across all instruments"
     },
     dalejPrzyrzad: "Next instrument",
     wsteczPrzyrzad: "Previous instrument",
+    m3d: {
+      wybor: "Choice of model", zegary: "Two Thuret clocks", okret: "Sailing ship with two clocks",
+      opis_zegary: "A seconds clock and a half-seconds clock with pendulums, escapement and hands. Choose the place and the temperature: the pendulums swing as a modern formula computes.",
+      opis_okret: "An illustrative sailing ship with a stern cabin holding a pendulum clock and a clock with balance and spring. Turn the model or zoom into the cabin.",
+      start: "Load the 3D model (a few megabytes)", wczytywanie: "Loading the model…", blad: "The model could not be loaded in this browser. WebGL support is needed.",
+      scenaOpis: "The three-dimensional model chosen above. A description in words is in the text below the instrument.",
+      obsluga: "Drag to turn; the wheel or two fingers zoom; the right button pans.",
+      pauza: "Stop the motion", wznow: "Resume the motion",
+      miejsce: "Place", paryz: "Paris (where the clocks were set)", kajenna: "Cayenne",
+      temperatura: "Temperature", wnetrze: "Show the movement",
+      chodS: "Seconds clock: rate per day", chodP: "Half-seconds clock: rate per day",
+      przecinek: false
+    },
     kw: {
       grupy: { dod4: "Addition 4×4, sum 34", dod5: "Addition 5×5, sum 65", odj4: "Subtraction 4×4, remainder 8", odj5: "Subtraction 5×5, remainder 13", przek: "Subtraction 4×4, diagonals 4", rok: "The number 1686", rokA: "The number 1686: the faulty 5×5 square" },
       etykiety: { rokA: ["As printed", "Pawlikowska’s correction (1969)"] },

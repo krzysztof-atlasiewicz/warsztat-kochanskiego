@@ -669,3 +669,5 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .kw-linie td.zle{color:var(--alarm,#a33)}
 .kw-wybor button[aria-pressed="true"]{border-color:var(--verd);color:var(--verd)}
 .kw-stage{overflow-x:auto}
+.m3d-scena{width:100%;background:var(--plate);border:1px solid var(--rule);min-height:2rem}
+.m3d-scena canvas{display:block;width:100%;touch-action:none}
