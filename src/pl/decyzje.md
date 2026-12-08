@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -643,4 +643,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło: zaczkowski-2020, sprawdzone.
 
 **Skutek:** A1 pozostaje otwarta; następny krok to kopia maszynopisu z Jędrzejowa.
+
+## 2026-12-08 — Cykl 113: żaglowiec 3D w przyrządzie rejsu
+
+**Podstawa:** prośba kierownika projektu z 8 grudnia 2026 o bardziej realistyczny żaglowiec w symulacji, na bazie modelu 3D.
+
+**Rozstrzygnięcie:**
+- Pod rysunkiem okrętu na pulpicie rejsu jest przełącznik „Pokaż żaglowiec 3D”. Wczytuje ten sam poglądowy model co zakładka „Modele 3D” i podmienia nim rysunek; „Wróć do rysunku” przywraca rysunek.
+- Model kołysze się według suwaka stanu morza: amplituda przechyłu w stopniach równa nastawie, fale rosną i przyspieszają ze stanem morza. Wahadło w kabinie zatacza łuk o trzy stopnie szerszy od przechyłu, jak w rachunku, i staje od tego samego progu, od którego przyrząd podaje brak odczytu.
+- Biblioteka i model wczytują się dopiero na prośbę widza, więc pierwsze otwarcie strony nie jest cięższe. Gdy model się nie wczyta, zostaje rysunek. Przy ograniczonym ruchu w ustawieniach systemu scena stoi.
+
+**Skutek:** rysunek zostaje domyślnym widokiem; model jest poglądowy, nie jest rekonstrukcją okrętu Richera.
 

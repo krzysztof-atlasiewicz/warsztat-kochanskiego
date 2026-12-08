@@ -671,3 +671,8 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .kw-stage{overflow-x:auto}
 .m3d-scena{width:100%;background:var(--plate);border:1px solid var(--rule);min-height:2rem}
 .m3d-scena canvas{display:block;width:100%;touch-action:none}
+.okret3d{width:100%;border-radius:4px;background:linear-gradient(#dfe6e8,#c9d3d6 60%);overflow:hidden}
+.okret3d canvas{display:block;width:100%;height:auto;touch-action:none}
+.okret3d-przelacznik{margin:.25rem 0 0;display:flex;gap:.6rem;align-items:baseline;flex-wrap:wrap}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .okret3d{background:linear-gradient(#26313a,#1c2429 60%)}}
+:root[data-theme="dark"] .okret3d{background:linear-gradient(#26313a,#1c2429 60%)}

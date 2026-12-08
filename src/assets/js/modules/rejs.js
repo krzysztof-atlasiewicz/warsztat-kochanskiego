@@ -300,6 +300,42 @@ export default function init(root) {
     bieg = setInterval(krok, msNaDzien());
   });
 
+  // Żaglowiec 3D zamiast rysunku: wczytywany dopiero na prośbę widza,
+  // bo biblioteka i model ważą kilka megabajtów. Kołysze się według tej
+  // samej nastawy stanu morza co rysunek.
+  let okret3d = null, wczytuje = false;
+  const svgOkretu = root.querySelector(".galeon");
+  const przelacz = $("okret3dPrzelacz");
+  przelacz?.addEventListener("click", async () => {
+    const wlacz = przelacz.getAttribute("aria-pressed") !== "true";
+    if (!wlacz) {
+      okret3d?.zniszcz(); okret3d = null;
+      $("okret3d").hidden = true; svgOkretu.classList.remove("hide");
+      przelacz.setAttribute("aria-pressed", "false");
+      przelacz.textContent = n.okret3d || "";
+      return;
+    }
+    if (wczytuje) return;
+    wczytuje = true;
+    $("okret3dStan").textContent = n.okret3dWczytywanie || "";
+    try {
+      const { uruchom } = await import("./okret3d.js");
+      $("okret3d").hidden = false;
+      okret3d = await uruchom($("okret3d"), { opis: n.okret3dScena, kolysanieStop: KOLYSANIE_STOP });
+      okret3d.ustaw($("kolysanie").value);
+      svgOkretu.classList.add("hide");
+      przelacz.setAttribute("aria-pressed", "true");
+      przelacz.textContent = n.okret3dRysunek || "";
+      $("okret3dStan").textContent = "";
+    } catch (e) {
+      console.error("okret3d", e);
+      $("okret3d").hidden = true;
+      $("okret3d").replaceChildren();
+      $("okret3dStan").textContent = n.okret3dBlad || "";
+    } finally { wczytuje = false; }
+  });
+  $("kolysanie").addEventListener("input", () => okret3d?.ustaw($("kolysanie").value));
+
   $("tempoO").textContent = czasRejsu();
   rysuj();
 }
