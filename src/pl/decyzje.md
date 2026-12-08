@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -682,4 +682,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - W zakładce „Modele 3D” tekst mówi, że model żaglowca jest w opracowaniu i że olinowanie jest uproszczone.
 
 **Skutek:** dalsza praca nad żaglowcem idzie osobno: poprawa olinowania w źródłowym opisie modelu, potem wirtualna wycieczka.
+## 2026-12-08 — Cykl 117: poprawione olinowanie żaglowca i wycieczka po nim
+
+**Podstawa:** uwaga kierownika projektu z 8 grudnia 2026, że liny modelu przebijają żagle albo wiszą nieprzymocowane, i prośba o wirtualną wycieczkę po żaglowcu.
+
+**Rozstrzygnięcie:**
+- Model wygenerowano od nowa z jego źródłowego opisu (paczka przekazana przez kierownika projektu) po poprawkach olinowania. Automatyczna kontrola przed poprawką znalazła 34 liny przechodzące przez żagle i 20 końców lin wiszących w powietrzu; po poprawce nie ma żadnych. Jedyne dwa styki to liki żagla łacińskiego, które z natury leżą na jego krawędzi.
+- Wanty i wyblinki przeniesiono za maszty, bo żagle rejowe wiszą przed nimi. Sztagi zaczynają się nad żaglami swojego masztu i kończą na maszcie albo na dziobie; płótno żagla jest dociągnięte tak, by leżało za sztagiem. Szoty żagli górnych prowadzą do rei niżej, szoty dolnych żagli i brasy do nadburcia, liny kotwiczne na pokład.
+- W zakładce „Modele 3D” żaglowiec ma wycieczkę z dziewięcioma przystankami: cały okręt, dziób i bukszpryt, pokład, maszty z rejami i linami, rufa, kabina rufowa, zegar wahadłowy, zegar z balansem, stół nawigacyjny. Każdy przystanek ma krótki opis; we wnętrzu znikają żagle, liny, maszty i ściany kabiny.
+- Opisy mówią wprost, że okręt jest poglądowy i że zestawienie zegara wahadłowego z balansowym jest naszym eksperymentem myślowym.
+
+**Skutek:** poprawione źródło modelu i skrypt kontroli lin są w plikach projektu (warsztat/modele/zaglowiec-zrodlo). Nowe opisy czekają na przegląd pokrycia źródłami.
 

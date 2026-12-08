@@ -20,3 +20,17 @@ describe("modele 3D na stronie Wahadła", () => {
   });
 });
 
+// Wycieczka po żaglowcu: tyle opisów, ile przystanków, w obu językach.
+describe("wycieczka po żaglowcu", () => {
+  const kod = readFileSync("src/assets/js/modules/modele3d.js", "utf8");
+  const ile = (kod.match(/\{ cel: \[/g) || []).length;
+  it("ma dziewięć przystanków z położeniem kamery", () => expect(ile).toBe(9));
+  for (const plik of ["_site/pl/wahadlo/index.html", "_site/en/pendulum/index.html"]) {
+    it(`${plik}: każdy przystanek ma przycisk z nazwą`, () => {
+      const t = readFileSync(plik, "utf8");
+      const nazwy = [...t.matchAll(/data-przystanek="\d+"[^>]*>([^<]+)</g)].map((m) => m[1].trim());
+      expect(nazwy).toHaveLength(ile);
+      for (const n of nazwy) expect(n.length).toBeGreaterThan(2);
+    });
+  }
+});

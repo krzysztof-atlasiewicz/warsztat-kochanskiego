@@ -21,7 +21,7 @@ export default {
     m3d: {
       wybor: "Wybór modelu", zegary: "Dwa zegary Thureta", okret: "Żaglowiec z dwoma zegarami",
       opis_zegary: "Zegar sekundowy i półsekundowy z wahadłami, wychwytem i wskazówkami. Wybierz miejsce i temperaturę: wahadła chodzą tak, jak liczy dzisiejszy wzór.",
-      opis_okret: "Poglądowy żaglowiec z kabiną rufową, w której stoją zegar wahadłowy i zegar z balansem i sprężyną. Obróć model albo przybliż kabinę.",
+      opis_okret: "Poglądowy żaglowiec z kabiną rufową, w której stoją zegar wahadłowy i zegar z balansem i sprężyną. Przejdź wycieczkę przystanek po przystanku albo obracaj model sam.",
       start: "Wczytaj model 3D (kilka megabajtów)", wczytywanie: "Wczytuję model…", blad: "Nie udało się wczytać modelu w tej przeglądarce. Potrzebna jest obsługa WebGL.",
       scenaOpis: "Trójwymiarowy model wybrany powyżej. Opis słowny jest w tekście pod przyrządem.",
       obsluga: "Przeciągnij, żeby obrócić; kółko albo dwa palce przybliżają; prawy przycisk przesuwa.",
@@ -29,6 +29,18 @@ export default {
       miejsce: "Miejsce", paryz: "Paryż (tu wyregulowano zegary)", kajenna: "Kajenna",
       temperatura: "Temperatura", wnetrze: "Pokaż mechanizm",
       chodS: "Zegar sekundowy: chód na dobę", chodP: "Zegar półsekundowy: chód na dobę",
+      wycieczkaTytul: "Wycieczka po żaglowcu", przystanek: "Przystanek {n} z {z}", wstecz: "← Wstecz", dalej: "Dalej →", spisPrzystankow: "Przystanki wycieczki",
+      wycieczka: [
+        { t: "Cały okręt", o: "Poglądowy trzymasztowy żaglowiec z nadbudówką na rufie. Nie odtwarza statku, którym płynął Richer: jego wyglądu nie znamy. Model pokazuje, jak w takim okręcie mogłyby stać dwa zegary z naszego eksperymentu myślowego." },
+        { t: "Dziób i bukszpryt", o: "Z dziobu wystaje skośnie bukszpryt, drzewce, pod którym wisi mały żagiel. Od bukszprytu i dziobu biegną ku przedniemu masztowi sztagi, liny trzymające maszty od przodu. Przy obu burtach wiszą kotwice." },
+        { t: "Pokład", o: "Pokład główny otacza nadburcie z poręczą. Przy masztach stoją listwy z kołkami, na których mocuje się liny. W burtach widać furty działowe." },
+        { t: "Maszty, reje i liny", o: "Przedni i główny maszt niosą żagle rejowe, zawieszone na poziomych rejach. Tylny maszt ma trójkątny żagiel łaciński, ustawiony wzdłuż okrętu. Z boków maszty trzymają wanty, a po szczeblach z cienkich lin, wyblinkach, wchodzi się na marsy. Szoty od dolnych rogów żagli prowadzą do rei niżej albo do nadburcia." },
+        { t: "Rufa", o: "Na rufie stoi nadbudówka z oknami. W modelu mieści małą kabinę z dwoma zegarami i stołem nawigacyjnym." },
+        { t: "Kabina rufowa", o: "Dach i ściany są tu zdjęte. Z jednej strony stoi zegar wahadłowy, z drugiej zegar z balansem i sprężyną, pośrodku stół. Takie zestawienie jest naszym eksperymentem myślowym: Richer miał dwa zegary wahadłowe Thureta." },
+        { t: "Zegar wahadłowy", o: "Czas odmierza wahnięcie wahadła. Na kołyszącym się pokładzie wahadło zatacza szerszy łuk i chodzi wolniej; to właśnie liczy przyrząd na tej stronie. Mechanizm jest pokazany poglądowo." },
+        { t: "Zegar z balansem", o: "Zamiast wahadła pracuje tu koło balansu ze spiralną sprężyną, czyli włosem. Kołysanie przeszkadza mu mniej, temperatura bardziej. To schemat porównawczy, nie rekonstrukcja przyrządu z 1672 roku." },
+        { t: "Stół nawigacyjny", o: "Mapa, kompas, cyrkiel i klucz do nakręcania zegara. Mapa jest dekoracyjna: model pokazuje układ przyrządów, a nie sposób wyznaczania pozycji." }
+      ],
       przecinek: true
     },
     kw: {
@@ -298,7 +310,7 @@ export default {
     m3d: {
       wybor: "Choice of model", zegary: "Two Thuret clocks", okret: "Sailing ship with two clocks",
       opis_zegary: "A seconds clock and a half-seconds clock with pendulums, escapement and hands. Choose the place and the temperature: the pendulums swing as a modern formula computes.",
-      opis_okret: "An illustrative sailing ship with a stern cabin holding a pendulum clock and a clock with balance and spring. Turn the model or zoom into the cabin.",
+      opis_okret: "An illustrative sailing ship with a stern cabin holding a pendulum clock and a clock with balance and spring. Take the tour stop by stop, or turn the model yourself.",
       start: "Load the 3D model (a few megabytes)", wczytywanie: "Loading the model…", blad: "The model could not be loaded in this browser. WebGL support is needed.",
       scenaOpis: "The three-dimensional model chosen above. A description in words is in the text below the instrument.",
       obsluga: "Drag to turn; the wheel or two fingers zoom; the right button pans.",
@@ -306,6 +318,18 @@ export default {
       miejsce: "Place", paryz: "Paris (where the clocks were set)", kajenna: "Cayenne",
       temperatura: "Temperature", wnetrze: "Show the movement",
       chodS: "Seconds clock: rate per day", chodP: "Half-seconds clock: rate per day",
+      wycieczkaTytul: "A tour of the sailing ship", przystanek: "Stop {n} of {z}", wstecz: "← Back", dalej: "Next →", spisPrzystankow: "Tour stops",
+      wycieczka: [
+        { t: "The whole ship", o: "An illustrative three-masted sailing ship with a stern castle. It does not reproduce the ship Richer sailed in: what it looked like is unknown. The model shows how the two clocks of our thought experiment might have stood in such a ship." },
+        { t: "Bow and bowsprit", o: "The bowsprit, a spar carrying a small sail beneath it, juts out at an angle from the bow. Stays, the ropes that hold the masts from ahead, run from the bowsprit and the bow to the foremast. Anchors hang on both sides." },
+        { t: "The deck", o: "A bulwark with a rail runs round the main deck. By the masts stand rails with pins to which ropes are made fast. Gun ports are set in the sides." },
+        { t: "Masts, yards and ropes", o: "The fore and main masts carry square sails hung from horizontal yards. The mizzen carries a triangular lateen sail set fore and aft. The shrouds hold the masts from the sides, and their rope rungs, the ratlines, lead up to the tops. Sheets run from the lower corners of the sails to the yard below or to the bulwark." },
+        { t: "The stern", o: "A stern castle with windows stands aft. In the model it holds a small cabin with two clocks and a chart table." },
+        { t: "The stern cabin", o: "The roof and walls are taken away here. A pendulum clock stands on one side, a clock with balance and spring on the other, a table between them. The pairing is our thought experiment: Richer had two Thuret pendulum clocks." },
+        { t: "The pendulum clock", o: "Time is counted by the swing of the pendulum. On a rolling deck the pendulum swings wider and runs slower; that is what the instrument on this page computes. The movement is shown schematically." },
+        { t: "The balance clock", o: "Here a balance wheel with a spiral spring, the hairspring, works in place of a pendulum. Rolling troubles it less, temperature more. It is a comparative diagram, not a reconstruction of an instrument of 1672." },
+        { t: "The chart table", o: "A chart, a compass, dividers and a winding key for the clock. The chart is decorative: the model shows how the instruments lie, not how a position is found." }
+      ],
       przecinek: false
     },
     kw: {

@@ -7,6 +7,13 @@
 <p id="m3dOpis" class="dim">{{ m.opis_zegary }}</p>
 <p class="row"><button type="button" id="m3dStart">{{ m.start }}</button> <span id="m3dStan" class="dim" aria-live="polite"></span></p>
 <div id="m3dScena" class="m3d-scena"></div>
+<div id="m3dWycieczka" class="m3d-wycieczka" hidden>
+<p class="dim małe" id="m3dNr" aria-live="polite"></p>
+<h4 id="m3dTytul">{{ m.wycieczka[0].t }}</h4>
+<p id="m3dTekst">{{ m.wycieczka[0].o }}</p>
+<p class="row"><button type="button" id="m3dWstecz">{{ m.wstecz }}</button> <button type="button" id="m3dDalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" aria-label="{{ m.spisPrzystankow }}">{% for p in m.wycieczka %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
+</div>
 <div id="m3dPanel" hidden>
 <p class="dim małe">{{ m.obsluga }}</p>
 <p class="row"><button type="button" id="m3dPauza">{{ m.pauza }}</button></p>
