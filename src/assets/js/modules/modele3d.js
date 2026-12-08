@@ -1,22 +1,46 @@
 // Modele 3D na stronie Wahadła: dwa zegary Thureta sterowane prostym modelem
-// chodu i poglądowy żaglowiec z zegarem wahadłowym i balansowym. Biblioteka
+// chodu, wycieczki po każdym z nich i poglądowy żaglowiec, w którego kabinie
+// wiszą te same dwa zegary. Biblioteka
 // Three.js i pliki modeli ważą kilka megabajtów, więc nic nie wczytujemy,
 // dopóki widz sam o to nie poprosi.
 
-// Przystanki wycieczki po żaglowcu: cel i położenie kamery w układzie modelu
-// (+X rufa, −X dziób, +Y w górę) oraz to, czy kabina ma być odsłonięta.
-// Wnętrze oglądamy bez żagli, lin i masztów, żeby nie zasłaniały zegarów.
-const PRZYSTANKI = [
-  { cel: [-1.1, 4.6, 0], kamera: [-13.6, 10.6, 17.8], wnetrze: false },
-  { cel: [-6.4, 3.0, 0], kamera: [-14.2, 5.6, 8.4], wnetrze: false },
-  { cel: [-1.4, 2.2, 0], kamera: [-7.4, 5.6, 5.2], wnetrze: false },
-  { cel: [-1.6, 6.2, 0], kamera: [-6.4, 7.6, 19.5], wnetrze: false },
-  { cel: [4.4, 3.3, 0], kamera: [11.6, 5.4, 7.4], wnetrze: false },
-  { cel: [4.15, 3.04, 0], kamera: [-0.25, 5.55, 5.3], wnetrze: true },
-  { cel: [4.76, 3.12, -0.67], kamera: [2.08, 3.35, -1.03], wnetrze: true },
-  { cel: [4.77, 3.13, 0.67], kamera: [2.08, 3.35, 0.96], wnetrze: true },
-  { cel: [3.6, 2.57, 0.05], kamera: [1.55, 4.65, 2.65], wnetrze: true }
-];
+// Wycieczki: cel i położenie kamery w układzie modelu. Żaglowiec: +X rufa,
+// −X dziób, +Y w górę; wnętrze oglądamy bez żagli, lin, masztów, dachu i
+// ścian kabiny. Zegary: para w jednym pliku, sekundowy przy x = −0,35 m,
+// półsekundowy przy x = +0,35 m, tarcza od strony +Z; „otwarte” odchyla
+// drzwiczki (1) albo też tarczę (2), „bezTylu” zdejmuje tylną ściankę.
+const WYCIECZKI = {
+  okret: [
+    { cel: [-1.1, 4.6, 0], kamera: [-13.6, 10.6, 17.8], wnetrze: false },
+    { cel: [-6.4, 3.0, 0], kamera: [-14.2, 5.6, 8.4], wnetrze: false },
+    { cel: [-1.4, 2.2, 0], kamera: [-7.4, 5.6, 5.2], wnetrze: false },
+    { cel: [-1.6, 6.2, 0], kamera: [-6.4, 7.6, 19.5], wnetrze: false },
+    { cel: [4.4, 3.3, 0], kamera: [11.6, 5.4, 7.4], wnetrze: false },
+    { cel: [4.5, 2.95, 0], kamera: [1.7, 4.6, 3.2], wnetrze: true },
+    { cel: [4.98, 2.85, -0.67], kamera: [3.25, 3.2, -0.25], wnetrze: true },
+    { cel: [4.98, 3.05, 0.67], kamera: [3.75, 3.3, 1.0], wnetrze: true },
+    { cel: [3.6, 2.57, 0.05], kamera: [1.55, 4.65, 2.65], wnetrze: true }
+  ],
+  sekundowy: [
+    { cel: [-0.35, 0.62, 0], kamera: [0.22, 0.88, 2.05], otwarte: 0 },
+    { cel: [-0.35, 1.055, 0.06], kamera: [-0.3, 1.08, 0.44], otwarte: 0 },
+    { cel: [-0.35, 1.055, 0], kamera: [-0.02, 1.2, 0.52], otwarte: 1 },
+    { cel: [-0.35, 1.055, 0], kamera: [-0.44, 1.1, 0.36], otwarte: 2 },
+    { cel: [-0.35, 0.96, -0.03], kamera: [-0.27, 0.99, 0.3], otwarte: 2 },
+    { cel: [-0.35, 1.153, -0.005], kamera: [-0.43, 1.158, 0.15], otwarte: 2 },
+    { cel: [-0.35, 1.05, -0.05], kamera: [-0.16, 1.1, -0.3], otwarte: 0, bezTylu: true },
+    { cel: [-0.35, 0.12, -0.05], kamera: [-0.12, 0.26, 0.42], otwarte: 0 }
+  ],
+  polsekundowy: [
+    { cel: [0.35, 0.86, 0], kamera: [0.85, 1.02, 1.3], otwarte: 0 },
+    { cel: [0.35, 1.055, 0.06], kamera: [0.4, 1.08, 0.44], otwarte: 0 },
+    { cel: [0.35, 1.055, 0], kamera: [0.26, 1.1, 0.36], otwarte: 2 },
+    { cel: [0.35, 1.153, -0.005], kamera: [0.27, 1.158, 0.15], otwarte: 2 },
+    { cel: [0.35, 1.05, -0.05], kamera: [0.54, 1.1, -0.3], otwarte: 0, bezTylu: true },
+    { cel: [0.35, 0.86, -0.05], kamera: [0.6, 0.95, 0.42], otwarte: 0 },
+    { cel: [0.35, 0.66, 0], kamera: [0.95, 0.8, 1.0], otwarte: 0 }
+  ]
+};
 const UKRYWANE_WE_WNETRZU = ["CanvasSails", "StandingAndRunningRigging", "MastsAndYards",
   "CabinRoof", "CabinStarboardWall", "CabinPortWall", "CabinFrontWall"];
 
@@ -24,6 +48,9 @@ const MODELE = {
   zegary: "/assets/modele/dwa_zegary_thureta.glb",
   okret: "/assets/modele/zaglowiec_zegary.glb"
 };
+// Który plik wczytuje każdy wybór i czyja jest wycieczka.
+const PLIK = { zegary: "zegary", sekundowy: "zegary", polsekundowy: "zegary", okret: "okret" };
+const TEKSTY_WYCIECZKI = { okret: "wycieczka", sekundowy: "wycieczkaS", polsekundowy: "wycieczkaP" };
 
 export default function init(el) {
   const t = JSON.parse(el.dataset.teksty || "{}");
@@ -92,7 +119,7 @@ async function zbuduj(el, t, $) {
 
   const loader = new GLTFLoader();
   const cache = {};
-  let biezacy = null, zegary = null, mixer = null, lot = null, nrPrzystanku = 0;
+  let biezacy = null, zegary = null, lot = null, nrPrzystanku = 0;
   const sim = createSimulation({ timeScale: 1 });
   const ruchOgraniczony = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   let pauza = !!ruchOgraniczony;
@@ -106,46 +133,65 @@ async function zbuduj(el, t, $) {
     controls.target.copy(c); controls.update();
   };
 
-  async function wczytaj(nazwa) {
+  async function wczytaj(wybor) {
+    const nazwa = PLIK[wybor];
     $("m3dStan").textContent = t.wczytywanie;
     if (!cache[nazwa]) cache[nazwa] = await loader.loadAsync(MODELE[nazwa]);
     const g = cache[nazwa];
-    if (biezacy) scene.remove(biezacy);
-    biezacy = g.scene; scene.add(biezacy);
-    zegary = null; mixer = null;
-    if (nazwa === "zegary") {
-      if (!g.zegary) g.zegary = { seconds: bindClockGLTF(g.scene, { id: "seconds" }), halfseconds: bindClockGLTF(g.scene, { id: "halfseconds" }) };
-      zegary = g.zegary;
-      const otwarte = $("m3dWnetrze").checked ? 1 : 0;
-      for (const z of Object.values(zegary)) z.setPresentation({ doorOpen: otwarte, cutaway: otwarte, exploded: 0 });
-    } else {
-      mixer = new THREE.AnimationMixer(g.scene);
-      for (const clip of g.animations) mixer.clipAction(clip).play();
+    if (biezacy !== g.scene) { if (biezacy) scene.remove(biezacy); biezacy = g.scene; scene.add(biezacy); }
+    // Oba pliki mają te same dwa zegary Thureta; wahadła prowadzi symulacja.
+    if (!g.zegary) g.zegary = { seconds: bindClockGLTF(g.scene, { id: "seconds" }), halfseconds: bindClockGLTF(g.scene, { id: "halfseconds" }) };
+    zegary = g.zegary;
+    for (const [id, z] of Object.entries(zegary)) {
+      z.group.visible = !(wybor === "sekundowy" && id === "halfseconds") && !(wybor === "polsekundowy" && id === "seconds");
+      const tyl = z.group.getObjectByName(`${id}_case_back`);
+      if (tyl) tyl.visible = true;
     }
-    $("m3dWycieczka").hidden = nazwa !== "okret";
-    if (nazwa === "okret") przystanek(nrPrzystanku, true);
-    else { lot = null; kadruj(biezacy); }
+    trasa = WYCIECZKI[wybor] || null;
+    lista = t[TEKSTY_WYCIECZKI[wybor]] || [];
+    model = wybor;
+    $("m3dWycieczka").hidden = !trasa;
+    for (const ol of el.querySelectorAll("[data-wycieczka]")) ol.hidden = ol.dataset.wycieczka !== wybor;
+    $("m3dWnetrzeRzad").hidden = wybor !== "zegary";
+    if (trasa) { nrPrzystanku = pamiec[wybor] || 0; przystanek(nrPrzystanku, true); }
+    else { lot = null; pokazWnetrze(); widokOkretu(false); kadruj(biezacy); }
     $("m3dStan").textContent = "";
     $("m3dPanel").hidden = false;
   }
 
-  // ── wycieczka po żaglowcu ──────────────────────────────────────────────
-  const lista = t.wycieczka || [];
+  const pokazWnetrze = (o = $("m3dWnetrze").checked ? 2 : 0) => {
+    if (!zegary || model === "okret") return;
+    for (const z of Object.values(zegary)) z.setPresentation({ doorOpen: o ? 1 : 0, cutaway: o === 2 ? 1 : 0, exploded: 0 });
+  };
+  const widokOkretu = (wnetrze) => {
+    const m = cache.okret?.scene;
+    if (m && model === "okret") for (const n of UKRYWANE_WE_WNETRZU) { const o = m.getObjectByName(n); if (o) o.visible = !wnetrze; }
+  };
+
+  // ── wycieczki ──────────────────────────────────────────────────────────
+  let trasa = null, lista = [], model = "zegary";
+  const pamiec = {};
   function przystanek(i, odRazu = false) {
-    nrPrzystanku = Math.max(0, Math.min(PRZYSTANKI.length - 1, i));
-    const p = PRZYSTANKI[nrPrzystanku], tekst = lista[nrPrzystanku] || {};
-    const model = cache.okret?.scene;
-    if (model) for (const n of UKRYWANE_WE_WNETRZU) { const o = model.getObjectByName(n); if (o) o.visible = !p.wnetrze; }
-    $("m3dNr").textContent = String(t.przystanek || "").replace("{n}", nrPrzystanku + 1).replace("{z}", PRZYSTANKI.length);
+    nrPrzystanku = Math.max(0, Math.min(trasa.length - 1, i));
+    pamiec[model] = nrPrzystanku;
+    const p = trasa[nrPrzystanku], tekst = lista[nrPrzystanku] || {};
+    const okret = model === "okret";
+    widokOkretu(!!p.wnetrze);
+    if (!okret) {
+      pokazWnetrze(p.otwarte || 0);
+      for (const [id, z] of Object.entries(zegary)) { const tyl = z.group.getObjectByName(`${id}_case_back`); if (tyl) tyl.visible = !p.bezTylu; }
+    }
+    $("m3dNr").textContent = String(t.przystanek || "").replace("{n}", nrPrzystanku + 1).replace("{z}", trasa.length);
     $("m3dTytul").textContent = tekst.t || "";
     $("m3dTekst").textContent = tekst.o || "";
     $("m3dWstecz").disabled = nrPrzystanku === 0;
-    $("m3dDalej").disabled = nrPrzystanku === PRZYSTANKI.length - 1;
-    for (const b of el.querySelectorAll("[data-przystanek]")) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanek) === nrPrzystanku));
+    $("m3dDalej").disabled = nrPrzystanku === trasa.length - 1;
+    for (const b of el.querySelectorAll(`[data-wycieczka="${model}"] [data-przystanek]`)) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanek) === nrPrzystanku));
     const cel = new THREE.Vector3(...p.cel), poz = new THREE.Vector3(...p.kamera);
-    if (camera.aspect < 1.2 && !p.wnetrze) poz.sub(cel).multiplyScalar(1.35).add(cel);
-    camera.near = p.wnetrze ? 0.02 : 0.1; camera.far = 400; camera.updateProjectionMatrix();
-    controls.minDistance = p.wnetrze ? 0.35 : 3; controls.maxDistance = p.wnetrze ? 12 : 70;
+    const blisko = okret ? p.wnetrze : true;
+    if (camera.aspect < 1.2 && (!okret || !p.wnetrze)) poz.sub(cel).multiplyScalar(1.3).add(cel);
+    camera.near = okret ? (p.wnetrze ? 0.02 : 0.1) : 0.005; camera.far = okret ? 400 : 30; camera.updateProjectionMatrix();
+    controls.minDistance = okret ? (blisko ? 0.35 : 3) : 0.05; controls.maxDistance = okret ? (blisko ? 12 : 70) : 6;
     if (odRazu || ruchOgraniczony) { camera.position.copy(poz); controls.target.copy(cel); lot = null; controls.update(); }
     else lot = { od: performance.now(), zPoz: camera.position.clone(), zCel: controls.target.clone(), doPoz: poz, doCel: cel };
   }
@@ -165,11 +211,7 @@ async function zbuduj(el, t, $) {
   };
   $("m3dMiejsce").addEventListener("change", srodowisko);
   $("m3dTemp").addEventListener("input", srodowisko);
-  $("m3dWnetrze").addEventListener("change", () => {
-    if (!zegary) return;
-    const o = $("m3dWnetrze").checked ? 1 : 0;
-    for (const z of Object.values(zegary)) z.setPresentation({ doorOpen: o, cutaway: o, exploded: 0 });
-  });
+  $("m3dWnetrze").addEventListener("change", () => pokazWnetrze());
   const przyciskPauzy = () => { $("m3dPauza").textContent = pauza ? t.wznow : t.pauza; };
   $("m3dPauza").addEventListener("click", () => { pauza = !pauza; przyciskPauzy(); });
   przyciskPauzy();
@@ -187,7 +229,6 @@ async function zbuduj(el, t, $) {
         z.update({ phase: c.phase, amplitude: c.amplitudeRad, length: c.length, displaySeconds: 10 * 3600 + 8 * 60 + c.displaySeconds });
       }
     }
-    if (mixer) mixer.update(krok);
     if (lot) {
       const f = Math.min(1, (teraz - lot.od) / 1300), e = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
       camera.position.lerpVectors(lot.zPoz, lot.doPoz, e);

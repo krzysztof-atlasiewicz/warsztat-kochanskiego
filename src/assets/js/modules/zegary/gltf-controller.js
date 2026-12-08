@@ -136,8 +136,6 @@ export function bindClockGLTF(root, { id } = {}) {
     caseBack: `${p}case_back`,
     backPlate: `${p}movement_back_plate`,
     bridges: `${p}movement_bridges`,
-    cordRight: `${p}driving_cord`,
-    cordLeft: `${p}return_cord`,
     greatWheel: `${p}great_wheel_pivot`,
     intermediateWheel: `${p}intermediate_wheel_pivot`,
     centreWheel: `${p}centre_wheel_pivot`,
@@ -149,9 +147,12 @@ export function bindClockGLTF(root, { id } = {}) {
   const pose = object => base.get(object);
   const beatSeconds = finite(group.userData?.nominalBeatSeconds, id === 'halfseconds' ? .5 : 1);
   const nominalLength = finite(group.userData?.nominalLengthMetres, 9.81 * (beatSeconds / Math.PI) ** 2);
-  const weightHeight = beatSeconds < .75 ? .072 : .090;
-  const weightBaseY = pose(nodes.driveWeight).position[1];
-  const counterBaseY = pose(nodes.counterweight).position[1];
+  // Geometry stored with the model: suspension point, thread length, verge and
+  // crutch-eye heights. Defaults match the 2026 models.
+  const geo = group.userData?.geometry || {};
+  const pivotY = finite(geo.pivotY, 1.08), thread = finite(geo.threadLength, .03);
+  const vergeY = finite(geo.vergeY, 1.1625), forkY = finite(geo.forkY, 1.02);
+  const crownTeeth = finite(geo.crownTeeth, 15);
   let presentation = { doorOpen: 0, cutaway: 0, exploded: 0 };
 
   function setPresentation({ doorOpen = 0, cutaway = 0, exploded = 0 } = {}) {
@@ -173,21 +174,20 @@ export function bindClockGLTF(root, { id } = {}) {
   function update({ time = 0, phase = 0, amplitude = .07, displaySeconds = 0, length = nominalLength, weightDrop = 0 } = {}) {
     const L = Number.isFinite(length) && length > .04 ? length : nominalLength;
     const ph = finite(phase, 0), amp = finite(amplitude, .07), t = finite(displaySeconds, 0);
-    nodes.pendulumPivot.rotation.z = amp * Math.sin(ph);
-    nodes.rod.position.y = -L / 2; nodes.rod.scale.y = L;
+    const angle = amp * Math.sin(ph);
+    nodes.pendulumPivot.rotation.z = angle;
+    nodes.rod.position.y = -(thread + L) / 2; nodes.rod.scale.y = L - thread;
     nodes.bob.position.y = -L; nodes.trimWeight.position.y = -L * .50;
     nodes.secondHand.rotation.z = -TAU * (t % 60) / 60;
     nodes.minuteHand.rotation.z = -TAU * (t % 3600) / 3600;
     nodes.hourHand.rotation.z = -TAU * (t % 43200) / 43200;
     for (let i = 0; i < gearPivots.length; i++) gearPivots[i].rotation.z = TAU * t / turnPeriods[i];
-    nodes.vergePivot.rotation.z = amp * 1.65 * Math.sin(ph);
-    // Independent of wrapped pendulum phase; 60 s / 30 s per revolution.
-    nodes.escapeWheel.rotation.y = TAU * t / (60 * beatSeconds);
-    const drop = clamp(weightDrop, -.08, .11);
-    nodes.driveWeight.position.y = weightBaseY - drop;
-    nodes.counterweight.position.y = counterBaseY + drop * .5;
-    connectCylinder(nodes.cordRight, .047, .930, -.011, .047, nodes.driveWeight.position.y + weightHeight / 2 + .007, .010);
-    connectCylinder(nodes.cordLeft, -.046, .930, -.011, -.046, nodes.counterweight.position.y + .025, .010);
+    // The crutch eye follows the rod at its own height.
+    nodes.vergePivot.rotation.z = Math.asin(clamp((pivotY - forkY) * Math.sin(angle) / (vergeY - forkY), -1, 1));
+    // Two beats per crown tooth: 30 s per turn for seconds, 15 s for half-seconds.
+    nodes.escapeWheel.rotation.y = TAU * t / (2 * crownTeeth * beatSeconds);
+    // The endless cord is static geometry; weightDrop is accepted but not drawn.
+    void weightDrop;
   }
 
   function reset() {
@@ -199,7 +199,7 @@ export function bindClockGLTF(root, { id } = {}) {
     anchors: {
       whole: [0, beatSeconds < .75 ? .88 : .61, .02],
       dial: [0, 1.055, .075], mechanism: [0, 1.065, .010],
-      pendulum: [0, 1.08 - nominalLength * .63, -.015], suspension: [0, 1.08, -.030]
+      pendulum: [0, pivotY - nominalLength * .63, finite(geo.pendulumZ, -.0525)], suspension: [0, pivotY - .015, finite(geo.pendulumZ, -.0525)]
     },
     update, setPresentation, reset
   };

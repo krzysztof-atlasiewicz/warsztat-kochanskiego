@@ -2,6 +2,8 @@
 <div class="m3d" data-modul="modele3d" data-teksty='{{ m | dump }}'>
 <div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}">
   <button type="button" data-m3d="zegary" aria-pressed="true">{{ m.zegary }}</button>
+  <button type="button" data-m3d="sekundowy" aria-pressed="false">{{ m.sekundowy }}</button>
+  <button type="button" data-m3d="polsekundowy" aria-pressed="false">{{ m.polsekundowy }}</button>
   <button type="button" data-m3d="okret" aria-pressed="false">{{ m.okret }}</button>
 </div>
 <p id="m3dOpis" class="dim">{{ m.opis_zegary }}</p>
@@ -9,10 +11,12 @@
 <div id="m3dScena" class="m3d-scena"></div>
 <div id="m3dWycieczka" class="m3d-wycieczka" hidden>
 <p class="dim małe" id="m3dNr" aria-live="polite"></p>
-<h4 id="m3dTytul">{{ m.wycieczka[0].t }}</h4>
-<p id="m3dTekst">{{ m.wycieczka[0].o }}</p>
+<h4 id="m3dTytul">{{ m.wycieczkaS[0].t }}</h4>
+<p id="m3dTekst">{{ m.wycieczkaS[0].o }}</p>
 <p class="row"><button type="button" id="m3dWstecz">{{ m.wstecz }}</button> <button type="button" id="m3dDalej">{{ m.dalej }}</button></p>
-<ol class="m3d-spis" aria-label="{{ m.spisPrzystankow }}">{% for p in m.wycieczka %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
+{% for w in [["sekundowy", m.wycieczkaS], ["polsekundowy", m.wycieczkaP], ["okret", m.wycieczka]] %}
+<ol class="m3d-spis" data-wycieczka="{{ w[0] }}" aria-label="{{ m.spisPrzystankow }}"{% if not loop.first %} hidden{% endif %}>{% for p in w[1] %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
+{% endfor %}
 </div>
 <div id="m3dPanel" hidden>
 <p class="dim małe">{{ m.obsluga }}</p>
@@ -21,7 +25,7 @@
 <div class="ctl"><label for="m3dMiejsce">{{ m.miejsce }}</label>
   <select id="m3dMiejsce"><option value="paris">{{ m.paryz }}</option><option value="cayenne">{{ m.kajenna }}</option></select></div>
 <div class="ctl"><label for="m3dTemp">{{ m.temperatura }}</label><input type="range" id="m3dTemp" min="0" max="40" step="1" value="20"><output id="m3dTempO">20 °C</output></div>
-<div class="ctl"><label><input type="checkbox" id="m3dWnetrze"> {{ m.wnetrze }}</label></div>
+<div class="ctl" id="m3dWnetrzeRzad"><label><input type="checkbox" id="m3dWnetrze"> {{ m.wnetrze }}</label></div>
 <dl class="read" aria-live="polite">
 <div><dt>{{ m.chodS }}</dt><dd id="m3dChodS">—</dd></div>
 <div><dt>{{ m.chodP }}</dt><dd id="m3dChodP">—</dd></div>
