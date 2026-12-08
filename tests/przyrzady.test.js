@@ -704,11 +704,11 @@ describe.skipIf(!zbudowane)("stan początkowy i wznawianie", () => {
     });
   }
 
-  it("legenda karty kursowej nazywa Wyspy Kanaryjskie pełną nazwą", () => {
-    for (const [plik, fraza] of [["_site/pl/wahadlo/index.html", "Wyspy Kanaryjskie"],
-                                 ["_site/en/pendulum/index.html", "Canary Islands"]]) {
+  it("legenda karty kursowej wylicza udokumentowane punkty i nazywa resztę hipotezą", () => {
+    for (const [plik, frazy] of [["_site/pl/wahadlo/index.html", ["Teneryfy", "Cap Blanc (15 marca", "hipotetyczne"]],
+                                 ["_site/en/pendulum/index.html", ["Tenerife", "Cap Blanc (15 March", "hypothetical"]]]) {
       const h = readFileSync(plik, "utf8");
-      expect(h, `${plik}: brak pełnej nazwy wysp`).toContain(fraza);
+      for (const f of frazy) expect(h, `${plik}: brak „${f}” w legendzie`).toContain(f);
     }
     expect(readFileSync("_site/pl/wahadlo/index.html", "utf8"), "została skrócona nazwa")
       .not.toMatch(/Iberii, Kanary/);

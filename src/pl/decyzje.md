@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -614,4 +614,21 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Polityka bezpieczeństwa treści dopuszcza adresy blob: dla obrazów i połączeń, bo tak biblioteka wczytuje tekstury osadzone w plikach modeli.
 
 **Skutek:** nowe akapity i napisy czekają na przegląd pokrycia źródłami.
+
+## 2026-12-08 — Cykl 111: rejs jako eksperyment myślowy, Cap Blanc i Teneryfa, Heweliusz jako hipoteza
+
+**Podstawa:** dwa przeglądy przekazane przez kierownika projektu 8 grudnia 2026: „Zegary Kochańskiego i Gnomon w Wilanowie” oraz „Wahadło i rejs do Kajenny”.
+
+**Rozstrzygnięcie:**
+- Richer wiózł dwa zegary wahadłowe Thureta, sekundowy i półsekundowy (wydanie z 1679 roku, s. 3, odczyt kierownika projektu). Zestawienie wahadła ze sprężyną jest nazwane eksperymentem myślowym już w tytule i opisie nad animacją.
+- Rejs trwał 74 doby, nie 64. Karta kursowa ma dwa nowe punkty: Teneryfę bez daty (list Richera do Cassiniego z 4 maja 1672) i Cap Blanc 15 marca (obserwacja komety). Okręt jest przy Cap Blanc w 36. dobie; odcinki między punktami są oznaczone jako hipotetyczne.
+- Gdy kołysanie zatrzymuje wahadło, model nie liczy już jego dryfu: wskaźnik, karta i rachunek pokazują brak odczytu.
+- Kompensacja zostawia na mecie około 100 km, a nie wynik bliski progu. Próg pół stopnia (około 56 km) opisano jako punkt odniesienia z brytyjskiej ustawy z 1714 roku, nie warunek wyprawy. Współczynniki temperatury i kołysania oraz próg przechyłu nazwano założeniami modelu.
+- Zdanie o niemożności wyznaczenia długości z nieba zastąpiono opisem metody porównania lokalnego południa z czasem portu, ze wzmianką o metodzie odległości księżycowych.
+- Pomiar w Kajennie (s. 66 wydania z 1679 roku) opisano jako pomiar na miejscu, a nie zapis dryfu na morzu ani samodzielny dowód spłaszczenia Ziemi.
+- Daty 1659, 1667 i ok. 1672 oznaczono jako podane przez Kochańskiego w 1685 roku (s. 428–429). Ok. 1672 to spostrzeżenie o sprężystych elementach przy balansie, nie zegarek z płaską sprężyną spiralną, którą Huygens opisał w 1675 roku.
+- Gnomon: zabytek ma trzy tarcze i trzy wskazówki; jeden cień i ściana dokładnie południowa to uproszczenia przyrządu. Udział Heweliusza w zegarze wilanowskim jest hipotezą (znak zapytania w inwentarzu IHN PAN; Targosz wskazała Solskiego według Fijałkowskiego, s. 25).
+- Nowe źródła: richer-1679, richer-1672-cassini, ihnpan-zegar-wilanow, fijalkowski-nowe-spojrzenie, huygens-1675, ustawa-1714, rmg-astronomer-royal. Rekordy sprawdzone; strony e-rara i treść listu do Cassiniego według odczytu kierownika projektu, bo e-rara nie wpuszcza naszych narzędzi, a biblioteka obserwatorium pokazuje sam opis rękopisu.
+
+**Skutek:** rycina komety Heweliusza przy Cap Blanc nie weszła, bo nie dało się otworzyć wskazanego pliku e-rara. Nowe akapity czekają na przegląd pokrycia źródłami.
 

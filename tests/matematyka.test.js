@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { KOCHANSKI, grawitacja, przebiegRejsu, przesun, JAWNY, KLUCZ, REJS,
+import { KOCHANSKI, grawitacja, przebiegRejsu, KOLYSANIE_STOP, PUNKTY, pozycjaDnia, dataDnia, przesun, JAWNY, KLUCZ, REJS,
   uprosc, szyfruj, odszyfruj, najlepszePrzesuniecie, ocenyPrzesuniec }
   from "../src/assets/js/modules/matematyka.js";
 
@@ -46,9 +46,27 @@ describe("rejs", () => {
   });
   it("silniejsze kołysanie pogarsza tylko wahadło", () => {
     const a = przebiegRejsu({ kolysanie: 0 })[REJS.dni];
-    const b = przebiegRejsu({ kolysanie: 14 })[REJS.dni];
+    const b = przebiegRejsu({ kolysanie: KOLYSANIE_STOP - 1 })[REJS.dni];
     expect(b.kmWahadlo).toBeGreaterThan(a.kmWahadlo);
     expect(b.kmSprezyna).toBeCloseTo(a.kmSprezyna, 6);
+  });
+  it("zegar, który stanął, nie daje odczytu ani pozycji", () => {
+    const b = przebiegRejsu({ kolysanie: KOLYSANIE_STOP })[REJS.dni];
+    expect(b.wahadloStoi).toBe(true);
+    expect(b.kmWahadlo).toBeNull();
+    expect(b.dryfWahadlo).toBeNull();
+    expect(b.kmSprezyna).toBeGreaterThan(0);
+  });
+  it("kompensacja nie spełnia progu z ustawy 1714", () => {
+    const z = przebiegRejsu({ kompensacja: true })[REJS.dni].kmSprezyna;
+    expect(z).toBeGreaterThan(56);
+    expect(z).toBeLessThan(150);
+  });
+  it("15 marca okręt jest przy Cap Blanc", () => {
+    expect(dataDnia(PUNKTY.capBlanc.dzien).toISOString().slice(0, 10)).toBe("1672-03-15");
+    const p = pozycjaDnia(PUNKTY.capBlanc.dzien);
+    expect(p.dlugosc).toBeCloseTo(PUNKTY.capBlanc.lon, 6);
+    expect(p.szerokosc).toBeCloseTo(PUNKTY.capBlanc.lat, 6);
   });
 });
 

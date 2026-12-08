@@ -13,13 +13,23 @@ export const REJS = {
   wyplyniecie: "1672-02-08"
 };
 
-// Trasa odtworzona z żeglarskiej praktyki epoki: zejście wzdłuż Półwyspu
-// Iberyjskiego, Wyspy Kanaryjskie, Wyspy Zielonego Przylądka i dopiero stamtąd
-// przejście na zachód pasatem. Nie jest to zapis z dziennika pokładowego.
+// Punkty potwierdzone źródłami: La Rochelle 8 lutego 1672, przejście obok
+// Teneryfy bez zejścia na ląd (bez daty; list Richera do Cassiniego z 4 maja
+// 1672), Cap Blanc 15 marca (obserwacja komety), Kajenna 22 kwietnia.
+// Odcinki między nimi są hipotetyczne — odtworzone z żeglarskiej praktyki
+// epoki, nie z dziennika pokładowego.
+export const PUNKTY = {
+  teneryfa: { lon: -16.1, lat: 28.3, dzien: null },
+  capBlanc: { lon: -17.3, lat: 20.8, dzien: 36 }
+};
 export const TRASA = [
-  [-1.15, 46.16], [-9.5, 43.2], [-14.0, 36.5], [-16.5, 28.5],
-  [-23.5, 15.5], [-32.0, 10.5], [-42.0, 7.0], [-52.33, 4.94]
+  [-1.15, 46.16], [-9.5, 43.2], [-14.0, 36.5],
+  [PUNKTY.teneryfa.lon, PUNKTY.teneryfa.lat],
+  [PUNKTY.capBlanc.lon, PUNKTY.capBlanc.lat],
+  [-18.5, 15.5], [-30.0, 10.0], [-42.0, 7.0], [-52.33, 4.94]
 ];
+// Etapy z datą: indeks punktu trasy i doba rejsu, w której okręt tam był.
+const ETAPY = [[0, 0], [4, PUNKTY.capBlanc.dzien], [TRASA.length - 1, REJS.dni]];
 
 const odcinek = (a, b) => {
   const sr = ((a[1] + b[1]) / 2) * Math.PI / 180;
@@ -31,12 +41,17 @@ const NARASTAJACO = TRASA.reduce((acc, p, i) => {
 }, []);
 export const DLUGOSC_TRASY = NARASTAJACO[NARASTAJACO.length - 1];
 
-// Położenie okrętu w danej dobie: punkt na trasie odłożony proporcjonalnie
-// do przebytej drogi, nie do różnicy szerokości.
+// Położenie okrętu w danej dobie. W obrębie etapu między dwoma datowanymi
+// punktami droga rośnie jednostajnie z czasem, więc 15 marca okręt jest
+// przy Cap Blanc, a 22 kwietnia w Kajennie.
 export function pozycjaDnia(d) {
-  const cel = (Math.min(Math.max(d, 0), REJS.dni) / REJS.dni) * DLUGOSC_TRASY;
-  for (let i = 1; i < TRASA.length; i++) {
-    if (cel <= NARASTAJACO[i] || i === TRASA.length - 1) {
+  const t = Math.min(Math.max(d, 0), REJS.dni);
+  let e = 1;
+  while (e < ETAPY.length - 1 && t > ETAPY[e][1]) e++;
+  const [iA, dA] = ETAPY[e - 1], [iB, dB] = ETAPY[e];
+  const cel = NARASTAJACO[iA] + ((t - dA) / (dB - dA)) * (NARASTAJACO[iB] - NARASTAJACO[iA]);
+  for (let i = iA + 1; i <= iB; i++) {
+    if (cel <= NARASTAJACO[i] || i === iB) {
       const f = (cel - NARASTAJACO[i - 1]) / (NARASTAJACO[i] - NARASTAJACO[i - 1]);
       const g = Math.min(Math.max(f, 0), 1);
       return {
@@ -61,7 +76,15 @@ export function dataDnia(d) {
   return t;
 }
 
+// Od tego przechyłu (w stopniach) przyjmujemy, że wychwyt gubi impuls
+// i wahadło staje. Próg jest założeniem modelu, nie pomiarem z epoki.
+export const KOLYSANIE_STOP = 11;
+
+// Współczynniki temperatury (0,5 s na dobę i stopień dla wahadła, 10,4 dla
+// sprężyny, 0,3 ze skompensowaną sprężyną) i wpływ kołysania to założenia
+// modelu, nie parametry zegarów Richera.
 export function przebiegRejsu({ kolysanie = 5, kompensacja = false } = {}) {
+  const stoi = kolysanie >= KOLYSANIE_STOP;
   const th = ((3 + kolysanie) * Math.PI) / 180;
   const th0 = (3 * Math.PI) / 180;
   const kT = kompensacja ? 0.3 : 10.4;
@@ -74,11 +97,12 @@ export function przebiegRejsu({ kolysanie = 5, kompensacja = false } = {}) {
     const f = 0.4638 * Math.cos((la * Math.PI) / 180);
     wynik.push({
       dzien: d, szerokosc: la, dlugosc: poz.dlugosc, temperatura: tp,
-      kmWahadlo: Math.abs(cp) * f, kmSprezyna: Math.abs(cs) * f,
-      dryfWahadlo: 86400 * ((Math.sqrt(g0 / grawitacja(la)) - 1) + (th * th - th0 * th0) / 16) + 0.5 * (tp - t0),
+      wahadloStoi: stoi,
+      kmWahadlo: stoi ? null : Math.abs(cp) * f, kmSprezyna: Math.abs(cs) * f,
+      dryfWahadlo: stoi ? null : 86400 * ((Math.sqrt(g0 / grawitacja(la)) - 1) + (th * th - th0 * th0) / 16) + 0.5 * (tp - t0),
       dryfSprezyna: kT * (tp - t0)
     });
-    cp += wynik[d].dryfWahadlo;
+    cp += wynik[d].dryfWahadlo ?? 0;
     cs += wynik[d].dryfSprezyna;
   }
   return wynik;
