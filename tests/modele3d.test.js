@@ -38,6 +38,8 @@ describe("żaglowiec 3D w przyrządzie rejsu", () => {
       const t = readFileSync(plik, "utf8");
       expect(t).toContain('id="okret3dPrzelacz"');
       expect(t).toContain('id="okret3d"');
+      const guzik = t.match(/id="okret3dPrzelacz"[^>]*>([^<]*)<\/button>/)?.[1].trim();
+      expect(guzik, "przycisk żaglowca 3D bez napisu").toBeTruthy();
     });
   }
 });
