@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -590,4 +590,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Punkt A14 uzupełniony; zostaje otwarty do decyzji kierownika projektu.
 
 **Skutek:** 25 układów w przyrządzie. Nowe akapity i napisy czekają na przegląd pokrycia źródłami.
+
+## 2026-12-08 — Cykl 109: przyrząd Cyrkiel po recenzji matematycznej
+
+**Podstawa:** recenzja merytoryczna modułu „Cyrkiel” przekazana przez kierownika projektu 8 grudnia 2026. Wyprowadzenie wzoru na długość BD i działanie suwaka uznane za poprawne. Liczby sprawdziliśmy rachunkiem: niedomiar 0,0000593 promienia, przy 150 mm 8,9 µm, przy promieniu Ziemi około 378 m.
+
+**Rozstrzygnięcie:**
+- Wielkość błędu w opisie i w ostatnim kroku wyprowadzenia (PL i EN): „sześćdziesiąt milionowych promienia” zamiast „sześć milionowych”, i odpowiednio wykładnik w wyprowadzeniu.
+- Rysunek: położenia C i D liczone bez zaokrąglania do jednego miejsca po przecinku. Zaokrąglenie robiło z odcinka na rysunku odcinek dłuższy od πr. Etykieta 30° stoi między ramionami kąta. Nowy test pilnuje, że BD na rysunku zgadza się ze wzorem.
+- Źródło historyczne: animacja jest podpisana jako współczesna, równoważna wersja konstrukcji. Według recenzji Kochański prowadzi konstrukcję przez dwie styczne, wynik oznacza IL i uzasadnia trygonometrycznie (s. 397). Uwaga o ostatniej cząstce niewidocznej gołym okiem dotyczy drugiej praktyki liniowej (stosunek 3217 do 1024, s. 398) i została od konstrukcji oddzielona. Usunięta została teza „do wykonania, a nie do rachunku”.
+- „Warsztat w 10 minut” i strony główne: suwak kończy się na 2 m, więc przykład z promieniem Ziemi podany jest osobno.
+
+**Skutek:** zmienione akapity czekają na przegląd pokrycia źródłami.
 
