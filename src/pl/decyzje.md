@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -631,4 +631,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródła: richer-1679, richer-1672-cassini, ihnpan-zegar-wilanow, fijalkowski-nowe-spojrzenie, huygens-1675, ustawa-1714, rmg-astronomer-royal. Rekordy sprawdzone; strony e-rara i treść listu do Cassiniego według odczytu kierownika projektu, bo e-rara nie wpuszcza naszych narzędzi, a biblioteka obserwatorium pokazuje sam opis rękopisu.
 
 **Skutek:** rycina komety Heweliusza przy Cap Blanc nie weszła, bo nie dało się otworzyć wskazanego pliku e-rara. Nowe akapity czekają na przegląd pokrycia źródłami.
+
+## 2026-12-08 — Cykl 112: trop Przypkowskiego do geometrii zegara wilanowskiego
+
+**Podstawa:** wskazówka kierownika projektu z 8 grudnia 2026: maszynopis Tadeusza Przypkowskiego z 1957 roku o rekonstrukcji zegarów słonecznych pałacu w Wilanowie, omówiony przez Rafała Zaczkowskiego (Studia Historiae Scientiarum 19, 2020, s. 101–102).
+
+**Rozstrzygnięcie:**
+- Model zostaje bez zmian do czasu zdobycia maszynopisu i wykresów z Jędrzejowa (decyzja kierownika projektu).
+- Pozycja A1 dostała trzy ustalenia: ekspertyza Przypkowskiego i porównanie jego wykresów z odsłoniętymi resztkami pierwotnych linii; oznaczenie ARP 4 jako zespołu Archiwum Rodziny Przypkowskich, nie sygnatury maszynopisu; odczyt 16 po lewej i 8 po prawej na fotografii z 2006 roku, wspierający układ włoska po lewej, babilońska po prawej.
+- Strona Gnomonu (PL i EN) wskazuje ekspertyzę z 1957 roku jako punkt wyjścia do rekonstrukcji i odnotowuje wątpliwość chronologiczną hipotezy Targosz: druk Solskiego z wykresem z 1686 roku, zegar około 1684.
+- Nowe źródło: zaczkowski-2020, sprawdzone.
+
+**Skutek:** A1 pozostaje otwarta; następny krok to kopia maszynopisu z Jędrzejowa.
 
