@@ -10,6 +10,9 @@ layout: layouts/base.njk
   <div class="zakladki" role="tablist" aria-label="{{ z.opis }}">
     <button type="button" role="tab" id="z-przyrzad" aria-controls="k-przyrzad" aria-selected="true">{{ z[kartaPierwsza] if kartaPierwsza else z.przyrzad }}</button>
     <button type="button" role="tab" id="z-wiemy" aria-controls="k-wiemy" aria-selected="false">{{ z.wiemy }}</button>
+    {%- if modele3d %}
+    <button type="button" role="tab" id="z-modele" aria-controls="k-modele" aria-selected="false">{{ z.modele }}</button>
+    {%- endif %}
     <button type="button" role="tab" id="z-pytania" aria-controls="k-pytania" aria-selected="false">{{ z.pytania }} <span class="licznik">{{ (para | pytaniaMiejsca) | length }}</span></button>
   </div>
   {{ content | safe }}

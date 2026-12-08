@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -602,4 +602,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - „Warsztat w 10 minut” i strony główne: suwak kończy się na 2 m, więc przykład z promieniem Ziemi podany jest osobno.
 
 **Skutek:** zmienione akapity czekają na przegląd pokrycia źródłami.
+
+## 2026-12-08 — Cykl 110: modele 3D na stronie Wahadła
+
+**Podstawa:** dwie paczki modeli 3D przekazane przez kierownika projektu 8 grudnia 2026 z prośbą o uwzględnienie ich na stronie Wahadła: „Zegary Richera” (dwa zegary Thureta, sekundowy i półsekundowy, z prostym modelem chodu) i „Dwa zegary na jednym okręcie” (poglądowy żaglowiec z zegarem wahadłowym i balansowym).
+
+**Rozstrzygnięcie:**
+- Nowa zakładka „Modele 3D” na stronie Wahadła (PL i EN). Modele i biblioteka Three.js wczytują się dopiero na żądanie widza, więc strona nie traci na szybkości.
+- Zegary chodzą według dołączonego modelu chodu: regulacja w Paryżu przy 20 °C, wybór Paryża albo Kajenny i temperatury od 0 do 40 °C.
+- Tekst mówi wprost, że oba modele są nasze, że wygląd zegarów Richera nie jest znany i że żaglowiec jest poglądowy. Wzór zegara, zachowany egzemplarz Thureta w Rijksmuseum Boerhaave (nr inw. V09854), wszedł do rejestru źródeł po sprawdzeniu katalogu. Wzmianka o parze zegarów w wydaniu relacji Richera z 1679 roku jest oznaczona jako niesprawdzona w skanie.
+- Polityka bezpieczeństwa treści dopuszcza adresy blob: dla obrazów i połączeń, bo tak biblioteka wczytuje tekstury osadzone w plikach modeli.
+
+**Skutek:** nowe akapity i napisy czekają na przegląd pokrycia źródłami.
 

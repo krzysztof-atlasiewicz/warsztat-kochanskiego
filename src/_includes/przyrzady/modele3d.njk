@@ -1,0 +1,24 @@
+{% set m = i18n[jezyk].m3d %}
+<div class="m3d" data-modul="modele3d" data-teksty='{{ m | dump }}'>
+<div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}">
+  <button type="button" data-m3d="zegary" aria-pressed="true">{{ m.zegary }}</button>
+  <button type="button" data-m3d="okret" aria-pressed="false">{{ m.okret }}</button>
+</div>
+<p id="m3dOpis" class="dim">{{ m.opis_zegary }}</p>
+<p class="row"><button type="button" id="m3dStart">{{ m.start }}</button> <span id="m3dStan" class="dim" aria-live="polite"></span></p>
+<div id="m3dScena" class="m3d-scena"></div>
+<div id="m3dPanel" hidden>
+<p class="dim małe">{{ m.obsluga }}</p>
+<p class="row"><button type="button" id="m3dPauza">{{ m.pauza }}</button></p>
+<div id="m3dSterowanie">
+<div class="ctl"><label for="m3dMiejsce">{{ m.miejsce }}</label>
+  <select id="m3dMiejsce"><option value="paris">{{ m.paryz }}</option><option value="cayenne">{{ m.kajenna }}</option></select></div>
+<div class="ctl"><label for="m3dTemp">{{ m.temperatura }}</label><input type="range" id="m3dTemp" min="0" max="40" step="1" value="20"><output id="m3dTempO">20 °C</output></div>
+<div class="ctl"><label><input type="checkbox" id="m3dWnetrze"> {{ m.wnetrze }}</label></div>
+<dl class="read" aria-live="polite">
+<div><dt>{{ m.chodS }}</dt><dd id="m3dChodS">—</dd></div>
+<div><dt>{{ m.chodP }}</dt><dd id="m3dChodP">—</dd></div>
+</dl>
+</div>
+</div>
+</div>
