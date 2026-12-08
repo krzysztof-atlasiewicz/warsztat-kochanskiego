@@ -3,6 +3,23 @@
 // Three.js i pliki modeli ważą kilka megabajtów, więc nic nie wczytujemy,
 // dopóki widz sam o to nie poprosi.
 
+// Przystanki wycieczki po żaglowcu: cel i położenie kamery w układzie modelu
+// (+X rufa, −X dziób, +Y w górę) oraz to, czy kabina ma być odsłonięta.
+// Wnętrze oglądamy bez żagli, lin i masztów, żeby nie zasłaniały zegarów.
+const PRZYSTANKI = [
+  { cel: [-1.1, 4.6, 0], kamera: [-13.6, 10.6, 17.8], wnetrze: false },
+  { cel: [-6.4, 3.0, 0], kamera: [-14.2, 5.6, 8.4], wnetrze: false },
+  { cel: [-1.4, 2.2, 0], kamera: [-7.4, 5.6, 5.2], wnetrze: false },
+  { cel: [-1.6, 6.2, 0], kamera: [-6.4, 7.6, 19.5], wnetrze: false },
+  { cel: [4.4, 3.3, 0], kamera: [11.6, 5.4, 7.4], wnetrze: false },
+  { cel: [4.15, 3.04, 0], kamera: [-0.25, 5.55, 5.3], wnetrze: true },
+  { cel: [4.76, 3.12, -0.67], kamera: [2.08, 3.35, -1.03], wnetrze: true },
+  { cel: [4.77, 3.13, 0.67], kamera: [2.08, 3.35, 0.96], wnetrze: true },
+  { cel: [3.6, 2.57, 0.05], kamera: [1.55, 4.65, 2.65], wnetrze: true }
+];
+const UKRYWANE_WE_WNETRZU = ["CanvasSails", "StandingAndRunningRigging", "MastsAndYards",
+  "CabinRoof", "CabinStarboardWall", "CabinPortWall", "CabinFrontWall"];
+
 const MODELE = {
   zegary: "/assets/modele/dwa_zegary_thureta.glb",
   okret: "/assets/modele/zaglowiec_zegary.glb"
@@ -21,6 +38,7 @@ export default function init(el) {
       $("m3dOpis").textContent = t["opis_" + wybor] || "";
       $("m3dSterowanie").hidden = wybor !== "zegary";
       if (scena) scena.wczytaj(wybor);
+      else $("m3dWycieczka").hidden = true;
     });
   }
 
@@ -74,7 +92,7 @@ async function zbuduj(el, t, $) {
 
   const loader = new GLTFLoader();
   const cache = {};
-  let biezacy = null, zegary = null, mixer = null;
+  let biezacy = null, zegary = null, mixer = null, lot = null, nrPrzystanku = 0;
   const sim = createSimulation({ timeScale: 1 });
   const ruchOgraniczony = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   let pauza = !!ruchOgraniczony;
@@ -104,10 +122,36 @@ async function zbuduj(el, t, $) {
       mixer = new THREE.AnimationMixer(g.scene);
       for (const clip of g.animations) mixer.clipAction(clip).play();
     }
-    kadruj(biezacy);
+    $("m3dWycieczka").hidden = nazwa !== "okret";
+    if (nazwa === "okret") przystanek(nrPrzystanku, true);
+    else { lot = null; kadruj(biezacy); }
     $("m3dStan").textContent = "";
     $("m3dPanel").hidden = false;
   }
+
+  // ── wycieczka po żaglowcu ──────────────────────────────────────────────
+  const lista = t.wycieczka || [];
+  function przystanek(i, odRazu = false) {
+    nrPrzystanku = Math.max(0, Math.min(PRZYSTANKI.length - 1, i));
+    const p = PRZYSTANKI[nrPrzystanku], tekst = lista[nrPrzystanku] || {};
+    const model = cache.okret?.scene;
+    if (model) for (const n of UKRYWANE_WE_WNETRZU) { const o = model.getObjectByName(n); if (o) o.visible = !p.wnetrze; }
+    $("m3dNr").textContent = String(t.przystanek || "").replace("{n}", nrPrzystanku + 1).replace("{z}", PRZYSTANKI.length);
+    $("m3dTytul").textContent = tekst.t || "";
+    $("m3dTekst").textContent = tekst.o || "";
+    $("m3dWstecz").disabled = nrPrzystanku === 0;
+    $("m3dDalej").disabled = nrPrzystanku === PRZYSTANKI.length - 1;
+    for (const b of el.querySelectorAll("[data-przystanek]")) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanek) === nrPrzystanku));
+    const cel = new THREE.Vector3(...p.cel), poz = new THREE.Vector3(...p.kamera);
+    if (camera.aspect < 1.2 && !p.wnetrze) poz.sub(cel).multiplyScalar(1.35).add(cel);
+    camera.near = p.wnetrze ? 0.02 : 0.1; camera.far = 400; camera.updateProjectionMatrix();
+    controls.minDistance = p.wnetrze ? 0.35 : 3; controls.maxDistance = p.wnetrze ? 12 : 70;
+    if (odRazu || ruchOgraniczony) { camera.position.copy(poz); controls.target.copy(cel); lot = null; controls.update(); }
+    else lot = { od: performance.now(), zPoz: camera.position.clone(), zCel: controls.target.clone(), doPoz: poz, doCel: cel };
+  }
+  $("m3dWstecz").addEventListener("click", () => przystanek(nrPrzystanku - 1));
+  $("m3dDalej").addEventListener("click", () => przystanek(nrPrzystanku + 1));
+  for (const b of el.querySelectorAll("[data-przystanek]")) b.addEventListener("click", () => przystanek(Number(b.dataset.przystanek)));
 
   const srodowisko = () => {
     const miejsce = $("m3dMiejsce").value;
@@ -144,6 +188,12 @@ async function zbuduj(el, t, $) {
       }
     }
     if (mixer) mixer.update(krok);
+    if (lot) {
+      const f = Math.min(1, (teraz - lot.od) / 1300), e = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
+      camera.position.lerpVectors(lot.zPoz, lot.doPoz, e);
+      controls.target.lerpVectors(lot.zCel, lot.doCel, e);
+      if (f >= 1) lot = null;
+    }
     controls.update();
     renderer.render(scene, camera);
   });
