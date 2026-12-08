@@ -1,7 +1,7 @@
 {
   "faza": "A",
   "wersja": "1.0",
-  "cykl": 117,
+  "cykl": 119,
   "bramka": {
     "id": "GA",
     "warunki": [
@@ -10,14 +10,14 @@
         "opis": "Redaktor merytoryczny zaakceptował całość tekstu",
         "typ": "ludzki",
         "spelniony": true,
-        "ostatniWynik": "spełniony: autorecenzja kierownika projektu, potwierdzona 3 grudnia 2026 (cykl 88)"
+        "ostatniWynik": "spełniony"
       },
       {
         "id": "GA2",
         "opis": "Żadne twierdzenie o pierwszeństwie bez zastrzeżenia",
         "typ": "ludzki",
         "spelniony": true,
-        "ostatniWynik": "spełniony: potwierdzenie kierownika projektu, 3 grudnia 2026 (cykl 87)"
+        "ostatniWynik": "spełniony"
       },
       {
         "id": "GA3",
@@ -112,5 +112,5 @@
       }
     ]
   },
-  "ostatniCykl": "2026-10-11"
+  "ostatniCykl": "2026-12-08"
 }

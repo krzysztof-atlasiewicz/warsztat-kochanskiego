@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -694,3 +694,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** poprawione źródło modelu i skrypt kontroli lin są w plikach projektu (warsztat/modele/zaglowiec-zrodlo). Nowe opisy czekają na przegląd pokrycia źródłami.
 
+
+## 2026-12-08 — Cykl 118: zegary Thureta bez przenikań, z wycieczkami, te same na statku
+
+**Podstawa:** uwaga kierownika projektu z 8 grudnia 2026, że wahadła przenikają przez obudowę, z prośbą, by zegary były jak najbliższe zegarowi Thureta, miały własne wycieczki i były takie same na statku i osobno.
+
+**Rozstrzygnięcie:**
+- Automatyczna kontrola geometrii sprawdza każdą parę części przy wychyleniu wahadła do 12°. W starym modelu pręt wahadła i sznury przechodziły przez pełne dno skrzynki, widełki tkwiły w pręcie i w zawieszeniu, wskazówka minutowa leżała w jednej płaszczyźnie z sekundową, a osie kół wychodziły przez tylną ściankę. Po poprawce zostały tylko połączenia zamierzone, na przykład oś w kole albo most zawieszenia przykręcony do tylnej ścianki.
+- Dno skrzynki ma dwie szczeliny: na wahadło i na sznur. Wahadło wisi za tylną płytą mechanizmu, na podwójnej nici między łukami cykloidalnymi, a pręt zaczyna się poniżej łuków. Widełki przechodzą przez tylną płytę i obejmują pręt podłużnym otworem; ich wychylenie wynika z położenia pręta.
+- Szczegóły mechanizmu wzięto z opisu zegara w „Horologium oscillatorium” Huygensa z 1673 roku (nowe źródło huygens-1673): koło koronowe z piętnastoma zębami, widełki z podłużnym otworem, podwójna nić, sznur bez końca z ciężarem na krążku, przeciwciężarem i kolczastym kołem do nakręcania. Katalog zegara Thureta z Lejdy podaje wychwyt wrzecionowy i taki napęd; dopisano to do opisu źródła boerhaave-v09854.
+- W zakładce „Modele 3D” są trzy wycieczki: zegar sekundowy (8 przystanków), zegar półsekundowy (7) i żaglowiec (9). Na przystankach zegarów otwierają się drzwiczki, odchyla tarcza albo znika tylna ścianka.
+- W kabinie żaglowca zamiast poglądowego zegara wahadłowego i zegara z balansem wiszą te same dwa modele zegarów Thureta, prowadzone tą samą symulacją co osobne zegary. Opisy przystanków i notka pod modelem mówią, że miejsce zegarów na statku jest nasze.
+
+**Skutek:** źródła modeli i skrypt kontroli przenikań są w plikach projektu (warsztat/modele/zegary-zrodlo). Nowe opisy czekają na przegląd pokrycia źródłami.

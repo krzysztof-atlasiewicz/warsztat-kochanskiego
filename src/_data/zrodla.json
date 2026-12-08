@@ -409,7 +409,7 @@
     "url": "https://mmb-apw.adlibhosting.com/Details/collect/16092",
     "licencja": "dane katalogowe muzeum — serwis tylko odsyła, nie przejmuje fotografii",
     "frazy": [],
-    "uwaga": "Zabytek, nie źródło o wyprawie Richera. Katalog (sprawdzony 8 XII 2026): tarcza z napisem THVRET A PARIS, wahadło sekundowe zawieszone między dwoma łukami cykloidalnymi, skrzynka prawdopodobnie nie oryginalna. Wzór dla modelu 3D; nie wiadomo, czy to jeden z zegarów Richera."
+    "uwaga": "Zabytek, nie źródło o wyprawie Richera. Katalog (sprawdzony 8 XII 2026): tarcza z napisem THVRET A PARIS, wahadło sekundowe zawieszone między dwoma łukami cykloidalnymi, skrzynka prawdopodobnie nie oryginalna; wychwyt wrzecionowy (spillegang), napęd ze sznurem Huygensa i luźnym kołem do nakręcania, chód jednej doby. Wzór dla modelu 3D; nie wiadomo, czy to jeden z zegarów Richera."
   },
   "richer-1679": {
     "autor": "Jean Richer",
@@ -458,6 +458,18 @@
     "licencja": "skan udostępniony przez muzeum — serwis tylko odsyła",
     "frazy": [],
     "uwaga": "Sprawdzone 8 XII 2026. Na s. 25 autor referuje pogląd Karoliny Targosz („Jan III Sobieski mecenasem nauk i uczonych”, 1991): konsultantem Kochańskiego przy zegarze był nie Heweliusz, „jak sądziliśmy dotąd”, lecz ks. Stanisław Solski, a rysunek zegara wzorowano na wykresie z „Geometry polskiego”. Rok tomu nie jest czytelny w warstwie tekstowej skanu."
+  },
+  "huygens-1673": {
+    "autor": "Christiaan Huygens",
+    "tytul": "Horologium oscillatorium, część I: opis zegara (Oeuvres complètes, t. XVIII)",
+    "w": "Oeuvres complètes de Christiaan Huygens, t. XVIII, 1934, w bibliotece cyfrowej DBNL",
+    "rok": 1673,
+    "strony": "93–98",
+    "instytucja": "DBNL",
+    "url": "https://www.dbnl.org/tekst/huyg003oeuv18_01/huyg003oeuv18_01_0012.php",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Sprawdzone 8 XII 2026 (tekst łaciński z przekładem francuskim). Koło wychwytowe z piętnastoma zębami („dentes quindecim”), widełki z podłużnym otworem obejmującym żelazny pręt wahadła, podwójna nić między łukami, sznur bez końca z ciężarem na krążku i kolczastym krążkiem do nakręcania. Wzór szczegółów mechanizmu w modelach 3D zegarów Thureta; nie opis zegarów Richera."
   },
   "huygens-1675": {
     "autor": "Christiaan Huygens",
