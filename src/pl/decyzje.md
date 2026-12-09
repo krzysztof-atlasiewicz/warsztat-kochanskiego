@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -707,3 +707,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - W kabinie żaglowca zamiast poglądowego zegara wahadłowego i zegara z balansem wiszą te same dwa modele zegarów Thureta, prowadzone tą samą symulacją co osobne zegary. Opisy przystanków i notka pod modelem mówią, że miejsce zegarów na statku jest nasze.
 
 **Skutek:** źródła modeli i skrypt kontroli przenikań są w plikach projektu (warsztat/modele/zegary-zrodlo). Nowe opisy czekają na przegląd pokrycia źródłami.
+
+## 2026-12-09 — Cykl 119: przekładnia zegarów zazębia się naprawdę, menu wycieczek zależy od modelu
+
+**Podstawa:** uwagi kierownika projektu z 9 grudnia 2026: koła zębate modelu zegara się nie stykają, a dolne menu przystanków powinno zależeć od wybranego modelu.
+
+**Rozstrzygnięcie:**
+- Przekładnię zbudowano od nowa według stosunków obrotów u Huygensa (1673): koło wielkie raz na 12 godzin ze wskazówką godzinową, koło pośrednie, koło środkowe raz na godzinę ze wskazówką minutową, koło F dziesięć razy na godzinę, koło sekundowe raz na minutę z sekundnikiem, a na nim koło z zębami po boku, które przez zębnik obraca koło koronowe raz na 30 sekund (w zegarze półsekundowym raz na 15). Każda para koła i zębnika stoi w odległości, przy której koła podziałowe się stykają, a kąty spoczynkowe dobrano tak, by ząb trafiał w przerwę. Liczby zębów są nasze.
+- Kontrola geometrii przeszła 694 położenia przekładni w ciągu dwóch minut chodu bez żadnego przenikania zębów. Sznur przeciwciężaru odsunięto od ciężaru napędowego, bo w nowym układzie dotykał go.
+- Lista przystanków pod modelem pokazuje tylko wycieczkę wybranego modelu; poprzednio styl strony odkrywał wszystkie trzy listy naraz.
+- Opisy przystanków „Mechanizm” i zdanie pod modelem mówią teraz, że koła zazębiają się naprawdę, a liczby zębów są nasze.
+
+**Skutek:** źródła i skrypty kontroli (także nowy test zazębienia w czasie) są w plikach projektu (warsztat/modele/zegary-zrodlo).

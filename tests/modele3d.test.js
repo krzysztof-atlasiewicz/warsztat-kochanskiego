@@ -42,6 +42,17 @@ describe("wycieczki po modelach", () => {
   }
 });
 
+// Pod modelem widać tylko listę przystanków wybranej wycieczki.
+describe("lista przystanków zależy od modelu", () => {
+  it("styl nie odkrywa list z atrybutem hidden", () => expect(readFileSync("src/assets/css/site.css", "utf8")).toContain(".m3d-spis[hidden]{display:none}"));
+  it("na starcie widoczna jest jedna lista", () => {
+    const t = readFileSync("_site/pl/wahadlo/index.html", "utf8");
+    const listy = [...t.matchAll(/<ol class="m3d-spis"[^>]*>/g)].map((m) => m[0]);
+    expect(listy).toHaveLength(3);
+    expect(listy.filter((l) => !/ hidden/.test(l))).toHaveLength(1);
+  });
+});
+
 // Żaglowiec i osobny plik zegarów mają te same dwa zegary Thureta.
 describe("zegary na statku i osobno są te same", () => {
   const wezly = (f) => {
