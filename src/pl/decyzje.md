@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -719,3 +719,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Opisy przystanków „Mechanizm” i zdanie pod modelem mówią teraz, że koła zazębiają się naprawdę, a liczby zębów są nasze.
 
 **Skutek:** źródła i skrypty kontroli (także nowy test zazębienia w czasie) są w plikach projektu (warsztat/modele/zegary-zrodlo).
+
+## 2026-12-09 — Cykl 120: przezroczysta tylna płyta mechanizmu zegarów
+
+**Kontekst:** po odchyleniu tarczy mosiężne koła zlewały się z mosiężną tylną płytą mechanizmu.
+
+**Decyzja:**
+- Tylna płyta mechanizmu w obu zegarach Thureta, w osobnym pliku i na żaglowcu, jest teraz przezroczysta jak pleksi, z jaśniejszą krawędzią. Za nią widać ciemne wnętrze skrzynki i wahadło.
+- W opisach przystanków „Mechanizm” i w zdaniu pod modelem dopisano, że to zabieg dla przejrzystości, a w zegarze płyta była mosiężna.
+
+**Skutek:** geometria się nie zmieniła, kontrola przenikania i zazębienia pozostaje ważna.
