@@ -85,53 +85,15 @@ export default function init(el) {
 }
 
 async function zbuduj(el, t, $) {
-  const THREE = await import("../vendor/three/three.module.js");
-  const { GLTFLoader } = await import("../vendor/three/GLTFLoader.js");
-  const { OrbitControls } = await import("../vendor/three/OrbitControls.js");
-  const { RoomEnvironment } = await import("../vendor/three/RoomEnvironment.js");
+  const { utworzScene } = await import("./scena3d.js");
   const { bindClockGLTF } = await import("./zegary/gltf-controller.js");
   const { createSimulation, LOCATIONS } = await import("./zegary/simulation.js");
+  const { scene, loader, kadruj, lec, naKlatke, ruchOgraniczony } = await utworzScene($("m3dScena"), t.scenaOpis);
 
-  const pole = $("m3dScena");
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-  renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  pole.append(renderer.domElement);
-  renderer.domElement.setAttribute("aria-label", t.scenaOpis);
-  renderer.domElement.setAttribute("role", "img");
-
-  const scene = new THREE.Scene();
-  const pmrem = new THREE.PMREMGenerator(renderer);
-  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.add(new THREE.HemisphereLight(0xffffff, 0x8a7a60, 0.6));
-  const camera = new THREE.PerspectiveCamera(35, 1, 0.01, 1000);
-  const controls = new OrbitControls(camera, renderer.domElement);
-  controls.enableDamping = true;
-
-  const rozmiar = () => {
-    const w = pole.clientWidth, h = Math.max(320, Math.round(w * 0.62));
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h; camera.updateProjectionMatrix();
-  };
-  new ResizeObserver(rozmiar).observe(pole);
-  rozmiar();
-
-  const loader = new GLTFLoader();
   const cache = {};
-  let biezacy = null, zegary = null, lot = null, nrPrzystanku = 0;
+  let biezacy = null, zegary = null, nrPrzystanku = 0;
   const sim = createSimulation({ timeScale: 1 });
-  const ruchOgraniczony = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-  let pauza = !!ruchOgraniczony;
-
-  const kadruj = (obj) => {
-    const box = new THREE.Box3().setFromObject(obj);
-    const c = box.getCenter(new THREE.Vector3()), r = box.getSize(new THREE.Vector3()).length() / 2;
-    const d = r / Math.sin((camera.fov * Math.PI) / 360);
-    camera.near = d / 100; camera.far = d * 10; camera.updateProjectionMatrix();
-    camera.position.set(c.x + d * 0.35, c.y + d * 0.2, c.z + d * 0.9);
-    controls.target.copy(c); controls.update();
-  };
+  let pauza = ruchOgraniczony;
 
   async function wczytaj(wybor) {
     const nazwa = PLIK[wybor];
@@ -154,7 +116,7 @@ async function zbuduj(el, t, $) {
     for (const ol of el.querySelectorAll("[data-wycieczka]")) ol.hidden = ol.dataset.wycieczka !== wybor;
     $("m3dWnetrzeRzad").hidden = wybor !== "zegary";
     if (trasa) { nrPrzystanku = pamiec[wybor] || 0; przystanek(nrPrzystanku, true); }
-    else { lot = null; pokazWnetrze(); widokOkretu(false); kadruj(biezacy); }
+    else { pokazWnetrze(); widokOkretu(false); kadruj(biezacy); }
     $("m3dStan").textContent = "";
     $("m3dPanel").hidden = false;
   }
@@ -187,13 +149,12 @@ async function zbuduj(el, t, $) {
     $("m3dWstecz").disabled = nrPrzystanku === 0;
     $("m3dDalej").disabled = nrPrzystanku === trasa.length - 1;
     for (const b of el.querySelectorAll(`[data-wycieczka="${model}"] [data-przystanek]`)) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanek) === nrPrzystanku));
-    const cel = new THREE.Vector3(...p.cel), poz = new THREE.Vector3(...p.kamera);
     const blisko = okret ? p.wnetrze : true;
-    if (camera.aspect < 1.2 && (!okret || !p.wnetrze)) poz.sub(cel).multiplyScalar(1.3).add(cel);
-    camera.near = okret ? (p.wnetrze ? 0.02 : 0.1) : 0.005; camera.far = okret ? 400 : 30; camera.updateProjectionMatrix();
-    controls.minDistance = okret ? (blisko ? 0.35 : 3) : 0.05; controls.maxDistance = okret ? (blisko ? 12 : 70) : 6;
-    if (odRazu || ruchOgraniczony) { camera.position.copy(poz); controls.target.copy(cel); lot = null; controls.update(); }
-    else lot = { od: performance.now(), zPoz: camera.position.clone(), zCel: controls.target.clone(), doPoz: poz, doCel: cel };
+    lec(p.cel, p.kamera, {
+      odRazu, odsun: !okret || !p.wnetrze,
+      near: okret ? (p.wnetrze ? 0.02 : 0.1) : 0.005, far: okret ? 400 : 30,
+      minDistance: okret ? (blisko ? 0.35 : 3) : 0.05, maxDistance: okret ? (blisko ? 12 : 70) : 6
+    });
   }
   $("m3dWstecz").addEventListener("click", () => przystanek(nrPrzystanku - 1));
   $("m3dDalej").addEventListener("click", () => przystanek(nrPrzystanku + 1));
@@ -219,26 +180,13 @@ async function zbuduj(el, t, $) {
   przyciskPauzy();
   srodowisko();
 
-  let poprzedni = performance.now();
-  renderer.setAnimationLoop((teraz) => {
-    const dt = Math.min(0.1, (teraz - poprzedni) / 1000);
-    poprzedni = teraz;
-    const krok = pauza || document.hidden ? 0 : dt;
-    if (zegary) {
-      const s = sim.step(krok);
-      for (const [id, z] of Object.entries(zegary)) {
-        const c = s.clocks[id];
-        z.update({ phase: c.phase, amplitude: c.amplitudeRad, length: c.length, displaySeconds: 10 * 3600 + 8 * 60 + c.displaySeconds });
-      }
+  naKlatke((dt) => {
+    if (!zegary) return;
+    const s = sim.step(pauza ? 0 : dt);
+    for (const [id, z] of Object.entries(zegary)) {
+      const c = s.clocks[id];
+      z.update({ phase: c.phase, amplitude: c.amplitudeRad, length: c.length, displaySeconds: 10 * 3600 + 8 * 60 + c.displaySeconds });
     }
-    if (lot) {
-      const f = Math.min(1, (teraz - lot.od) / 1300), e = f < 0.5 ? 4 * f * f * f : 1 - Math.pow(-2 * f + 2, 3) / 2;
-      camera.position.lerpVectors(lot.zPoz, lot.doPoz, e);
-      controls.target.lerpVectors(lot.zCel, lot.doCel, e);
-      if (f >= 1) lot = null;
-    }
-    controls.update();
-    renderer.render(scene, camera);
   });
 
   return { wczytaj };
