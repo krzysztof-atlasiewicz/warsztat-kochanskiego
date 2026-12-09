@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -777,3 +777,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zakładka stoi po „Co wiemy”, tak jak na stronie Wahadła.
 
 **Skutek:** następny cykl doda pochylnię z magnesem i młyn ze śrubą.
+
+## 2026-12-09 — Cykl 125: modele 3D pochylni z magnesem i młyna ze śrubą
+
+**Kontekst:** trzeci cykl wdrożenia modeli perpetuum mobile w 3D, po rdzeniu przeglądarki i kole z ciężarami.
+
+**Decyzja:**
+- Zakładka „Modele 3D” na stronie Perpetuum ma teraz trzy modele: koło, pochylnię z magnesem (siedem przystanków) i młyn ze śrubą Archimedesa (osiem przystanków), po polsku i angielsku.
+- Pochylnia ma te same wymiary co w przyrządzie. Ostatni przystanek mówi, że ruch kuli przy magnesie jest jakościowy, a siłę magnesu zmienia się w przyrządzie.
+- Młyn ma przykładowe sprawności (koło 72 %, przekładnia 90 %, pompowanie 60 %, mielenie 15 % napędu). Przyrząd zostaje przy swoich wartościach domyślnych, a opis pod modelem i ostatni przystanek mówią o tej różnicy.
+- Opis pod modelami podaje strony Wilkinsa i zakres kontroli geometrii wszystkich trzech modeli.
+
+**Skutek:** wdrożenie modeli perpetuum mobile w 3D jest zakończone. Źródła modeli i raporty kontroli są w plikach projektu (warsztat/modele/perpetuum-zrodlo).

@@ -2,6 +2,8 @@
 <div class="m3d" data-modul="perpetuum3d" data-teksty='{{ m | dump }}'>
 <div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}">
   <button type="button" data-p3d="kolo" aria-pressed="true">{{ m.kolo }}</button>
+  <button type="button" data-p3d="pochylnia" aria-pressed="false">{{ m.pochylnia }}</button>
+  <button type="button" data-p3d="mlyn" aria-pressed="false">{{ m.mlyn }}</button>
 </div>
 <p id="p3dOpis" class="dim">{{ m.opis_kolo }}</p>
 <p class="row"><button type="button" id="p3dStart">{{ m.start }}</button> <span id="p3dStan" class="dim" aria-live="polite"></span></p>
@@ -11,7 +13,7 @@
 <h4 id="p3dTytul">{{ m.wycieczkaKolo[0].t }}</h4>
 <p id="p3dTekst">{{ m.wycieczkaKolo[0].o }}</p>
 <p class="row"><button type="button" id="p3dWstecz">{{ m.wstecz }}</button> <button type="button" id="p3dDalej">{{ m.dalej }}</button></p>
-{% for w in [["kolo", m.wycieczkaKolo]] %}
+{% for w in [["kolo", m.wycieczkaKolo], ["pochylnia", m.wycieczkaPochylnia], ["mlyn", m.wycieczkaMlyn]] %}
 <ol class="m3d-spis" data-wycieczka-p3d="{{ w[0] }}" aria-label="{{ m.spisPrzystankow }}"{% if not loop.first %} hidden{% endif %}>{% for p in w[1] %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
 {% endfor %}
 </div>
