@@ -1,0 +1,161 @@
+// Modele 3D na stronie Perpetuum: nasze rekonstrukcje maszyn opisanych przez
+// Worcestera i Wilkinsa. Każdy plik GLB ma dwa klipy: „zamysl” (obieg, jaki
+// przewidywał projekt, wymuszony dla objaśnienia) i „rzeczywistosc”
+// (zamieranie ruchu przy przyjętych założeniach). Faza 0–1 to ułamek klipu.
+// Przystanek: cel i położenie kamery w metrach (+Y w górę, widok od +Z),
+// części do ukrycia, faza, wariant i czy ruch ma się toczyć.
+const MODELE = {
+  kolo: {
+    plik: "/assets/modele/perpetuum_kolo.glb", teksty: "wycieczkaKolo",
+    kamera: { near: 0.05, far: 200, minDistance: 0.6, maxDistance: 30 },
+    trasa: [
+      { cel: [0, 2.65, 0], kamera: [0.5, 3.35, 9.4], faza: 0, wariant: "zamysl", ruch: false },
+      { cel: [0, 2.78, 0.95], kamera: [1.2, 3.25, 3.4], faza: 0, wariant: "zamysl", ruch: false },
+      { cel: [2.09, 3.49, 0.34], kamera: [2.82, 3.78, 1.66], faza: 0, wariant: "zamysl", ruch: false },
+      { cel: [1.91, 2.8, 0.2], kamera: [4.5, 3.1, 4.7], faza: 0.06, wariant: "zamysl", ruch: false },
+      { cel: [-1.9, 2.9, 0.1], kamera: [-4.3, 3.55, 4.7], faza: 0.06, wariant: "zamysl", ruch: false },
+      { cel: [0, 2.7, 0], kamera: [0.45, 3.3, 9.8], faza: 0, wariant: "zamysl", ruch: true },
+      { cel: [0, 2.7, 0], kamera: [0, 3.15, 9.4], faza: 0.13, wariant: "zamysl", ruch: false },
+      { cel: [0, 2.7, 0], kamera: [4.5, 3.9, 8.8], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  }
+};
+
+export default function init(el) {
+  const t = JSON.parse(el.dataset.teksty || "{}");
+  const $ = (id) => el.querySelector(`#${id}`);
+  let wybor = Object.keys(MODELE)[0];
+  let scena = null;
+
+  for (const b of el.querySelectorAll("[data-p3d]")) {
+    b.addEventListener("click", () => {
+      wybor = b.dataset.p3d;
+      for (const x of el.querySelectorAll("[data-p3d]")) x.setAttribute("aria-pressed", String(x === b));
+      $("p3dOpis").textContent = t["opis_" + wybor] || "";
+      if (scena) scena.wczytaj(wybor);
+    });
+  }
+
+  $("p3dStart").addEventListener("click", async () => {
+    $("p3dStart").disabled = true;
+    $("p3dStan").textContent = t.wczytywanie;
+    try {
+      if (!scena) scena = await zbuduj(el, t, $);
+      await scena.wczytaj(wybor);
+      $("p3dStart").hidden = true;
+    } catch (e) {
+      console.error("perpetuum3d", e);
+      $("p3dStan").textContent = t.blad;
+      $("p3dStart").disabled = false;
+    }
+  });
+}
+
+async function zbuduj(el, t, $) {
+  const { utworzScene } = await import("./scena3d.js");
+  const { THREE, scene, loader, lec, naKlatke, ruchOgraniczony } = await utworzScene($("p3dScena"), t.scenaOpis);
+  const cache = {};
+  let m = null, model = null, nr = 0, wariant = "zamysl", akcja = null;
+  let pauza = ruchOgraniczony;
+  const pamiec = {};
+
+  async function wczytaj(wybor) {
+    $("p3dStan").textContent = t.wczytywanie;
+    if (!cache[wybor]) {
+      const g = await loader.loadAsync(MODELE[wybor].plik);
+      const mixer = new THREE.AnimationMixer(g.scene);
+      const akcje = {};
+      for (const k of ["zamysl", "rzeczywistosc"]) {
+        const clip = g.animations.find((c) => c.name === k);
+        if (!clip) continue;
+        const a = mixer.clipAction(clip);
+        // Zamieranie ruchu odtwarza się raz i zostaje na ostatniej klatce.
+        if (k === "rzeczywistosc") { a.setLoop(THREE.LoopOnce, 1); a.clampWhenFinished = true; }
+        akcje[k] = a;
+      }
+      cache[wybor] = { g, mixer, akcje, ukryte: [] };
+    }
+    if (m) scene.remove(m.g.scene);
+    m = cache[wybor]; model = wybor;
+    scene.add(m.g.scene);
+    for (const ol of el.querySelectorAll("[data-wycieczka-p3d]")) ol.hidden = ol.dataset.wycieczkaP3d !== wybor;
+    przystanek(pamiec[wybor] || 0, true);
+    $("p3dStan").textContent = "";
+    $("p3dWycieczka").hidden = false;
+    $("p3dPanel").hidden = false;
+  }
+
+  function ustawWariant(w, faza, ruch) {
+    wariant = w;
+    for (const [k, a] of Object.entries(m.akcje)) {
+      if (k !== w) { a.stop(); continue; }
+      a.reset(); a.play();
+      a.time = faza * a.getClip().duration;
+      a.paused = !ruch || pauza;
+    }
+    akcja = m.akcje[w] || null;
+    m.mixer.update(0);
+    for (const b of el.querySelectorAll("[data-wariant-p3d]")) b.setAttribute("aria-pressed", String(b.dataset.wariantP3d === w));
+    odczytFazy();
+  }
+
+  function ukryj(nazwy = []) {
+    for (const o of m.ukryte) o.visible = true;
+    m.ukryte = nazwy.map((n) => m.g.scene.getObjectByName(n)).filter(Boolean);
+    for (const o of m.ukryte) o.visible = false;
+  }
+
+  function przystanek(i, odRazu = false) {
+    const cfg = MODELE[model], trasa = cfg.trasa, lista = t[cfg.teksty] || [];
+    nr = Math.max(0, Math.min(trasa.length - 1, i));
+    pamiec[model] = nr;
+    const p = trasa[nr], tekst = lista[nr] || {};
+    ukryj(p.ukryj);
+    ustawWariant(p.wariant, p.faza, p.ruch);
+    $("p3dNr").textContent = String(t.przystanek || "").replace("{n}", nr + 1).replace("{z}", trasa.length);
+    $("p3dTytul").textContent = tekst.t || "";
+    $("p3dTekst").textContent = tekst.o || "";
+    $("p3dWstecz").disabled = nr === 0;
+    $("p3dDalej").disabled = nr === trasa.length - 1;
+    for (const b of el.querySelectorAll(`[data-wycieczka-p3d="${model}"] [data-przystanek]`)) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanek) === nr));
+    lec(p.cel, p.kamera, { odRazu, ...cfg.kamera });
+  }
+
+  const odczytFazy = () => {
+    if (!akcja) return;
+    const f = Math.min(1, akcja.time / akcja.getClip().duration);
+    $("p3dFaza").value = String(Math.round(f * 1000) / 1000);
+    $("p3dFazaO").textContent = f.toFixed(2).replace(".", t.przecinek ? "," : ".");
+  };
+
+  $("p3dWstecz").addEventListener("click", () => przystanek(nr - 1));
+  $("p3dDalej").addEventListener("click", () => przystanek(nr + 1));
+  for (const b of el.querySelectorAll("[data-przystanek]")) b.addEventListener("click", () => przystanek(Number(b.dataset.przystanek)));
+  for (const b of el.querySelectorAll("[data-wariant-p3d]")) b.addEventListener("click", () => ustawWariant(b.dataset.wariantP3d, 0, true));
+  $("p3dFaza").addEventListener("input", (e) => {
+    if (!akcja) return;
+    pauza = true; przyciskPauzy();
+    akcja.paused = true;
+    akcja.time = Number(e.target.value) * akcja.getClip().duration * 0.9999;
+    m.mixer.update(0);
+    odczytFazy();
+  });
+  const przyciskPauzy = () => { $("p3dPauza").textContent = pauza ? t.wznow : t.pauza; };
+  $("p3dPauza").addEventListener("click", () => {
+    pauza = !pauza; przyciskPauzy();
+    if (akcja) {
+      // Wznowienie zakończonego zamierania zaczyna je od początku.
+      if (!pauza && wariant === "rzeczywistosc" && akcja.time >= akcja.getClip().duration - 1e-3) { akcja.reset(); akcja.play(); }
+      akcja.paused = pauza;
+    }
+  });
+  przyciskPauzy();
+
+  naKlatke((dt) => {
+    if (!m) return;
+    m.mixer.update(dt);
+    if (akcja && !akcja.paused) odczytFazy();
+  });
+
+  return { wczytaj };
+}

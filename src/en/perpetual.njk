@@ -5,11 +5,13 @@ przyrzad: Perpetuum mobile
 rok: 1663
 kolejnosc: 6
 modul: perpetuum
+modele3d: true
 para: perpetuum
 permalink: /en/perpetual/
 tagi:
   - { typ: zrodlo, etykieta: from the source, opis: "This label says that the designs themselves come from the source: the weighted wheel described by the Marquess of Worcester in 1663, and the magnet ramp and screw mill discussed by John Wilkins in 1648. Links are in the “How we know” tab." }
   - { typ: rekonstrukcja, etykieta: "ours: physical models", opis: "The models that calculate are ours: arm lengths, stops, magnet strength, wheel and screw efficiency. The period authors described the machines in words and engravings; the instrument computes them with present-day mechanics. Kochański does not appear in these designs." }
+  - { typ: rekonstrukcja, etykieta: "ours: 3D models", opis: "The three-dimensional models in the “3D models” tab are ours: the hinges, frames and bearings, the materials, the friction and the course of the motion. Only Worcester’s figures come from the source: forty weights of fifty pounds on a wheel fourteen feet across." }
 rownowaznik: "<p>The instrument has three perpetual-motion designs: a wheel with hinged weights, a ramp up which a magnet pulls a steel ball, and a mill in which a water wheel turns a screw that lifts the water back. In the wheel the arms swung outward give no advantage: the moments of the two sides differ by less than two per cent in every position, now one way, now the other, and over a full turn the work of the weights is zero. On the ramp, a magnet strong enough to pull the ball up then holds it at the hole, and over the whole circuit the work of gravity and the magnet is zero. In the mill the screw never lifts more water than fell on the wheel. In all three, friction takes the rest.</p>"
 ---
 {% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
@@ -26,6 +28,12 @@ rownowaznik: "<p>The instrument has three perpetual-motion designs: a wheel with
 <p>That Kochański was thinking about perpetual motion already in Schott's years is shown by a text of his own, with his signature. Schott printed it at the end of his <em>Cursus mathematicus</em> as the "Analecta", new mechanical theorems, subtitled <q lang="la">De Motus artificialis perpetui possibilitate</q>, on the possibility of artificial perpetual motion {% zrodlo "schott-analecta", "1677 edition, pp. 623–655" %}. In his introduction Schott presents the author as a young Jesuit, professor of mathematics in Mainz. The text is a letter to Schott, dated Mainz 1660 and signed by Kochański. He proposes a single principle for all machines and then asks whether motion can sustain itself. First he shows that neither weights in balance nor weights with one side heavier will keep a motion going. Even so, he sketches three machines that, as he puts it, seem to make it possible: tubes of balls on a rocking lever, spiral tubes on a cylinder hung in rings like a compass needle, and a ball that rolls down a quarter circle and with its momentum lifts a chain of other balls. Of the last he writes that only a careful experiment can decide it. For the spiral tubes he notes that a liquid, water or mercury, would serve better than balls, were it not for the trouble with its descent. He also mentions an earlier attempt: a small wheel turned by a magnetic device, so weakly that the motion barely sufficed to turn the wheel itself. He leaves the verdict to Schott and promises him further <q lang="la">Curiositates</q>. The text does not say who the Amicus of book X is, but it shows that in 1660 Kochański was writing to Schott about perpetual motion in particular.</p>
 {{ rownowaznik | safe }}
 <p class="note uwaga">The models in the instrument are our reconstruction: they compute with present-day mechanics what the authors described in words. The principle they rest on, conservation of energy, was formulated long after these designs. The period authors rejected them with arguments of their own, as Wilkins did with the rule of the lever.</p>
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/perpetuum3d.njk" %}
+<p>The wheel has the dimensions given by the Marquess of Worcester {% zrodlo "worcester-1663", "Worcester 1663, invention no. 56" %}: fourteen feet across and forty weights of fifty pounds, converted to 4.27 m and 22.7 kg. The wheel in the “Instrument” tab has the same dimensions, a one-foot arm and a 160° hinge range. There the weights and moments on each side can be worked out for any position. The three-dimensional model shows the construction and the motion. “The idea” plays the cycle the design expected, with the motion imposed for explanation. “Reality” shows how, on our assumptions, the wheel slows after a push and stops.</p>
+<p class="note uwaga">The model is ours, made in 2026. The hinges, frames and bearings, the materials, the friction and the damping are assumptions of the reconstruction, not period data. A geometry check covered 482 positions of the wheel in both variants and found no parts passing through one another.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}
