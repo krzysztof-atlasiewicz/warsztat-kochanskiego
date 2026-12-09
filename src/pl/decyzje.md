@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -743,3 +743,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Cztery sprawy merytoryczne z erraty (dymek analemmy, pytanie A1 i daty równonocy, „próg obróbki XVII wieku” w cyrklu, zdanie o braku odpowiedzi w A14) czekają na decyzję autora serwisu.
 
 **Skutek:** siedem zmienionych akapitów wymaga ponownego przeglądu pokrycia źródłami przez autora.
+
+## 2026-12-09 — Cykl 122: przyspieszenie czasu w modelach zegarów
+
+**Kontekst:** w tempie rzeczywistym widać ruch tylko kilku kół; koło wielkie obraca się raz na 12 godzin.
+
+**Decyzja:**
+- Pod modelem, obok przycisku zatrzymania, jest wybór tempa: ×1, ×10, ×60, ×600 i ×3600. Działa w widoku dwóch zegarów, w obu wycieczkach i na żaglowcu.
+- Przyspieszenie mnoży tylko czas modelu. Chód zegarów i odchyłka na dobę liczą się tak samo jak przy ×1.
+- Napis pod wyborem uprzedza, że od ×60 wahadło i wychwyt migają, bo ekran nie nadąża za ich ruchem.
+
+**Skutek:** przy ×600 koło środkowe obraca się raz na sześć sekund, a przy ×3600 wskazówka godzinowa obiega tarczę w 12 sekund.

@@ -211,6 +211,8 @@ async function zbuduj(el, t, $) {
   };
   $("m3dMiejsce").addEventListener("change", srodowisko);
   $("m3dTemp").addEventListener("input", srodowisko);
+  // Przyspieszenie mnoży tylko czas modelu; chód zegarów liczy się dalej tak samo.
+  $("m3dTempo").addEventListener("change", (e) => sim.setTimeScale(Number(e.target.value) || 1));
   $("m3dWnetrze").addEventListener("change", () => pokazWnetrze());
   const przyciskPauzy = () => { $("m3dPauza").textContent = pauza ? t.wznow : t.pauza; };
   $("m3dPauza").addEventListener("click", () => { pauza = !pauza; przyciskPauzy(); });

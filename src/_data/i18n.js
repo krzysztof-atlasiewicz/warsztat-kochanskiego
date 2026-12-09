@@ -30,6 +30,7 @@ export default {
       pauza: "Zatrzymaj ruch", wznow: "Wznów ruch",
       miejsce: "Miejsce", paryz: "Paryż (tu wyregulowano zegary)", kajenna: "Kajenna",
       temperatura: "Temperatura", wnetrze: "Pokaż mechanizm",
+      tempo: "Tempo czasu", tempoUwaga: "Przy przyspieszeniu zegar odmierza w jednej sekundzie ekranu tyle sekund, ile pokazuje wybór. Od ×60 wahadło i wychwyt migają, bo ekran nie nadąża za ich ruchem; widać za to obroty kół i wskazówek.",
       chodS: "Zegar sekundowy: chód na dobę", chodP: "Zegar półsekundowy: chód na dobę",
       wycieczkaTytul: "Wycieczka po żaglowcu", przystanek: "Przystanek {n} z {z}", wstecz: "← Wstecz", dalej: "Dalej →", spisPrzystankow: "Przystanki wycieczki",
       wycieczka: [
@@ -340,6 +341,7 @@ export default {
       pauza: "Stop the motion", wznow: "Resume the motion",
       miejsce: "Place", paryz: "Paris (where the clocks were set)", kajenna: "Cayenne",
       temperatura: "Temperature", wnetrze: "Show the movement",
+      tempo: "Time speed", tempoUwaga: "When sped up, the clock counts as many seconds per second of screen time as the choice shows. From ×60 the pendulum and escapement flicker because the screen cannot keep up with them; the wheels and hands can be seen turning.",
       chodS: "Seconds clock: rate per day", chodP: "Half-seconds clock: rate per day",
       wycieczkaTytul: "A tour of the sailing ship", przystanek: "Stop {n} of {z}", wstecz: "← Back", dalej: "Next →", spisPrzystankow: "Tour stops",
       wycieczka: [

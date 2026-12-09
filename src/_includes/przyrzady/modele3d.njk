@@ -20,7 +20,8 @@
 </div>
 <div id="m3dPanel" hidden>
 <p class="dim małe">{{ m.obsluga }}</p>
-<p class="row"><button type="button" id="m3dPauza">{{ m.pauza }}</button></p>
+<p class="row"><button type="button" id="m3dPauza">{{ m.pauza }}</button> <label for="m3dTempo">{{ m.tempo }}</label> <select id="m3dTempo" aria-describedby="m3dTempoUwaga"><option value="1">×1</option><option value="10">×10</option><option value="60">×60</option><option value="600">×600</option><option value="3600">×3600</option></select></p>
+<p id="m3dTempoUwaga" class="dim małe">{{ m.tempoUwaga }}</p>
 <div id="m3dSterowanie">
 <div class="ctl"><label for="m3dMiejsce">{{ m.miejsce }}</label>
   <select id="m3dMiejsce"><option value="paris">{{ m.paryz }}</option><option value="cayenne">{{ m.kajenna }}</option></select></div>

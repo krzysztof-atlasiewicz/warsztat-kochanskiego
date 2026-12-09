@@ -53,6 +53,18 @@ describe("lista przystanków zależy od modelu", () => {
   });
 });
 
+// Przyspieszenie czasu działa na każdym widoku zegarów, także w wycieczkach.
+describe("tempo czasu w modelach", () => {
+  it("wybór tempa stoi poza sterowaniem widoku dwóch zegarów", () => {
+    const t = readFileSync("src/_includes/przyrzady/modele3d.njk", "utf8");
+    const ster = t.indexOf('id="m3dSterowanie"');
+    expect(t.indexOf('id="m3dTempo"')).toBeGreaterThan(-1);
+    expect(t.indexOf('id="m3dTempo"')).toBeLessThan(ster);
+    for (const k of ["1", "10", "60", "600", "3600"]) expect(t).toContain(`<option value="${k}">`);
+  });
+  it("tempo zmienia skalę czasu symulacji", () => expect(readFileSync("src/assets/js/modules/modele3d.js", "utf8")).toContain("sim.setTimeScale("));
+});
+
 // Żaglowiec i osobny plik zegarów mają te same dwa zegary Thureta.
 describe("zegary na statku i osobno są te same", () => {
   const wezly = (f) => {
