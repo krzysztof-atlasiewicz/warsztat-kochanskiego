@@ -1,0 +1,24 @@
+{% set m = i18n[jezyk].p3d %}
+<div class="m3d" data-modul="perpetuum3d" data-teksty='{{ m | dump }}'>
+<div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}">
+  <button type="button" data-p3d="kolo" aria-pressed="true">{{ m.kolo }}</button>
+</div>
+<p id="p3dOpis" class="dim">{{ m.opis_kolo }}</p>
+<p class="row"><button type="button" id="p3dStart">{{ m.start }}</button> <span id="p3dStan" class="dim" aria-live="polite"></span></p>
+<div id="p3dScena" class="m3d-scena"></div>
+<div id="p3dWycieczka" class="m3d-wycieczka" hidden>
+<p class="dim małe" id="p3dNr" aria-live="polite"></p>
+<h4 id="p3dTytul">{{ m.wycieczkaKolo[0].t }}</h4>
+<p id="p3dTekst">{{ m.wycieczkaKolo[0].o }}</p>
+<p class="row"><button type="button" id="p3dWstecz">{{ m.wstecz }}</button> <button type="button" id="p3dDalej">{{ m.dalej }}</button></p>
+{% for w in [["kolo", m.wycieczkaKolo]] %}
+<ol class="m3d-spis" data-wycieczka-p3d="{{ w[0] }}" aria-label="{{ m.spisPrzystankow }}"{% if not loop.first %} hidden{% endif %}>{% for p in w[1] %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
+{% endfor %}
+</div>
+<div id="p3dPanel" hidden>
+<p class="dim małe">{{ m.obsluga }}</p>
+<p class="row" role="group" aria-label="{{ m.wariant }}"><span>{{ m.wariant }}:</span> <button type="button" data-wariant-p3d="zamysl" aria-pressed="true">{{ m.zamysl }}</button> <button type="button" data-wariant-p3d="rzeczywistosc" aria-pressed="false">{{ m.rzeczywistosc }}</button> <button type="button" id="p3dPauza">{{ m.pauza }}</button></p>
+<div class="ctl"><label for="p3dFaza">{{ m.faza }}</label><input type="range" id="p3dFaza" min="0" max="1" step="0.001" value="0"><output id="p3dFazaO">0</output></div>
+<p class="dim małe">{{ m.wariantUwaga }}</p>
+</div>
+</div>
