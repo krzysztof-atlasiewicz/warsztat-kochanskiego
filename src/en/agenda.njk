@@ -8,6 +8,7 @@ permalink: /en/agenda/
 <h1>What we still don't know</h1>
 <p>Each question identifies the instrument or passage it concerns. When a question is settled, the entry stays here with the evidence and an account of what it establishes.</p>
 <p>Every change made in response to a source goes into the <a href="/en/changes/">public change log</a>.</p>
+<p class="note uwaga">The questions are translated. The notes under each question (why it matters, what it concerns, what will change and what has been established) are not yet translated and are shown in the original Polish.</p>
 
 {%- set otwarte = agenda.pozycje | agendaOtwarte %}
 {%- set zamkniete = agenda.pozycje | agendaZamkniete %}
@@ -15,16 +16,16 @@ permalink: /en/agenda/
 <h2>Open and in progress <span class="licznik">{{ otwarte | length }}</span></h2>
 {%- for p in otwarte %}
 <div class="agenda-poz" id="{{ p.id }}">
-  <h3>{{ p.id }}. {{ p.pytanie }}</h3>
-  <p><span class="status">{{ p.status }}</span></p>
-  <p>{{ p.dlaczego }}</p>
-  <p><strong>Concerns:</strong> {{ p.dotyczy }}</p>
-  <p><strong>What will change:</strong> {{ p.zmieni }}</p>
-  <p><strong>Where to look:</strong> {{ p.zrodlo | podlinkuj | safe }}</p>
+  <h3>{{ p.id }}. {{ p | pytanieJ("en") }}</h3>
+  <p><span class="status">{{ p.status | statusJ("en") }}</span></p>
+  <p lang="pl">{{ p.dlaczego }}</p>
+  <p><strong>Concerns:</strong> <span lang="pl">{{ p.dotyczy }}</span></p>
+  <p><strong>What will change:</strong> <span lang="pl">{{ p.zmieni }}</span></p>
+  <p><strong>Where to look:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj | safe }}</span></p>
   {%- if p.ustalenia %}
   <div class="ustalenia">
     <p><strong>What has been established:</strong></p>
-    <ul>{% for u in p.ustalenia %}<li>{{ u }}</li>{% endfor %}</ul>
+    <ul lang="pl">{% for u in p.ustalenia %}<li>{{ u }}</li>{% endfor %}</ul>
   </div>
   {%- endif %}
   <p class="agenda-miejsca">{%- for m in p.miejsca %}{% for s in collections.all %}{% if s.data.para == m and s.data.jezyk == jezyk %}<a href="{{ s.url }}#pytanie-{{ p.id }}">See it where it applies: {{ s.data.tytul }}</a> {% endif %}{% endfor %}{% endfor %}</p>
@@ -35,19 +36,18 @@ permalink: /en/agenda/
 <p>Below are the questions that now have an answer. The entry is kept whole — including what we expected before reaching for the source.</p>
 {%- for p in zamkniete %}
 <div class="agenda-poz rozstrzygnieta" id="{{ p.id }}">
-  <h3>{{ p.id }}. {{ p.pytanie }}</h3>
-  <p><span class="status">{{ p.status }}</span></p>
-  <p>{{ p.dlaczego }}</p>
-  <p><strong>Concerns:</strong> {{ p.dotyczy }}</p>
-  <p><strong>What changed:</strong> {{ p.zmieni }}</p>
-  <p><strong>Where we looked:</strong> {{ p.zrodlo | podlinkuj | safe }}</p>
+  <h3>{{ p.id }}. {{ p | pytanieJ("en") }}</h3>
+  <p><span class="status">{{ p.status | statusJ("en") }}</span></p>
+  <p lang="pl">{{ p.dlaczego }}</p>
+  <p><strong>Concerns:</strong> <span lang="pl">{{ p.dotyczy }}</span></p>
+  <p><strong>What changed:</strong> <span lang="pl">{{ p.zmieni }}</span></p>
+  <p><strong>Where we looked:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj | safe }}</span></p>
   {%- if p.ustalenia %}
   <div class="ustalenia">
     <p><strong>What was established:</strong></p>
-    <ul>{% for u in p.ustalenia %}<li>{{ u }}</li>{% endfor %}</ul>
+    <ul lang="pl">{% for u in p.ustalenia %}<li>{{ u }}</li>{% endfor %}</ul>
   </div>
   {%- endif %}
   <p class="agenda-miejsca">{%- for m in p.miejsca %}{% for s in collections.all %}{% if s.data.para == m and s.data.jezyk == jezyk %}<a href="{{ s.url }}">See it where it applies: {{ s.data.tytul }}</a> {% endif %}{% endfor %}{% endfor %}</p>
 </div>
 {%- endfor %}
-<p class="note uwaga">The detailed research notes are in Polish.</p>

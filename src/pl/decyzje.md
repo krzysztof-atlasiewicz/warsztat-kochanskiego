@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -729,3 +729,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - W opisach przystanków „Mechanizm” i w zdaniu pod modelem dopisano, że to zabieg dla przejrzystości, a w zegarze płyta była mosiężna.
 
 **Skutek:** geometria się nie zmieniła, kontrola przenikania i zazębienia pozostaje ważna.
+
+## 2026-12-09 — Cykl 121: errata językowa (84 pozycje)
+
+**Kontekst:** zewnętrzny przegląd językowy wersji produkcyjnej z 9 grudnia zgłosił 84 poprawki (46 w wersji angielskiej, 38 w polskiej) i 4 sprawy do sprawdzenia merytorycznego.
+
+**Decyzja:**
+- Wprowadzono 80 poprawek, w tym zdania na stronach głównych, w opisach przyrządów, metodzie, listach i kwadratach. Linki, przypisy i wyróżnienia zostały na miejscu.
+- Angielska agenda ma przetłumaczone wszystkie 14 pytań i statusy. Polskie wartości statusu w rejestrze się nie zmieniły. Notatki pod pytaniami nie mają jeszcze przekładu, więc są oznaczone jako tekst polski, a strona o tym mówi. Karty pytań na angielskich stronach przyrządów korzystają z tych samych tłumaczeń.
+- Cztery poprawki pominięto, bo cofałyby wcześniejsze decyzje chronione testami: teza strony głównej zostaje podana jako nasze odczytanie („Ten serwis czyta…”), a zdanie o porażkach w biografii zostaje w obecnym brzmieniu, w obu językach.
+- Trzy poprawki zmieniono tak, żeby nie gubiły oznaczeń: modele perpetuum nadal są nazwane naszą rekonstrukcją, w kwadratach nie piszemy, że Kochański „wprowadził” kwadrat odejmowania (to byłoby twierdzenie o pierwszeństwie), a przypisanie „Amicusa” nadal jest oznaczone jako nasze wnioskowanie.
+- Opis tarczy szyfru mówi teraz, że to tekst demonstracyjny szyfru przesuwającego, a oryginalne zapisy z 1664 roku są w osobnej części; tak też działa przyrząd.
+- Cztery sprawy merytoryczne z erraty (dymek analemmy, pytanie A1 i daty równonocy, „próg obróbki XVII wieku” w cyrklu, zdanie o braku odpowiedzi w A14) czekają na decyzję autora serwisu.
+
+**Skutek:** siedem zmienionych akapitów wymaga ponownego przeglądu pokrycia źródłami przez autora.
