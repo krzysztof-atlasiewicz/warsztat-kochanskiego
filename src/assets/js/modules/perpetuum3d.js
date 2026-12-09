@@ -18,6 +18,33 @@ const MODELE = {
       { cel: [0, 2.7, 0], kamera: [0, 3.15, 9.4], faza: 0.13, wariant: "zamysl", ruch: false },
       { cel: [0, 2.7, 0], kamera: [4.5, 3.9, 8.8], faza: 0, wariant: "rzeczywistosc", ruch: true }
     ]
+  },
+  pochylnia: {
+    plik: "/assets/modele/perpetuum_pochylnia.glb", teksty: "wycieczkaPochylnia",
+    kamera: { near: 0.01, far: 40, minDistance: 0.15, maxDistance: 6 },
+    trasa: [
+      { cel: [-0.04, 0.43, 0.035], kamera: [-1.38, 1.48, 1.92], faza: 0.0, wariant: "zamysl", ruch: false },
+      { cel: [0.34, 0.86, -0.02], kamera: [0.76, 1.04, 0.48], faza: 0.0, wariant: "zamysl", ruch: false },
+      { cel: [-0.15, 0.41, 0.0], kamera: [0.51, 0.88, 1.02], faza: 0.24, wariant: "zamysl", ruch: true },
+      { cel: [0.23, 0.63, 0.0], kamera: [0.5, 0.94, 0.48], faza: 0.53, wariant: "zamysl", ruch: false },
+      { cel: [-0.14, 0.35, 0.16], kamera: [0.57, 0.73, 1.02], faza: 0.77, wariant: "zamysl", ruch: true },
+      { cel: [-0.04, 0.43, 0.035], kamera: [-1.38, 1.48, 1.92], faza: 0.0, wariant: "zamysl", ruch: true },
+      { cel: [-0.04, 0.43, 0.035], kamera: [-1.38, 1.48, 1.92], faza: 0.0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  },
+  mlyn: {
+    plik: "/assets/modele/perpetuum_mlyn.glb", teksty: "wycieczkaMlyn",
+    kamera: { near: 0.05, far: 200, minDistance: 0.6, maxDistance: 30 },
+    trasa: [
+      { cel: [0, 1.55, 0], kamera: [7.4, 5.2, 9.0], faza: 0.03, wariant: "zamysl", ruch: false },
+      { cel: [2.72, 2.85, -0.42], kamera: [4.1, 4.7, 3.2], faza: 0.08, wariant: "zamysl", ruch: false },
+      { cel: [-1.7, 1.55, 0.35], kamera: [-3.35, 2.65, 4.0], faza: 0.1, wariant: "zamysl", ruch: true },
+      { cel: [-1.7, 1.72, -0.65], kamera: [-0.5, 2.6, -3.2], faza: 0.06, wariant: "zamysl", ruch: true },
+      { cel: [0.35, 1.88, -0.48], kamera: [2.0, 3.5, 4.2], ukryj: ["ScrewTube", "UpperFeedChute", "Water_Stream"], faza: 0.18, wariant: "zamysl", ruch: true },
+      { cel: [1.0, 1.27, 0.65], kamera: [2.0, 3.0, 3.25], ukryj: ["Hopper", "StoneCasing"], faza: 0.22, wariant: "zamysl", ruch: true },
+      { cel: [0, 1.55, 0], kamera: [7.4, 5.2, 9.0], faza: 0, wariant: "zamysl", ruch: true },
+      { cel: [0, 1.55, 0], kamera: [7.4, 5.2, 9.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
   }
 };
 
