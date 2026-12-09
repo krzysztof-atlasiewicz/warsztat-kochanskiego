@@ -4,6 +4,7 @@
     {
       "id": "A1",
       "pytanie": "Jaka jest rzeczywista deklinacja ściany alkierza południowo-wschodniego i jaki typ wskazówki ma zegar wilanowski?",
+      "pytanie_en": "How far does the wall of the south-eastern pavilion deviate from due south, and what kind of pointer does the Wilanów sundial have?",
       "dlaczego": "Model zakłada ścianę dokładnie południową i gnomon prostopadły. Rzeczywista deklinacja przesuwa wszystkie krzywe.",
       "zmieni": "Geometrię krzywych na ścianie gnomonu. Krzywe przesileń to tory, po których czubek cienia przebiega w najdłuższy i najkrótszy dzień roku; linia równonocy to prosta, po której przebiega 21 marca i 23 września. Ich kształt zależy od tego, pod jakim kątem ściana odchyla się od południa i jak ustawiony jest pręt — zmiana któregokolwiek z tych dwóch założeń każe przeliczyć wszystkie trzy siatki godzin od nowa.",
       "zrodlo": "Dokumentacja konserwatorska, Muzeum Pałacu Króla Jana III",
@@ -31,6 +32,7 @@
     {
       "id": "A2",
       "pytanie": "Czy zapis szyfrowy konstrukcji wahaczy magnetycznych faktycznie znajduje się w księdze IX — i jaką ma postać?",
+      "pytanie_en": "Does the coded description of the magnetic balance actually appear in Book IX? If so, what form does it take?",
       "dlaczego": "Pierwsza część pytania została rozstrzygnięta: księga IX zaczyna się na stronie drukowanej 620. Druga nie — przeszukanie pełnego tekstu egzemplarza nie potwierdziło obecności zapisu szyfrowego w tej księdze.",
       "zmieni": "Twierdzenie o zapisie szyfrowym trzeba było poprawić, nie moduł. Strona szyfru mówi teraz o czterech rozbieżnościach z drukiem — stronie 692 zamiast księgi IX, anagramie zamiast szyfru podstawieniowego, przedmiocie niemagnetycznym i bezimiennym „Amicusie” — a przykładowy kryptogram z księgi VIII podano razem z rozwiązaniem. Moduł pozostał rekonstrukcją metody.",
       "zrodlo": "Technica curiosa, Norymberga 1664 — skan Getty Research Institute, księga IX od strony 620",
@@ -54,6 +56,7 @@
     {
       "id": "A3",
       "pytanie": "Czy propozycja z 1659 roku dotyczyła sprężyny spiralnej regulującej balans, czy innego rozwiązania?",
+      "pytanie_en": "Did the 1659 proposal describe a spiral spring regulating a balance wheel, or a different device?",
       "dlaczego": "Od tego zależy siła twierdzenia o pierwszeństwie wobec Huygensa.",
       "zmieni": "Akapit otwierający stronę rejsu i trzy wiersze osi czasu w biografii. Zdanie o pierwszeństwie wobec Huygensa usunięto, rok 1659 wrócił do wahadła magnetycznego, a sprężyna dostała własną datę około 1672.",
       "zrodlo": "Opracowania biograficzne, korespondencja",
@@ -74,6 +77,7 @@
     {
       "id": "A4",
       "pytanie": "Czy Kochański uzasadniał konstrukcję cyklometryczną względami warsztatowymi?",
+      "pytanie_en": "Did Kochański give practical reasons for his compass-and-straightedge construction?",
       "dlaczego": "Teza o przybliżeniu zaprojektowanym do wykonania jest obecnie naszą interpretacją.",
       "zmieni": "Oznaczenie w module cyrkla przestało przypisywać nam tezę o celu: Kochański nazywa go sam, w tytule rozprawy, w akapicie otwierającym, w nagłówku nad samą konstrukcją i w dopisku o cyrklu mechaników. Zniknęło za to zdanie o przybliżeniu „do wykonania, a nie do rachunku” — tego przeciwstawienia w rozprawie nie ma. Naszym dopowiedzeniem pozostał dzisiejszy rachunek błędu przy zadanym promieniu.",
       "zrodlo": "Acta Eruditorum 1685, Observationes cyclometricae",
@@ -89,13 +93,14 @@
         "Sekcja zawierająca samą konstrukcję ma nagłówek: „GRAMMICÆ RATIONES CYCLOMETRICÆ, Ad Usus Mechanicos” — liniowe stosunki cyklometryczne, do użytków mechanicznych (s. 397). „Grammicae”, od greckiego słowa oznaczającego „kreskowy”, znaczy tu „liniowe” i stoi w opozycji do podanych wcześniej stosunków arytmetycznych.",
         "W dopisku na końcu Kochański nazywa narzędzie wprost: „adjungam alteram Praxin Linearem Mechanicorum Circino opportunissimam” — dołożę drugą praktykę liniową, nader dogodną dla cyrkla mechaników (s. 398).",
         "Tamże rozważa granicę dokładności w kategoriach warsztatowych, nie rachunkowych: „istam Praxin in Majoribus Circulis potissimum locum habere, in parvis aciem oculorum effugere, quoad particulam, postremo addendam” — ta praktyka ma miejsce głównie przy większych okręgach, przy małych ostatnia dokładana cząstka umyka ostrości oka (s. 398).",
-        "ROZBIEŻNOŚĆ z naszym sformułowaniem. Serwis mówi, że przybliżenie „zaprojektowano do wykonania cyrklem, a nie do rachunku”. Tego przeciwstawienia u Kochańskiego nie ma. Rozprawa podaje jedno i drugie — „tam in Numeris, quam Lineis” — a trzy z pięciu stron zajmują stosunki arytmetyczne, z których jeden (113 do 355) autor zaleca wprost „in Praxi”. Samą konstrukcję dowodzi zresztą rachunkiem: „Demonstratur calculo Trigonometrico” (s. 397).",
+        "ROZBIEŻNOŚĆ z naszym sformułowaniem. Serwis mówi, że przybliżenie „zaprojektowano do wykonania cyrklem, a nie do rachunku”. Tego przeciwstawienia u Kochańskiego nie ma. Rozprawa podaje jedno i drugie — „tam in Numeris, quam Lineis” — a trzy z pięciu stron zajmują stosunki arytmetyczne, z których jeden (113 do 355) autor zaleca wprost „in Praxi”. Poprawność konstrukcji uzasadnia rachunkiem: „Demonstratur calculo Trigonometrico” (s. 397).",
         "Rozstrzygnięta 11 października 2026 decyzją kierownika projektu: cel warsztatowy przechodzi z naszej interpretacji do przekazu źródłowego, a przeciwstawienie rysunku rachunkowi znika jako nasze i nietrafne. Rachunek jest u Kochańskiego równie praktyczny jak wykreślanie."
       ]
     },
     {
       "id": "A5",
       "pytanie": "Która data przybycia na dwór Jana III jest poprawna: 1677, 1678, 1679 czy 1680?",
+      "pytanie_en": "When did Kochański arrive at the court of John III: in 1677, 1678, 1679 or 1680?",
       "dlaczego": "Opracowania podają różne daty, a lektura artykułu Fijałkowskiego dorzuciła czwartą.",
       "zmieni": "Oś czasu w biografii.",
       "zrodlo": "Katalogi personalne prowincji jezuickiej",
@@ -114,6 +119,7 @@
     {
       "id": "A6",
       "pytanie": "Czy Chronos na medalionie zegara wilanowskiego trzyma kosę czy kłos zboża?",
+      "pytanie_en": "Does the figure referred to as Chronos on the Wilanów sundial hold a scythe or an ear of grain?",
       "dlaczego": "Opisy ikonograficzne się różnią. Pierwszy sprawdzony opis muzealny mówi o kłosie, ale opiera się na jednym ujęciu fotograficznym i nie jest opisem konserwatorskim.",
       "zmieni": "Zdanie o medalionie w zakładce „Skąd to wiemy” modułu gnomonu: atrybut w dłoni i to, czy postać wolno nazwać Chronosem. Sam rysunek przyrządu się nie zmieni — celowo nie odtwarza stiukowej dekoracji, tylko geometrię trzech rachub.",
       "zrodlo": "Fotografia muzealna (Widacka 2008), dokumentacja konserwatorska Muzeum Pałacu Króla Jana III",
@@ -132,6 +138,7 @@
     {
       "id": "A7",
       "pytanie": "Na której stronie relacji Richera opisane jest skrócenie wahadła sekundowego w Kajennie i jaka dokładnie wartość została podana?",
+      "pytanie_en": "On which page does Richer describe shortening the seconds pendulum in Cayenne, and by how much?",
       "dlaczego": "Moduł powołuje się na tę obserwację, a opieramy się na opracowaniach, nie na samej relacji. Skan nie ma rozpoznanego tekstu, więc nie da się go przeszukać.",
       "zmieni": "Odnośnik otwiera się na stronie 320 relacji Richera, a wartość skrócenia podana w module ma oparcie w druku: „une ligne & un quart” względem paryskich 3 stóp 8½ linii, czyli około 2,8 mm. Zdanie z oryginałem francuskim stoi w zakładce „Skąd to wiemy”.",
       "zrodlo": "Observations astronomiques et physiques faites en l'isle de Caïenne, Mémoires de l'Académie Royale des Sciences t. VII",
@@ -151,6 +158,7 @@
     {
       "id": "A8",
       "pytanie": "Skąd pochodzi przypisanie zegara słonecznego Heweliuszowi i czy monografia Juliusza Starzyńskiego mówi o nim więcej niż artykuł Fijałkowskiego?",
+      "pytanie_en": "Where does the attribution of the sundial to Hevelius come from? Does Juliusz Starzyński’s monograph tell us more than Fijałkowski’s article?",
       "dlaczego": "To jedyne znane nam opracowanie naukowe poświęcone wprost pracy Kochańskiego w Wilanowie. Skan udostępniony przez muzeum nie ma rozpoznanego tekstu, więc odczytaliśmy go wzrokowo; część pytania jest już rozstrzygnięta, część nie.",
       "zmieni": "Zdanie o współpracy z Heweliuszem: albo zyska oparcie w źródle, albo trzeba je będzie osłabić do przekazu bez podstawy.",
       "zrodlo": "Juliusz Starzyński, monografia Wilanowa; Studia Wilanowskie XI (1989), s. 40–41 — przeczytane",
@@ -172,6 +180,7 @@
     {
       "id": "A9",
       "pytanie": "Czy istnieje jakikolwiek wizerunek Adama Adamandego Kochańskiego, a jeśli nie — czy brak ten jest gdzieś stwierdzony wprost?",
+      "pytanie_en": "Does any portrait of Adam Adamandy Kochański survive? If none is known, does a source say so explicitly?",
       "dlaczego": "Strona biografii nie pokazuje twarzy, bo żadnej nie znamy. Dopóki nie wiadomo, czy wizerunek nie istnieje, czy tylko go nie znaleźliśmy, brak jest naszym brakiem, a nie faktem o przeszłości — i tak musi być opisany.",
       "zmieni": "Miejsce wizerunku na stronie biografii, którego dziś nie ma wcale. Opublikowana identyfikacja pozwoli je wypełnić podobizną i podać, kto tę identyfikację postawił. Potwierdzony brak pozwoli postawić tam ramę pustą i podpisać ją stanowczo, zamiast milczeć.",
       "zrodlo": "Zbiory cyfrowe i katalogi: Polona, Federacja Bibliotek Cyfrowych, Cyfrowe MNW, zbiory Muzeum Pałacu Króla Jana III, Europeana, zbiory grafiki Rijksmuseum i British Museum; encyklopedyczne opracowania o jezuitach w Polsce; katalogi malarstwa wilanowskiego z identyfikacją postaci",
@@ -191,6 +200,7 @@
     {
       "id": "A10",
       "pytanie": "Która data śmierci jest poprawna: 17 czy 19 maja 1700 roku?",
+      "pytanie_en": "Did Kochański die on 17 or 19 May 1700?",
       "dlaczego": "Oś czasu w tym serwisie podaje 17 maja. Opracowanie Bogdana Lisiaka i Moniki Szabłowskiej-Zaremby podaje 19 maja. Obie daty krążą po literaturze i żadna ze stron nie wskazuje, skąd ją bierze.",
       "zmieni": "Ostatni wiersz osi czasu w biografii. Do czasu rozstrzygnięcia wiersz ma mówić, że opracowania podają dwie daty — tak samo jak przy dacie przybycia na dwór.",
       "zrodlo": "Nekrologi prowincji jezuickiej (catalogi defunctorum), metryki zgonów parafii w Cieplicach, Polski Słownik Biograficzny, Encyklopedia wiedzy o jezuitach w Polsce",
@@ -209,6 +219,7 @@
     {
       "id": "A11",
       "pytanie": "Jakie listy z korespondencji z Leibnizem stoją w tomach I,14 i I,16 wydania akademickiego?",
+      "pytanie_en": "Which letters exchanged with Leibniz appear in volumes I,14 and I,16 of the Academy edition?",
       "dlaczego": "Tom I,14 przejrzano: stoi w nim pięć listów z 1697 roku, które przyrząd znał tylko z przeglądu Dicksteina, i szósty, list Leibniza z 3/13 czerwca 1697 roku. Tom I,16 listów między nimi nie zawiera. Przyrząd ma 38 listów, a edycja z 2019 roku 39 (24 Kochańskiego, 15 Leibniza). Kwerenda zewnętrzna z 3 grudnia 2026 ustaliła, że załącznik nr 450 (pytania o Chiny) należy do listu Kochańskiego, nie Leibniza, więc różnicy nie tłumaczy. Według opracowań brakującym listem jest koncept Leibniza z 1680 roku (AA III,3 nr 91; Heinekamp 1978, s. 101–103). Tom III,3 nie jest w otwartym repozytorium. Decyzja kierownika projektu z 4 grudnia 2026: strona Listy opisuje to wyjaśnienie, ale punktu na osi nie dodaje.",
       "zmieni": "Po sprawdzeniu konceptu w tomie III,3 na osi może stanąć 39. list.",
       "zrodlo": "Akademie-Ausgabe III,3 nr 91; Heinekamp, Organon 14 (1978), s. 101–103; wydanie z 2019 roku",
@@ -221,6 +232,7 @@
     {
       "id": "A12",
       "pytanie": "Co dokładnie piszą o ruchu wiecznym Solski u Schotta (1664) i sam Kochański w liście z 18 kwietnia 1696 roku?",
+      "pytanie_en": "What do Solski’s account in Schott’s 1664 book and Kochański’s own letter of 18 April 1696 say about perpetual motion?",
       "dlaczego": "Obie części odczytane. Solski: Schott, księga X (s. 773–820), i recenzja w „Actorum Eruditorum Supplementa” 1692, s. 555; strona perpetuum to opisuje. List Kochańskiego z 18 kwietnia 1696 (AA I,12 nr 352) odczytano z otwartego tomu: rozważania o ruchu wiecznym są na s. 549–552, a zwrot brzmi „circa Motum perpetuandum”, nie „in motu perpetuando”, jak podawała literatura. Kochański odrzuca w nim trzy pomysły, opis własnej maszyny zatrzymuje i zaczyna ją budować z mechanikiem z Polski. Strona perpetuum cytuje list.",
       "zmieni": "Nic więcej: obie odpowiedzi są już na stronie.",
       "zrodlo": "Akademie-Ausgabe I,12 nr 352, s. 549–552 (wpis aa-i-12); Schott (wpis schott-1664-solski); Acta Suppl. 1692 (wpis acta-1692-solski)",
@@ -238,6 +250,7 @@
     {
       "id": "A13",
       "pytanie": "Czy autorem „Paradoxum Mechanicum” z księgi X Schotta (1664, s. 820–828) jest Kochański?",
+      "pytanie_en": "Did Kochański write the “Paradoxum Mechanicum” in Book X of Schott’s 1664 work (pp. 820–828)?",
       "dlaczego": "Schott drukuje w rozdziale V części II księgi X projekt ruchu wiecznego bezimiennego Amicusa: dwie prasy hydrauliczne poruszane opadającymi wiadrami przez dźwignie, z rachunkiem nacisku cieczy i zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III; rozdział III buduje na zegarze z księgi IX (Propositio XXXIII, „Horometrum Ambidextrum”, s. 693–694), a księgę IX Kochański przypisał sobie w liście w „Acta Eruditorum” 1685. To przesłanka, nie dowód: na zegarze z księgi IX mógł budować ktoś inny. Kwerenda zewnętrzna z 3 grudnia 2026 dołożyła dwa świadectwa, oba sprawdzone u nas w warstwie tekstowej skanów: epilog księgi IX (s. 727) zapowiada, że w księdze X znajdą się „bina Motus perpetui Physico-Mechanici specimina, ex hisce derivata”, czyli dwa projekty wyprowadzone z materiałów Amicusa z księgi IX; a Johann Joachim Becher w „Närrische Weißheit und weise Narrheit” (1682; czytano wydanie z 1725, s. 161) pisze z nazwiska o „P. Cochansky”, który chciał pójść za swoim rodakiem Solskim i też dał wydrukować swój rysunek, a po krytyce Bechera „zum Anfang eine höffliche revocation gemacht”. Becher nie podaje tytułu ani rozdziału. Rozstrzygnięcie kierownika projektu z 4 grudnia 2026: strona pokazuje projekt jako Kochańskiego z oznaczeniem, że to wnioskowanie. Zostaje otwarte: zapis zagadkowy z s. 827 i korespondencja Kochańskiego ze Schottem z lat 1658–1666. Pierwodruk Bechera (1682, s. 159) porównał z obrazem strony kierownik projektu 4 grudnia 2026; zdanie brzmi tak samo jak w wydaniu z 1725 roku. Cykl 97 dołożył tło, nie dowód: w „Analecta” (list do Schotta datowany w Moguncji w 1660 roku, druk w „Cursus mathematicus”, czytano wydanie z 1677 roku, s. 623–655) Kochański pod własnym nazwiskiem rozważa możliwość sztucznego ruchu wiecznego, szkicuje trzy maszyny na ciężarach, wspomina, że ciecz nadawałaby się lepiej niż kule, i obiecuje Schottowi dalsze pomysły. Cykl 100: obraz s. 827–828 przysłał kierownik projektu 4 grudnia 2026. Zapis zagadkowy to ukryte rozwiązanie drugiego paradoksu (podnieść ciężką ciecz bez oporu): „Erp, npa. alplme, apuppa. mma. anniah, icmaim. erb. enp.”, 39 liter bez „o”, „s” i „t”; prostych szyfrów przesuwnych, odwróconego alfabetu i czytania wspak sprawdzono bez skutku, zapis pozostaje nieodczytany. Monitio Schotta (s. 828) nie nazywa autora; porównuje jego regułę z maszyną Solskiego. Odczytanie zapisu mogłoby dać nazwisko albo podpis. Cykl 101: zapowiedzianej w „Monitio” oceny Schotta („alio in Opere, si DEUS vitam dabit”) nie znaleziono w warstwie tekstowej „Cursus mathematicus” (wyd. 1677) ani „Organum mathematicum” (1668); „Schola steganographica” (1665) nie jest w otwartym repozytorium. Kwerenda z 3 grudnia 2026 nie znalazła opublikowanego rozwiązania zapisu. Cykl 102: kwerenda zewnętrzna z 4 grudnia 2026 odczytała zapis. Wcześniejsza transkrypcja miała trzy błędy (druk: „Etp”, „apupqa”, „erh”); po odwróceniu ciągu i odczycie liter z miejsc nieparzystych, potem parzystych wychodzi „Per machinam quam Pappenheimianam appellant” (pompa zębata, Reuleaux 1868, s. 436). Odczyt powtórzono u nas; dawnej publikacji rozwiązania nie znaleziono, oceny zapowiedzianej w „Monitio” nie ma też w „Schola steganographica” (1665) ani w „Ioco-seriorum” (1666). „Ioco-seriorum”, s. 112, mówi natomiast, że Kochański jako profesor w Moguncji wymyślił nowy sposób ukrywania tekstu i że Schott może go ogłosić w „Technica curiosa”. To wzmacnia wnioskowanie o Kochańskim jako autorze zapisów w „Technica curiosa”, ale nie wskazuje zapisu z s. 827.",
       "zmieni": "Podpis albo list Kochańskiego zamieniłby wnioskowanie w ustalenie; świadectwo przeciwne zdjęłoby projekt ze strony.",
       "zrodlo": "Schott, Technica curiosa 1664, s. 747–771 i 820–828 (warstwa tekstowa skanu Internet Archive); korespondencja Kochańskiego ze Schottem; Kochański, „Analecta” w: Schott, Cursus mathematicus (wyd. 1677, s. 623–655)",
@@ -250,6 +263,7 @@
     {
       "id": "A14",
       "pytanie": "Czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach i sześcianach magicznych z 1686 roku?",
+      "pytanie_en": "Did any of Kochański’s contemporaries answer his 1686 questions about magic squares and cubes?",
       "dlaczego": "Kochański kończy artykuł w „Acta Eruditorum” (sierpień 1686, s. 391–395) wezwaniem do rozwiązania trzech zadań: kwadratu odejmowania 6×6 z liczb od 1 do 36 z resztą 18 oraz dwóch rodzajów sześcianów, w których ta sama liczba wychodzi z dodawania i odejmowania. Prosi o wiadomość prywatną albo publiczną. Odpowiedzi z epoki nie znamy, nie znamy też zapowiedzianych reguł ogólnych. Zadanie I rozwiązał współcześnie Henryk Fukś (2017); rozwiązania zadań II i III kwerenda zewnętrzna z 5 XII 2026 nie potwierdziła. Przejrzane bez wyniku: indeksy „Acta” z 1693 roku, „Supplementa” II, recenzje w „Acta” 1690 i 1692, część tomów wydania akademickiego Leibniza i wydanie Dicksteina.",
       "zmieni": "Odpowiedź z epoki trafiłaby na stronę jako źródło obok naszego rozwiązania; jej brak pozwoli napisać stanowczo, że zadania zostały bez odpowiedzi.",
       "zrodlo": "Kolejne roczniki „Acta Eruditorum” i ich indeksy; korespondencja Kochańskiego z Leibnizem; opracowania historii kwadratów magicznych",

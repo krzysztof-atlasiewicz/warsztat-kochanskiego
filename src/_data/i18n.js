@@ -1,6 +1,6 @@
 export default {
   pl: {
-    opis: 'Cztery przyrządy, nad którymi pracował Adam Adamandy Kochański, do samodzielnego uruchomienia.',
+    opis: 'Warsztat Adama Adamandego Kochańskiego: wypróbuj modele, zajrzyj do źródeł i prześledź jego korespondencję z Leibnizem.',
     status: 'Wersja 1.0. Oznaczenie „nasze dopowiedzenie” wskazuje rekonstrukcję. Nowe źródła mogą zmienić jej szczegóły.',
     statusLink: "Zobacz, czego jeszcze nie wiemy",
     agendaUrl: "/pl/agenda/",
@@ -20,7 +20,7 @@ export default {
     wsteczPrzyrzad: "Poprzedni przyrząd",
     m3d: {
       wybor: "Wybór modelu", zegary: "Dwa zegary Thureta", sekundowy: "Wycieczka: zegar sekundowy", polsekundowy: "Wycieczka: zegar półsekundowy", okret: "Żaglowiec z dwoma zegarami",
-      opis_zegary: "Zegar sekundowy i półsekundowy z wahadłami, wychwytem i wskazówkami. Wybierz miejsce i temperaturę: wahadła chodzą tak, jak liczy dzisiejszy wzór.",
+      opis_zegary: "Zegar sekundowy i półsekundowy z wahadłami, wychwytem i wskazówkami. Wybierz miejsce i temperaturę: model przeliczy okres obu wahadeł.",
       opis_sekundowy: "Wycieczka po zegarze sekundowym: od tarczy przez mechanizm, napęd i wychwyt do zawieszenia wahadła.",
       opis_polsekundowy: "Wycieczka po zegarze półsekundowym z krótkim wahadłem i tym, czym różni się od sekundowego.",
       opis_okret: "Poglądowy żaglowiec z kabiną rufową, w której wiszą te same dwa zegary Thureta. Przejdź wycieczkę przystanek po przystanku albo obracaj model sam.",
@@ -90,7 +90,7 @@ export default {
       wybor: "Wybór projektu", kolo: "Koło z ciężarami", magnes: "Pochylnia z magnesem", sruba: "Młyn ze śrubą",
       opis: "Rysunek wybranego projektu: koło z ciężarami na przegubach, pochylnia z magnesem i rynną powrotną albo górne koryto z kołem wodnym.",
       pusc: "Puść w ruch",
-      opisKola: "Czterdzieści ciężarów po pięćdziesiąt funtów na kole o średnicy czternastu stóp. Po stronie opadającej ramiona odchylają się na zewnątrz. Popchnij koło i patrz, ile ciężarów jest po każdej stronie i jakie dają momenty.",
+      opisKola: "Czterdzieści ciężarów po pięćdziesiąt funtów na kole o średnicy czternastu stóp. Po stronie opadającej ramiona odchylają się na zewnątrz. Popchnij koło. Porównaj liczbę ciężarów po obu stronach i zobacz, jak mocno każda strona próbuje obrócić koło, czyli jaki daje moment siły.",
       opisMagnesu: "Magnes u szczytu ciągnie kulę w górę pochylni, kula wpada w otwór i rynną wraca do podnóża. Zmieniaj siłę magnesu i patrz, czy kula obiegnie drogę choć raz.",
       opisSruby: "Woda z górnego koryta spada na koło, koło kręci śrubą, a śruba podnosi wodę z powrotem. Ustaw sprawność koła i śruby, dołóż mielenie zboża.",
       sila: "Siła magnesu", sprKola: "Sprawność koła", sprSruby: "Sprawność śruby", mielenie: "Mielenie zboża",
@@ -132,7 +132,7 @@ export default {
       wahadlo: "wahadło", sprezyna: "sprężyna", prog: "próg z ustawy 1714",
       start: "La Rochelle", meta: "Kajenna",
       pulpitTytul: "Eksperyment myślowy: zegar wahadłowy i zegar sprężynowy w rejsie do Kajenny",
-      pulpitOpis: "Richer wiózł dwa zegary wahadłowe Thureta, sekundowy i półsekundowy. Zegara ze sprężyną na tym okręcie nie było. Pokazujemy więc, co by się stało, gdyby oba rozwiązania wyregulować w La Rochelle i zabrać w ten rejs. Przesuń dzień rejsu albo odbij od brzegu, a karta kursowa pokaże, gdzie okręt jest naprawdę i gdzie wypadłby, licząc pozycję z każdego z zegarów.",
+      pulpitOpis: "Richer wiózł dwa zegary wahadłowe Thureta, sekundowy i półsekundowy. Zegara ze sprężyną na tym okręcie nie było. Pokazujemy więc, co by się stało, gdyby oba rozwiązania wyregulować w La Rochelle i zabrać w ten rejs. Wybierz dzień albo naciśnij „Odbij od brzegu”. Na mapie porównasz położenie z przyjętej trasy z położeniami wyliczonymi z każdego z zegarów.",
       kalendarzTytul: "Który to dzień",
       wskaznikDymek: "Igła pokazuje, o ile sekund na dobę zegar rozmija się ze stanem z portu wyjścia. Podziałka jest zagęszczona przy zerze, żeby małe odchyłki były widoczne — odległość od zera nie jest wprost proporcjonalna do odchyłki.",
       termometrDymek: "Termometr nie pokazuje pogody, tylko temperaturę wynikającą z szerokości geograficznej: 9,8 °C na wysokości La Rochelle, 27,8 °C u Kajenny, a między nimi liniowo. To ona napędza błąd obu zegarów — sprężyna reaguje na nią mocno, wahadło ledwie.",
@@ -141,7 +141,7 @@ export default {
       okretTytul: "Okręt i zegar na pokładzie",
       okretOpis: "W rufowej nadbudówce stoi zegar wahadłowy. Im wyższa fala, tym mocniej przechyla się pokład, a wahadło zatacza szerszy łuk — i właśnie dlatego zaczyna chodzić wolniej.",
       mapaTytul: "Karta kursowa",
-      mapaOpis: "Czarny punkt to rzeczywiste położenie okrętu. Kółka to pozycje wyliczone z każdego z zegarów. Błąd zegara przesuwa pozycję wyłącznie wzdłuż równoleżnika, bo szerokość geograficzną wyznacza się ze Słońca, a nie z czasu.",
+      mapaOpis: "Czarny punkt pokazuje położenie okrętu przyjęte w symulacji. Kółka pokazują, gdzie wypadłaby jego pozycja według wskazań każdego z zegarów. Błąd zegara przesuwa pozycję wyłącznie wzdłuż równoleżnika, bo szerokość geograficzną wyznacza się ze Słońca, a nie z czasu.",
       mapaLegenda: "Linia brzegowa z danych Natural Earth (domena publiczna). Udokumentowane są cztery punkty: La Rochelle (8 lutego), przejście obok Teneryfy bez zejścia na ląd (bez daty, według listu Richera do Cassiniego z 4 maja 1672), Cap Blanc (15 marca, obserwacja komety) i Kajenna (22 kwietnia). Odcinki między nimi są hipotetyczne, odtworzone z praktyki żeglarskiej epoki, a nie z dziennika pokładowego.",
       przyrzadyTytul: "Przyrządy pokładowe",
       przyrzadyOpis: "Termometr pokazuje temperaturę w kabinie, dwa wskaźniki — o ile sekund na dobę każdy z zegarów rozmija się ze stanem z portu wyjścia. Podziałka jest zagęszczona przy zerze, żeby małe odchyłki były widoczne.",
@@ -175,7 +175,7 @@ export default {
         rachunek5: "Stąd pomyłka co do pozycji: {km} kilometrów. Dla porównania: brytyjska ustawa z 1714 roku, o 42 lata późniejsza od tego rejsu, przyznawała najwyższą nagrodę za dokładność pół stopnia, około {prog} kilometrów.",
         odbij: "Odbij od brzegu", zatrzymaj: "Zatrzymaj"
       },
-      stop: "Przy takim stanie morza wychwyt gubi impuls. Wahadło staje, więc zegar wahadłowy nie daje odczytu ani pozycji. Próg przechyłu jest założeniem modelu.",
+      stop: "Przy takim przechyle w modelu wychwyt przestaje podtrzymywać ruch wahadła. Wahadło staje, więc zegar wahadłowy nie daje odczytu ani pozycji. Próg przechyłu jest założeniem modelu.",
       opisKalendarza: "Kartka kalendarza z datą bieżącej doby rejsu.",
       opisOkret: "Galeon na fali, z zegarem wahadłowym w nadbudówce rufowej.",
       opisMapy: "Karta kursowa z siatką stopniową, trasą między portami oraz położeniem rzeczywistym i dwoma położeniami wyliczonymi z zegarów.",
@@ -266,14 +266,14 @@ export default {
       opisTarczy: "Tarcza zegara mechanicznego z cyframi rzymskimi, wskazówką godzinową i minutową.",
 
       pulpitTytul: "Nastaw dzień i godzinę — ściana odpowie cieniem",
-      pulpitOpis: "Zegar słoneczny nie wie dwóch rzeczy: która jest data i co pokazuje zegar mechaniczny. Nastaw jedno i drugie na przyrządach po lewej. Na tarczy zegarka widać od razu obie godziny: ciemne wskazówki to zegar mechaniczny, kreskowane mosiężne — czas słoneczny prawdziwy, a zielony łuk między nimi to rozbieżność.",
+      pulpitOpis: "Po lewej ustaw datę i godzinę na zegarze mechanicznym. Model pokaże obok czas słoneczny. Na tarczy zegarka widać od razu obie godziny: ciemne wskazówki to zegar mechaniczny, kreskowane mosiężne — czas słoneczny prawdziwy, a zielony łuk między nimi to rozbieżność.",
       kiedyTytul: "Który to dzień i która godzina",
       kiedyOpis: "Dwie rzeczy, których zegar słoneczny sam nie wie: data i wskazanie zegara mechanicznego. Wybierz dzień i miesiąc, nastaw zegarek koronką — ściana obok odpowie cieniem. Na tarczy widać od razu obie godziny: ciemne wskazówki to zegar mechaniczny, kreskowane mosiężne — czas słoneczny prawdziwy, a zielony łuk między nimi to rozbieżność.",
       kiedyUwaga: "Zegar mechaniczny chodzi według dzisiejszego czasu urzędowego. Kochański takiego nie miał — to punkt odniesienia dla nas, żeby zobaczyć, o ile rozmija się z nim Słońce.",
 
       scianaTytul: "Ściana, pręt i cień",
       scianaOpis: "Słońce nad ścianą jest uchwytem: złap je i przesuń, a godzina pójdzie za nim. Z każdej tarczy wystaje prostopadle krótki pręt. Patrzymy na niego od czoła, więc widać go jako krążek. Słońce rzuca cień końca pręta na siatkę linii — i dopiero siatka decyduje, co ten sam cień oznacza. Czyta się tak jak na prawdziwej tarczy: szuka się linii, na której stoi koniec cienia, i wodzi po niej wzrokiem aż do cyfry na jej końcu.",
-      scianaLegenda: "Linie wykreślono dla ściany dokładnie południowej i pręta prostopadłego do niej. Położenie Słońca na rysunku wskazuje kierunek, z którego pada światło; odległość jest umowna, bo Słońce jest nieskończenie daleko.",
+      scianaLegenda: "Linie wykreślono dla ściany dokładnie południowej i pręta prostopadłego do niej. Słońce na rysunku pokazuje tylko kierunek światła. Nie rysujemy go w skali: dla tego modelu przyjmujemy, że jego promienie są równoległe.",
 
       poCoTrzy: "Trzy rachuby na jednej ścianie to nie ozdoba. Zegar postawiono w chwili, gdy godziny równe wypierały rachuby liczone od wschodu i zachodu — tarcza pokazuje oba porządki naraz i pozwala przełożyć jeden na drugi bez rachunku.",
 
@@ -292,7 +292,7 @@ export default {
         odZachodu: "godz. od zachodu", odWschodu: "godz. od wschodu",
         scianaWCieniu: "ściana w cieniu", poZachodzieSlonca: "po zachodzie Słońca",
         slonceUchwyt: "Słońce jest uchwytem: złap je i przesuń, a godzina pójdzie za nim — wskazówki zegarka obrócą się, a cienie przejdą po trzech tarczach.",
-        wybierzRachube: "Z każdej tarczy wystaje prostopadle krótki pręt — widać go od czoła, jako krążek. Cień jego końca czyta się jak na prawdziwej tarczy: szukasz linii, na której cień stoi, i wodzisz po niej wzrokiem aż do cyfry na jej końcu. Najedź na którąkolwiek z trzech tarcz albo jej dotknij, żeby przeczytać, od czego liczy się jej rachuba.",
+        wybierzRachube: "Na każdej z trzech skal pokazujemy ten sam model krótkiej wskazówki. Patrzymy na nią od czoła, więc wygląda jak krążek. Cień jego końca czyta się jak na prawdziwej tarczy: szukasz linii, na której cień stoi, i wodzisz po niej wzrokiem aż do cyfry na jej końcu. Najedź na którąkolwiek z trzech tarcz albo jej dotknij, żeby przeczytać, od czego liczy się jej rachuba.",
         przesilenieLetnie: "przesilenie letnie", rownonoc: "równonoc", przesilenieZimowe: "przesilenie zimowe",
         tarcze: {
           krotkie: { wloskie: "godziny włoskie", rowne: "godziny równe", babilonskie: "godziny babilońskie" },
@@ -310,7 +310,7 @@ export default {
     }
   },
   en: {
-    opis: "Four instruments Adam Adamandy Kochański worked on, built to be operated.",
+    opis: "Explore Adam Adamandy Kochański’s work through interactive models, historical sources and his correspondence with Leibniz.",
     status: "Version 1.0. The label “ours” marks a reconstruction. New evidence may change some details.",
     statusLink: "See what we still don't know",
     agendaUrl: "/en/agenda/",
@@ -400,7 +400,7 @@ export default {
       wybor: "Choose a design", kolo: "Weighted wheel", magnes: "Magnet ramp", sruba: "Screw mill",
       opis: "Drawing of the chosen design: a wheel with hinged weights, a ramp with a magnet and a return chute, or an upper trough with a water wheel.",
       pusc: "Set it going",
-      opisKola: "Forty weights of fifty pounds on a wheel fourteen feet across. On the descending side the arms swing outward. Push the wheel and watch how many weights are on each side and what moments they give.",
+      opisKola: "Forty weights of fifty pounds on a wheel fourteen feet across. On the descending side the arms swing outward. Push the wheel and watch how many weights are on each side and how strongly the weights on each side turn the wheel (the torque).",
       opisMagnesu: "A magnet at the top pulls a ball up the ramp; the ball drops through a hole and returns down a chute to the foot. Change the magnet's strength and see whether the ball completes the circuit even once.",
       opisSruby: "Water from the upper trough falls on the wheel, the wheel turns a screw, and the screw lifts the water back. Set the efficiency of wheel and screw, add grinding corn.",
       sila: "Magnet strength", sprKola: "Wheel efficiency", sprSruby: "Screw efficiency", mielenie: "Grinding corn",
@@ -442,16 +442,16 @@ export default {
       wahadlo: "pendulum", sprezyna: "spring", prog: "1714 Act threshold",
       start: "La Rochelle", meta: "Cayenne",
       pulpitTytul: "A thought experiment: a pendulum clock and a spring clock on the voyage to Cayenne",
-      pulpitOpis: "Richer carried two Thuret pendulum clocks, one beating seconds and one half-seconds. There was no spring clock on that ship. So we show what would happen if both solutions were set in La Rochelle and taken on this voyage. Move the day of the voyage, or cast off, and the plane chart shows where the ship actually is and where each clock would put it.",
+      pulpitOpis: "Richer carried two Thuret pendulum clocks, one beating seconds and one half-seconds. There was no spring clock on that ship. The simulation compares a pendulum clock and a balance-and-spring clock, both set in La Rochelle before departure. Choose a day or press “Cast off” to compare the ship’s position in the model with the positions calculated from the two clocks.",
       kalendarzTytul: "Which day it is",
       wskaznikDymek: "The needle shows how many seconds a day the clock differs from its rate at the port of departure. The scale is compressed near zero so that small deviations stay visible — distance from zero is not proportional to the deviation.",
       termometrDymek: "The thermometer shows no weather, only the temperature that follows from latitude: 9.8 °C off La Rochelle, 27.8 °C off Cayenne, linear in between. That is what drives both clocks astray — strongly for the spring, barely for the pendulum.",
       sladOpis: "The two thinner tracks show where the ship would believe itself to be, reckoning position from each clock; the longer the voyage, the further they stray from the course actually sailed.",
       kalendarzOpis: "Richer sailed from La Rochelle on 8 February 1672 and reached Cayenne on 22 April — seventy-four days. The leaf shows the date; the slider moves the ship along the same route.",
       okretTytul: "The ship and the clock aboard",
-      okretOpis: "A pendulum clock stands in the stern castle. The higher the sea, the more the deck rolls and the wider the pendulum swings — which is exactly why it begins to run slow.",
+      okretOpis: "In the model, a pendulum clock sits in the raised structure at the stern. Higher waves make the deck roll more and widen the pendulum’s swing, slowing the clock.",
       mapaTytul: "Plane chart",
-      mapaOpis: "The black dot is where the ship actually is. The rings are the positions worked out from each clock. Clock error shifts the position along the parallel only, because latitude comes from the Sun, not from time.",
+      mapaOpis: "The black dot shows the ship’s position on the route used in the simulation. The rings show the positions calculated from the two clocks. Clock error shifts the position along the parallel only, because latitude comes from the Sun, not from time.",
       mapaLegenda: "Coastline from Natural Earth data (public domain). Four points are documented: La Rochelle (8 February), passing Tenerife without landing (undated, from Richer\u2019s letter to Cassini of 4 May 1672), Cap Blanc (15 March, a comet observation) and Cayenne (22 April). The legs between them are hypothetical, reconstructed from the sailing practice of the period, not from a ship\u2019s log.",
       przyrzadyTytul: "Instruments aboard",
       przyrzadyOpis: "The thermometer gives the cabin temperature; the two dials give how many seconds a day each clock has drifted from the rate it kept in port. The scale is crowded near zero so that small departures stay visible.",
@@ -485,7 +485,7 @@ export default {
         rachunek5: "Hence the error in position: {km} kilometres. For comparison: the British Act of 1714, 42 years after this voyage, gave its top prize for an accuracy of half a degree, about {prog} kilometres.",
         odbij: "Cast off", zatrzymaj: "Stop"
       },
-      stop: "At this sea state the escapement loses its impulse. The pendulum stops, so the pendulum clock gives no reading and no position. The roll threshold is an assumption of the model.",
+      stop: "At this angle of roll, the model no longer lets the escapement keep the pendulum swinging. The pendulum stops, so the pendulum clock gives no reading and no position. The roll threshold is an assumption of the model.",
       opisKalendarza: "A calendar leaf with the date of the current day at sea.",
       opisOkret: "A galleon in a swell, with a pendulum clock in the stern castle.",
       opisMapy: "A plane chart with a degree grid, the route between the ports, and the true position alongside two positions worked out from the clocks.",
@@ -575,16 +575,16 @@ export default {
       opisTarczy: "A mechanical clock face with Roman numerals and an hour and a minute hand.",
 
       pulpitTytul: "Set the day and the hour — the wall answers with a shadow",
-      pulpitOpis: "A sundial cannot know two things: the date, and what a mechanical clock reads. Set both on the instruments at the left. The watch face carries both hours at once: dark hands for the mechanical clock, dashed brass ones for true solar time, and the green arc between them is the gap.",
+      pulpitOpis: "Use the controls on the left to set the date and the time on the mechanical clock. The model then shows the local solar time for comparison. The watch face carries both hours at once: dark hands for the mechanical clock, dashed brass ones for true solar time, and the green arc between them is the gap.",
       kiedyTytul: "Which day, and what the clock says",
       kiedyOpis: "Two things a sundial cannot know by itself: the date and the reading of a mechanical clock. Pick a day and a month, set the watch by its crown — the wall beside it answers with a shadow. The face carries both hours at once: dark hands for the mechanical clock, dashed brass ones for true solar time, and the green arc between them is the gap.",
       kiedyUwaga: "The mechanical clock keeps today's civil time. Kochański had no such thing; it is our own reference, there to show by how much the sun departs from it.",
 
       scianaTytul: "The wall, the rod and the shadow",
       scianaOpis: "The sun above the wall is a handle: take hold of it and move it, and the hour follows. A short rod stands out of each dial at a right angle. We see it end-on, so it reads as a disc. The sun throws the shadow of its tip onto a grid of lines — and only the grid decides what that one shadow means. You read it as on a real dial: find the line the shadow tip stands on, then follow it out to the numeral at its end.",
-      scianaLegenda: "The lines are drawn for a wall facing due south and a rod perpendicular to it. The sun's place in the drawing gives the direction the light comes from; its distance is a convention, the sun being infinitely far away.",
+      scianaLegenda: "The lines are drawn for a wall facing due south and a rod perpendicular to it. The Sun’s position in the drawing shows the direction of the light, not its distance. The model treats its rays as parallel.",
 
-      poCoTrzy: "Three reckonings on one wall are not an ornament. The dial was put up just as equal hours were displacing the counts kept from sunrise and sunset — it shows both orders at once and lets one be read off against the other without any calculation.",
+      poCoTrzy: "The three dials let you compare three ways of telling the time. The dial was put up just as equal hours were displacing the counts kept from sunrise and sunset — it shows both orders at once and lets one be read off against the other without any calculation.",
 
       rozbieznoscTytul: "Why the sun disagrees with the clock",
       rozbieznoscOpis: "A mechanical clock cuts the day into equal parts. The sun does not: it runs fast and slow by turns, because the earth travels an ellipse and its axis is tilted — the equation of time, worth up to a quarter of an hour either way. On top of that Wilanów lies a little over six degrees east of the zone meridian, a fixed shift of twenty-four minutes, and from spring to autumn there is a further hour of summer time.",
@@ -601,7 +601,7 @@ export default {
         odZachodu: "h since sunset", odWschodu: "h since sunrise",
         scianaWCieniu: "the wall is in shade", poZachodzieSlonca: "after sunset",
         slonceUchwyt: "The sun is a handle: take hold of it and move it, and the hour follows — the watch hands turn and the shadows travel across all three dials.",
-        wybierzRachube: "A short rod stands out of each dial at a right angle — seen end-on, it reads as a disc. The shadow of its tip is read as on a real dial: find the line the shadow stands on and follow it out to the numeral at its end. Hover over any of the three dials, or tap one, to read what its reckoning counts from.",
+        wybierzRachube: "Each of the three scales shows the same model of a short pointer. Seen end-on, it looks like a disc. The shadow of its tip is read as on a real dial: find the line the shadow stands on and follow it out to the numeral at its end. Hover over any of the three dials, or tap one, to read what its reckoning counts from.",
         przesilenieLetnie: "summer solstice", rownonoc: "equinox", przesilenieZimowe: "winter solstice",
         tarcze: {
           krotkie: { wloskie: "Italian hours", rowne: "equal hours", babilonskie: "Babylonian hours" },

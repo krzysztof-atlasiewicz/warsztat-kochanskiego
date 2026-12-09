@@ -95,6 +95,15 @@ export default function (eleventyConfig) {
     + `<h2 class="tytul-karty">${tytul}</h2>${tresc}</section>`);
 
   const ZAMKNIETE = new Set(["zamknięta", "nierozstrzygalna"]);
+  // Statusy w rejestrze zostają polskie, bo od nich zależą filtry; widok
+  // angielski tylko je tłumaczy. Notatki pod pytaniem nie mają jeszcze
+  // przekładu, więc w widoku angielskim dostają lang="pl".
+  const STATUS_EN = { "otwarta": "Open", "w toku": "In progress", "zamknięta": "Resolved", "nierozstrzygalna": "Cannot be settled" };
+  const statusJ = (status, jezyk) => (jezyk === "en" ? STATUS_EN[status] || status : status);
+  const pytanieJ = (p, jezyk) => (jezyk === "en" && p.pytanie_en ? p.pytanie_en : p.pytanie);
+  const polski = (tekst, jezyk) => (jezyk === "en" ? `<span lang="pl">${tekst}</span>` : tekst);
+  eleventyConfig.addFilter("statusJ", statusJ);
+  eleventyConfig.addFilter("pytanieJ", pytanieJ);
   const kartaPytania = (p, jezyk) => {
     const e = ETYKIETY[jezyk] || ETYKIETY.pl;
     // Nagłówek i czas gramatyczny idą za statusem pozycji. Karta pozycji
@@ -103,10 +112,10 @@ export default function (eleventyConfig) {
     const zamkn = ZAMKNIETE.has(p.status);
     const nag = zamkn ? e.naglowekZ : e.naglowek;
     return `<aside class="pytanie${zamkn ? " rozstrzygnieta" : ""}" id="pytanie-${p.id}" aria-label="${nag} ${p.id}">
-  <p class="pytanie-nag"><span class="znak" aria-hidden="true">${zamkn ? "!" : "?"}</span> ${nag} ${p.id} — <span class="dotyczy">${e.dotyczy}: ${p.dotyczy}</span></p>
-  <p class="pytanie-tresc">${p.pytanie}</p>
-  <p><strong>${zamkn ? e.zmienilo : e.zmieni}:</strong> ${p.zmieni}</p>
-  <p class="pytanie-stopka"><span class="status">${p.status}</span> <a href="${e.url}#${p.id}">${e.rejestr}</a></p>
+  <p class="pytanie-nag"><span class="znak" aria-hidden="true">${zamkn ? "!" : "?"}</span> ${nag} ${p.id} — <span class="dotyczy">${e.dotyczy}: ${polski(p.dotyczy, jezyk)}</span></p>
+  <p class="pytanie-tresc">${pytanieJ(p, jezyk)}</p>
+  <p><strong>${zamkn ? e.zmienilo : e.zmieni}:</strong> ${polski(p.zmieni, jezyk)}</p>
+  <p class="pytanie-stopka"><span class="status">${statusJ(p.status, jezyk)}</span> <a href="${e.url}#${p.id}">${e.rejestr}</a></p>
 </aside>`;
   };
 
