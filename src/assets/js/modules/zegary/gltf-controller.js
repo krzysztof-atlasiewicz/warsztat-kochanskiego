@@ -139,10 +139,15 @@ export function bindClockGLTF(root, { id } = {}) {
     greatWheel: `${p}great_wheel_pivot`,
     intermediateWheel: `${p}intermediate_wheel_pivot`,
     centreWheel: `${p}centre_wheel_pivot`,
-    upperWheel: `${p}upper_wheel_pivot`
+    upperWheel: `${p}upper_wheel_pivot`,
+    secondsWheel: `${p}seconds_wheel_pivot`
   });
-  const gearPivots = [nodes.greatWheel, nodes.intermediateWheel, nodes.centreWheel, nodes.upperWheel];
-  const turnPeriods = [3600, -600, 120, -60];
+  const gearPivots = [nodes.greatWheel, nodes.intermediateWheel, nodes.centreWheel, nodes.upperWheel, nodes.secondsWheel];
+  // Each wheel stores its signed turn period and the rest angle at which it
+  // meshes with its neighbours (glTF extras).
+  const turnPeriods = gearPivots.map(g => finite(g.userData?.turnPeriod, 3600));
+  const gearPhases = gearPivots.map(g => finite(g.userData?.phase, 0));
+  const crownPhase = finite(nodes.escapeWheel.userData?.phase, 0);
   const base = snapshots(Object.values(nodes));
   const pose = object => base.get(object);
   const beatSeconds = finite(group.userData?.nominalBeatSeconds, id === 'halfseconds' ? .5 : 1);
@@ -166,7 +171,7 @@ export function bindClockGLTF(root, { id } = {}) {
     nodes.backPlate.position.z = pose(nodes.backPlate).position[2] - .08 * e;
     nodes.bridges.position.z = pose(nodes.bridges).position[2] + .12 * e;
     for (let i = 0; i < gearPivots.length; i++) {
-      gearPivots[i].position.z = pose(gearPivots[i]).position[2] + (i - 1.5) * .047 * e;
+      gearPivots[i].position.z = pose(gearPivots[i]).position[2] + (i - 2) * .047 * e;
     }
     return { ...presentation };
   }
@@ -181,11 +186,11 @@ export function bindClockGLTF(root, { id } = {}) {
     nodes.secondHand.rotation.z = -TAU * (t % 60) / 60;
     nodes.minuteHand.rotation.z = -TAU * (t % 3600) / 3600;
     nodes.hourHand.rotation.z = -TAU * (t % 43200) / 43200;
-    for (let i = 0; i < gearPivots.length; i++) gearPivots[i].rotation.z = TAU * t / turnPeriods[i];
+    for (let i = 0; i < gearPivots.length; i++) gearPivots[i].rotation.z = gearPhases[i] + TAU * t / turnPeriods[i];
     // The crutch eye follows the rod at its own height.
     nodes.vergePivot.rotation.z = Math.asin(clamp((pivotY - forkY) * Math.sin(angle) / (vergeY - forkY), -1, 1));
     // Two beats per crown tooth: 30 s per turn for seconds, 15 s for half-seconds.
-    nodes.escapeWheel.rotation.y = TAU * t / (2 * crownTeeth * beatSeconds);
+    nodes.escapeWheel.rotation.y = crownPhase + TAU * t / (2 * crownTeeth * beatSeconds);
     // The endless cord is static geometry; weightDrop is accepted but not drawn.
     void weightDrop;
   }
