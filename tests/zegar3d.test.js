@@ -3,7 +3,7 @@ import { readFileSync, existsSync } from "node:fs";
 import i18n from "../src/_data/i18n.js";
 import { TRASA } from "../src/assets/js/modules/zegar3d.js";
 import {
-  TARCZE, DZWONKI, NODUS_SRODKOWY, liniaGodziny, punktLinii, wewnatrz, cienPunktu, lokalnyZENU, wektorENU
+  TARCZE, DZWONKI, NODUS_SRODKOWY, napisGodziny, liniaGodziny, punktLinii, wewnatrz, cienPunktu, lokalnyZENU, wektorENU
 } from "../src/assets/js/modules/zegar3d-geometria.js";
 
 // Model 3D zegara wilanowskiego: linie liczone z tych samych nodusów, które
@@ -25,10 +25,14 @@ describe("geometria zegara wilanowskiego", () => {
     const naLinii = punktLinii(NODUS_SRODKOWY, "rowne", 12, d);
     expect(odl(cien, naLinii)).toBeLessThan(1e-9);
   });
-  it("w letnie południe godzina 16 lewej tarczy i 8 prawej wypadają nad dzwonkami", () => {
+  it("w letnie południe linie z cyfrą 16 po lewej i 8 po prawej wypadają nad dzwonkami", () => {
     const [, lewa, prawa] = TARCZE;
-    const l = punktLinii(lewa.nodus, lewa.rachuba, 16, 23.44);
-    const p = punktLinii(prawa.nodus, prawa.rachuba, 8, 23.44);
+    expect(lewa.rachuba).toBe("babilonskie");
+    expect(prawa.rachuba).toBe("wloskie");
+    expect(napisGodziny(lewa, 8)).toBe("16");
+    expect(napisGodziny(prawa, 16)).toBe("8");
+    const l = punktLinii(lewa.nodus, lewa.rachuba, 8, 23.44);
+    const p = punktLinii(prawa.nodus, prawa.rachuba, 16, 23.44);
     expect(Math.abs(l[0] - DZWONKI.lewy[0])).toBeLessThan(0.35);
     expect(Math.abs(p[0] - DZWONKI.prawy[0])).toBeLessThan(0.35);
     expect(l[1]).toBeGreaterThan(DZWONKI.lewy[1]);
