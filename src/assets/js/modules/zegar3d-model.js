@@ -173,7 +173,7 @@ function teksturyDraperii(THREE, cyfry) {
       if (!l.length) continue;
       const p = l[l.length - 1];
       const q = [p[0], p[1] + 0.07];
-      if (wewnatrz(q, t.pole)) k.fillText(String(n), doU(q[0]), doV(q[1]));
+      if (wewnatrz(q, t.pole)) k.fillText(napisGodziny(t, n), doU(q[0]), doV(q[1]));
     }
   }
 

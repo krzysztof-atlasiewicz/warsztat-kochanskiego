@@ -161,19 +161,26 @@ export const DEKLINACJE_DAT = [
   { znak: "♋", d: PRZESILENIE }
 ];
 
-// Tarcze: nodus, pole, rachuba i godziny podpisane na ścianie.
-// Cyfry tarcz bocznych są takie, jak na zdjęciach z 2006 i 2011 roku:
-// po lewej 14–22, po prawej 2–10. Lewa ma siatkę godzin włoskich, prawa
-// babilońskich, jak w opisie muzeum (Milewska-Waźbińska); kwerenda z 2026 roku
-// zwraca uwagę, że część opracowań odczytuje rodziny linii odwrotnie.
+// Tarcze: nodus, pole, rachuba linii, godziny tej rachuby i cyfry na ścianie.
+// Linie tarcz bocznych biegną tak, jak na ścianie: lewa ma nachylenie linii
+// babilońskich (od wschodu Słońca), prawa włoskich (od zachodu). Widać to na
+// fotografii z 2011 roku i na dawnej fotografii muzealnej (MPWil-Wil.Zb.Ikon.0336),
+// gdzie lewa tarcza ma jeszcze cyfry babilońskie 1–10. Dzisiejsze cyfry (po lewej
+// 14–22, po prawej 2–10) namalowano przy rekonstrukcji z lat 1963–1964 i są
+// cyframi drugiej rachuby: na lewej tarczy cyfra = godzina babilońska + 8, na
+// prawej cyfra = godzina włoska − 8. Model zostawia cyfry takie, jak dziś.
+// Położenie nodusów bocznych jest naszym dopasowaniem do cienia z fotografii,
+// więc rysujemy tylko te linie, które przy nim przechodzą przez pole tarczy:
+// po lewej cyfry 14–18, po prawej 5–10.
 export const TARCZE = [
-  { id: "srodkowa", nodus: NODUS_SRODKOWY, pole: POLA.srodkowe, rachuba: "rowne", godziny: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16] },
-  { id: "lewa", nodus: NODUS_LEWY, pole: POLA.lewe, rachuba: "wloskie", godziny: [14, 15, 16, 17, 18, 19, 20, 21, 22] },
-  { id: "prawa", nodus: NODUS_PRAWY, pole: POLA.prawe, rachuba: "babilonskie", godziny: [2, 3, 4, 5, 6, 7, 8, 9, 10] }
+  { id: "srodkowa", nodus: NODUS_SRODKOWY, pole: POLA.srodkowe, rachuba: "rowne", godziny: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], przesuniecie: 0 },
+  { id: "lewa", nodus: NODUS_LEWY, pole: POLA.lewe, rachuba: "babilonskie", godziny: [6, 7, 8, 9, 10], przesuniecie: 8 },
+  { id: "prawa", nodus: NODUS_PRAWY, pole: POLA.prawe, rachuba: "wloskie", godziny: [13, 14, 15, 16, 17, 18], przesuniecie: -8 }
 ];
 
 const RZYM = { 7: "VII", 8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "I", 14: "II", 15: "III", 16: "IV" };
-export const napisGodziny = (tarcza, n) => (tarcza.rachuba === "rowne" ? RZYM[n] : String(n));
+// Cyfra, którą linia godziny n nosi na ścianie.
+export const napisGodziny = (tarcza, n) => (tarcza.rachuba === "rowne" ? RZYM[n] : String(n + tarcza.przesuniecie));
 
 export const ZRODLA_GEOMETRII = {
   pomiar: ["szerokość kompozycji 7,75 m", "dolna krawędź 5,17 m nad spodem cokołu", "rozstaw osi okien 4,55 m", "azymut normalnej 177,6° ± 2°"],
