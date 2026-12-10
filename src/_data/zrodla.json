@@ -817,5 +817,18 @@
     "licencja": "dokument muzeum udostępniony w publicznym systemie elewacji, bez wolnej licencji — serwis tylko odsyła",
     "frazy": [],
     "uwaga": "Fotografie pokazują po lewej cyfry 16–19, po prawej 4–7, czyli dzisiejszy układ. Tekst: linie przetarte, zegar wielokrotnie przemalowywany, ostatnia konserwacja w 1961; pozłacane żelazne, skorodowane wskazówki złocone ponownie. Odczyt redakcji z pliku PDF pobranego 10 XII 2026."
+  },
+  "gergely-2020-plomienie": {
+    "autor": "A. Gergely i in.",
+    "tytul": "Flickering candle flames and their collective behavior",
+    "w": "Scientific Reports",
+    "rok": 2020,
+    "tom": "10",
+    "strony": null,
+    "instytucja": "Nature Portfolio",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7719181",
+    "licencja": "CC BY 4.0",
+    "frazy": [],
+    "uwaga": "Pomiary płomieni świec: pojedyncza świeca w zwykłym powietrzu nie drga okresowo, wiązki świec drgają z częstotliwością około 8–10 Hz. Pozycja S3 walidacji modelu świecy, 10 XII 2026."
   }
 }
