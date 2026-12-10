@@ -909,3 +909,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja kierownika projektu:** przenieść nodus przed maskę i dopasować go do cienia z 2011 roku. Nodus stoi teraz 0,30 m od muru, nieco poniżej środka maski; koniec cienia w chwili zdjęcia wypada w modelu w obserwowanym zakresie. Linie godzin równych zbiegają się około 0,44 m nad maską, za ramieniem Saturna, a nie w masce. Cyfry rzymskie zostają na łuku wokół maski, jak na ścianie.
 
 **Skutek:** zmienione przystanki 4 i 5 wycieczki, opis i zastrzeżenie w zakładce „Modele 3D” strony Gnomon oraz ustalenie w A1. Położenie nodusu jest nadal naszym dopasowaniem; sprawdzi je maszynopis Przypkowskiego z 1957 roku.
+
+## 2026-12-10 — Cykl 136: trzy poprawki tekstów po walidacji modeli
+
+**Kontekst:** walidacja modeli 3D (zegar wilanowski, świeca i wahadło) znalazła trzy drobne rozbieżności w tekstach. Kierownik projektu zdecydował wprowadzić je jednym cyklem.
+
+**Decyzja:**
+- Przystanek 8 wycieczki po zegarze: 3 listopada o dwunastej w Warszawie czas słoneczny w Wilanowie wynosi 12:40:51 (równanie czasu 16,5 minuty, długość 21,09° E), więc zegar pokazuje niespełna minutę po dwunastej czterdzieści, a nie „prawie za dwadzieścia pierwszą”.
+- Strona Miary i pierwszy przystanek modelu świecy: druk z 1687 roku mówi „candelas usitate cujusvis crassitiei”, czyli o zwyczajnych świecach dowolnej grubości, nie „zwykłej grubości”.
+- Strona Miary i drugi przystanek: dopisane, że według pomiarów z 2020 roku pojedyncza świeca w zwykłym powietrzu nie drga okresowo, a równe drgania (około 8–10 na sekundę) pojawiają się w wiązce kilku świec. Model pokazuje twierdzenie Kochańskiego. Dodane też jego wyjaśnienie przyczyny: powietrze napływające falami (s. 261). Nowe źródło gergely-2020-plomienie.
+
+**Skutek:** modele bez zmian, teksty zgodne ze źródłami.
