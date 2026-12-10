@@ -1,0 +1,26 @@
+{% set m = i18n[jezyk].z3d %}
+<div class="m3d" data-modul="zegar3d" data-teksty='{{ { wczytywanie: m.wczytywanie, blad: m.blad, plik: "/assets/teksty/zegar3d-" + jezyk + ".json" } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="z3Start">{{ m.start }}</button> <span id="z3Stan" class="dim" aria-live="polite"></span></p>
+<div id="z3Scena" class="m3d-scena"></div>
+<div id="z3Panel" hidden>
+<p class="dim małe">{{ m.obsluga }}</p>
+<div class="ctl"><label for="z3Dzien">{{ m.dzien }}</label><input type="range" id="z3Dzien" min="1" max="365" step="1" value="172"><output id="z3Data">—</output></div>
+<div class="ctl"><label for="z3Godzina">{{ m.godzina }}</label><input type="range" id="z3Godzina" min="0" max="1439" step="1" value="720"><output id="z3Czas">—</output></div>
+<p class="row"><button type="button" id="z3Graj" aria-pressed="false">{{ m.odtworz }}</button> <button type="button" id="z3Teraz">{{ m.teraz }}</button> <button type="button" id="z3Punkty" aria-pressed="false">{{ m.punkty }}</button></p>
+<p class="odczyt-zegara" aria-live="polite">
+<span class="para-zegara">{{ m.sloneczny }}: <b id="z3Sloneczny">—</b></span>
+<span class="para-zegara">{{ m.wloskie }}: <b id="z3Wloskie">—</b></span>
+<span class="para-zegara">{{ m.babilonskie }}: <b id="z3Babilonskie">—</b></span>
+<span class="para-zegara">{{ m.wysokosc }}: <b id="z3Wysokosc">—</b></span>
+</p>
+<p class="dim małe" id="z3Komunikat" aria-live="polite"></p>
+</div>
+<div id="z3Wycieczka" class="m3d-wycieczka" hidden>
+<p class="dim małe" id="z3Nr" aria-live="polite"></p>
+<h4 id="z3Tytul"></h4>
+<p id="z3Tekst"></p>
+<p class="row"><button type="button" id="z3Wstecz">{{ m.wstecz }}</button> <button type="button" id="z3Dalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="z3Spis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>

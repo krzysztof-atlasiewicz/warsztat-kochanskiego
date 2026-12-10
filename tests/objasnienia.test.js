@@ -215,8 +215,8 @@ describe.skipIf(!zbudowane)("cel konstrukcji cyklometrycznej", () => {
 // a drugim przebiega tu między akapitami, nie tylko między oznaczeniami.
 describe.skipIf(!zbudowane)("zegar wilanowski: zabytek osobno, model osobno", () => {
   for (const [plik, wskazowki, uproszczenie] of [
-    ["_site/pl/gnomon/index.html", ["kłos", "Saturn", "putta"], "Model upraszcza zabytek w trzech miejscach"],
-    ["_site/en/gnomon/index.html", ["ear of grain", "Saturn", "putti"], "The model simplifies the monument in three ways"]
+    ["_site/pl/gnomon/index.html", ["kłos", "Saturn", "putta"], "upraszcza zabytek w trzech miejscach"],
+    ["_site/en/gnomon/index.html", ["ear of grain", "Saturn", "putti"], "simplifies the monument in three ways"]
   ]) {
     const html = existsSync(plik) ? readFileSync(plik, "utf8") : "";
     const zabytek = html.slice(0, html.indexOf("note uwaga"));

@@ -1,0 +1,10 @@
+---
+pagination:
+  data: jezyki3d
+  size: 1
+  alias: jezyk
+jezyki3d: ["pl", "en"]
+permalink: "/assets/teksty/zegar3d-{{ jezyk }}.json"
+eleventyExcludeFromCollections: true
+---
+{% set m = i18n[jezyk].z3d %}{{ { scenaOpis: m.scenaOpis, odtworz: m.odtworz, zatrzymaj: m.zatrzymaj, "nocą": m["nocą"], zaSciana: m.zaSciana, miesiace: m.miesiace, przecinek: m.przecinek, przystanek: m.przystanek, wycieczka: m.wycieczka } | dump | safe }}

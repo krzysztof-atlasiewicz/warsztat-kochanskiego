@@ -315,7 +315,9 @@ describe.skipIf(!zbudowane)("oznaczenia i zakładki", () => {
       document.body.innerHTML = readFileSync(plik, "utf8")
         .replace(/[\s\S]*<body[^>]*>/, "").replace(/<\/body>[\s\S]*/, "");
       const tagi = [...document.querySelectorAll(".tagi .tag")];
-      expect(tagi.length, "strona bez oznaczeń statusu").toBe(2);
+      // Para „ze źródła” i „nasze: …”; strona z modelem 3D ma drugie „nasze”.
+      expect(tagi.length, "strona bez oznaczeń statusu").toBeGreaterThanOrEqual(2);
+      expect(tagi.length, "za dużo oznaczeń").toBeLessThanOrEqual(3);
       for (const t of tagi) {
         expect(t.dataset.dymek, `oznaczenie „${t.textContent}" bez objaśnienia`).toBeTruthy();
         expect(t.dataset.dymek.length, `objaśnienie „${t.textContent}" jest zdawkowe`).toBeGreaterThan(60);
@@ -325,8 +327,9 @@ describe.skipIf(!zbudowane)("oznaczenia i zakładki", () => {
       expect(tagi[0].classList.contains("zrodlo"), "pierwsze oznaczenie nie jest źródłem").toBe(true);
       expect(tagi[0].textContent.trim(), "pierwszy człon pary zmienił brzmienie")
         .toMatch(/^(ze źródła|from the source)$/);
-      expect(tagi[1].textContent.trim(), "drugi człon nie mówi, co jest nasze")
-        .toMatch(/^(nasze|ours): \S/);
+      for (const t of tagi.slice(1))
+        expect(t.textContent.trim(), "drugi człon nie mówi, co jest nasze")
+          .toMatch(/^(nasze|ours): \S/);
     });
   }
 

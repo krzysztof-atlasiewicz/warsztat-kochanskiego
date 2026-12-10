@@ -131,6 +131,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("pytaniaMiejsca", pytaniaMiejsca);
   eleventyConfig.addFilter("pytaniaZamkniete", pytaniaZamkniete);
   eleventyConfig.addFilter("agendaOtwarte", (poz) => poz.filter((p) => !ZAMKNIETE.has(p.status)));
+  eleventyConfig.addFilter("pole", (lista, klucz) => lista.map((x) => x[klucz]));
   eleventyConfig.addFilter("agendaZamkniete", (poz) => poz.filter((p) => ZAMKNIETE.has(p.status)));
 
   eleventyConfig.addShortcode("pytanie", (id, jezyk = "pl") => {
