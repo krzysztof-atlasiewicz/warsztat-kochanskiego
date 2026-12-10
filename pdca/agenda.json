@@ -294,6 +294,22 @@
       "ustalenia": [
         "Nota wydawców (s. 236) mówi tylko, że rozwiązanie Kochańskiego pokazano autorowi twierdzeń, a ten przysłał uwagi."
       ]
+    },
+    {
+      "id": "A16",
+      "pytanie": "Czy obserwacje, które Kochański wysłał w grudniu 1686 roku do wydawcy „Journal des Sçavans”, ukazały się w Paryżu?",
+      "pytanie_en": "Did the observations Kochański sent in December 1686 to the editor of the “Journal des Sçavans” appear in Paris?",
+      "dlaczego": "We wstępie do „Mensurae universales” (Acta Eruditorum 1687, s. 260) Kochański pisze, że w grudniu 1686 roku wysłał do Paryża kilka obserwacji z prośbą o przekazanie ich wydawcy francuskich „Efemeryd”, a po trzech miesiącach nie miał żadnej wiadomości. Dlatego drukuje je w Lipsku.",
+      "zmieni": "Gdyby tekst ukazał się także w Paryżu, strona mogłaby porównać obie wersje i powiedzieć, czy francuski wydawca coś zmienił albo pominął.",
+      "zrodlo": "Roczniki „Journal des Sçavans” z lat 1687–1688 (Gallica) i ich indeksy",
+      "status": "otwarta",
+      "miejsca": [
+        "miary"
+      ],
+      "dotyczy": "rozprawa o miarach uniwersalnych z 1687 roku",
+      "ustalenia": [
+        "Druk lipski (s. 260) mówi tylko o wysyłce w grudniu 1686 roku i o braku odpowiedzi po trzech miesiącach."
+      ]
     }
   ]
 }

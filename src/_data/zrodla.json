@@ -691,5 +691,32 @@
     "licencja": "do ustalenia",
     "frazy": [],
     "uwaga": "Tekst łaciński z przekładem angielskim i przypisami; przypisy podają lata życia Hartmanna (1632–1681) i Coppiliusa (1642–1682) oraz pobyt Kochańskiego w Pradze w latach 1670–1672. Przekład kończy się na s. 236 i nie obejmuje odpowiedzi ze s. 237–238."
+  },
+  "acta-1687-mensurae": {
+    "autor": "Adam Adamandy Kochański",
+    "tytul": "Mensurae universales magnitudinum ac temporum",
+    "w": "Acta Eruditorum",
+    "rok": 1687,
+    "strony": "259–266 (maj); list przewodni s. 260, część I s. 260–261, część II s. 261–262, część III s. 262–264 z tablicą papierów na s. 263, część IV s. 264–266",
+    "instytucja": "Wellcome Collection / Internet Archive",
+    "url": "https://archive.org/details/s1id13206530/page/259/mode/2up",
+    "licencja": "domena publiczna (druk z 1687 roku)",
+    "frazy": [
+      "Acta Eruditorum"
+    ],
+    "uwaga": "Rocznik 1687 z Wellcome Collection; s. 259 to obraz 0275, s. 266 to obraz 0282. Cytaty i liczby w tablicy papierów porównano z obrazami stron 10 XII 2026; tekst rozpoznany maszynowo przekręca cyfry tablicy. Podpis: „Adami Adamandi Kochanski e Soc. Jesu, Sereniss. Poloniae Regis Mathematici”.",
+    "osadzenie": "https://archive.org/embed/s1id13206530/page/259/mode/2up"
+  },
+  "fuks-2021-mensurae": {
+    "autor": "Henryk Fukś",
+    "tytul": "„Mensurae universales magnitudinum ac temporum” by Adam Adamandy Kochański: Latin text with annotated English translation",
+    "w": "arXiv",
+    "rok": 2021,
+    "strony": "preprint 2106.11011",
+    "instytucja": "arXiv",
+    "url": "https://arxiv.org/abs/2106.11011",
+    "licencja": "do ustalenia",
+    "frazy": [],
+    "uwaga": "Równoległy tekst łaciński i angielski z przypisami i rysunkami tłumacza."
   }
 }

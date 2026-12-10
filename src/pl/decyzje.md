@@ -853,3 +853,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Kopia arkusza stylów w zbudowanym serwisie idzie bez komentarzy (źródło je zachowuje). To zdjęło ponad 5 kB z każdej strony i dało zapas w budżecie 150 kB, który strona gnomonu dotąd przekraczała przy każdej drobnej zmianie.
 
 **Skutek:** pasek czyta się jak oś czasu i mieści się na ekranie bez przewijania. Dziewiąty przyrząd zajmie wolne pole w drugim rzędzie.
+
+## 2026-12-10 — Cykl 131: dziewiąty przyrząd „Miary uniwersalne”
+
+**Kontekst:** w planie nowych modułów drugim tematem była rozprawa Kochańskiego „Mensurae universales magnitudinum ac temporum” z „Acta Eruditorum”, maj 1687, s. 259–266. Autor serwisu zatwierdził ją po „Dwóch średnich”.
+
+**Decyzja:**
+- Strona /pl/miary/ (/en/universal-measures/) opisuje wszystkie cztery części rozprawy: miarę czasu ze świecy i wahadła, miarę długości z pióra wróbla, przesyłanie miar na papierze, blaszce i strunie, wahadło przenośne i zawieszenie zegarka.
+- Przyrząd ma dwie części. Świeca i wahadło: odstęp między drgnięciami płomienia jest założeniem użytkownika, bo Kochański nie podaje liczby; długość wahadła liczymy ze wzoru na wahadło proste. Papier: wykres piętnastu próbek z tablicy na s. 263.
+- Liczby w tablicy odczytaliśmy z obrazu strony, a nie z tekstu rozpoznanego maszynowo, który przekręca cyfry. Cytaty porównano z obrazami stron 259–266 skanu z Wellcome Collection.
+- Pióra wróbla nie odtwarzamy jako przyrządu: Kochański nie podaje odstępu między promieniami, a nie mamy źródła z pomiarem.
+- Nowe pytanie A16: czy obserwacje wysłane w grudniu 1686 roku do wydawcy „Journal des Sçavans” ukazały się w Paryżu.
+
+**Skutek:** Warsztat ma dziewięć przyrządów. Pasek przyrządów wypełnił drugi rząd siatki.
