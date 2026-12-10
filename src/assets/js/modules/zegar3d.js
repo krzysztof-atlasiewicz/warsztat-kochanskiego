@@ -134,7 +134,7 @@ async function zbuduj(el, t, $) {
     $("z3Dalej").disabled = stan.nr === TRASA.length - 1;
     for (const b of el.querySelectorAll("[data-przystanek-z3]")) b.setAttribute("aria-pressed", String(Number(b.dataset.przystanekZ3) === stan.nr));
     const daleko = stan.nr === 0;
-    lec(swiatZLokalnego(p.cel), swiatZLokalnego(p.kamera), { odRazu, near: daleko ? 0.2 : 0.05, far: 400, minDistance: 0.6, maxDistance: 60 });
+    lec(swiatZLokalnego(p.cel), swiatZLokalnego(p.kamera), { odRazu, near: daleko ? 0.3 : 0.1, far: 160, minDistance: 0.6, maxDistance: 60 });
   }
 
   function graj(tak) {

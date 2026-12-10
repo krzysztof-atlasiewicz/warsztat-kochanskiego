@@ -350,7 +350,9 @@ export function zbudujModel(THREE) {
   const okno = (cx, y0, y1, w, czapka) => {
     const g = grupa(arch, "Window");
     pudlo(g, w + 0.36, y1 - y0 + 0.36, 0.05, M.zolty, cx, (y0 + y1) / 2, 0.025);
-    pudlo(g, w, y1 - y0, 0.04, M.szyba, cx, (y0 + y1) / 2, 0.03);
+    // Szyba przed licem obramienia (0,05–0,07 m), nie w tej samej płaszczyźnie:
+    // wspólna płaszczyzna dawała migotanie przy obracaniu kamery.
+    pudlo(g, w, y1 - y0, 0.02, M.szyba, cx, (y0 + y1) / 2, 0.06);
     pudlo(g, w, 0.05, 0.06, M.rama, cx, y0 + 0.025, 0.06);
     pudlo(g, w, 0.05, 0.06, M.rama, cx, y1 - 0.025, 0.06);
     for (const dx of [-w / 2 + 0.03, 0, w / 2 - 0.03]) pudlo(g, 0.06, y1 - y0, 0.06, M.rama, cx + dx, (y0 + y1) / 2, 0.06);

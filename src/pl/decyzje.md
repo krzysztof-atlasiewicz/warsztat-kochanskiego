@@ -803,3 +803,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Ustalenia dopisane do A1, A6 i A8; statusy bez zmian.
 
 **Skutek:** pozostaje pomiar położenia końców wskazówek i deklinacji ściany z danych geodezyjnych (A1) oraz maszynopis Przypkowskiego z 1957 roku.
+
+## 2026-12-10 — Cykl 127: szyby w modelu zegara przestały migać
+
+**Kontekst:** autor serwisu zauważył, że po obróceniu modelu zegara wilanowskiego szyby okien przez chwilę migają.
+
+**Decyzja:**
+- Szyba leżała w tej samej płaszczyźnie co lico obramienia okna, więc przeglądarka na przemian rysowała jedno i drugie. Szyba stoi teraz o 2 cm przed obramieniem.
+- Zakres głębi kamery jest węższy (od 0,1 m do 160 m zamiast od 0,05 m do 400 m), co zmniejsza podobne migotanie na dalszych płaszczyznach.
+
+**Skutek:** zmiana formy, bez nowych twierdzeń.
