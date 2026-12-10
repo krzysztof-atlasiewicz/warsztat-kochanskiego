@@ -920,3 +920,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Strona Miary i drugi przystanek: dopisane, że według pomiarów z 2020 roku pojedyncza świeca w zwykłym powietrzu nie drga okresowo, a równe drgania (około 8–10 na sekundę) pojawiają się w wiązce kilku świec. Model pokazuje twierdzenie Kochańskiego. Dodane też jego wyjaśnienie przyczyny: powietrze napływające falami (s. 261). Nowe źródło gergely-2020-plomienie.
 
 **Skutek:** modele bez zmian, teksty zgodne ze źródłami.
+
+## 2026-12-10 — Cykl 137: czerwone linie dat na zegarze wilanowskim
+
+**Kontekst:** model zegara rysował linie dat (krzywe przesileń i równonocy) tym samym ciemnym kolorem co linie godzin. Komisja konserwatorska z 1963 roku zaleciła linie poziome czerwone, a sprawozdanie z 1964 roku zapisuje je jako wykonane (dok. kons. 22/k); na ścianie są czerwone do dziś.
+
+**Decyzja kierownika projektu:** linie dat w modelu czerwone. Linie godzin zostają ciemne.
+
+**Skutek:** zmieniony rysunek tarcz w modelu, szósty przystanek wycieczki i zastrzeżenie w zakładce „Modele 3D”, które mówi też, że pierwotnego koloru linii nie znamy.
