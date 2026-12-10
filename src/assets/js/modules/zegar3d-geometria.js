@@ -72,13 +72,19 @@ export function cienPunktu(P, s, zd = ZD) {
   return [P[0] - t * s[0], P[1] - t * s[1]];
 }
 
-// Środek tarczy środkowej: złota maska słońca, z której rozchodzą się linie.
+// Środek tarczy środkowej: złota maska słońca.
 export const SRODEK = zZdjecia(780, 378);
-// Oś świata przez nodus przecina ścianę w środku tarczy, więc linie godzin
-// równych zbiegają się w masce. Kierunek osi ku biegunowi południowemu:
+// Nodus tarczy środkowej: gałka na końcu pręta stoi tuż przed maską (fot. 2026).
+// Wysokość i odsunięcie od muru dopasowaliśmy do cienia na fotografii Marka
+// Smolaka z 17 VII 2011, 10:38 UTC: koniec cienia około px 455 przy obserwowanym
+// 452–465. Wcześniej nodus stał 0,42 m pod maską, a cień wypadał o 0,5 m za nisko.
+export const ODSUNIECIE_SRODKOWE = 0.30;
+export const NODUS_SRODKOWY = [...zZdjecia(780, 368), ZD + ODSUNIECIE_SRODKOWE];
+// Oś świata przez nodus przecina ścianę wyżej, za ramieniem Saturna: tam
+// zbiegają się linie godzin równych. Kierunek osi ku biegunowi południowemu:
 const osPoludniowa = lokalnyZENU([0, -Math.cos(MIEJSCE.fi * STOPIEN), -Math.sin(MIEJSCE.fi * STOPIEN)]);
-const t1 = ODSUNIECIE / osPoludniowa[2];
-export const NODUS_SRODKOWY = [SRODEK[0] + t1 * osPoludniowa[0], SRODEK[1] + t1 * osPoludniowa[1], ZD + ODSUNIECIE];
+const t1 = ODSUNIECIE_SRODKOWE / osPoludniowa[2];
+export const ZBIEG_LINII = [NODUS_SRODKOWY[0] - t1 * osPoludniowa[0], NODUS_SRODKOWY[1] - t1 * osPoludniowa[1]];
 
 // Nodusy tarcz bocznych: pionowo nad dzwonkami, tak żeby w południe przesilenia
 // letniego cień końcówki trafiał tuż nad dzwonek, jak krzywa raka na zdjęciu.

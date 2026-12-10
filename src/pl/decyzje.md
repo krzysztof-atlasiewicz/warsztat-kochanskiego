@@ -901,3 +901,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja kierownika projektu: linie jak na ścianie, cyfry dzisiejsze.** Lewa tarcza liczy godziny babilońskie z cyfrą równą godzinie plus osiem, prawa włoskie z cyfrą równą godzinie minus osiem. Przy obecnym położeniu nodusów bocznych przez pole przechodzą tylko linie z cyframi 14–18 po lewej i 5–10 po prawej; tylko te model rysuje. Przeszukanie położeń nodusów zgodnych z cieniem na fotografii nie dało układu, w którym przez pole przechodziłyby wszystkie, więc nodusów nie przesuwaliśmy do czasu maszynopisu Przypkowskiego (A1).
 
 **Zmienione miejsca:** model w zakładce „Modele 3D” na stronie Gnomon, siódmy przystanek wycieczki, odczyty rachub w modelu, akapit o cyfrach w „Co wiemy”, zastrzeżenie przy przyrządzie dwuwymiarowym (zostaje przy układzie z opracowania muzealnego), trzy nowe źródła z systemu elewacji muzeum, ustalenie w A1.
+
+## 2026-12-10 — Cykl 135: kulka tarczy środkowej przed maską słońca
+
+**Kontekst:** walidacja modelu zegara wilanowskiego z fotografią Marka Smolaka z 17 lipca 2011 roku (10:38 UTC według GPS aparatu) wykazała, że cień nodusu tarczy środkowej wypadał w modelu około 0,5 m niżej niż na zdjęciu. Nodus stał 0,42 m pod złotą maską słońca, bo model kazał liniom zbiegać się w masce. Na fotografii z 2026 roku gałka na końcu pręta stoi tuż przed maską.
+
+**Decyzja kierownika projektu:** przenieść nodus przed maskę i dopasować go do cienia z 2011 roku. Nodus stoi teraz 0,30 m od muru, nieco poniżej środka maski; koniec cienia w chwili zdjęcia wypada w modelu w obserwowanym zakresie. Linie godzin równych zbiegają się około 0,44 m nad maską, za ramieniem Saturna, a nie w masce. Cyfry rzymskie zostają na łuku wokół maski, jak na ścianie.
+
+**Skutek:** zmienione przystanki 4 i 5 wycieczki, opis i zastrzeżenie w zakładce „Modele 3D” strony Gnomon oraz ustalenie w A1. Położenie nodusu jest nadal naszym dopasowaniem; sprawdzi je maszynopis Przypkowskiego z 1957 roku.
