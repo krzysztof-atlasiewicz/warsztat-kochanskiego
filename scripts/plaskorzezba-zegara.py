@@ -93,6 +93,48 @@ BEZ_TLA = {
 }
 
 
+# Putta: środek i promień głowy w pikselach wycinka (z fotografii, na oko).
+GLOWY = {"PuttoNW": (117, 52, 40), "PuttoW": (103, 47, 40), "PuttoE": (74, 55, 40),
+         "PuttoNE": (82, 58, 40), "PuttoSW": (53, 47, 40), "PuttoSE": (70, 50, 40)}
+
+
+def putto(wyc, czesci, glowa, drobne):
+    """Putto: obrys dociągnięty do krawędzi na zdjęciu (GrabCut od wielokątów),
+    tułów o przekroju półkola, głowa jak kula, skrzydła płaskie."""
+    hh, ww = wyc.shape[:2]
+    wiel = np.zeros((hh, ww), np.uint8)
+    skrz = np.zeros((hh, ww), np.uint8)
+    for cz in czesci:
+        cv2.fillPoly(wiel, [np.array(cz[1], np.int32)], 1)
+        if cz[2] <= 0.1:
+            cv2.fillPoly(skrz, [np.array(cz[1], np.int32)], 1)
+    m = np.full((hh, ww), cv2.GC_BGD, np.uint8)
+    m[cv2.dilate(wiel, np.ones((25, 25), np.uint8)) > 0] = cv2.GC_PR_BGD
+    m[wiel > 0] = cv2.GC_PR_FGD
+    m[cv2.erode(wiel, np.ones((15, 15), np.uint8)) > 0] = cv2.GC_FGD
+    cv2.grabCut(wyc, m, None, np.zeros((1, 65)), np.zeros((1, 65)), 8, cv2.GC_INIT_WITH_MASK)
+    ref = ((m == 1) | (m == 3)) & (cv2.dilate(wiel, np.ones((25, 25), np.uint8)) > 0)
+    # Żółte tło (parapet, rama okna, złota frędzla) nie należy do putta.
+    lab = cv2.cvtColor(wyc, cv2.COLOR_BGR2LAB).astype(np.int16)
+    ref &= ~((lab[..., 2] > 160) & (lab[..., 0] > 120))
+    ref = nd.binary_opening(ref, iterations=1)
+    ref = nd.binary_fill_holes(ref)
+    skrzydla = ref & (skrz > 0)
+    tulow = ref & ~skrzydla
+    d = nd.distance_transform_edt(tulow)
+    prof = np.sqrt(1 - (1 - np.clip(d / 55, 0, 1)) ** 2).astype(np.float32)
+    h = cv2.GaussianBlur(prof, (0, 0), 2) * 0.2 * tulow
+    cx, cy, r = glowa
+    yy, xx = np.mgrid[0:hh, 0:ww]
+    q = 1 - ((xx - cx) ** 2 + (yy - cy) ** 2) / r ** 2
+    kula = (0.08 + 0.18 * np.sqrt(np.clip(q, 0, 1))) * (q > 0) * tulow
+    h = np.maximum(h, kula)
+    ds = nd.distance_transform_edt(skrzydla)
+    h = np.where(skrzydla, np.sqrt(np.clip(ds / 12, 0, 1)) * 0.05, h)
+    h = h + drobne * 0.06 * tulow
+    return np.clip(h, 0, 0.27) * ref, ref, 0.27
+
+
 def maska(lab, grad, prog, rozszerz):
     """Tło: gładkie płaty o barwie ściany, bordowa tkanina, ochrowe pola."""
     l, a, b = lab[..., 0], lab[..., 1], lab[..., 2]
@@ -165,7 +207,9 @@ def main(sciezka):
             plyt = cv2.GaussianBlur(scisla.astype(np.float32), (0, 0), 3) * 0.025
             h = np.maximum(h, np.maximum(plyt, 0.004) * tlo_m)
             siatka |= tlo_m
-        for cz in czesci:
+        if nazwa in GLOWY:
+            h, siatka, maks = putto(wyc, czesci, GLOWY[nazwa], drobne)
+        for cz in ([] if nazwa in GLOWY else czesci):
             m = np.zeros((hh, ww), np.uint8)
             if cz[0] == "w":
                 _, pkt, gl, promien = cz
@@ -182,13 +226,15 @@ def main(sciezka):
             czh = ksz * gl + drobne * gl * 0.25 * (ksz > 0.1)
             h = np.where(m, np.maximum(h, czh), h)
             siatka |= m
-        maks = max(cz[-2] for cz in czesci)
+        if nazwa not in GLOWY:
+            maks = max(cz[-2] for cz in czesci)
         h = np.clip(h, 0, maks) * siatka
         ax, ay = miejsca[nazwa]
         kolor[ay:ay + hh, ax:ax + ww] = wyc
         glebia[ay:ay + hh, ax:ax + ww, 2] = np.round(h / maks * 255).astype(np.uint8)
         glebia[ay:ay + hh, ax:ax + ww, 1] = siatka.astype(np.uint8) * 255
-        meta["wycinki"][nazwa] = {"zdjecie": [x0, y0, x1, y1], "atlas": [ax, ay], "glebokosc": maks}
+        meta["wycinki"][nazwa] = {"zdjecie": [x0, y0, x1, y1], "atlas": [ax, ay], "glebokosc": maks,
+                                 "krok": 2 if nazwa in GLOWY else KROK}
     cv2.imwrite(str(WYJSCIE / "rzezby.jpg"), kolor, [cv2.IMWRITE_JPEG_QUALITY, 86])
     cv2.imwrite(str(WYJSCIE / "glebia.png"), glebia, [cv2.IMWRITE_PNG_COMPRESSION, 9])
     (WYJSCIE / "rzezby.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

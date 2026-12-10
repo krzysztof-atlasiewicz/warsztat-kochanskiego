@@ -464,11 +464,15 @@ export async function dodajRzezby(THREE, rodzic, katalog = "/assets/modele/zegar
   const piks = ctx.getImageData(0, 0, W, H).data;
   const tekstura = new THREE.Texture(obraz);
   tekstura.colorSpace = THREE.SRGBColorSpace; tekstura.anisotropy = 4; tekstura.needsUpdate = true;
-  const mat = new THREE.MeshStandardMaterial({ map: tekstura, roughness: 0.82, metalness: 0 });
-  const skala = 1600 / meta.szerokoscZdjecia, k = meta.krok;
+  // Maska z kanału G obrazu głębi przycina brzegi co do piksela zdjęcia,
+  // a nie co do oczka siatki (alphaMap czyta właśnie kanał G).
+  const maska = new THREE.Texture(glebia); maska.needsUpdate = true;
+  const mat = new THREE.MeshStandardMaterial({ map: tekstura, alphaMap: maska, alphaTest: 0.5, roughness: 0.82, metalness: 0 });
+  const matCienia = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaMap: maska, alphaTest: 0.5 });
+  const skala = 1600 / meta.szerokoscZdjecia;
   const grupa = new THREE.Group(); grupa.name = "Sculpture";
   for (const [nazwa, w] of Object.entries(meta.wycinki)) {
-    const [x0, y0, x1, y1] = w.zdjecie, [ax, ay] = w.atlas;
+    const [x0, y0, x1, y1] = w.zdjecie, [ax, ay] = w.atlas, k = w.krok ?? meta.krok;
     const nx = Math.floor((x1 - x0 - 1) / k) + 1, ny = Math.floor((y1 - y0 - 1) / k) + 1;
     const poz = new Float32Array(nx * ny * 3), uv = new Float32Array(nx * ny * 2), jest = new Uint8Array(nx * ny);
     for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
@@ -481,8 +485,7 @@ export async function dodajRzezby(THREE, rodzic, katalog = "/assets/modele/zegar
     const ind = [];
     for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
       const a = j * nx + i, b = a + 1, c = a + nx, d = c + 1;
-      if (jest[a] && jest[c] && jest[b]) ind.push(a, c, b);
-      if (jest[b] && jest[c] && jest[d]) ind.push(b, c, d);
+      if (jest[a] || jest[b] || jest[c] || jest[d]) ind.push(a, c, b, b, c, d);
     }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute("position", new THREE.BufferAttribute(poz, 3));
@@ -490,7 +493,7 @@ export async function dodajRzezby(THREE, rodzic, katalog = "/assets/modele/zegar
     geo.setIndex(ind);
     geo.computeVertexNormals();
     const m = new THREE.Mesh(geo, mat);
-    m.name = nazwa; m.castShadow = true; m.receiveShadow = true;
+    m.name = nazwa; m.castShadow = true; m.receiveShadow = true; m.customDepthMaterial = matCienia;
     grupa.add(m);
   }
   rodzic.add(grupa);

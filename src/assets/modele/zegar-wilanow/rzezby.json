@@ -18,7 +18,8 @@
     0,
     0
    ],
-   "glebokosc": 0.34
+   "glebokosc": 0.34,
+   "krok": 3
   },
   "MedallionWest": {
    "zdjecie": [
@@ -31,7 +32,8 @@
     0,
     458
    ],
-   "glebokosc": 0.13
+   "glebokosc": 0.13,
+   "krok": 3
   },
   "MedallionEast": {
    "zdjecie": [
@@ -44,7 +46,8 @@
     402,
     458
    ],
-   "glebokosc": 0.13
+   "glebokosc": 0.13,
+   "krok": 3
   },
   "PuttoNW": {
    "zdjecie": [
@@ -57,7 +60,8 @@
     804,
     458
    ],
-   "glebokosc": 0.24
+   "glebokosc": 0.27,
+   "krok": 2
   },
   "PuttoW": {
    "zdjecie": [
@@ -70,7 +74,8 @@
     0,
     888
    ],
-   "glebokosc": 0.24
+   "glebokosc": 0.27,
+   "krok": 2
   },
   "PuttoE": {
    "zdjecie": [
@@ -83,7 +88,8 @@
     214,
     888
    ],
-   "glebokosc": 0.24
+   "glebokosc": 0.27,
+   "krok": 2
   },
   "PuttoNE": {
    "zdjecie": [
@@ -96,7 +102,8 @@
     396,
     888
    ],
-   "glebokosc": 0.24
+   "glebokosc": 0.27,
+   "krok": 2
   },
   "PuttoSW": {
    "zdjecie": [
@@ -109,7 +116,8 @@
     638,
     888
    ],
-   "glebokosc": 0.26
+   "glebokosc": 0.27,
+   "krok": 2
   },
   "PuttoSE": {
    "zdjecie": [
@@ -122,7 +130,8 @@
     808,
     888
    ],
-   "glebokosc": 0.26
+   "glebokosc": 0.27,
+   "krok": 2
   }
  }
 }
