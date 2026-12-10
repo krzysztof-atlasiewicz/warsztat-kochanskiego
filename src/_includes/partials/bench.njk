@@ -4,7 +4,7 @@
       idzie za rokiem). Na wąskim ekranie lista jest zwinięta pod jednym
       przyciskiem; na szerokim CSS pokazuje ją zawsze, a przycisk chowa. #}
   <details>
-  <summary>{{ 'Przyrządy i biografia' if jezyk == 'pl' else 'Instruments and biography' }}{% if przyrzad %}<span> · {{ przyrzad }}</span>{% endif %}</summary>
+  <summary>{{ 'Przyrządy i biografia' if jezyk == 'pl' else 'Instruments and biography' }}{% if przyrzad %}<span> · {{ tytul }}</span>{% endif %}</summary>
   <div class="siatka">
   {%- for p in collections.all %}{% if p.data.para == "biografia" and p.data.jezyk == jezyk %}
   <a class="zyciorys" href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>
@@ -13,7 +13,7 @@
   {%- endif %}{% endfor %}
   {%- for p in collections.przyrzady %}{% if p.data.jezyk == jezyk %}
   <a href="{{ p.url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>
-    <span class="y">{{ p.data.rok }}</span>{{ p.data.przyrzad }}
+    <span class="y">{{ p.data.rok }}</span>{{ p.data.tytul }}
   </a>
   {%- endif %}{% endfor %}
   </div>
