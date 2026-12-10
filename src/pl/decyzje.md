@@ -866,3 +866,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe pytanie A16: czy obserwacje wysłane w grudniu 1686 roku do wydawcy „Journal des Sçavans” ukazały się w Paryżu.
 
 **Skutek:** Warsztat ma dziewięć przyrządów. Pasek przyrządów wypełnił drugi rząd siatki.
+
+## 2026-12-10 — Cykl 132: model 3D „Świeca i wahadło”
+
+**Kontekst:** autor serwisu poprosił o bardzo ładny model trójwymiarowy do części „Świeca i wahadło” przyrządu Miary uniwersalne.
+
+**Decyzja:**
+- Strona Miar dostała zakładkę „Modele 3D” z modelem budowanym w przeglądarce, bez pliku modelu: pokój przy świecy z oknem na nocne niebo, stół, mosiężny lichtarz ze świecą woskową, drewniany stojak z zaciskiem nici i podziałką w calach reńskich.
+- Płomień drga w odstępach z suwaka i oświetla scenę; cień wahadła pada na ścianę. Wahadło wykonuje jedno wahnięcie w czasie czterech albo sześciu drgnięć, a jego długość liczymy tym samym wzorem co w przyrządzie.
+- Sześć przystanków wycieczki. Każdy mówi, co pochodzi od Kochańskiego (świeca, wahadło, liczba drgnięć, porównanie z gwiazdami), a co jest nasze (pokój, lichtarz, stojak, zacisk, podziałka, wygląd drgnięcia).
+- Biblioteka three.js wczytuje się dopiero po kliknięciu, więc strona bez uruchomionego modelu waży tyle co przedtem.
+
+**Skutek:** model pokazuje w ruchu to, co przyrząd pokazuje na płaskim rysunku, i od razu mówi, które jego części są rekonstrukcją.

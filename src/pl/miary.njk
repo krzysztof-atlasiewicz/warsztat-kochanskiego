@@ -6,10 +6,11 @@ rok: 1687
 kolejnosc: 9
 modul: miary
 para: miary
+modele3d: true
 permalink: /pl/miary/
 tagi:
   - { typ: zrodlo, etykieta: ze źródła, opis: "Ze źródła pochodzą cztery propozycje, liczba drgnięć płomienia na jedno wahnięcie i liczby w tablicy piętnastu papierów: Kochański ogłosił je pod własnym nazwiskiem w „Acta Eruditorum” w maju 1687 roku. Odnośnik jest w zakładce „Skąd to wiemy”." }
-  - { typ: rekonstrukcja, etykieta: "nasze: założenia i wykres", opis: "Nasze są: odstęp między drgnięciami płomienia (Kochański go nie podaje), wzór na długość wahadła, przeliczenie cala reńskiego na milimetry, rysunki i wykres." }
+  - { typ: rekonstrukcja, etykieta: "nasze: założenia i wykres", opis: "Nasze są: odstęp między drgnięciami płomienia (Kochański go nie podaje), wzór na długość wahadła, przeliczenie cala reńskiego na milimetry, rysunki, wykres i model 3D w zakładce „Modele 3D”." }
 rownowaznik: "<p>Przyrząd ma dwie części. W pierwszej płomień świecy drga w równych odstępach, których długość ustawia się suwakiem, a wahadło proste wykonuje jedno wahnięcie w czasie czterech albo sześciu drgnięć; odczyty podają czas wahnięcia, długość wahadła w centymetrach i calach reńskich oraz jej stosunek do wahadła sekundowego. Przy odstępie 0,125 sekundy i czterech drgnięciach wahnięcie trwa pół sekundy, a wahadło ma około 24,8 cm. W drugiej części wykres słupkowy pokazuje piętnaście papierów z tablicy Kochańskiego: o ile setnych cala reńskiego wydłużył się po zmoczeniu pasek długości pół stopy wycięty wzdłuż arkusza i pasek wycięty w poprzek. Każdy papier wydłużył się bardziej wzdłuż arkusza; najbardziej papier z Jáchymova, o 20 i 13 setnych cala.</p>"
 ---
 {% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
@@ -27,6 +28,11 @@ rownowaznik: "<p>Przyrząd ma dwie części. W pierwszej płomień świecy drga 
 <p class="note uwaga">Odstęp między drgnięciami płomienia jest nasz: Kochański nie podaje liczby. Długość wahadła liczymy ze wzoru na wahadło proste przy małym wychyleniu, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>=</mo><mfrac><mrow><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup></mrow><msup><mi>π</mi><mn>2</mn></msup></mfrac></math>, gdzie <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> to czas jednego wahnięcia, a <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi></math> to 9,81 metra na sekundę do kwadratu. Cal reński przyjmujemy jako 26,15 mm, dwunastą część stopy reńskiej o długości 313,8 mm. Wydłużenie w procentach to liczba setnych cala podzielona przez 600, bo pasek miał pół stopy, czyli sześć cali. Rysunki i wykres są nasze.</p>
 <p class="dim">Polski przekład cytatów jest nasz. Pełny tekst łaciński z przekładem angielskim i przypisami ogłosił Henryk Fukś {% zrodlo "fuks-2021-mensurae", "Fukś 2021" %}. Liczby w tablicy papierów odczytaliśmy z obrazu strony 263.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/swieca3d.njk" %}
+<p class="note uwaga">Model jest nasz, wykonany w 2026 roku. Ze źródła pochodzą tylko świeca palona w spokojnym powietrzu, wahadło i liczba czterech albo sześciu drgnięć na jedno wahnięcie {% zrodlo "acta-1687-mensurae", "„Acta Eruditorum” 1687, s. 261" %}. Pokój, stół, lichtarz, stojak z zaciskiem i podziałka, odstęp między drgnięciami i wygląd drgnięcia płomienia są naszymi założeniami. Ruch wahadła liczymy jak w przyrządzie, wzorem na wahadło proste przy małym wychyleniu.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

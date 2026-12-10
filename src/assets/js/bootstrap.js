@@ -8,6 +8,7 @@ const rejestr = {
   kwadraty: () => import("./modules/kwadraty.js"),
   srednie: () => import("./modules/srednie.js"),
   miary: () => import("./modules/miary.js"),
+  swieca3d: () => import("./modules/swieca3d.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),
   zegar3d: () => import("./modules/zegar3d.js")
