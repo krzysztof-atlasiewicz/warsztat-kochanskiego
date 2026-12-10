@@ -11,10 +11,12 @@ const OBS = new A.Observer(WILANOW.fi, WILANOW.lambda, 110);
 // ten sam pręt, więc przesunięcie cienia jest dla nich identyczne — różni je
 // tylko siatka linii, na którą ten sam cień pada.
 const G = 34;
+// Babilońska po lewej, włoska po prawej: tak biegną linie na ścianie
+// (nachylenie linii na fotografiach z 2011 roku i dawnej fotografii muzealnej).
 const TARCZE = {
-  wloskie: { x0: 136, y0: 195, x1: 296, y1: 302, nx: 216, ny: 207 },
+  babilonskie: { x0: 136, y0: 195, x1: 296, y1: 302, nx: 216, ny: 207 },
   rowne: { x0: 324, y0: 182, x1: 496, y1: 302, nx: 410, ny: 196 },
-  babilonskie: { x0: 524, y0: 195, x1: 684, y1: 302, nx: 604, ny: 207 }
+  wloskie: { x0: 524, y0: 195, x1: 684, y1: 302, nx: 604, ny: 207 }
 };
 // Tarcza zegara kieszonkowego: środek, promienie podziałki i koronka.
 const ZEG = { cx: 100, cy: 128, w: 200, h: 224, rCyfry: 61, rZnacznik: 78, rLuk: 73, kx: 100, ky: 34 };

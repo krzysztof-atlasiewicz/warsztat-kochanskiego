@@ -371,7 +371,7 @@ export default {
       dymekKalendarza: "Model liczy położenie Słońca dla roku przestępnego 2028, więc 29 lutego da się wybrać jak każdą inną datę. Ta sama data wypada w cyklu czteroletnim nieco inaczej względem przesileń — w okolicach równonocy o jakieś 0,14 stopnia deklinacji, czyli mniej niż grubość wykreślonej linii.",
       brakSlonca: "O tej porze Słońce nie oświetla ściany — żadna z trzech tarcz nic nie pokazuje.",
       
-      opis: "Ściana z trzema tarczami zegara słonecznego: po lewej godziny włoskie, pośrodku równe, po prawej babilońskie. Nad ścianą Słońce, od niego promień do pręta każdej tarczy, a od pręta cień padający na siatkę linii.",
+      opis: "Ściana z trzema tarczami zegara słonecznego: po lewej godziny babilońskie, pośrodku równe, po prawej włoskie. Nad ścianą Słońce, od niego promień do pręta każdej tarczy, a od pręta cień padający na siatkę linii.",
       opisKartki: "Kartka kalendarza z datą oraz długością dnia i nocy.",
       opisTarczy: "Tarcza zegara mechanicznego z cyframi rzymskimi, wskazówką godzinową i minutową.",
 
@@ -790,7 +790,7 @@ export default {
       analemma: "Analemma",
       dymekKalendarza: "The model computes the sun's position for the leap year 2028, so 29 February can be chosen like any other date. The same date falls slightly differently against the solstices across the four-year cycle — near the equinoxes by some 0.14 degrees of declination, less than the width of a drawn line.",
       brakSlonca: "At this hour the sun does not light the wall, and none of the three dials shows anything.",
-      opis: "A wall carrying three sundials: Italian hours on the left, equal hours in the centre, Babylonian hours on the right. The sun above the wall, a ray from it to the rod of each dial, and the shadow of the rod falling on the grid of lines.",
+      opis: "A wall carrying three sundials: Babylonian hours on the left, equal hours in the centre, Italian hours on the right. The sun above the wall, a ray from it to the rod of each dial, and the shadow of the rod falling on the grid of lines.",
       opisKartki: "A calendar leaf with the date and the length of day and night.",
       opisTarczy: "A mechanical clock face with Roman numerals and an hour and a minute hand.",
 

@@ -928,3 +928,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja kierownika projektu:** linie dat w modelu czerwone. Linie godzin zostają ciemne.
 
 **Skutek:** zmieniony rysunek tarcz w modelu, szósty przystanek wycieczki i zastrzeżenie w zakładce „Modele 3D”, które mówi też, że pierwotnego koloru linii nie znamy.
+
+## 2026-12-10 — Cykl 138: tarcze przyrządu Gnomon jak na ścianie
+
+**Kontekst:** po cyklu 134 model 3D rysuje tarcze boczne tak, jak biegną linie na ścianie (babilońska po lewej, włoska po prawej), ale płaski przyrząd na stronie Gnomon został przy układzie z opracowania muzealnego, z włoską tarczą po lewej. Strona opisywała tę niezgodność w zastrzeżeniu.
+
+**Decyzja kierownika projektu:** zamienić tarcze w przyrządzie, żeby zgadzał się ze ścianą i z modelem 3D.
+
+**Skutek:** w przyrządzie lewa tarcza ma siatkę godzin babilońskich, prawa włoskich; odczyty idą za swoimi tarczami. Zmieniony opis rysunku dla czytników ekranu i zastrzeżenie przy przyrządzie (PL i EN). Rachunek godzin bez zmian.
