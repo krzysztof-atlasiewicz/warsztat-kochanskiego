@@ -278,6 +278,22 @@
       "ustalenia": [
         "Cztery kwadraty 4×4 ze s. 394 sprawdzono rachunkiem: w wierszach i kolumnach reszta 8, na przekątnych 4, tak jak pisze Kochański. Kwadratów z rokiem 1686 (s. 395) nie odczytano pewnie z dostępnego obrazu."
       ]
+    },
+    {
+      "id": "A15",
+      "pytanie": "Kto był „znakomitym mężem”, autorem twierdzeń w „Acta Eruditorum” ze stycznia 1682 roku, na które odpowiedział Kochański?",
+      "pytanie_en": "Who was the “distinguished man” whose theorems in the January 1682 “Acta Eruditorum” Kochański answered?",
+      "dlaczego": "Kochański odpowiada w „Acta Eruditorum” 1682 (s. 230–236) na rozwiązanie zadania Hartmana ogłoszone w styczniu (s. 28) przez autora, którego druk nie nazywa. Ten sam autor odpowiedział mu zaraz po rozprawie (s. 237–238) i odesłał do przyrządu Kartezjusza. Przekład Fuksia autora też nie nazywa.",
+      "zmieni": "Nazwisko pozwoliłoby opisać spór jako rozmowę dwóch znanych osób i poszukać dalszej wymiany listów; dziś strona mówi o nienazwanym autorze.",
+      "zrodlo": "Styczniowy zeszyt „Acta Eruditorum” 1682 (s. 28) i indeksy rocznika; egzemplarze z dopisanymi nazwiskami autorów; opracowania o „Acta Eruditorum” i o matematyce praskich jezuitów",
+      "status": "otwarta",
+      "miejsca": [
+        "srednie"
+      ],
+      "dotyczy": "spór o twierdzenia z 1682 roku",
+      "ustalenia": [
+        "Nota wydawców (s. 236) mówi tylko, że rozwiązanie Kochańskiego pokazano autorowi twierdzeń, a ten przysłał uwagi."
+      ]
     }
   ]
 }

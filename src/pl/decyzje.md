@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,128" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,128,129" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -814,7 +814,23 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** zmiana formy, bez nowych twierdzeń.
 
-## 2026-12-10 — Cykl 128: rzeźby zegara w modelu 3D jako płaskorzeźba z fotografii
+## 2026-12-10 — Cykl 128: ósmy przyrząd „Dwie średnie”
+
+**Kontekst:** autor serwisu przyjął plan nowych przyrządów i wybrał na pierwszy rozprawę Kochańskiego „Solutio theorematum” z „Acta Eruditorum” 1682 roku (s. 230–236, tablica XII).
+
+**Decyzja:**
+- Nowa strona /pl/dwie-srednie/ i /en/two-means/: ruchomy rysunek figury 6 (pion, Propositio III) i figury 7 (cyrkiel i równoległobok, Propositio IV). Czytelnik przesuwa punkt D po łuku albo suwakiem; przy trafieniu przyrząd pokazuje trzy równe ilorazy i sześcian na AE. Przy AC równym dwóm AB odcinek AE wynosi około 1,2599 AB, czyli pierwiastek sześcienny z dwóch.
+- Tytuł, podpis, cytaty i rysunki porównano z obrazami stron skanu rocznika 1682 (Internet Archive, bub_gb_g6MUxiW3dUgC, obrazy n271–n281). Polski i angielski przekład cytatów jest nasz; przekład Fuksia służył do sprawdzenia.
+- Przy okazji odczytano w druku odpowiedź autora twierdzeń, wydrukowaną zaraz po rozprawie (s. 236–238), której przekład Fuksia nie obejmuje. Autor pisze, że przyrząd tego rodzaju jest u Kartezjusza w księdze drugiej „Geometrii”. Strona to podaje i nie przypisuje Kochańskiemu pierwszeństwa (GA2).
+- Sposób jest mechaniczny i strona mówi to wprost. Przycisk ustawiający położenie trafione korzysta z rachunku, którego Kochański nie podaje (sześcian cosinusa kąta linijki równy stosunkowi AB do AC); zastrzeżenie stoi w treści.
+- Trzy nowe źródła: druk z 1682 roku, odpowiedź autora twierdzeń i przekład Fuksia z 2011 roku. Wpis „fuks-2015” podawał tytuł preprintu o „Observationes cyclometricae”; teraz podaje tytuł zbioru trzech rozpraw i jego adres.
+- Nowa pozycja agendy A15: kim był autor twierdzeń ze stycznia 1682 roku.
+- Twierdzenie I (ostrosłup prostokątny i przekątna prostopadłościanu) jest na razie tylko w tekście, bez osobnego rysunku.
+- Nowa pozycja w pasku przyrządów przepchnęła stronę Gnomonu ponad budżet 150 kB o kilkadziesiąt bajtów. Budowa zdejmuje teraz wcięcia na początku wierszy kodu strony (poza blokami pre i textarea), co daje około 150 bajtów zapasu na każdej stronie bez zmiany treści.
+
+**Skutek:** pasek przyrządów ma osiem pozycji i biografię. Następny w planie jest przyrząd „Miary uniwersalne” według rozprawy z 1687 roku.
+
+## 2026-12-10 — Cykl 129: rzeźby zegara w modelu 3D jako płaskorzeźba z fotografii
 
 **Kontekst:** autor serwisu uznał bryły Saturna i putt za zbyt schematyczne i wybrał płaskorzeźbę z fotografii spośród czterech dróg (płaskorzeźba ze zdjęcia, rzeźbienie w programie do grafiki 3D, fotogrametria na miejscu, dopracowanie brył).
 

@@ -1,7 +1,7 @@
 {
   "faza": "A",
   "wersja": "1.0",
-  "cykl": 128,
+  "cykl": 129,
   "bramka": {
     "id": "GA",
     "warunki": [

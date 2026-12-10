@@ -65,6 +65,31 @@ export default {
       ],
       przecinek: true
     },
+    ds: {
+      wybor: "Wersja konstrukcji",
+      pion: "Pion (Propositio III)",
+      cyrkiel: "Cyrkiel i równoległobok (Propositio IV)",
+      wersje: {
+        pion: "Rysik w punkcie D prowadzi linijkę AZ po łuku, a z D zwisa nić z ciężarkiem. Konstrukcja jest trafiona, gdy kursor FY przetnie AC dokładnie w stopie pionu.",
+        cyrkiel: "Zamiast pionu przesuwny bok MN równoległoboku, zawsze prostopadły do AC. Nóżka cyrkla stoi w O, środku AC, a drugie ramię o rozwarciu OC prowadzi punkt D po łuku."
+      },
+      opis: "Półkole na odcinku AC. Linijka AZ obraca się wokół punktu A i przechodzi przez punkt D na łuku. Na linijce, w odległości AB od A, stoi kursor FY prostopadły do linijki. Z punktu D opada pion do AC. Gdy kursor i pion spotykają się w jednym punkcie E na AC, odcinki AB, AE, AD i AC tworzą ciągłą proporcję.",
+      uchwyt: "Przeciągnij punkt D po łuku",
+      kat: "Kąt linijki",
+      stosunek: "AC : AB",
+      dopasuj: "Pokaż położenie trafione",
+      trafione: "Trafione: kursor i pion spotykają się w E. AB, AE, AD i AC stoją w ciągłej proporcji.",
+      zaDaleko: "Kursor tnie AC za stopą pionu. Przesuń punkt D niżej po łuku.",
+      zaBlisko: "Kursor tnie AC przed stopą pionu. Przesuń punkt D wyżej po łuku.",
+      ae: "AE, gdy AB = 1",
+      ad: "AD, gdy AB = 1",
+      ilorazy: "AE : AB · AD : AE · AC : AD",
+      objetosc: "Sześcian na AE, gdy sześcian na AB = 1",
+      szescianAB: "sześcian na AB: 1",
+      szescianAE: "sześcian na AE:",
+      szescianyOpis: "Dwa sześciany. Lewy ma krawędź AB i objętość 1. Prawy, rysowany po trafieniu, ma krawędź AE; przy AC równym dwóm AB jego objętość wynosi 2.",
+      przecinek: true
+    },
     kw: {
       grupy: { dod4: "Dodawanie 4×4, suma 34", dod5: "Dodawanie 5×5, suma 65", odj4: "Odejmowanie 4×4, reszta 8", odj5: "Odejmowanie 5×5, reszta 13", przek: "Odejmowanie 4×4, przekątne 4", rok: "Liczba 1686", rokA: "Liczba 1686: błędny kwadrat 5×5" },
       etykiety: { rokA: ["Tak, jak wydrukowano", "Poprawka Pawlikowskiej (1969)"] },
@@ -392,6 +417,31 @@ export default {
         { t: "The pendulum bob", o: "The bob is smaller and the pendulum short, so every millimetre of length changes the rate four times as much as in the seconds clock. A short pendulum must therefore be regulated more finely." },
         { t: "Weights below the case", o: "The driving weight and the counterweight hang on the cord in front of the plane of the pendulum and do not catch the bob. Under the same conditions both clocks gain or lose the same amount a day; that is how the instrument on this page computes it." }
       ],
+      przecinek: false
+    },
+    ds: {
+      wybor: "Version of the construction",
+      pion: "Plumb line (Propositio III)",
+      cyrkiel: "Compass and parallelogram (Propositio IV)",
+      wersje: {
+        pion: "A stylus at point D guides the ruler AZ along the arc, and a thread with a weight hangs from D. The construction hits when the cursor FY crosses AC exactly at the foot of the plumb line.",
+        cyrkiel: "Instead of the plumb line, the sliding side MN of a parallelogram, always perpendicular to AC. One leg of the compass stands at O, the midpoint of AC; the other, opened to OC, guides point D along the arc."
+      },
+      opis: "A semicircle on the segment AC. The ruler AZ turns about point A and passes through point D on the arc. On the ruler, at the distance AB from A, stands a cursor FY perpendicular to the ruler. From point D a plumb line drops to AC. When the cursor and the plumb line meet at one point E on AC, the segments AB, AE, AD and AC form a continued proportion.",
+      uchwyt: "Drag point D along the arc",
+      kat: "Angle of the ruler",
+      stosunek: "AC : AB",
+      dopasuj: "Show the position that hits",
+      trafione: "Hit: the cursor and the plumb line meet at E. AB, AE, AD and AC stand in continued proportion.",
+      zaDaleko: "The cursor crosses AC beyond the foot of the plumb line. Move point D lower down the arc.",
+      zaBlisko: "The cursor crosses AC short of the foot of the plumb line. Move point D higher up the arc.",
+      ae: "AE, with AB = 1",
+      ad: "AD, with AB = 1",
+      ilorazy: "AE : AB · AD : AE · AC : AD",
+      objetosc: "Cube on AE, with the cube on AB = 1",
+      szescianAB: "cube on AB: 1",
+      szescianAE: "cube on AE:",
+      szescianyOpis: "Two cubes. The left one has edge AB and volume 1. The right one, drawn once the construction hits, has edge AE; with AC equal to twice AB its volume is 2.",
       przecinek: false
     },
     kw: {
