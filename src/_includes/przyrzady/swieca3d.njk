@@ -1,0 +1,24 @@
+{% set m = i18n[jezyk].s3d %}
+<div class="m3d" data-modul="swieca3d" data-teksty='{{ m | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="s3Start">{{ m.start }}</button> <span id="s3Stan" class="dim" aria-live="polite"></span></p>
+<div id="s3Scena" class="m3d-scena"></div>
+<div id="s3Panel" hidden>
+<p class="dim małe">{{ m.obsluga }}</p>
+<div class="ctl"><label for="s3Tau">{{ m.tau }}</label><input type="range" id="s3Tau" min="0.05" max="0.2" step="0.005" value="0.125"><output id="s3TauO" for="s3Tau">—</output></div>
+<p class="row" role="group" aria-label="{{ m.ileOpis }}"><button type="button" data-s3-ile="4" aria-pressed="true">{{ m.cztery }}</button> <button type="button" data-s3-ile="6" aria-pressed="false">{{ m.szesc }}</button> <button type="button" id="s3Graj" aria-pressed="false">{{ m.uruchom }}</button></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ m.drgniecie }}</dt><dd id="s3Nr">—</dd></div>
+<div><dt>{{ m.czasWahniecia }}</dt><dd id="s3T">—</dd></div>
+<div><dt>{{ m.dlugosc }}</dt><dd id="s3L">—</dd></div>
+<div><dt>{{ m.wCalach }}</dt><dd id="s3Lc">—</dd></div>
+</dl>
+</div>
+<div id="s3Wycieczka" class="m3d-wycieczka" hidden>
+<p class="dim małe" id="s3NrP" aria-live="polite"></p>
+<h4 id="s3Tytul">{{ m.wycieczka[0].t }}</h4>
+<p id="s3Tekst">{{ m.wycieczka[0].o }}</p>
+<p class="row"><button type="button" id="s3Wstecz">{{ m.wstecz }}</button> <button type="button" id="s3Dalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" aria-label="{{ m.spisPrzystankow }}">{% for p in m.wycieczka %}<li><button type="button" data-przystanek-s3="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
+</div>
+</div>

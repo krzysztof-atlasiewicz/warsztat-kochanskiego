@@ -6,10 +6,11 @@ rok: 1687
 kolejnosc: 9
 modul: miary
 para: miary
+modele3d: true
 permalink: /en/universal-measures/
 tagi:
   - { typ: zrodlo, etykieta: from the source, opis: "From the source come the four proposals, the number of flame flickers per swing and the figures in the table of fifteen papers: Kochański published them under his own name in the “Acta Eruditorum” in May 1687. The link is in the tab “How we know”." }
-  - { typ: rekonstrukcja, etykieta: "ours: assumptions and chart", opis: "Ours are: the interval between flame flickers (Kochański does not give it), the formula for the pendulum length, the conversion of the Rhenish inch into millimetres, the drawings and the chart." }
+  - { typ: rekonstrukcja, etykieta: "ours: assumptions and chart", opis: "Ours are: the interval between flame flickers (Kochański does not give it), the formula for the pendulum length, the conversion of the Rhenish inch into millimetres, the drawings, the chart and the 3D model in the tab “3D models”." }
 rownowaznik: "<p>The instrument has two parts. In the first, a candle flame flickers at equal intervals, set with a slider, and a simple pendulum makes one swing in the time of four or six flickers; the readouts give the time of the swing, the length of the pendulum in centimetres and Rhenish inches, and its ratio to the seconds pendulum. With an interval of 0.125 seconds and four flickers, the swing lasts half a second and the pendulum is about 24.8 cm long. In the second part, a bar chart shows the fifteen papers from Kochański's table: by how many hundredths of a Rhenish inch a half-foot strip cut along the sheet and a strip cut across grew when wetted. Every paper grew more along the sheet; the paper from Jáchymov grew most, by 20 and 13 hundredths of an inch.</p>"
 ---
 {% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
@@ -27,6 +28,11 @@ rownowaznik: "<p>The instrument has two parts. In the first, a candle flame flic
 <p class="note uwaga">The interval between flame flickers is ours: Kochański gives no figure. We compute the pendulum length from the formula for a simple pendulum at small amplitude, <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>=</mo><mfrac><mrow><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup></mrow><msup><mi>π</mi><mn>2</mn></msup></mfrac></math>, where <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>t</mi></math> is the time of one swing and <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>g</mi></math> is 9.81 metres per second squared. We take the Rhenish inch as 26.15 mm, a twelfth of a Rhenish foot of 313.8 mm. The growth in per cent is the number of hundredths of an inch divided by 600, because the strip was half a foot, that is six inches, long. The drawings and the chart are ours.</p>
 <p class="dim">The translations of the quotations are ours. The full Latin text with an English translation and notes was published by Henryk Fukś {% zrodlo "fuks-2021-mensurae", "Fukś 2021" %}. We read the figures in the table of papers from the image of page 263.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/swieca3d.njk" %}
+<p class="note uwaga">The model is ours, made in 2026. From the source come only the candle burning in still air, the pendulum and the count of four or six flickers per swing {% zrodlo "acta-1687-mensurae", "“Acta Eruditorum” 1687, p. 261" %}. The room, table, candlestick, the stand with its clamp and the scale, the interval between flickers and the look of a flicker are our assumptions. The pendulum's motion is computed as in the instrument, with the formula for a simple pendulum at small amplitude.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

@@ -65,6 +65,37 @@ export default {
       ],
       przecinek: true
     },
+    s3d: {
+      opis: "Trójwymiarowy model pokoju przy świecy: lichtarz na stole, a obok stojak z wahadłem i podziałką w calach reńskich. Płomień drga w odstępach, które ustawiasz, a wahadło wykonuje jedno wahnięcie w czasie czterech albo sześciu drgnięć. Pokój, lichtarz, stojak i podziałka są nasze.",
+      start: "Wczytaj model 3D (rysuje się w przeglądarce)",
+      wczytywanie: "Buduję model…",
+      blad: "Nie udało się zbudować modelu w tej przeglądarce. Potrzebna jest obsługa WebGL.",
+      scenaOpis: "Trójwymiarowy model: świeca w mosiężnym lichtarzu na stole i wahadło na drewnianym stojaku przy oknie z nocnym niebem. Opis słowny jest w tekście przystanku.",
+      obsluga: "Przeciągnij, żeby obrócić; kółko albo dwa palce przybliżają; prawy przycisk przesuwa.",
+      tau: "Odstęp między drgnięciami płomienia (założenie)",
+      ileOpis: "Ile drgnięć na jedno wahnięcie",
+      cztery: "Cztery drgnięcia",
+      szesc: "Sześć drgnięć",
+      uruchom: "Uruchom",
+      zatrzymaj: "Zatrzymaj",
+      drgniecie: "Drgnięcie w tym wahnięciu",
+      czasWahniecia: "Czas jednego wahnięcia",
+      dlugosc: "Długość wahadła",
+      wCalach: "To samo w calach reńskich",
+      przecinek: true,
+      przystanek: "Przystanek {n} z {z}",
+      wstecz: "← Wstecz",
+      dalej: "Dalej →",
+      spisPrzystankow: "Przystanki wycieczki",
+      wycieczka: [
+        { t: "Pokój przy świecy", o: "Na stole stoi świeca w mosiężnym lichtarzu, obok drewniany stojak z wahadłem. Kochański pisze tylko o świecy zwykłej grubości, palącej się w wolnym i spokojnym powietrzu, i o wahadle. Pokój, stół, lichtarz i stojak dobraliśmy sami, w kształtach z drugiej połowy XVII wieku." },
+        { t: "Płomień, który drga", o: "Kochański obserwował od lat, że płomień świecy w spokojnym powietrzu drga w odstępach równych na oko. W modelu płomień na początku każdego odstępu skacze w górę i jaśnieje, a potem opada. Ile trwa jeden odstęp, Kochański nie pisze; ustawiasz go suwakiem pod sceną." },
+        { t: "Zacisk i nić", o: "Nić przechodzi między dwoma mosiężnymi policzkami zacisku, a jej zapas biegnie po ramieniu do kołka na słupie. Długość wahadła liczy się od zacisku do środka kuli. Kochański każe porównać z ruchem gwiazd długość wahadła pojedynczą albo podwójną. Zacisk i kołek są nasze." },
+        { t: "Podziałka w calach reńskich", o: "Za nicią wisi podziałka w calach reńskich, z liczbą co sześć cali. Kochański pisze w tej samej rozprawie o stopie i calu reńskim. Przyjmujemy cal reński jako 26,15 mm. Przy odstępie 0,125 sekundy i czterech drgnięciach wahadło ma około 24,8 cm, czyli niecałe dziesięć cali." },
+        { t: "Gwiazdy za oknem", o: "Długość wahadła Kochański każe porównać z dobowym ruchem gwiazd stałych i ze średnim Słońcem. Dopiero to porównanie zamienia drgnięcia płomienia w miarę, którą da się odtworzyć gdzie indziej. Miarę nazywa wziętą nie z nieba, lecz z ognia." },
+        { t: "Cztery drgnięcia, jedno wahnięcie", o: "Wahadło przechodzi z jednej strony na drugą w czasie czterech drgnięć płomienia; licznik pod sceną pokazuje, które drgnięcie trwa. Przy sześciu drgnięciach wahnięcie trwa półtora raza dłużej, a wahadło jest ponad dwa razy dłuższe, bo długość rośnie z kwadratem czasu." }
+      ]
+    },
     mu: {
       wybor: "Część rozprawy",
       swieca: "Świeca i wahadło (część I)",
@@ -446,6 +477,37 @@ export default {
         { t: "Weights below the case", o: "The driving weight and the counterweight hang on the cord in front of the plane of the pendulum and do not catch the bob. Under the same conditions both clocks gain or lose the same amount a day; that is how the instrument on this page computes it." }
       ],
       przecinek: false
+    },
+    s3d: {
+      opis: "A three-dimensional model of a candlelit room: a candlestick on a table and, beside it, a stand with a pendulum and a scale in Rhenish inches. The flame flickers at intervals you set, and the pendulum makes one swing in the time of four or six flickers. The room, candlestick, stand and scale are ours.",
+      start: "Load the 3D model (built in your browser)",
+      wczytywanie: "Building the model…",
+      blad: "The model could not be built in this browser. WebGL support is needed.",
+      scenaOpis: "A three-dimensional model: a candle in a brass candlestick on a table and a pendulum on a wooden stand by a window with a night sky. A description in words is in the text of the tour stop.",
+      obsluga: "Drag to turn; the wheel or two fingers zoom; the right button pans.",
+      tau: "Interval between flickers (assumption)",
+      ileOpis: "Flickers per swing",
+      cztery: "Four flickers",
+      szesc: "Six flickers",
+      uruchom: "Start",
+      zatrzymaj: "Stop",
+      drgniecie: "Flicker in this swing",
+      czasWahniecia: "Time of one swing",
+      dlugosc: "Pendulum length",
+      wCalach: "The same in Rhenish inches",
+      przecinek: false,
+      przystanek: "Stop {n} of {z}",
+      wstecz: "← Back",
+      dalej: "Next →",
+      spisPrzystankow: "Tour stops",
+      wycieczka: [
+        { t: "A candlelit room", o: "A candle in a brass candlestick stands on the table, with a wooden pendulum stand beside it. Kochański writes only of a candle of ordinary thickness, burning in free and still air, and of a pendulum. The room, table, candlestick and stand are our choice, in shapes of the later seventeenth century." },
+        { t: "The flickering flame", o: "Kochański had observed for years that a candle flame in still air flickers at intervals equal to the eye. In the model the flame jumps up and brightens at the start of each interval, then settles. Kochański does not say how long one interval lasts; you set it with the slider below the scene." },
+        { t: "Clamp and thread", o: "The thread passes between the two brass cheeks of a clamp, and its spare length runs along the arm to a peg on the post. The pendulum length is measured from the clamp to the centre of the bob. Kochański says to compare the simple or double length with the motion of the stars. The clamp and peg are ours." },
+        { t: "A scale in Rhenish inches", o: "Behind the thread hangs a scale in Rhenish inches, numbered every six inches. Kochański writes of the Rhenish foot and inch in the same paper. We take the Rhenish inch as 26.15 mm. With an interval of 0.125 seconds and four flickers the pendulum is about 24.8 cm long, just under ten inches." },
+        { t: "Stars outside the window", o: "Kochański says to compare the pendulum length with the diurnal motion of the fixed stars and with the mean Sun. Only this comparison turns the flickers of a flame into a measure that can be reproduced elsewhere. He calls it a measure taken not from the sky but from fire." },
+        { t: "Four flickers, one swing", o: "The pendulum passes from one side to the other in the time of four flickers of the flame; the counter below the scene shows which flicker is under way. With six flickers the swing lasts one and a half times as long and the pendulum is more than twice as long, because the length grows with the square of the time." }
+      ]
     },
     mu: {
       wybor: "Part of the paper",
