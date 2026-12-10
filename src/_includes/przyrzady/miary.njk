@@ -1,0 +1,48 @@
+{% set s = i18n[jezyk] %}
+<div class="mu" data-mu='{{ s.mu | dump }}'>
+<div class="row kw-wybor" role="group" aria-label="{{ s.mu.wybor }}">
+  <button type="button" data-mu-tryb="swieca" aria-pressed="true">{{ s.mu.swieca }}</button>
+  <button type="button" data-mu-tryb="papier" aria-pressed="false">{{ s.mu.papier }}</button>
+</div>
+<div data-mu-czesc="swieca">
+<p class="dim">{{ s.mu.opisSwiecy }}</p>
+<div class="stage">
+<svg viewBox="0 0 600 400" role="img" aria-describedby="o-mu-swieca">
+<desc id="o-mu-swieca">{{ s.mu.rysSwiecy }}</desc>
+<rect x="95" y="210" width="30" height="150" fill="var(--plate)" stroke="var(--ink)" stroke-width="1.4"/>
+<line x1="110" y1="210" x2="110" y2="198" stroke="var(--ink)" stroke-width="2"/>
+<path id="muPlomien" transform="translate(110 200)" d="M0 0 C-11 -8 -9 -26 0 -46 C9 -26 11 -8 0 0 Z" fill="var(--sun)" stroke="var(--ink)" stroke-width="1"/>
+<text class="t" x="110" y="388" text-anchor="middle">{{ s.mu.drgniecie }} <tspan id="muLicznik">1</tspan></text>
+<line x1="250" y1="40" x2="410" y2="40" stroke="var(--ink)" stroke-width="4"/>
+<line id="muNic" x1="330" y1="40" x2="330" y2="300" stroke="var(--ink-soft)" stroke-width="1.4"/>
+<circle id="muKula" cx="330" cy="300" r="12" fill="var(--verd)" stroke="var(--ink)" stroke-width="1.2"/>
+</svg>
+</div>
+<div class="ctl"><label for="muTau">{{ s.mu.tau }}</label><input type="range" id="muTau" min="0.03" max="0.25" step="0.005" value="0.125"><output id="muTauO" for="muTau">0,125 s</output></div>
+<div class="row kw-wybor" role="group" aria-label="{{ s.mu.ileOpis }}">
+  <button type="button" data-mu-ile="4" aria-pressed="true">{{ s.mu.cztery }}</button>
+  <button type="button" data-mu-ile="6" aria-pressed="false">{{ s.mu.szesc }}</button>
+</div>
+<p class="row"><button type="button" id="muStart" aria-pressed="false">{{ s.mu.uruchom }}</button></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.mu.czasWahniecia }}</dt><dd id="muT">—</dd></div>
+<div><dt>{{ s.mu.dlugosc }}</dt><dd id="muL">—</dd></div>
+<div><dt>{{ s.mu.wCalach }}</dt><dd id="muLc">—</dd></div>
+<div><dt>{{ s.mu.wzgledemSekundowego }}</dt><dd id="muLs">—</dd></div>
+</dl>
+<p id="muSkrot" class="note" hidden>{{ s.mu.skrot }}</p>
+</div>
+<div data-mu-czesc="papier" hidden>
+<p class="dim">{{ s.mu.opisPapieru }}</p>
+<div class="ctl"><label for="muPapier">{{ s.mu.probka }}</label><select id="muPapier"></select></div>
+<div class="stage">
+<svg viewBox="0 0 600 400" role="img" aria-label="{{ s.mu.rysPapieru }}"><g id="muSlupki"></g></svg>
+</div>
+<p class="dim"><svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--sun)"/></svg> {{ s.mu.wzdluzL }} · <svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--verd)"/></svg> {{ s.mu.wpoprzekL }}</p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.mu.wzdluz }}</dt><dd id="muWzdluz">—</dd></div>
+<div><dt>{{ s.mu.wpoprzek }}</dt><dd id="muWpoprzek">—</dd></div>
+<div><dt>{{ s.mu.stosunek }}</dt><dd id="muStosunekP">—</dd></div>
+</dl>
+</div>
+</div>
