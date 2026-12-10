@@ -7,7 +7,8 @@ const rejestr = {
   perpetuum: () => import("./modules/perpetuum.js"),
   kwadraty: () => import("./modules/kwadraty.js"),
   modele3d: () => import("./modules/modele3d.js"),
-  perpetuum3d: () => import("./modules/perpetuum3d.js")
+  perpetuum3d: () => import("./modules/perpetuum3d.js"),
+  zegar3d: () => import("./modules/zegar3d.js")
 };
 
 import("./zrodla.js").then((m) => m.default()).catch((e) => console.error("zrodla", e));

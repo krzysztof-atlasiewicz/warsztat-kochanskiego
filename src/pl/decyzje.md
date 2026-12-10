@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -789,3 +789,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Opis pod modelami podaje strony Wilkinsa i zakres kontroli geometrii wszystkich trzech modeli.
 
 **Skutek:** wdrożenie modeli perpetuum mobile w 3D jest zakończone. Źródła modeli i raporty kontroli są w plikach projektu (warsztat/modele/perpetuum-zrodlo).
+
+## 2026-12-10 — Cykl 126: model 3D zegara wilanowskiego i poprawki „Skąd to wiemy”
+
+**Kontekst:** autor serwisu przekazał wyniki kwerendy zewnętrznej o zegarze na alkierzu pałacu w Wilanowie (wymiary z systemu informacji przestrzennej muzeum, orientacja ściany, fotografie, nowe źródła) i poprosił o model trójwymiarowy zegara oraz poprawienie odpowiednich części Warsztatu.
+
+**Decyzja:**
+- Strona Gnomonu ma zakładkę „Modele 3D” z modelem zegara: ściana alkierza odchylona o około 2,4° na wschód od południa, draperia z trzema polami linii, Saturn, putta, dzwonki i trzy pręty z nodusami. Słońce stoi tam, gdzie wskazuje biblioteka efemeryd, dla wybranego dnia i godziny; wycieczka ma osiem przystanków, po polsku i angielsku.
+- Linie godzin i krzywe dat w modelu są obliczone z położenia nodusów, nie przerysowane ze zdjęcia. Położenie nodusów i odsunięcie 0,33 m od tarczy są naszym dopasowaniem; oznaczenie „nasze: model 3D” i zastrzeżenie pod modelem mówią to wprost.
+- W modelu godzina 16 tarczy lewej i 8 prawej wypadają w letnie południe nad dzwonkami, tak jak na fotografiach. Zostawiamy więc układ: włoska po lewej, babilońska po prawej, choć kwerenda czytała lewą tarczę jako babilońską.
+- „Skąd to wiemy” po polsku i angielsku: dwie datacje (około 1684 i około 1686), pręty z gałkami zamiast wskazówki-rzeźby, list Locciego z 1682 roku jako dotyczący zaginionego zegara na zachodnim frontonie, przypisanie Kochańskiemu u Fijałkowskiego 1979, najstarsze przypisanie Heweliuszowi w albumie z 1877 roku, numeracja tarcz bocznych na zdjęciu z 2006 roku.
+- Dziesięć nowych pozycji w spisie źródeł. Strony z kwerendy, których nie odczytaliśmy sami, mają to zaznaczone w uwadze.
+- Ustalenia dopisane do A1, A6 i A8; statusy bez zmian.
+
+**Skutek:** pozostaje pomiar położenia końców wskazówek i deklinacji ściany z danych geodezyjnych (A1) oraz maszynopis Przypkowskiego z 1957 roku.

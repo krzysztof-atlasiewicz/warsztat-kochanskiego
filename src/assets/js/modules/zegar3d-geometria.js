@@ -1,0 +1,181 @@
+// Geometria modelu 3D zegara słonecznego na alkierzu pałacu w Wilanowie.
+// Czysta matematyka bez DOM i bez three.js, żeby dało się ją testować.
+//
+// Układ ściany (metry): +x w prawo dla widza stojącego przed elewacją, czyli
+// na wschód, +y w górę od spodu cokołu, +z na zewnątrz muru (ku ogrodowi).
+// Układ świata: +X wschód, +Y góra, +Z południe; północ to −Z.
+//
+// Co jest pomiarem, a co nasze, opisuje strona i stała ZRODLA_GEOMETRII:
+// szerokość kompozycji, wysokość dolnej krawędzi, rozstaw okien i azymut ściany
+// pochodzą z odczytów publicznego GIS muzeum zebranych w kwerendzie z 10 grudnia
+// 2026 roku; położenia trzech końcówek wskazówek (nodusów) są naszym
+// dopasowaniem do linii widocznych na fotografiach, bo nikt ich nie zmierzył.
+
+export const STOPIEN = Math.PI / 180;
+
+export const MIEJSCE = { fi: 52.165027, lambda: 21.090588 };
+// Azymut zewnętrznej normalnej ściany od północy zgodnie z ruchem wskazówek.
+// Odczyt z planu parku w GIS muzeum: 177,6° ± 2,0°, czyli ściana odchylona
+// o około 2,4° na wschód od dokładnego południa.
+export const AZYMUT_SCIANY = 177.6;
+// Obrót grupy ściany w świecie, wokół osi pionowej: 180° − A.
+export const OBROT_SCIANY = (180 - AZYMUT_SCIANY) * STOPIEN;
+
+// Fotografia Marka Smolaka z 2011 roku (niemal na wprost) daje rozmieszczenie,
+// GIS daje skalę: kompozycja szeroka na 7,75 m zajmuje na zdjęciu zmniejszonym
+// do 1600 px 1350 px, a jej dolna krawędź leży 5,17 m nad spodem cokołu.
+export const SKALA_ZDJECIA = 7.75 / 1350;
+export const zZdjecia = (px, py) => [(px - 775) * SKALA_ZDJECIA, 5.17 + (635 - py) * SKALA_ZDJECIA];
+
+export const SCIANA = { szerokosc: 9.86, wysokosc: 9.0, glebokosc: 9.5 };
+// Płaszczyzna pól tarcz na draperii, odsunięta od muru.
+export const ZD = 0.06;
+// Odsunięcie nodusów od płaszczyzny tarczy — nasze, takie samo dla trzech.
+export const ODSUNIECIE = 0.33;
+
+const TAN_FI = Math.tan(MIEJSCE.fi * STOPIEN);
+
+// Kierunek ku Słońcu w układzie wschód–północ–góra z deklinacji i kąta godzinnego.
+export function wektorENU(deklinacja, katGodzinny, fi = MIEJSCE.fi) {
+  const d = deklinacja * STOPIEN, h = katGodzinny * STOPIEN, f = fi * STOPIEN;
+  return [
+    -Math.cos(d) * Math.sin(h),
+    Math.cos(f) * Math.sin(d) - Math.sin(f) * Math.cos(d) * Math.cos(h),
+    Math.sin(f) * Math.sin(d) + Math.cos(f) * Math.cos(d) * Math.cos(h)
+  ];
+}
+
+// Z azymutu (od północy) i wysokości do wschód–północ–góra.
+export function enuZAzymutu(azymut, wysokosc) {
+  const a = azymut * STOPIEN, h = wysokosc * STOPIEN;
+  return [Math.sin(a) * Math.cos(h), Math.cos(a) * Math.cos(h), Math.sin(h)];
+}
+
+export const swiatZENU = ([e, n, u]) => [e, u, -n];
+
+// Wektor ze świata do układu ściany (odwrotność obrotu grupy ściany).
+export function lokalnyZeSwiata([X, Y, Z], obrot = OBROT_SCIANY) {
+  const c = Math.cos(obrot), s = Math.sin(obrot);
+  return [X * c - Z * s, Y, X * s + Z * c];
+}
+export function swiatZLokalnego([x, y, z], obrot = OBROT_SCIANY) {
+  const c = Math.cos(obrot), s = Math.sin(obrot);
+  return [x * c + z * s, y, -x * s + z * c];
+}
+export const lokalnyZENU = (enu) => lokalnyZeSwiata(swiatZENU(enu));
+
+// Cień punktu P na płaszczyźnie z = zd przy kierunku ku Słońcu s (układ ściany).
+// Zwraca null, gdy przednia strona ściany nie jest oświetlona.
+export function cienPunktu(P, s, zd = ZD) {
+  if (s[2] <= 1e-6) return null;
+  const t = (P[2] - zd) / s[2];
+  return [P[0] - t * s[0], P[1] - t * s[1]];
+}
+
+// Środek tarczy środkowej: złota maska słońca, z której rozchodzą się linie.
+export const SRODEK = zZdjecia(780, 378);
+// Oś świata przez nodus przecina ścianę w środku tarczy, więc linie godzin
+// równych zbiegają się w masce. Kierunek osi ku biegunowi południowemu:
+const osPoludniowa = lokalnyZENU([0, -Math.cos(MIEJSCE.fi * STOPIEN), -Math.sin(MIEJSCE.fi * STOPIEN)]);
+const t1 = ODSUNIECIE / osPoludniowa[2];
+export const NODUS_SRODKOWY = [SRODEK[0] + t1 * osPoludniowa[0], SRODEK[1] + t1 * osPoludniowa[1], ZD + ODSUNIECIE];
+
+// Nodusy tarcz bocznych: pionowo nad dzwonkami, tak żeby w południe przesilenia
+// letniego cień końcówki trafiał tuż nad dzwonek, jak krzywa raka na zdjęciu.
+const NOON_LATO = 90 - MIEJSCE.fi + 23.44;
+const nodusBoczny = (x, yDzwonka) => [x, yDzwonka + 0.07 + ODSUNIECIE * Math.tan(NOON_LATO * STOPIEN), ZD + ODSUNIECIE];
+export const DZWONKI = { srodkowy: zZdjecia(780, 495), lewy: zZdjecia(380, 545), prawy: zZdjecia(1170, 545) };
+export const NODUS_LEWY = nodusBoczny(DZWONKI.lewy[0], DZWONKI.lewy[1]);
+export const NODUS_PRAWY = nodusBoczny(DZWONKI.prawy[0], DZWONKI.prawy[1]);
+
+// Obrysy pól z siatką linii, odczytane z tej samej fotografii.
+const obrys = (lista) => lista.map(([px, py]) => zZdjecia(px, py));
+export const POLA = {
+  srodkowe: obrys([[566, 368], [690, 350], [860, 350], [994, 368], [990, 470], [905, 560], [780, 590], [655, 560], [570, 470]]),
+  lewe: obrys([[205, 446], [330, 428], [470, 432], [548, 460], [552, 520], [500, 588], [380, 604], [250, 590], [160, 535], [150, 470]]),
+  prawe: obrys([[1000, 460], [1080, 432], [1220, 428], [1345, 446], [1400, 470], [1390, 535], [1300, 590], [1170, 604], [1050, 588], [998, 520]])
+};
+
+export function wewnatrz([x, y], wielokat) {
+  let w = false;
+  for (let i = 0, j = wielokat.length - 1; i < wielokat.length; j = i++) {
+    const [xi, yi] = wielokat[i], [xj, yj] = wielokat[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) w = !w;
+  }
+  return w;
+}
+
+// Godzina słoneczna wschodu i zachodu środka Słońca (horyzont geometryczny).
+export function pologodzinnyLuk(deklinacja, fi = MIEJSCE.fi) {
+  const c = -Math.tan(fi * STOPIEN) * Math.tan(deklinacja * STOPIEN);
+  return Math.acos(Math.max(-1, Math.min(1, c))) / STOPIEN / 15;
+}
+
+const PRZESILENIE = 23.44;
+// Linia godziny dla danej rachuby: punkty cienia nodusu dla deklinacji od
+// przesilenia zimowego do letniego. Rachuby: równe (godzina słoneczna),
+// włoskie (godziny od zachodu dnia poprzedniego), babilońskie (od wschodu).
+export function godzinaSloneczna(rachuba, n, deklinacja) {
+  const p = pologodzinnyLuk(deklinacja);
+  if (rachuba === "rowne") return n;
+  if (rachuba === "wloskie") return n - 24 + 12 + p;
+  if (rachuba === "babilonskie") return 12 - p + n;
+  throw new Error(rachuba);
+}
+
+export function punktLinii(nodus, rachuba, n, deklinacja) {
+  const t = godzinaSloneczna(rachuba, n, deklinacja);
+  const s = lokalnyZENU(wektorENU(deklinacja, 15 * (t - 12)));
+  if (s[2] <= 0.02) return null;
+  const enu = wektorENU(deklinacja, 15 * (t - 12));
+  if (enu[2] <= 0) return null;
+  return cienPunktu(nodus, s);
+}
+
+export function liniaGodziny(nodus, rachuba, n, kroki = 48) {
+  const pkt = [];
+  for (let i = 0; i <= kroki; i++) {
+    const d = -PRZESILENIE + (2 * PRZESILENIE * i) / kroki;
+    const q = punktLinii(nodus, rachuba, n, d);
+    if (q) pkt.push(q);
+  }
+  return pkt;
+}
+
+// Krzywa dnia: ślad cienia nodusu w ciągu dnia o stałej deklinacji.
+export function krzywaDnia(nodus, deklinacja, krok = 1 / 12) {
+  const pkt = [];
+  const p = pologodzinnyLuk(deklinacja);
+  for (let t = 12 - p; t <= 12 + p + 1e-9; t += krok) {
+    const enu = wektorENU(deklinacja, 15 * (t - 12));
+    if (enu[2] <= 0.01) continue;
+    const q = cienPunktu(nodus, lokalnyZENU(enu));
+    if (q) pkt.push(q);
+  }
+  return pkt;
+}
+
+export const DEKLINACJE_DAT = [
+  { znak: "♑", d: -PRZESILENIE },
+  { znak: "♈", d: 0 },
+  { znak: "♋", d: PRZESILENIE }
+];
+
+// Tarcze: nodus, pole, rachuba i godziny podpisane na ścianie.
+// Cyfry tarcz bocznych są takie, jak na zdjęciach z 2006 i 2011 roku:
+// po lewej 14–22, po prawej 2–10. Lewa ma siatkę godzin włoskich, prawa
+// babilońskich, jak w opisie muzeum (Milewska-Waźbińska); kwerenda z 2026 roku
+// zwraca uwagę, że część opracowań odczytuje rodziny linii odwrotnie.
+export const TARCZE = [
+  { id: "srodkowa", nodus: NODUS_SRODKOWY, pole: POLA.srodkowe, rachuba: "rowne", godziny: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16] },
+  { id: "lewa", nodus: NODUS_LEWY, pole: POLA.lewe, rachuba: "wloskie", godziny: [14, 15, 16, 17, 18, 19, 20, 21, 22] },
+  { id: "prawa", nodus: NODUS_PRAWY, pole: POLA.prawe, rachuba: "babilonskie", godziny: [2, 3, 4, 5, 6, 7, 8, 9, 10] }
+];
+
+const RZYM = { 7: "VII", 8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "I", 14: "II", 15: "III", 16: "IV" };
+export const napisGodziny = (tarcza, n) => (tarcza.rachuba === "rowne" ? RZYM[n] : String(n));
+
+export const ZRODLA_GEOMETRII = {
+  pomiar: ["szerokość kompozycji 7,75 m", "dolna krawędź 5,17 m nad spodem cokołu", "rozstaw osi okien 4,55 m", "azymut normalnej 177,6° ± 2°"],
+  nasze: ["położenia trzech nodusów", "odsunięcie nodusów 0,33 m", "obrys pól z fotografii", "rzeźba, draperia i detale architektury"]
+};
