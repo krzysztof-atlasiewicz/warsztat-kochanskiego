@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,128" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -813,3 +813,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zakres głębi kamery jest węższy (od 0,1 m do 160 m zamiast od 0,05 m do 400 m), co zmniejsza podobne migotanie na dalszych płaszczyznach.
 
 **Skutek:** zmiana formy, bez nowych twierdzeń.
+
+## 2026-12-10 — Cykl 128: rzeźby zegara w modelu 3D jako płaskorzeźba z fotografii
+
+**Kontekst:** autor serwisu uznał bryły Saturna i putt za zbyt schematyczne i wybrał płaskorzeźbę z fotografii spośród czterech dróg (płaskorzeźba ze zdjęcia, rzeźbienie w programie do grafiki 3D, fotogrametria na miejscu, dopracowanie brył).
+
+**Decyzja:**
+- Saturn ze skrzydłami, wstęgami i kosą, sześć putt oraz dwa medaliony z popiersiami to w modelu wycinki fotografii Marka Smolaka z 2011 roku (CC BY-SA 3.0 PL), nałożone na siatkę z wysokością nad ścianą.
+- Wysokość jest nasza: obrysy postaci wyznaczone na oko, kształt zaokrąglony od obrysu i drobny relief z jasności zdjęcia. Skrypt, który ją liczy, jest w repozytorium (scripts/plaskorzezba-zegara.py).
+- Zastrzeżenie pod modelem, oznaczenie „nasze: model 3D” i trzeci przystanek wycieczki mówią, skąd są rzeźby i że z boku wyglądają płasko.
+- Tekstura i obraz głębi wczytują się po uruchomieniu modelu, więc nie obciążają strony.
+
+**Skutek:** od frontu rzeźby wyglądają jak na zdjęciu, z boku są płaskie. Pełne bryły dałaby dopiero fotogrametria albo rzeźbienie.

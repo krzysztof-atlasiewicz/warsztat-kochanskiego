@@ -58,3 +58,29 @@ describe("wycieczka po modelu zegara", () => {
     });
   }
 });
+
+describe("płaskorzeźby z fotografii", () => {
+  const kat = "src/assets/modele/zegar-wilanow/";
+  const meta = JSON.parse(readFileSync(kat + "rzezby.json", "utf8"));
+  it("tekstura i obraz głębi istnieją i są lekkie", () => {
+    for (const f of ["rzezby.jpg", "glebia.png"]) {
+      expect(existsSync(kat + f), f).toBe(true);
+      expect(readFileSync(kat + f).length, f).toBeLessThan(600e3);
+    }
+  });
+  it("Saturn, sześć putt i dwa medaliony mieszczą się w atlasie i na zdjęciu", () => {
+    const n = Object.keys(meta.wycinki);
+    expect(n).toContain("Saturn");
+    expect(n.filter((x) => x.startsWith("Putto"))).toHaveLength(6);
+    expect(n.filter((x) => x.startsWith("Medallion"))).toHaveLength(2);
+    for (const w of Object.values(meta.wycinki)) {
+      const [x0, y0, x1, y1] = w.zdjecie, [ax, ay] = w.atlas;
+      expect(x1).toBeLessThanOrEqual(meta.szerokoscZdjecia);
+      expect(ax + x1 - x0).toBeLessThanOrEqual(meta.atlas[0]);
+      expect(ay + y1 - y0).toBeLessThanOrEqual(meta.atlas[1]);
+      expect(w.glebokosc).toBeGreaterThan(0);
+      expect(w.glebokosc).toBeLessThan(0.5);
+    }
+  });
+  it("źródło tekstury z licencją", () => expect(meta.zrodlo).toMatch(/Smolak.*CC BY-SA/));
+});

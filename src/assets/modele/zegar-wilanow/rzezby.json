@@ -1,0 +1,128 @@
+{
+ "zrodlo": "Marek Smolak, Wilanów Palace, sundial, 2011, CC BY-SA 3.0 PL",
+ "szerokoscZdjecia": 2848,
+ "krok": 3,
+ "atlas": [
+  1024,
+  1128
+ ],
+ "wycinki": {
+  "Saturn": {
+   "zdjecie": [
+    936,
+    196,
+    1836,
+    652
+   ],
+   "atlas": [
+    0,
+    0
+   ],
+   "glebokosc": 0.34
+  },
+  "MedallionWest": {
+   "zdjecie": [
+    44,
+    196,
+    444,
+    624
+   ],
+   "atlas": [
+    0,
+    458
+   ],
+   "glebokosc": 0.13
+  },
+  "MedallionEast": {
+   "zdjecie": [
+    2336,
+    196,
+    2736,
+    624
+   ],
+   "atlas": [
+    402,
+    458
+   ],
+   "glebokosc": 0.13
+  },
+  "PuttoNW": {
+   "zdjecie": [
+    210,
+    606,
+    430,
+    776
+   ],
+   "atlas": [
+    804,
+    458
+   ],
+   "glebokosc": 0.24
+  },
+  "PuttoW": {
+   "zdjecie": [
+    564,
+    666,
+    776,
+    824
+   ],
+   "atlas": [
+    0,
+    888
+   ],
+   "glebokosc": 0.24
+  },
+  "PuttoE": {
+   "zdjecie": [
+    2036,
+    666,
+    2216,
+    824
+   ],
+   "atlas": [
+    214,
+    888
+   ],
+   "glebokosc": 0.24
+  },
+  "PuttoNE": {
+   "zdjecie": [
+    2330,
+    606,
+    2570,
+    784
+   ],
+   "atlas": [
+    396,
+    888
+   ],
+   "glebokosc": 0.24
+  },
+  "PuttoSW": {
+   "zdjecie": [
+    872,
+    866,
+    1040,
+    1096
+   ],
+   "atlas": [
+    638,
+    888
+   ],
+   "glebokosc": 0.26
+  },
+  "PuttoSE": {
+   "zdjecie": [
+    1756,
+    856,
+    1936,
+    1096
+   ],
+   "atlas": [
+    808,
+    888
+   ],
+   "glebokosc": 0.26
+  }
+ }
+}
