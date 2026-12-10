@@ -718,5 +718,65 @@
     "licencja": "do ustalenia",
     "frazy": [],
     "uwaga": "Równoległy tekst łaciński i angielski z przypisami i rysunkami tłumacza."
+  },
+  "briquet-1923": {
+    "autor": "Charles-Moïse Briquet",
+    "tytul": "Les filigranes. Dictionnaire historique des marques du papier",
+    "w": "wydanie 2, Lipsk 1923",
+    "rok": 1923,
+    "strony": "nr 2005 (Jáchymov) i 9163 (Wrocław)",
+    "instytucja": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/works/m489wn46",
+    "licencja": "domena publiczna (Public Domain Mark 1.0)",
+    "frazy": [],
+    "uwaga": "Odrysy znaków wodnych; wycinki tablic ze skanu Wellcome Collection."
+  },
+  "churchill-1935": {
+    "autor": "W. A. Churchill",
+    "tytul": "Watermarks in paper in Holland, England, France etc. in the XVII and XVIII centuries and their interconnection",
+    "w": "Amsterdam 1935",
+    "rok": 1935,
+    "strony": "nr 316, tablica CCXLIX",
+    "instytucja": "Wellcome Collection",
+    "url": "https://wellcomecollection.org/works/f4kxb32m",
+    "licencja": "domena publiczna (Public Domain Mark 1.0)",
+    "frazy": [],
+    "uwaga": "Wycinek tablicy CCXLIX ze znakiem nr 316 (prawy dolny róg); pozostałe znaki tablicy mają inne daty."
+  },
+  "frydrychowicz-1912": {
+    "autor": "Romuald Frydrychowicz",
+    "tytul": "Das Totenbuch des St. Brigittenklosters zu Danzig",
+    "w": "Zeitschrift des Westpreußischen Geschichtsvereins 54",
+    "rok": 1912,
+    "strony": "s. 191–192",
+    "instytucja": "Elbląska Biblioteka Cyfrowa",
+    "url": "https://dlibra.bibliotekaelblaska.pl/dlibra/publication/52389/edition/49819",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Odrys znaku ryby z napisem NATHANAEL BROPSTEY na s. 191; data arkusza nieustalona."
+  },
+  "villalpando-1604": {
+    "autor": "Juan Bautista Villalpando",
+    "tytul": "In Ezechielem explanationes et apparatus urbis ac templi Hierosolymitani, tom III",
+    "w": "Rzym 1604",
+    "rok": 1604,
+    "strony": "tablica congius po s. 500",
+    "instytucja": "e-rara / ETH-Bibliothek Zürich, Rar 861",
+    "url": "https://doi.org/10.3931/e-rara-12136",
+    "licencja": "domena publiczna (Public Domain Mark 1.0)",
+    "frazy": [],
+    "uwaga": "Rycina congius rzymskiego z podziałką stopy rzymskiej. Egzemplarz z Zurychu nie jest arkuszem, który mierzył Kochański."
+  },
+  "commons-przeswit-1650": {
+    "autor": "Rodak (fotografia)",
+    "tytul": "Znak wodny w papierze druku Jacka Liberiusza, Kraków 1650",
+    "w": "Wikimedia Commons",
+    "rok": 2008,
+    "strony": "plik Zank_wodny_pl2.jpg",
+    "instytucja": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zank_wodny_pl2.jpg",
+    "licencja": "domena publiczna (autor zrzekł się praw)",
+    "frazy": [],
+    "uwaga": "Fotografia papieru w prześwicie; papiernia nieustalona."
   }
 }

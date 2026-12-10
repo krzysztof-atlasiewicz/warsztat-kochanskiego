@@ -34,6 +34,11 @@
 </div>
 <div data-mu-czesc="papier" hidden>
 <p class="dim">{{ s.mu.opisPapieru }}</p>
+<figure class="mu-foto" data-mu-ogolne>
+<img data-obraz="/assets/obrazy/papiery/przeswit-krakow-1650.jpg" width="1000" height="709" alt="{{ s.mu.altPrzeswit }}">
+{% if jezyk == "pl" %}<figcaption>Papier czerpany w prześwicie: gęste pionowe prążki to ślady drutów sita, jasny rysunek to znak wodny, tu kotwica. Druk z Krakowa z 1650 roku, papiernia nieznana {% zrodlo "commons-przeswit-1650", "fot. Rodak, 2008" %}. Kochański nazywa długością arkusza kierunek, w którym biegną ślady drutów.</figcaption>
+{% else %}<figcaption>Laid paper against the light: the dense vertical lines are the traces of the mould wires, the pale drawing is the watermark, here an anchor. A Kraków print of 1650, mill unknown {% zrodlo "commons-przeswit-1650", "photo Rodak, 2008" %}. Kochański calls the length of the sheet the direction in which the wire traces run.</figcaption>{% endif %}
+</figure>
 <div class="ctl"><label for="muPapier">{{ s.mu.probka }}</label><select id="muPapier"></select></div>
 <div class="stage">
 <svg viewBox="0 0 600 400" role="img" aria-label="{{ s.mu.rysPapieru }}"><g id="muSlupki"></g></svg>
@@ -44,5 +49,33 @@
 <div><dt>{{ s.mu.wpoprzek }}</dt><dd id="muWpoprzek">—</dd></div>
 <div><dt>{{ s.mu.stosunek }}</dt><dd id="muStosunekP">—</dd></div>
 </dl>
+<div class="mu-znaki">
+<figure class="mu-foto" data-papier="2" hidden>
+<img data-obraz="/assets/obrazy/papiery/02-villalpando-congius.jpg" width="1100" height="902" alt="{{ s.mu.altCongius }}">
+{% if jezyk == "pl" %}<figcaption>Rycina congius rzymskiego z dzieła Villalpanda, z podziałką stopy rzymskiej między naczyniami, podzielonej na 16 palców i na 12 cali. Na hiszpańskim papierze tej ryciny Kochański mierzył stopę {% zrodlo "villalpando-1604", "Villalpando, t. III, Rzym 1604" %}. Egzemplarz z Zurychu nie jest jego arkuszem; znaku wodnego na skanie nie widać.</figcaption>
+{% else %}<figcaption>The engraving of the Roman congius in Villalpando's work, with the scale of the Roman foot between the vessels, divided into 16 digits and 12 inches. On the Spanish paper of this engraving Kochański measured the foot {% zrodlo "villalpando-1604", "Villalpando, vol. III, Rome 1604" %}. The Zurich copy is not his sheet; no watermark shows in the scan.</figcaption>{% endif %}
+</figure>
+<figure class="mu-foto" data-papier="7" hidden>
+<img data-obraz="/assets/obrazy/papiery/07-rog-churchill-316.jpg" width="377" height="600" alt="{{ s.mu.altRog }}">
+{% if jezyk == "pl" %}<figcaption>Róg pocztowy w koronowanej tarczy z literami AJ, znak z rękopisu z 1680 roku; Churchill łączy go z papierniami A. Janssena we Francji {% zrodlo "churchill-1935", "Churchill 1935, nr 316" %}. Taki znak Kochański nazywa rogiem posłańca. Przykład typu, nie jego arkusz.</figcaption>
+{% else %}<figcaption>A post horn in a crowned shield with the letters AJ, a mark from a manuscript of 1680; Churchill links it with A. Janssen's mills in France {% zrodlo "churchill-1935", "Churchill 1935, no. 316" %}. Kochański calls such a mark a messenger's horn. An example of the type, not his sheet.</figcaption>{% endif %}
+</figure>
+<figure class="mu-foto" data-papier="9" hidden>
+<img data-obraz="/assets/obrazy/papiery/09-jachymov-briquet-2005.jpg" width="511" height="600" alt="{{ s.mu.altJachymov }}">
+{% if jezyk == "pl" %}<figcaption>Znak papierni w Jáchymovie: narzędzia górnicze w koronowanej tarczy, napis S IOACHIMSTHAL i litery HA. Odrys z praskiego kopiariusza {% zrodlo "briquet-1923", "Briquet 1923, nr 2005" %}; papier jest starszy od doświadczenia Kochańskiego.</figcaption>
+{% else %}<figcaption>The mark of the Jáchymov mill: mining tools in a crowned shield, the legend S IOACHIMSTHAL and the letters HA. A tracing from a Prague copy-book {% zrodlo "briquet-1923", "Briquet 1923, no. 2005" %}; the paper is older than Kochański's experiment.</figcaption>{% endif %}
+</figure>
+<figure class="mu-foto" data-papier="11" hidden>
+<img data-obraz="/assets/obrazy/papiery/11-wroclaw-briquet-9163.jpg" width="450" height="600" alt="{{ s.mu.altWroclaw }}">
+{% if jezyk == "pl" %}<figcaption>Ukoronowane W, znak papieru wrocławskiego, z dokumentu z 1576 roku {% zrodlo "briquet-1923", "Briquet 1923, nr 9163" %}. Starszy przykład tego typu znaku; nie wiemy, który wariant miał Kochański.</figcaption>
+{% else %}<figcaption>A crowned W, the mark of Wrocław paper, from a document of 1576 {% zrodlo "briquet-1923", "Briquet 1923, no. 9163" %}. An older example of the type; we do not know which variant Kochański had.</figcaption>{% endif %}
+</figure>
+<figure class="mu-foto" data-papier="13" hidden>
+<img data-obraz="/assets/obrazy/papiery/13-gdansk-ryba.jpg" width="600" height="600" alt="{{ s.mu.altRyba }}">
+{% if jezyk == "pl" %}<figcaption>Ryba w kręgu z napisem NATHANAEL BROPSTEY, odrys z księgi zmarłych gdańskiego klasztoru brygidek, założonej w 1644 roku {% zrodlo "frydrychowicz-1912", "Frydrychowicz 1912, s. 191" %}. Kochański pisze o gdańskim papierze ze znakiem karpia; czy to ten znak, nie wiemy.</figcaption>
+{% else %}<figcaption>A fish in a circle with the legend NATHANAEL BROPSTEY, a tracing from the necrology of the Bridgettine convent in Gdańsk, begun in 1644 {% zrodlo "frydrychowicz-1912", "Frydrychowicz 1912, p. 191" %}. Kochański writes of Gdańsk paper with the mark of a carp; whether this is that mark, we do not know.</figcaption>{% endif %}
+</figure>
+<p id="muBrakZnaku" class="dim">{{ s.mu.brakZnaku }}</p>
+</div>
 </div>
 </div>

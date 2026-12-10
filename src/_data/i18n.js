@@ -122,6 +122,13 @@ export default {
       wzdluz: "Wzdłuż: setne cala · milimetry · procent",
       wpoprzek: "W poprzek: setne cala · milimetry · procent",
       stosunek: "Wzdłuż : w poprzek",
+      brakZnaku: "Dla tego papieru nie mamy zdjęcia znaku wodnego z tego ośrodka, które wolno pokazać. Kochański znaków nie rysuje; nazywa tylko niektóre.",
+      altPrzeswit: "Brązowawy papier w świetle przechodzącym, gęste pionowe prążki i jasny zarys kotwicy między kolumnami druku gotyckiego.",
+      altCongius: "Rycina dwóch naczyń: z lewej congius z zewnątrz, z prawej w przekroju, między nimi pionowa podziałka stopy rzymskiej.",
+      altRog: "Odrys znaku wodnego: róg zawieszony na sznurze w ozdobnej tarczy pod koroną, pod spodem litery AJ.",
+      altJachymov: "Odrys znaku wodnego: dwa skrzyżowane narzędzia górnicze w tarczy pod koroną, w kręgu z napisem.",
+      altWroclaw: "Odrys znaku wodnego: litera W pod koroną.",
+      altRyba: "Odrys znaku wodnego: ryba w podwójnym kręgu z napisem NATHANAEL BROPSTEY i dwoma krzyżykami.",
       przecinek: true
     },
     ds: {
@@ -535,6 +542,13 @@ export default {
       wzdluz: "Along: hundredths of an inch · millimetres · per cent",
       wpoprzek: "Across: hundredths of an inch · millimetres · per cent",
       stosunek: "Along : across",
+      brakZnaku: "For this paper we have no picture of a watermark from the same centre that may be shown. Kochański does not draw the marks; he names only some of them.",
+      altPrzeswit: "Brownish paper against the light, dense vertical lines and the pale outline of an anchor between columns of black-letter print.",
+      altCongius: "An engraving of two vessels: on the left the congius from outside, on the right in section, with a vertical scale of the Roman foot between them.",
+      altRog: "Tracing of a watermark: a horn hanging from a cord in an ornate shield under a crown, the letters AJ below.",
+      altJachymov: "Tracing of a watermark: two crossed mining tools in a shield under a crown, in a circle with a legend.",
+      altWroclaw: "Tracing of a watermark: the letter W under a crown.",
+      altRyba: "Tracing of a watermark: a fish in a double circle with the legend NATHANAEL BROPSTEY and two small crosses.",
       przecinek: false
     },
     ds: {

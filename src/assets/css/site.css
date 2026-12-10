@@ -680,3 +680,6 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .m3d-spis button{font-size:.85rem;padding:.2rem .5rem}
 .m3d-spis button[aria-pressed="true"]{border-color:var(--ink);font-weight:600}
 .mu-znak{display:inline-block;width:.7em;height:.7em;margin:0}
+.mu-foto{margin:1rem 0;background:var(--plate);border:1px solid var(--rule-soft);padding:.6rem}
+.mu-foto img{display:block;max-width:100%;height:auto;max-height:440px;width:auto;margin-inline:auto}
+.mu-foto figcaption{font-size:.9rem;color:var(--ink-soft);margin-top:.5rem}

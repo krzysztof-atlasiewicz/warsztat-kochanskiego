@@ -878,3 +878,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Biblioteka three.js wczytuje się dopiero po kliknięciu, więc strona bez uruchomionego modelu waży tyle co przedtem.
 
 **Skutek:** model pokazuje w ruchu to, co przyrząd pokazuje na płaskim rysunku, i od razu mówi, które jego części są rekonstrukcją.
+
+## 2026-12-10 — Cykl 133: znaki wodne przy papierach Kochańskiego
+
+**Kontekst:** autor serwisu zlecił kwerendę zdjęć czternastu papierów z tablicy Kochańskiego (s. 263) i przysłał jej wynik: dziewięć obrazów w domenie publicznej z metryką, a dla reszty papierów listę kandydatów, na których pokazanie trzeba by prosić o zgodę.
+
+**Decyzja:**
+- W części „Papier” przyrządu po wybraniu próbki pokazuje się obraz znaku wodnego z tego ośrodka, jeśli mamy taki, który wolno pokazać: rycina congius Villalpanda (nr 2), róg pocztowy z 1680 roku według Churchilla (nr 7), znak Jáchymova (nr 9) i Wrocławia (nr 11) według Briqueta, ryba z gdańskiej księgi brygidek (nr 13). Przy pozostałych dziewięciu papierach strona mówi, że obrazu nie ma.
+- Każdy podpis mówi wprost, że to przykład typu znaku albo ośrodka, a nie arkusz, który mierzył Kochański. Nie pokazujemy znaku gwiazdy z Lukki z lat 1587–1588: kwerenda podaje go tylko jako odległą analogię do Foligno.
+- Nad wykresem jest zdjęcie papieru w prześwicie (druk krakowski z 1650 roku), które pokazuje ślady drutów sita, czyli kierunek, który Kochański nazywa długością arkusza.
+- Obrazy są pomniejszone (razem około 500 kB), leżą w repozytorium i wczytują się dopiero po otwarciu części „Papier”, jak modele 3D. Dlatego adres obrazu stoi w atrybucie data-obraz, a kontrola budżetu liczy stronę bez nich. Kandydatów do zgody nie pokazujemy; prośby o zgodę nie zostały wysłane.
+- Atrybucje w podpisach pochodzą z katalogów (Briquet 1923, Churchill 1935, Frydrychowicz 1912) wskazanych w kwerendzie. Same obrazy porównaliśmy z opisami; stron katalogów z komentarzem nie czytaliśmy w całości.
+
+**Skutek:** czytelnik widzi, jak mogły wyglądać niektóre papiery z doświadczenia, i wie, które obrazy są tylko przykładem.

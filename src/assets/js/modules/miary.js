@@ -46,6 +46,11 @@ export const przyrost = (setne) => ({
 
 const SVGNS = "http://www.w3.org/2000/svg";
 
+// Obrazy w części „Papier” wczytują się dopiero, gdy widz tam zajrzy.
+function wczytaj(img) {
+  if (img && !img.getAttribute("src") && img.dataset.obraz) img.src = img.dataset.obraz;
+}
+
 export default function init(root) {
   const $ = (id) => root.querySelector(`#${id}`);
   const T = JSON.parse(root.querySelector("[data-mu]").dataset.mu);
@@ -57,7 +62,9 @@ export default function init(root) {
     b.addEventListener("click", () => {
       for (const x of root.querySelectorAll("[data-mu-tryb]")) x.setAttribute("aria-pressed", String(x === b));
       for (const c of czesci) c.hidden = c.dataset.muCzesc !== b.dataset.muTryb;
+      if (b.dataset.muTryb === "papier") for (const f of root.querySelectorAll("[data-papier]:not([hidden]) img")) wczytaj(f);
       if (b.dataset.muTryb !== "swieca") zatrzymaj();
+      if (b.dataset.muTryb === "papier") wczytaj(root.querySelector("[data-mu-ogolne] img"));
     });
   }
 
@@ -147,6 +154,15 @@ export default function init(root) {
   });
   function pokazPapier() {
     const i = Number(wybor.value);
+    // Zdjęcie znaku wodnego z tego ośrodka, jeśli mamy takie, które wolno pokazać.
+    let jest = false;
+    for (const f of root.querySelectorAll("[data-papier]")) {
+      const ten = f.dataset.papier === String(i + 1);
+      f.hidden = !ten;
+      if (ten) { jest = true; if (!root.querySelector("[data-mu-czesc='papier']").hidden) wczytaj(f.querySelector("img")); }
+    }
+    const brak = $("muBrakZnaku");
+    if (brak) brak.hidden = jest;
     const [, dl, pop] = PAPIERY[i];
     for (const w of g.children) w.querySelector(".mu-tlo").setAttribute("fill", w.dataset.i === String(i) ? "var(--rule-soft)" : "transparent");
     const a = przyrost(dl), b = przyrost(pop);
