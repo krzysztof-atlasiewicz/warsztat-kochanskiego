@@ -46,7 +46,7 @@ export default function init(el) {
 }
 
 async function zbuduj(el, t, $) {
-  const [{ utworzScene }, { zbudujModel }, A, { stanNieba }] = await Promise.all([
+  const [{ utworzScene }, { zbudujModel, dodajRzezby }, A, { stanNieba }] = await Promise.all([
     import("./scena3d.js"), import("./zegar3d-model.js"), import("../lib/astronomy.js"), import("./gnomon.js")
   ]);
   // Napisy sceny i wycieczki przychodzą dopiero po kliknięciu: strona bez
@@ -66,6 +66,7 @@ async function zbuduj(el, t, $) {
   const rozmiarCienia = renderer.capabilities.maxTextureSize >= 4096 ? 4096 : 2048;
   model.slonce.shadow.mapSize.set(rozmiarCienia, rozmiarCienia);
   scene.add(model.swiat);
+  await dodajRzezby(THREE, model.dekoracja);
   const niebo = new THREE.Color();
   scene.background = niebo;
   const hemi = scene.children.find((o) => o.isHemisphereLight);

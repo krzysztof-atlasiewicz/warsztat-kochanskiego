@@ -393,109 +393,10 @@ export function zbudujModel(THREE) {
   });
   const drap = dodaj(dek, geometriaDraperii(THREE), matDraperii, 0, 0, 0, "Drapery");
 
-  // Medaliony: złote tło, rama, muszla u góry.
-  const medalion = (c, rx, ry, nazwa) => {
-    const g = grupa(dek, nazwa);
-    const tlo = dodaj(g, new THREE.CircleGeometry(1, 48), M.zlotoMat, c[0], c[1], 0.012); tlo.scale.set(rx, ry, 1);
-    const rama = dodaj(g, new THREE.TorusGeometry(1, 0.075, 10, 64), M.zolty, c[0], c[1], 0.03); rama.scale.set(rx, ry, 0.45);
-    const muszla = grupa(g, nazwa + "Shell");
-    for (let i = 0; i < 9; i++) {
-      const a = Math.PI * (0.15 + (0.7 * i) / 8);
-      miedzy(muszla, [c[0], c[1] + ry + 0.05, 0.05], [c[0] + Math.cos(a) * 0.2, c[1] + ry + 0.05 + Math.sin(a) * 0.17, 0.06], 0.022, M.stiuk, true);
-    }
-    // Girlanda perełek po bokach.
-    for (const s of [-1, 1]) for (let i = 0; i < 9; i++) elipsoida(g, [c[0] + s * (rx + 0.1), c[1] + ry - 0.05 - i * 0.075, 0.04], [0.032, 0.03, 0.03], M.stiuk);
-    return g;
-  };
-  const mSat = zZdjecia(785, 255), mL = zZdjecia(135, 255), mP = zZdjecia(1425, 255);
-  medalion(mSat, 0.42, 0.47, "SaturnMedallion");
-  medalion(mL, 0.47, 0.53, "MedallionWest");
-  medalion(mP, 0.47, 0.53, "MedallionEast");
-  // Popiersia w medalionach bocznych.
-  const popiersie = (c, broda, ziarno) => {
-    const g = grupa(dek, "Bust");
-    elipsoida(g, [c[0], c[1] - 0.24, 0.07], [0.24, 0.13, 0.08], M.terakota);
-    elipsoida(g, [c[0], c[1] - 0.08, 0.1], [0.07, 0.1, 0.07], M.terakota);
-    elipsoida(g, [c[0] + 0.02, c[1] + 0.06, 0.12], [0.1, 0.125, 0.1], M.terakota, 0.03, ziarno);
-    if (broda) elipsoida(g, [c[0] + 0.04, c[1] - 0.04, 0.17], [0.07, 0.09, 0.05], M.terakota, 0.12, ziarno + 1);
-    else elipsoida(g, [c[0] - 0.05, c[1] + 0.12, 0.08], [0.09, 0.07, 0.07], M.terakota, 0.1, ziarno + 2);
-  };
-  popiersie(mL, true, 11);
-  popiersie(mP, false, 21);
-
-  // Saturn / Chronos: brodaty, skrzydlaty starzec w medalionie.
-  const sat = grupa(dek, "Saturn");
-  const glowa = [mSat[0] - 0.05, mSat[1] + 0.17, 0.33];
-  elipsoida(sat, [mSat[0] + 0.12, mSat[1] - 0.22, 0.22], [0.33, 0.27, 0.21], M.stiuk);
-  elipsoida(sat, glowa, [0.12, 0.145, 0.13], M.stiuk, 0.015, 3);
-  elipsoida(sat, [glowa[0], glowa[1] - 0.17, glowa[2] + 0.06], [0.1, 0.16, 0.085], M.broda, 0.16, 4);
-  elipsoida(sat, [glowa[0], glowa[1] + 0.02, glowa[2] - 0.03], [0.13, 0.12, 0.12], M.broda, 0.08, 5).scale.multiplyScalar(0.98);
-  elipsoida(sat, glowa, [0.115, 0.14, 0.128], M.stiuk);
-  // Prawa ręka (po lewej dla widza) zgięta, dłoń przy piersi trzyma złoty kłos.
-  const ramieP = [mSat[0] - 0.22, mSat[1] - 0.08, 0.33], lokiec = [mSat[0] - 0.18, mSat[1] - 0.42, 0.45];
-  const dlon = [mSat[0] + 0.03, mSat[1] - 0.33, 0.55];
-  miedzy(sat, ramieP, lokiec, 0.062, M.stiuk, true);
-  miedzy(sat, lokiec, dlon, 0.05, M.stiuk, true);
-  elipsoida(sat, dlon, [0.055, 0.05, 0.05], M.stiuk);
-  const klos = elipsoida(sat, [dlon[0] + 0.05, dlon[1] + 0.13, dlon[2] - 0.02], [0.035, 0.13, 0.015], M.zloto, 0.1, 9);
-  klos.name = "Saturn_Attribute"; klos.rotation.z = -0.35;
-  // Lewa ręka (po prawej dla widza) wyciągnięta w bok, trzyma kosę.
-  const ramieL = [mSat[0] + 0.38, mSat[1] - 0.06, 0.3], dlonL = [mSat[0] + 0.95, mSat[1] - 0.42, 0.33];
-  miedzy(sat, ramieL, dlonL, 0.058, M.stiuk, true);
-  elipsoida(sat, dlonL, [0.06, 0.05, 0.06], M.stiuk);
-  const kosa = grupa(sat, "Scythe");
-  const kTop = zZdjecia(870, 215), kDol = zZdjecia(995, 338);
-  miedzy(kosa, [kTop[0], kTop[1], 0.24], [kDol[0], kDol[1], 0.3], 0.018, M.zloto);
-  {
-    const krzywa = new THREE.QuadraticBezierCurve3(v3([kTop[0], kTop[1], 0.24]), v3([kTop[0] + 0.3, kTop[1] + 0.12, 0.2]), v3([kTop[0] + 0.62, kTop[1] - 0.12, 0.16]));
-    const o = dodaj(kosa, new THREE.TubeGeometry(krzywa, 24, 0.03, 6), M.zloto);
-    o.scale.z = 0.35; o.position.z = 0.14;
-  }
-  // Wstęgi.
-  for (const [a, b, c] of [[[560, 240], [610, 270], [640, 310]], [[930, 250], [990, 285], [1010, 325]]]) {
-    const pts = [a, b, c].map(([px, py], i) => { const [x, y] = zZdjecia(px, py); return v3([x, y, 0.06 + 0.03 * Math.sin(i * 2)]); });
-    const o = dodaj(dek, new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 20, 0.035, 6), M.zloto, 0, 0, 0, "Ribbon");
-    o.scale.z = 0.4;
-  }
-  // Skrzydła: trzy warstwy piór o falistej krawędzi, wyciągnięte z fazą,
-  // jak stiuk. Duże po lewej dla widza, mniejsze za medalionem po prawej.
-  const pioro = (L, w) => {
-    const s2 = new THREE.Shape();
-    s2.moveTo(0, 0); s2.quadraticCurveTo(w, L * 0.45, 0, L); s2.quadraticCurveTo(-w * 0.6, L * 0.45, 0, 0);
-    return new THREE.ShapeGeometry(s2, 6);
-  };
-  const warstwa = (L0, L1, kat0, kat1, n, zab) => {
-    // Obrys wachlarza: łuk od kąta kat0 do kat1, długości od L0 do L1, z zębami piór.
-    const s2 = new THREE.Shape();
-    s2.moveTo(0, 0);
-    for (let i = 0; i <= n * 6; i++) {
-      const f = i / (n * 6), kat = (kat0 + (kat1 - kat0) * f) * Math.PI / 180;
-      const fala = 1 - zab * (1 - Math.abs(Math.cos(Math.PI * f * n)) ** 0.6);
-      const L = (L0 + (L1 - L0) * Math.sin(Math.PI * Math.min(1, f * 1.15) * 0.5 + 0.0)) * fala;
-      s2.lineTo(Math.cos(kat) * L, Math.sin(kat) * L);
-    }
-    s2.lineTo(0, 0);
-    return new THREE.ExtrudeGeometry(s2, { depth: 0.02, bevelEnabled: true, bevelThickness: 0.015, bevelSize: 0.012, bevelSegments: 2, curveSegments: 4 });
-  };
-  const skrzydlo = (u, lustro, skala, nazwa) => {
-    const g = grupa(sat, nazwa);
-    g.position.set(...u); g.scale.set(lustro * skala, skala, 1);
-    const war = [[0.35, 1.05, 100, 205, 11, 0.16], [0.3, 0.72, 98, 200, 9, 0.18], [0.22, 0.45, 96, 190, 7, 0.22]];
-    war.forEach(([L0, L1, a0, a1, n, zab], i) => {
-      const o = dodaj(g, warstwa(L0, L1, a0, a1, n, zab), M.skrzydlo, 0, 0, i * 0.035);
-      o.material = M.skrzydlo;
-    });
-    // Lotki rysowane pojedynczo na wierzchu, żeby było widać pióra.
-    for (let i = 0; i < 12; i++) {
-      const kat = 108 + i * 8, L = 0.5 + 0.45 * Math.sin((i / 11) * Math.PI * 0.6 + 0.4);
-      const o = dodaj(g, pioro(L, 0.07), M.skrzydlo, 0, 0, 0.11 + i * 0.002);
-      o.rotation.z = (kat - 90) * Math.PI / 180;
-    }
-    return g;
-  };
-  skrzydlo([mSat[0] - 0.12, mSat[1] + 0.05, 0.06], 1, 1, "WingWest");
-  skrzydlo([mSat[0] + 0.14, mSat[1] + 0.16, 0.0], -1, 0.45, "WingEast");
-
+  // Rzeźby (Saturn, putta, medaliony) dochodzą później jako płaskorzeźba
+  // z fotografii: zob. dodajRzezby(). Tu zostaje tylko dłoń Saturna,
+  // z której wychodzi wskazówka tarczy środkowej (położenie ze zdjęcia).
+  const dlon = [...zZdjecia(787, 326), 0.3];
   // Maska słońca w środku tarczy i dzwonki.
   const maska = grupa(dek, "SunMask");
   elipsoida(maska, [SRODEK[0], SRODEK[1], ZD + 0.02], [0.07, 0.075, 0.04], M.zloto, 0.05, 31);
@@ -507,40 +408,6 @@ export function zbudujModel(THREE) {
   for (const [nazwa, p] of Object.entries(DZWONKI)) {
     const o = dodaj(dek, new THREE.LatheGeometry(profilDzwonka, 20), M.zloto, p[0], p[1] - 0.05, ZD + 0.05, "Bell_" + nazwa);
     o.scale.z = 0.6;
-  }
-
-  // Putta: dwa przy narożach, dwa wewnętrzne trzymają wskazówki boczne,
-  // dwa zwisają pod draperią między polami.
-  const putto = (c, opcje, ziarno) => {
-    const g = grupa(dek, "Putto");
-    const [x, y] = c, z = opcje.z ?? 0.18;
-    const glowaP = [x, y + 0.16, z + 0.04];
-    elipsoida(g, [x, y, z], [0.12, 0.14, 0.1], M.stiuk);
-    elipsoida(g, glowaP, [0.1, 0.105, 0.1], M.stiuk);
-    elipsoida(g, [glowaP[0], glowaP[1] + 0.03, glowaP[2] - 0.02], [0.108, 0.1, 0.1], M.stiuk, 0.09, ziarno);
-    for (const r2 of opcje.rece) {
-      const bark = [x + Math.sign(r2[0] - x) * 0.09, y + 0.07, z];
-      miedzy(g, bark, r2, 0.035, M.stiuk, true);
-      elipsoida(g, r2, [0.035, 0.035, 0.035], M.stiuk);
-    }
-    if (opcje.nogi) for (const s of [-1, 1]) miedzy(g, [x + s * 0.05, y - 0.1, z], [x + s * 0.08 + opcje.nogi, y - 0.36, z + 0.05], 0.042, M.stiuk, true);
-    for (const s of [-1, 1]) {
-      const sk = dodaj(g, pioro(0.2, 0.08), M.stiuk, x + s * 0.06, y + 0.06, z - 0.08);
-      sk.rotation.z = s * -0.9; sk.rotation.y = s * 0.4;
-    }
-    return g;
-  };
-  const rekaWsk = (n) => [n[0] + 0.05, n[1] + 0.12, 0.25];
-  for (const s of [-1, 1]) {
-    const px = (p) => (s < 0 ? p : 1550 - p);
-    const naroze = zZdjecia(px(180), 388);
-    putto(naroze, { rece: [[...zZdjecia(px(125), 420), 0.12], [...zZdjecia(px(232), 420), 0.12]] }, 40 + s);
-    const nod = s < 0 ? NODUS_LEWY : NODUS_PRAWY;
-    const wew = zZdjecia(px(372), 402);
-    const reka = rekaWsk(nod); reka[0] = nod[0] - s * 0.05;
-    putto(wew, { rece: [reka, [...zZdjecia(px(330), 428), 0.13]] }, 50 + s);
-    const dolne = zZdjecia(px(528), 538);
-    putto(dolne, { z: 0.16, rece: [[...zZdjecia(px(505), 500), 0.12], [...zZdjecia(px(552), 502), 0.12]], nogi: s * 0.04 }, 60 + s);
   }
 
   // Wskazówki: cienkie pręty zakończone kulką (nodusem). Położenia nasze.
@@ -577,5 +444,58 @@ export function zbudujModel(THREE) {
 
   swiat.traverse((o) => { if (o.isMesh && o.material === M.szyba) o.receiveShadow = false; });
   drap.castShadow = true;
-  return { swiat, sciana, slonce, nodusy, znaczniki, draperia: drap };
+  return { swiat, sciana, dekoracja: dek, slonce, nodusy, znaczniki, draperia: drap };
+}
+
+// Płaskorzeźby z fotografii Marka Smolaka (2011, CC BY-SA 3.0 PL): tekstura
+// to wycinki zdjęcia, wysokość nad ścianą zapisana w kanale R obrazu głębi,
+// maska siatki w kanale G (scripts/plaskorzezba-zegara.py). Kształt jest
+// nasz — przybliżenie bryły widzianej od frontu, nie pomiar.
+export async function dodajRzezby(THREE, rodzic, katalog = "/assets/modele/zegar-wilanow/") {
+  const wczytaj = (plik) => new Promise((ok, zle) => { const i = new Image(); i.onload = () => ok(i); i.onerror = zle; i.src = katalog + plik; });
+  const [meta, obraz, glebia] = await Promise.all([
+    fetch(katalog + "rzezby.json").then((r) => { if (!r.ok) throw new Error(`rzezby.json: ${r.status}`); return r.json(); }),
+    wczytaj("rzezby.jpg"), wczytaj("glebia.png")
+  ]);
+  const [W, H] = meta.atlas;
+  const plotno = document.createElement("canvas"); plotno.width = W; plotno.height = H;
+  const ctx = plotno.getContext("2d", { willReadFrequently: true });
+  ctx.drawImage(glebia, 0, 0);
+  const piks = ctx.getImageData(0, 0, W, H).data;
+  const tekstura = new THREE.Texture(obraz);
+  tekstura.colorSpace = THREE.SRGBColorSpace; tekstura.anisotropy = 4; tekstura.needsUpdate = true;
+  // Maska z kanału G obrazu głębi przycina brzegi co do piksela zdjęcia,
+  // a nie co do oczka siatki (alphaMap czyta właśnie kanał G).
+  const maska = new THREE.Texture(glebia); maska.needsUpdate = true;
+  const mat = new THREE.MeshStandardMaterial({ map: tekstura, alphaMap: maska, alphaTest: 0.5, roughness: 0.82, metalness: 0 });
+  const matCienia = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking, alphaMap: maska, alphaTest: 0.5 });
+  const skala = 1600 / meta.szerokoscZdjecia;
+  const grupa = new THREE.Group(); grupa.name = "Sculpture";
+  for (const [nazwa, w] of Object.entries(meta.wycinki)) {
+    const [x0, y0, x1, y1] = w.zdjecie, [ax, ay] = w.atlas, k = w.krok ?? meta.krok;
+    const nx = Math.floor((x1 - x0 - 1) / k) + 1, ny = Math.floor((y1 - y0 - 1) / k) + 1;
+    const poz = new Float32Array(nx * ny * 3), uv = new Float32Array(nx * ny * 2), jest = new Uint8Array(nx * ny);
+    for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) {
+      const n = j * nx + i, u = ax + i * k, v = ay + j * k, o = (v * W + u) * 4;
+      const [x, y] = zZdjecia((x0 + i * k) * skala, (y0 + j * k) * skala);
+      poz.set([x, y, 0.002 + (piks[o] / 255) * w.glebokosc], n * 3);
+      uv.set([(u + 0.5) / W, 1 - (v + 0.5) / H], n * 2);
+      jest[n] = piks[o + 1] > 127 ? 1 : 0;
+    }
+    const ind = [];
+    for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
+      const a = j * nx + i, b = a + 1, c = a + nx, d = c + 1;
+      if (jest[a] || jest[b] || jest[c] || jest[d]) ind.push(a, c, b, b, c, d);
+    }
+    const geo = new THREE.BufferGeometry();
+    geo.setAttribute("position", new THREE.BufferAttribute(poz, 3));
+    geo.setAttribute("uv", new THREE.BufferAttribute(uv, 2));
+    geo.setIndex(ind);
+    geo.computeVertexNormals();
+    const m = new THREE.Mesh(geo, mat);
+    m.name = nazwa; m.castShadow = true; m.receiveShadow = true; m.customDepthMaterial = matCienia;
+    grupa.add(m);
+  }
+  rodzic.add(grupa);
+  return grupa;
 }
