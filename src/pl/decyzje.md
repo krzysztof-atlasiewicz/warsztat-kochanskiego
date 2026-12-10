@@ -841,3 +841,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Tekstura i obraz głębi wczytują się po uruchomieniu modelu, więc nie obciążają strony.
 
 **Skutek:** od frontu rzeźby wyglądają jak na zdjęciu, z boku są płaskie. Pełne bryły dałaby dopiero fotogrametria albo rzeźbienie.
+
+## 2026-12-10 — Cykl 130: pasek przyrządów jako siatka w porządku lat
+
+**Kontekst:** autor serwisu zauważył, że pasek przyrządów u góry strony nie trzyma chronologii (Cyrkiel z 1685 roku stał przed Wahadłem z 1659) i jest nieporęczny: przy ośmiu przyrządach i biografii trzeba go było przewijać w bok. Z trzech dróg (siatka chronologiczna, menu tematyczne, sam porządek lat w dotychczasowym pasku) wybrał siatkę.
+
+**Decyzja:**
+- Kolejność przyrządów idzie za rokiem pracy, z której wyrosły: Wahadło 1659, Perpetuum mobile 1663, Szyfr 1664, Listy 1670–1698, Dwie średnie 1682, Gnomon 1684, Cyrkiel 1685, Kwadraty 1686. Biografia stoi na początku, bo jej lata obejmują wszystkie pozostałe.
+- Ta sama kolejność rządzi odnośnikami „poprzedni / następny” na dole strony przyrządu.
+- Na szerokim ekranie wszystkie pozycje widać naraz, w siatce po pięć w rzędzie, bez przewijania. Na wąskim lista jest zwinięta pod jednym przyciskiem z nazwą bieżącego przyrządu i rozwija się w dwie kolumny.
+- Kopia arkusza stylów w zbudowanym serwisie idzie bez komentarzy (źródło je zachowuje). To zdjęło ponad 5 kB z każdej strony i dało zapas w budżecie 150 kB, który strona gnomonu dotąd przekraczała przy każdej drobnej zmianie.
+
+**Skutek:** pasek czyta się jak oś czasu i mieści się na ekranie bez przewijania. Dziewiąty przyrząd zajmie wolne pole w drugim rzędzie.

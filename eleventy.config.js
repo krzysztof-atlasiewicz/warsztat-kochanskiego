@@ -1,4 +1,5 @@
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
 import { createHash } from "node:crypto";
 
 const odciski = new Map();
@@ -163,6 +164,19 @@ export default function (eleventyConfig) {
     return tresc.split(/(<(pre|textarea)\b[\s\S]*?<\/\2>)/)
       .map((kawalek, i) => (i % 3 === 0 ? kawalek.replace(/\n[ \t]+/g, "\n") : i % 3 === 1 ? kawalek : ""))
       .join("");
+  });
+
+  // Komentarze w arkuszu stylów są dla czytającego kod, nie dla przeglądarki,
+  // a ważyły ponad 5 kB po kompresji. Kopia w _site idzie bez nich; źródło
+  // w src zostaje z komentarzami. Odcisk ?v= liczony jest ze źródła, więc
+  // zmiana samego komentarza też odświeży pamięć podręczną — to nieszkodliwe.
+  eleventyConfig.on("eleventy.after", ({ dir }) => {
+    const katalog = join(dir.output, "assets", "css");
+    for (const plik of readdirSync(katalog).filter((p) => p.endsWith(".css"))) {
+      const sciezka = join(katalog, plik);
+      const tekst = readFileSync(sciezka, "utf8");
+      writeFileSync(sciezka, tekst.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\n\s*\n/g, "\n"));
+    }
   });
 
   eleventyConfig.addCollection("przyrzady", (api) =>
