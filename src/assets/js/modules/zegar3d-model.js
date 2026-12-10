@@ -148,7 +148,9 @@ function teksturyDraperii(THREE, cyfry) {
     sciezka(k, t.pole); k.closePath(); k.clip();
     k.strokeStyle = "rgba(74,44,30,0.82)"; k.lineWidth = 3; k.lineCap = "round";
     for (const n of t.godziny) { const l = liniaGodziny(t.nodus, t.rachuba, n); if (l.length > 1) { sciezka(k, l); k.stroke(); } }
-    k.lineWidth = 2.4;
+    // Linie dat czerwone, jak na ścianie od odnowienia z lat 1963–1964
+    // (dok. kons. 22/k: „linie poziome czerwone”).
+    k.lineWidth = 2.4; k.strokeStyle = "rgba(168,38,30,0.85)";
     for (const d of DEKLINACJE_DAT) { const l = krzywaDnia(t.nodus, d.d); if (l.length > 1) { sciezka(k, l); k.stroke(); } }
     k.restore();
   }
