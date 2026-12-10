@@ -1,0 +1,49 @@
+{% set s = i18n[jezyk] %}
+<div class="ds" data-ds='{{ s.ds | dump }}'>
+<div class="row kw-wybor" role="group" aria-label="{{ s.ds.wybor }}">
+  <button type="button" data-ds-tryb="pion" aria-pressed="true">{{ s.ds.pion }}</button>
+  <button type="button" data-ds-tryb="cyrkiel" aria-pressed="false">{{ s.ds.cyrkiel }}</button>
+</div>
+<p id="dsOpisWersji" class="dim"></p>
+<div class="stage">
+<svg id="dsRys" class="duza" viewBox="10 70 600 330" preserveAspectRatio="xMidYMid meet" role="img" aria-describedby="o-srednie">
+<desc id="o-srednie">{{ s.ds.opis }}</desc>
+<line id="dsKL" stroke="var(--ink-soft)" stroke-width="6" opacity="0" data-ds-wersja="cyrkiel"/>
+<line id="dsMN" stroke="var(--ink-soft)" stroke-width="6" opacity="0" data-ds-wersja="cyrkiel"/>
+<line id="dsKM" stroke="var(--ink-soft)" stroke-width="3" opacity="0" data-ds-wersja="cyrkiel"/>
+<line id="dsLN" stroke="var(--ink-soft)" stroke-width="3" opacity="0" data-ds-wersja="cyrkiel"/>
+<line id="dsAC" stroke="var(--ink)" stroke-width="1.6"/>
+<path id="dsLuk" fill="none" stroke="var(--ink)" stroke-width="1.6"/>
+<line id="dsOD" stroke="var(--verd)" stroke-width="2" stroke-dasharray="6 4" opacity="0" data-ds-wersja="cyrkiel"/>
+<circle id="dsPtO" r="4" fill="var(--ink-soft)" opacity="0" data-ds-wersja="cyrkiel"/>
+<text id="dsLO" class="t" opacity="0" data-ds-wersja="cyrkiel">O</text>
+<line id="dsDE" stroke="var(--ink-soft)" stroke-width="1.2" data-ds-wersja="pion"/>
+<circle id="dsCiezar" r="6" fill="var(--ink-soft)" data-ds-wersja="pion"/>
+<line id="dsAZ" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+<line id="dsFY" stroke="var(--sun)" stroke-width="3" stroke-linecap="round"/>
+<line id="dsLuz" stroke="var(--sun)" stroke-width="3"/>
+<circle cx="70" cy="330" r="5" fill="var(--ink)"/>
+<circle id="dsPtB" r="4" fill="var(--ink)"/>
+<circle id="dsPtEp" r="4" fill="var(--ink)"/>
+<circle id="dsPtEk" r="5" fill="var(--sun)"/>
+<circle id="dsPtF" r="4" fill="var(--sun)"/>
+<circle id="dsPtD" r="11" fill="var(--verd)" fill-opacity=".85" stroke="var(--ink)" stroke-width="1.2" cursor="grab"><title>{{ s.ds.uchwyt }}</title></circle>
+<text class="t" x="58" y="354">A</text>
+<text id="dsLB" class="t">B</text><text id="dsLE" class="t">E</text><text id="dsLC" class="t">C</text>
+<text id="dsLD" class="t">D</text><text id="dsLF" class="t">F</text><text id="dsLZ" class="t">Z</text><text id="dsLY" class="t">Y</text>
+</svg>
+</div>
+<div class="ctl"><label for="dsKat">{{ s.ds.kat }}</label><input type="range" id="dsKat" min="2" max="88" step="0.05" value="25"><output id="dsKatO" for="dsKat">25°</output></div>
+<div class="ctl"><label for="dsStosunek">{{ s.ds.stosunek }}</label><input type="range" id="dsStosunek" min="1.5" max="8" step="0.5" value="2"><output id="dsStosunekO" for="dsStosunek">2 : 1</output></div>
+<p class="row"><button type="button" id="dsDopasuj">{{ s.ds.dopasuj }}</button></p>
+<p id="dsStan" class="note" aria-live="polite"></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.ds.ae }}</dt><dd id="dsAE">—</dd></div>
+<div><dt>{{ s.ds.ad }}</dt><dd id="dsAD">—</dd></div>
+<div><dt>{{ s.ds.ilorazy }}</dt><dd id="dsIlorazy">—</dd></div>
+<div><dt>{{ s.ds.objetosc }}</dt><dd id="dsObjetosc">—</dd></div>
+</dl>
+<div class="stage ds-szesciany">
+<svg viewBox="0 20 520 220" role="img" aria-label="{{ s.ds.szescianyOpis }}"><g id="dsSzesciany"></g></svg>
+</div>
+</div>
