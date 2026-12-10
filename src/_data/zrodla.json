@@ -778,5 +778,44 @@
     "licencja": "domena publiczna (autor zrzekł się praw)",
     "frazy": [],
     "uwaga": "Fotografia papieru w prześwicie; papiernia nieustalona."
+  },
+  "wil-ikon-0336": {
+    "autor": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "tytul": "Fotografia zegara słonecznego na alkierzu, MPWil-Wil.Zb.Ikon.0336 (dokumentacja ikonograficzna obiektu P072)",
+    "w": "System informacji przestrzennej elewacji pałacu, obiekt P072",
+    "rok": null,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "url": "https://gis.muzeum-wilanow.pl/files/Zalaczniki_elewacje/dok_ikon/MPWil-dok.ikon.P072.pdf",
+    "licencja": "dokument muzeum udostępniony w publicznym systemie elewacji, bez wolnej licencji — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Fotografia bez daty. Lewa tarcza ma cyfry od 1 do 10 (godziny babilońskie), cień w letnie południe na 8; linie prawej tarczy mają nachylenie godzin włoskich. Odczyt redakcji z pliku PDF pobranego 10 XII 2026."
+  },
+  "wil-kons-0022": {
+    "autor": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "tytul": "Dokumentacja konserwatorska 22/k: protokół komisji z 22 V 1963 i sprawozdanie z prac 1964 (elewacje pałacu, zegar słoneczny)",
+    "w": "System informacji przestrzennej elewacji pałacu, obiekt P072",
+    "rok": 1964,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "url": "https://gis.muzeum-wilanow.pl/files/Zalaczniki_elewacje/Dok_kons/MPWil-dok.kons.0022.pdf",
+    "licencja": "dokument muzeum udostępniony w publicznym systemie elewacji, bez wolnej licencji — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Komisja z udziałem dr. Tadeusza Przypkowskiego: linie według zachowanych śladów, pionowe czarno-niebieskie, poziome czerwone; cyfry arabskie według rysunków Przypkowskiego; złocenie zodiaku, podpisów autorów, dzwonków, kosy Chronosa, wstęgi i słońca. Sprawozdanie z 1964 roku zapisuje prace jako wykonane. Odczyt redakcji z pliku PDF pobranego 10 XII 2026."
+  },
+  "wil-kons-0204": {
+    "autor": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "tytul": "Dokumentacja konserwatorska 204/k (1973): zegar słoneczny na elewacji ogrodowej",
+    "w": "System informacji przestrzennej elewacji pałacu, obiekt P072",
+    "rok": 1973,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Muzeum Pałacu Króla Jana III w Wilanowie",
+    "url": "https://gis.muzeum-wilanow.pl/files/Zalaczniki_elewacje/Dok_kons/MPWil-dok.kons.0204.pdf",
+    "licencja": "dokument muzeum udostępniony w publicznym systemie elewacji, bez wolnej licencji — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Fotografie pokazują po lewej cyfry 16–19, po prawej 4–7, czyli dzisiejszy układ. Tekst: linie przetarte, zegar wielokrotnie przemalowywany, ostatnia konserwacja w 1961; pozłacane żelazne, skorodowane wskazówki złocone ponownie. Odczyt redakcji z pliku PDF pobranego 10 XII 2026."
   }
 }

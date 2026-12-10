@@ -891,3 +891,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Atrybucje w podpisach pochodzą z katalogów (Briquet 1923, Churchill 1935, Frydrychowicz 1912) wskazanych w kwerendzie. Same obrazy porównaliśmy z opisami; stron katalogów z komentarzem nie czytaliśmy w całości.
 
 **Skutek:** czytelnik widzi, jak mogły wyglądać niektóre papiery z doświadczenia, i wie, które obrazy są tylko przykładem.
+
+## 2026-12-10 — Cykl 134: tarcze boczne zegara wilanowskiego jak na ścianie
+
+**Walidacja modelu z dokumentami wykazała, że model miał tarcze boczne odwrotnie.** Na południowej ścianie linie godzin babilońskich wznoszą się ku prawej, a włoskich opadają ku prawej, bez względu na położenie wskazówki. Nałożenie siatek modelu na fotografię z 2011 roku pokazało, że lewa tarcza ma linie babilońskie, prawa włoskie, a model rysował odwrotnie. Wcześniejszy argument z cyfr (16 po lewej i 8 po prawej nad dzwonkami w letnie południe) tych układów nie rozróżnia: w tej chwili godzina babilońska wynosi około 8, a włoska około 16, więc obie rachuby dają cyfrę nad dzwonkiem.
+
+**Cyfry zamieniono, linie zostały.** Dawna fotografia muzealna (MPWil-Wil.Zb.Ikon.0336) pokazuje na lewej tarczy cyfry od 1 do 10. Dzisiejsze cyfry są na zdjęciach w dokumentacji konserwatorskiej 204/k z 1973 roku, a komisja z 1963 roku (22/k) zleciła malowanie cyfr według rysunków Przypkowskiego. Wnioskujemy, że zamiana pochodzi z lat 1963–1964; dokumenty tego wprost nie mówią. Literatura wiązała ją z pracami 2008–2010, ale zdjęcie z 2006 roku już ten układ pokazuje.
+
+**Decyzja kierownika projektu: linie jak na ścianie, cyfry dzisiejsze.** Lewa tarcza liczy godziny babilońskie z cyfrą równą godzinie plus osiem, prawa włoskie z cyfrą równą godzinie minus osiem. Przy obecnym położeniu nodusów bocznych przez pole przechodzą tylko linie z cyframi 14–18 po lewej i 5–10 po prawej; tylko te model rysuje. Przeszukanie położeń nodusów zgodnych z cieniem na fotografii nie dało układu, w którym przez pole przechodziłyby wszystkie, więc nodusów nie przesuwaliśmy do czasu maszynopisu Przypkowskiego (A1).
+
+**Zmienione miejsca:** model w zakładce „Modele 3D” na stronie Gnomon, siódmy przystanek wycieczki, odczyty rachub w modelu, akapit o cyfrach w „Co wiemy”, zastrzeżenie przy przyrządzie dwuwymiarowym (zostaje przy układzie z opracowania muzealnego), trzy nowe źródła z systemu elewacji muzeum, ustalenie w A1.
