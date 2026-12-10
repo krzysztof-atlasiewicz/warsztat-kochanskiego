@@ -936,3 +936,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja kierownika projektu:** zamienić tarcze w przyrządzie, żeby zgadzał się ze ścianą i z modelem 3D.
 
 **Skutek:** w przyrządzie lewa tarcza ma siatkę godzin babilońskich, prawa włoskich; odczyty idą za swoimi tarczami. Zmieniony opis rysunku dla czytników ekranu i zastrzeżenie przy przyrządzie (PL i EN). Rachunek godzin bez zmian.
+
+## 2026-12-10 — Cykl 139: pasek przyrządów jako jedna linia czasu, galeria znaków wodnych
+
+**Kontekst:** autor serwisu uznał siatkę z cyklu 130 za niekonsekwentną: linie siatki urywały się w różnych miejscach, biografia stała w rzędzie jak jeden z przyrządów, a nazwy były raz pełne („Dwie średnie”), raz skrócone („Miary”, „Kwadraty”). W części „Papier” przyrządu Miary widać było naraz tylko jeden znak wodny.
+
+**Decyzja:**
+- Na szerokim ekranie pasek jest jednym rzędem dziesięciu pól, czytanym od lewej jak oś czasu: biografia oddzielona grubszą kreską, potem przyrządy od 1659 do 1687. Na średnim ekranie biografia zajmuje cały pierwszy wiersz, a przyrządy idą po trzy w rzędzie; na wąskim lista zostaje zwinięta.
+- Linie siatki rysuje odstęp między polami, więc są równe wszędzie i nie zostają puste pola.
+- Pasek i przycisk listy pokazują pełne nazwy stron (Kwadraty magiczne, Miary uniwersalne).
+- W części „Papier” nad podpisem stoi galeria wszystkich pięciu znaków wodnych, które możemy pokazać; kliknięcie wybiera papier. Na wykresie kółko przy numerze oznacza papier z obrazem.
+
+**Skutek:** pasek ma jeden układ i jedną zasadę nazw, a czytelnik od razu widzi, przy których papierach są obrazy.

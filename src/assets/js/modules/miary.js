@@ -64,7 +64,10 @@ export default function init(root) {
       for (const c of czesci) c.hidden = c.dataset.muCzesc !== b.dataset.muTryb;
       if (b.dataset.muTryb === "papier") for (const f of root.querySelectorAll("[data-papier]:not([hidden]) img")) wczytaj(f);
       if (b.dataset.muTryb !== "swieca") zatrzymaj();
-      if (b.dataset.muTryb === "papier") wczytaj(root.querySelector("[data-mu-ogolne] img"));
+      if (b.dataset.muTryb === "papier") {
+        wczytaj(root.querySelector("[data-mu-ogolne] img"));
+        for (const im of root.querySelectorAll("#muGaleria img")) wczytaj(im);
+      }
     });
   }
 
@@ -149,6 +152,11 @@ export default function init(root) {
     Object.entries({ x: 290, y: y + 13, class: "t", "font-size": "12" }).forEach(([k, v]) => opis.setAttribute(k, v));
     opis.textContent = nazwa;
     wiersz.append(tlo, nr, a, b, opis);
+    if (root.querySelector(`[data-papier="${i + 1}"]`)) {
+      const k = document.createElementNS(SVGNS, "circle");
+      Object.entries({ cx: 280, cy: y + 9, r: 3.5, fill: "var(--ink)" }).forEach(([q, v]) => k.setAttribute(q, v));
+      wiersz.append(k);
+    }
     wiersz.addEventListener("click", () => { wybor.value = String(i); pokazPapier(); });
     g.append(wiersz);
   });
@@ -161,6 +169,7 @@ export default function init(root) {
       f.hidden = !ten;
       if (ten) { jest = true; if (!root.querySelector("[data-mu-czesc='papier']").hidden) wczytaj(f.querySelector("img")); }
     }
+    for (const g of root.querySelectorAll("[data-galeria]")) g.setAttribute("aria-pressed", String(g.dataset.galeria === String(i + 1)));
     const brak = $("muBrakZnaku");
     if (brak) brak.hidden = jest;
     const [, dl, pop] = PAPIERY[i];
@@ -171,6 +180,19 @@ export default function init(root) {
     $("muStosunekP").textContent = liczba(dl / pop, 2);
   }
   wybor.addEventListener("change", pokazPapier);
+  // Galeria: wszystkie znaki naraz, każdy wybiera swój papier.
+  const galeria = $("muGaleria");
+  if (galeria) for (const f of root.querySelectorAll("[data-papier]")) {
+    const nr = f.dataset.papier, b = document.createElement("button");
+    b.type = "button"; b.dataset.galeria = nr;
+    const im = document.createElement("img");
+    im.alt = ""; im.dataset.obraz = f.querySelector("img").dataset.obraz;
+    const pod = document.createElement("span");
+    pod.textContent = (T.etykiety || {})[nr] || nr;
+    b.append(im, pod);
+    b.addEventListener("click", () => { wybor.value = String(Number(nr) - 1); pokazPapier(); f.scrollIntoView({ block: "nearest", behavior: "smooth" }); });
+    galeria.append(b);
+  }
   wybor.value = "1";
   pokazPapier();
   przelicz();

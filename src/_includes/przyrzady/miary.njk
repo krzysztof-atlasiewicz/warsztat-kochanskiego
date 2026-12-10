@@ -43,12 +43,14 @@
 <div class="stage">
 <svg viewBox="0 0 600 400" role="img" aria-label="{{ s.mu.rysPapieru }}"><g id="muSlupki"></g></svg>
 </div>
-<p class="dim"><svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--sun)"/></svg> {{ s.mu.wzdluzL }} · <svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--verd)"/></svg> {{ s.mu.wpoprzekL }}</p>
+<p class="dim"><svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--sun)"/></svg> {{ s.mu.wzdluzL }} · <svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><rect width="10" height="10" fill="var(--verd)"/></svg> {{ s.mu.wpoprzekL }} · <svg class="mu-znak" viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="var(--ink)"/></svg> {{ s.mu.zObrazem }}</p>
 <dl class="read" aria-live="polite">
 <div><dt>{{ s.mu.wzdluz }}</dt><dd id="muWzdluz">—</dd></div>
 <div><dt>{{ s.mu.wpoprzek }}</dt><dd id="muWpoprzek">—</dd></div>
 <div><dt>{{ s.mu.stosunek }}</dt><dd id="muStosunekP">—</dd></div>
 </dl>
+<p class="dim małe">{{ s.mu.galeria }}</p>
+<div class="mu-galeria" id="muGaleria" role="group" aria-label="{{ s.mu.galeria }}"></div>
 <div class="mu-znaki">
 <figure class="mu-foto" data-papier="2" hidden>
 <img data-obraz="/assets/obrazy/papiery/02-villalpando-congius.jpg" width="1100" height="902" alt="{{ s.mu.altCongius }}">
