@@ -154,6 +154,17 @@ export default function (eleventyConfig) {
     return karty.join("\n");
   });
 
+  // Wcięcia z szablonów nie niosą treści, a ważą: strona gnomonu stoi na
+  // granicy budżetu 150 kB. Zdejmujemy wcięcia na początku wierszy, zostawiając
+  // sam znak nowego wiersza, więc odstęp między słowami się nie zmienia.
+  // Bloki <pre> i <textarea> zostają nietknięte, bo tam odstęp jest treścią.
+  eleventyConfig.addTransform("wciecia", (tresc, sciezka) => {
+    if (!sciezka || !sciezka.endsWith(".html")) return tresc;
+    return tresc.split(/(<(pre|textarea)\b[\s\S]*?<\/\2>)/)
+      .map((kawalek, i) => (i % 3 === 0 ? kawalek.replace(/\n[ \t]+/g, "\n") : i % 3 === 1 ? kawalek : ""))
+      .join("");
+  });
+
   eleventyConfig.addCollection("przyrzady", (api) =>
     api.getFilteredByGlob("src/*/*.njk")
       .filter((p) => p.data.przyrzad)

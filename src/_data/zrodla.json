@@ -17,16 +17,16 @@
   },
   "fuks-2015": {
     "autor": "Henryk Fukś",
-    "tytul": "Observationes Cyclometricae by Adam Adamandy Kochański — Latin text with annotated English translation",
+    "tytul": "Three mathematical papers of Adam Adamandy Kochański — annotated English translation",
     "w": "Antiquitates Mathematicae",
     "rok": 2015,
     "tom": 9,
     "strony": "31–65",
-    "instytucja": "arXiv",
-    "url": "https://arxiv.org/abs/1106.1808",
+    "instytucja": "Polskie Towarzystwo Matematyczne / geodesic.mathdoc.fr",
+    "url": "https://geodesic.mathdoc.fr/articles/10.14708/am.v9i0.803",
     "licencja": "do ustalenia",
     "frazy": [],
-    "uwaga": "The Latin text appears alongside an annotated English translation. Permission to reuse the transcription on the compass page still needs to be checked."
+    "uwaga": "Przekład z łaciny na angielski z komentarzem trzech rozpraw Kochańskiego z „Acta Eruditorum”: Solutio theorematum (1682), Observationes cyclometricae (1685) i Considerationes o kwadratach magicznych (1686). Wcześniejsza wersja przekładu Observationes cyclometricae jest w arXiv pod numerem 1106.1808. Tytuł wpisu poprawiono w cyklu 128: dotąd podawał tytuł samego preprintu o Observationes."
   },
   "technica-curiosa": {
     "autor": "Caspar Schott (księgę IX przypisał sobie Adam Adamandy Kochański w liście ogłoszonym w „Acta Eruditorum” 1685; w druku z 1664 mowa wyłącznie o bezimiennym „Amicusie”)",
@@ -649,5 +649,47 @@
     "licencja": "CC BY-SA 2.5 — wymaga podania autora i licencji",
     "frazy": [],
     "uwaga": "Plik wgrany 26 VI 2006. Tarcza lewa ma cyfry 14–22, prawa 2–10; kierownik projektu odczytał na niej 16 po lewej i 8 po prawej (pozycja A1)."
+  },
+  "acta-1682-solutio": {
+    "autor": "Adam Adamandy Kochański",
+    "tytul": "Solutio Theorematum Ab illustri Viro in Actis hujus Anni Mense Januario, pag. 28. propositorum",
+    "w": "Acta Eruditorum",
+    "rok": 1682,
+    "tom": 1,
+    "strony": "230–236 i tablica XII; zadanie Hartmana s. 230, odłożone rozwiązania s. 231, Propositio I s. 232, Propositio II s. 234, Propositio III s. 235–236, Propositio IV s. 236",
+    "instytucja": "Google Books / Internet Archive",
+    "url": "https://archive.org/details/bub_gb_g6MUxiW3dUgC/page/n271/mode/2up",
+    "licencja": "domena publiczna (druk z 1682 roku)",
+    "frazy": [
+      "Acta Eruditorum"
+    ],
+    "uwaga": "Skan rocznika 1682 bez mapy paginacji: s. 230 to obraz n271, tablica XII to n272, s. 235–236 to n278–n279. Tytuły, cytaty i rysunki porównano z obrazami stron 10 XII 2026. Podpis: „data ab Adamo Adamando Kochanski S. J. quondam Pragensi Mathematico”.",
+    "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n271/mode/2up"
+  },
+  "acta-1682-odpowiedz": {
+    "autor": "autor twierdzeń ze stycznia 1682 (nienazwany „Illustris Vir”)",
+    "tytul": "Ad Art. I; Ad Art. II — odpowiedź na rozwiązanie Kochańskiego",
+    "w": "Acta Eruditorum",
+    "rok": 1682,
+    "tom": 1,
+    "strony": "236–238; nota wydawców s. 236, odpowiedź s. 237–238",
+    "instytucja": "Google Books / Internet Archive",
+    "url": "https://archive.org/details/bub_gb_g6MUxiW3dUgC/page/n280/mode/2up",
+    "licencja": "domena publiczna (druk z 1682 roku)",
+    "frazy": [],
+    "uwaga": "Wydawcy piszą, że pokazali rozwiązanie Kochańskiego autorowi twierdzeń, a ten przysłał uwagi, które drukują zaraz po nim. Przy Propositio III i IV autor odsyła do przyrządu w „Geometrii” Kartezjusza (ks. 2, s. 20 nowego wydania). Porównane z obrazami stron 10 XII 2026.",
+    "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n280/mode/2up"
+  },
+  "fuks-2011-solutio": {
+    "autor": "Henryk Fukś",
+    "tytul": "„Solutio theorematum” by Adam Adamandy Kochański — Latin text with annotated English translation",
+    "w": "arXiv",
+    "rok": 2011,
+    "strony": "preprint 1111.1688",
+    "instytucja": "arXiv",
+    "url": "https://arxiv.org/abs/1111.1688",
+    "licencja": "do ustalenia",
+    "frazy": [],
+    "uwaga": "Tekst łaciński z przekładem angielskim i przypisami; przypisy podają lata życia Hartmanna (1632–1681) i Coppiliusa (1642–1682) oraz pobyt Kochańskiego w Pradze w latach 1670–1672. Przekład kończy się na s. 236 i nie obejmuje odpowiedzi ze s. 237–238."
   }
 }

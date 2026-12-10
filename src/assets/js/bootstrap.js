@@ -6,6 +6,7 @@ const rejestr = {
   listy: () => import("./modules/listy.js"),
   perpetuum: () => import("./modules/perpetuum.js"),
   kwadraty: () => import("./modules/kwadraty.js"),
+  srednie: () => import("./modules/srednie.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),
   zegar3d: () => import("./modules/zegar3d.js")

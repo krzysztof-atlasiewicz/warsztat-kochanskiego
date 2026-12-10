@@ -33,4 +33,6 @@ export const PLIK_SPIS = "src/_data/kroje.json";
 // Znaki spoza zakresów łacińskich fontsource nie mają glifów w żadnym z dwóch
 // plików i renderują się krojem zastępczym. To świadoma zgoda, nie przeoczenie:
 // idzie o pojedyncze symbole we wzorach i strzałki w nawigacji.
-export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±";
+// Znak „θ” dopisany w cyklu 128: oznacza kąt linijki we wzorze przyrządu
+// „Dwie średnie” i stoi wyłącznie w MathML.
+export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±θ";
