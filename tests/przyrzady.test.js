@@ -620,10 +620,15 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
       expect(pozycje.length, "pasek ma mieć osiem przyrządów i biografię").toBe(9);
-      const z = pozycje.at(-1);
-      expect(z.textContent.trim(), "ostatnia pozycja to nie biografia").toContain(etykieta);
+      const z = pozycje[0];
+      expect(z.textContent.trim(), "pierwsza pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");
       expect(document.querySelector("footer a[href$='/biografia/']"), "odnośnik w stopce się dublował").toBeFalsy();
+      const lata = pozycje.slice(1).map((x) => parseInt(x.querySelector(".y").textContent, 10));
+      expect(lata, "przyrządy nie idą w porządku lat").toEqual([...lata].sort((m, n) => m - n));
+      const sciezka = document.querySelector(".sciezka");
+      expect(sciezka.querySelector(".wstecz").textContent, "poprzedni przyrząd nie trzyma chronologii").toMatch(/Dwie|Two/);
+      expect(sciezka.querySelector(".dalej").textContent, "następny przyrząd nie trzyma chronologii").toMatch(/Cyrkiel|Compass/);
     });
   }
 
