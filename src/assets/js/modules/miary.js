@@ -167,7 +167,7 @@ export default function init(root) {
     for (const f of root.querySelectorAll("[data-papier]")) {
       const ten = f.dataset.papier === String(i + 1);
       f.hidden = !ten;
-      if (ten) { jest = true; if (!root.querySelector("[data-mu-czesc='papier']").hidden) wczytaj(f.querySelector("img")); }
+      if (ten) { jest = true; if (!root.querySelector("[data-mu-czesc='papier']").hidden) f.querySelectorAll("img").forEach(wczytaj); }
     }
     for (const g of root.querySelectorAll("[data-galeria]")) g.setAttribute("aria-pressed", String(g.dataset.galeria === String(i + 1)));
     const brak = $("muBrakZnaku");

@@ -8,8 +8,8 @@ describe("znaki wodne papierów z tablicy 1687", () => {
   const szablon = readFileSync("src/_includes/przyrzady/miary.njk", "utf8");
   const pliki = [...szablon.matchAll(/data-obraz="([^"]+)"/g)].map((m) => m[1]);
 
-  it("sześć obrazów, każdy istnieje i waży mniej niż 200 kB", () => {
-    expect(pliki).toHaveLength(6);
+  it("dziewięć obrazów (ryba z Wolfenbüttel w obu wersjach językowych), każdy istnieje i waży mniej niż 200 kB", () => {
+    expect(pliki).toHaveLength(9);
     for (const p of pliki) {
       expect(existsSync("src" + p), p).toBe(true);
       expect(statSync("src" + p).size, p).toBeLessThan(200e3);
@@ -25,12 +25,12 @@ describe("znaki wodne papierów z tablicy 1687", () => {
     expect(ids.size).toBeGreaterThanOrEqual(5);
     for (const id of ids) {
       expect(zrodla[id], id).toBeTruthy();
-      expect(zrodla[id].licencja, id).toMatch(/domena publiczna/);
+      expect(zrodla[id].licencja, id).toMatch(/domena publiczna|za zgodą/);
     }
   });
 
   it("podpisy mówią, że to przykład, a nie arkusz Kochańskiego", () => {
-    for (const nr of ["2", "7", "9", "11", "13"]) expect(szablon).toContain(`data-papier="${nr}"`);
+    for (const nr of ["2", "7", "9", "10", "11", "13"]) expect(szablon).toContain(`data-papier="${nr}"`);
     expect(szablon).toMatch(/nie jest jego arkuszem/);
     expect(szablon).toMatch(/not his sheet/);
   });

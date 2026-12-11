@@ -981,3 +981,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja:** autor serwisu zamknął A11 (39. list to brulion Leibniza z 1680 roku, pokazany osobno na stronie Listy) i A15 (autorem twierdzeń z 1682 roku był Basilius Titel). A16 zostaje otwarte.
 
 **Skutek:** w agendzie ubywa dwóch otwartych pytań; strony bez zmian w treści.
+
+## 2026-12-11 — Cykl 143: znaki wodne z Chomutova i z Wolfenbüttel
+
+**Kontekst:** po prośbach z 10 grudnia 2026 muzeum regionalne w Chomutovie zgodziło się na pokazanie odrysu znaku KOMVTAW z podaniem źródła i odnośnikiem do publikacji, a Herzog August Bibliothek odpowiedziała, że jej obrazy są w domenie publicznej, i podała formę podpisu.
+
+**Decyzja:**
+- Papier nr 10 („Comotoviensis in Bohem.”) dostaje odrys lwa z napisem KOMVTAW z „Heimatkunde des Bezirkes Komotau”, z podziękowaniem dla muzeum.
+- Przy papierze nr 13 pod odrysem Frydrychowicza stoi zdjęcie ryby w prześwicie z Cod. Guelf. 11.2 Aug. 2°, k. 113, z podpisem w brzmieniu, o które prosiła biblioteka.
+- Oba obrazy są przykładami typu, nie arkuszami Kochańskiego.
+
+**Skutek:** galeria w części „Papier” ma sześć znaków wodnych.
