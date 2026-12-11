@@ -8,7 +8,7 @@
       "dlaczego": "Model zakłada ścianę dokładnie południową i gnomon prostopadły. Rzeczywista deklinacja przesuwa wszystkie krzywe.",
       "zmieni": "Geometrię krzywych na ścianie gnomonu. Krzywe przesileń to tory, po których czubek cienia przebiega w najdłuższy i najkrótszy dzień roku; linia równonocy to prosta, po której przebiega 21 marca i 23 września. Ich kształt zależy od tego, pod jakim kątem ściana odchyla się od południa i jak ustawiony jest pręt — zmiana któregokolwiek z tych dwóch założeń każe przeliczyć wszystkie trzy siatki godzin od nowa.",
       "zrodlo": "Dokumentacja konserwatorska, Muzeum Pałacu Króla Jana III",
-      "status": "otwarta",
+      "status": "w toku",
       "miejsca": [
         "gnomon"
       ],
@@ -29,7 +29,8 @@
         "Na fotografii zegara z 2006 roku w Wikimedia Commons (plik „Warsaw Wilanow Palace sundial.jpg”) kierownik projektu odczytał 16 na tarczy lewej i 8 na prawej. To wspiera opis serwisu: włoska po lewej, babilońska po prawej, choć jedna ze stron muzeum podaje odwrotnie. Commons nie jest dostępne z naszego środowiska, więc odczyt podajemy za kierownikiem projektu.",
         "10 grudnia 2026, kwerenda zewnętrzna z odczytem planu w systemie informacji przestrzennej parku muzeum: normalna ściany ma azymut 177,6° ± 2°, czyli ściana odchyla się o około 2,4° na wschód od południa. Niepewność jest wciąż większa niż próg ±1°, więc pomiar z danych geodezyjnych pozostaje do zrobienia. Wskazówki to trzy cienkie pręty zakończone gałkami (fotografie z 2011 i 2026 roku, Przypkowski 1948: kuliste zakończenia). Model 3D w zakładce „Modele 3D” liczy już ścianę odchyloną i trzy osobne nodusy; ich położenie i odsunięcie 0,33 m od tarczy dopasowaliśmy do zdjęć, nikt ich nie zmierzył. W modelu godzina 16 tarczy lewej i 8 prawej wypadają w letnie południe nad dzwonkami, tak jak na fotografiach — to zgodne z układem włoska po lewej, babilońska po prawej.",
         "10 grudnia 2026 (cykl 134), walidacja modelu z dokumentami muzeum: rozstrzyga nachylenie linii, nie cyfry. Na fotografii z 2011 roku linie lewej tarczy wznoszą się ku prawej (godziny babilońskie), prawej opadają (godziny włoskie); dawna fotografia muzealna MPWil-Wil.Zb.Ikon.0336 pokazuje na lewej tarczy cyfry babilońskie od 1 do 10. Dzisiejsze cyfry (14–22 po lewej, 2–10 po prawej) są już na zdjęciach w dokumentacji konserwatorskiej 204/k z 1973 roku; komisja z 1963 roku (dok. 22/k) kazała malować cyfry według rysunków Przypkowskiego, więc zamiana pochodzi najpewniej z lat 1963–1964. Test cyfr w letnie południe (16 po lewej, 8 po prawej nad dzwonkami) tych układów nie rozróżnia. Decyzja kierownika projektu: linie w modelu jak na ścianie, cyfry dzisiejsze. Wcześniejsze ustalenie o układzie włoska po lewej jest nieaktualne. Maszynopis Przypkowskiego z 1957 roku nadal potrzebny do położenia nodusów.",
-        "10 grudnia 2026 (cykl 135), decyzja kierownika projektu: nodus tarczy środkowej przeniesiony przed złotą maskę słońca (fotografia z 2026 roku), 0,30 m od muru, z wysokością dopasowaną do cienia na fotografii z 17 lipca 2011 roku, 10:38 UTC (koniec cienia w modelu około 3 cm od obserwowanego zakresu; poprzednio 0,5 m za nisko). Linie godzin równych zbiegają się teraz około 0,44 m nad maską. To nadal nasze dopasowanie, nie pomiar; poprawka do sprawdzenia z maszynopisem Przypkowskiego."
+        "10 grudnia 2026 (cykl 135), decyzja kierownika projektu: nodus tarczy środkowej przeniesiony przed złotą maskę słońca (fotografia z 2026 roku), 0,30 m od muru, z wysokością dopasowaną do cienia na fotografii z 17 lipca 2011 roku, 10:38 UTC (koniec cienia w modelu około 3 cm od obserwowanego zakresu; poprzednio 0,5 m za nisko). Linie godzin równych zbiegają się teraz około 0,44 m nad maską. To nadal nasze dopasowanie, nie pomiar; poprawka do sprawdzenia z maszynopisem Przypkowskiego.",
+        "11 grudnia 2026: Muzeum im. Przypkowskich w Jędrzejowie przesłało kopię maszynopisu z 22 września 1957 roku (pięć stron, bez rysunków). Przypkowski podaje odchylenie ściany o 3°28′ na wschód od południa i oś zegara odchyloną o 2°55′ na zachód od pionu; wskazówkami są kulki, środkowa 295 mm od płaszczyzny zegara, boczne 195 mm. Od cyklu 144 model 3D przyjmuje te wartości. Rysunki i kartony Przypkowskiego zostały w Wilanowie i tych nie widzieliśmy; z nich dałoby się jeszcze sprawdzić nachylenie osi i cyfry."
       ]
     },
     {
@@ -234,7 +235,7 @@
       ],
       "dotyczy": "liczba listów i 39. list",
       "ustalenia": [
-        "Rękopis brulionu jest otwarty: Gottfried Wilhelm Leibniz Bibliothek, LH 2, 2, 5, k. 4r–4v (strony 7–8 pliku PDF), Public Domain Mark 1.0. Heinekamp (1978, s. 101–103, sprawdzone na skanie) datuje go na maj–październik 1680 roku, a nie na lipiec–sierpień, jak podawała kwerenda z 3 grudnia 2026, i uznaje Kochańskiego za prawdopodobnego adresata. Od cyklu 141 strona Listy pokazuje brulion osobno, z tekstem i skanami, a oś zostaje przy 38 listach. Numeru w tomie III,3 nie sprawdziliśmy. Do zamknięcia decyzją autora serwisu.",
+        "Rękopis brulionu jest otwarty: Gottfried Wilhelm Leibniz Bibliothek, LH 2, 2, 5, k. 4r–4v (strony 7–8 pliku PDF), Public Domain Mark 1.0. Heinekamp (1978, s. 101–103, sprawdzone na skanie) datuje go na maj–październik 1680 roku, a nie na lipiec–sierpień, jak podawała kwerenda z 3 grudnia 2026, i uznaje Kochańskiego za prawdopodobnego adresata. Od cyklu 141 strona Listy pokazuje brulion osobno, z tekstem i skanami, a oś zostaje przy 38 listach. Numeru w tomie III,3 nie sprawdziliśmy.",
         "Rozstrzygnięta 11 grudnia 2026 decyzją autora serwisu (cykl 142): 39. pozycja wydania z 2019 roku to brulion Leibniza z 1680 roku, pokazany na stronie Listy od cyklu 141."
       ]
     },
@@ -299,7 +300,7 @@
       "dotyczy": "spór o twierdzenia z 1682 roku",
       "ustalenia": [
         "Nota wydawców (s. 236) mówi tylko, że rozwiązanie Kochańskiego pokazano autorowi twierdzeń, a ten przysłał uwagi.",
-        "Indeks autorów „Acta” z 1693 roku (Indices generales, Index I) przypisuje styczniowy tekst ze s. 23 Basiliusowi Titlowi, komendantowi twierdzy Pleissenburg w Lipsku; list Menckego do Leibniza z 10 grudnia 1682 (AA I,3, N. 493, s. 556) mówi o „naszym panu Titlu” w związku z zadaniami ze stycznia. Wykaz Laevena i Laeven-Aretz (2014) podaje B. Titla przy s. 23 i 236. Strona Dwie średnie nazywa Titla od cyklu 140. Do zamknięcia decyzją autora serwisu.",
+        "Indeks autorów „Acta” z 1693 roku (Indices generales, Index I) przypisuje styczniowy tekst ze s. 23 Basiliusowi Titlowi, komendantowi twierdzy Pleissenburg w Lipsku; list Menckego do Leibniza z 10 grudnia 1682 (AA I,3, N. 493, s. 556) mówi o „naszym panu Titlu” w związku z zadaniami ze stycznia. Wykaz Laevena i Laeven-Aretz (2014) podaje B. Titla przy s. 23 i 236. Strona Dwie średnie nazywa Titla od cyklu 140.",
         "Rozstrzygnięta 11 grudnia 2026 decyzją autora serwisu (cykl 142): autorem twierdzeń ze stycznia 1682 roku był Basilius Titel."
       ]
     },
@@ -318,6 +319,12 @@
       "ustalenia": [
         "Druk lipski (s. 260) mówi tylko o wysyłce w grudniu 1686 roku i o braku odpowiedzi po trzech miesiącach.",
         "Kwerenda autora serwisu (11 XII 2026): w paryskich i amsterdamskich wydaniach „Journal des Sçavans” z lat 1687–1688, w ich indeksach, w „Nouvelles de la République des Lettres”, w cyfrowej edycji „Mercure galant” i w „Philosophical Transactions” t. XVI nie znaleziono ani obserwacji Kochańskiego, ani recenzji rozprawy. „Journal” nie ukazywał się od stycznia do października 1687 roku. Nie sprawdzono głównych tomów indeksu zbiorczego „Table générale” (hasła K, M, P). Pośrednik w Paryżu („ad Amicum quendam”) pozostaje nieznany; wydawcą był wtedy Jean-Paul de La Roque."
+      ],
+      "wynik": "Dotąd nie: w rocznikach „Journal des Sçavans” z lat 1687–1688, w ich indeksach i w kilku innych czasopismach epoki nie znaleziono ani obserwacji Kochańskiego, ani recenzji rozprawy. Do przejrzenia zostaje indeks zbiorczy „Table générale”.",
+      "wynik_en": "Not so far: neither Kochański’s observations nor a review of the treatise has turned up in the 1687–1688 volumes of the “Journal des Sçavans”, their indexes or several other journals of the time. The collective index, the “Table générale”, remains to be checked.",
+      "ustalenia_en": [
+        "The Leipzig print (p. 260) says only that the observations were sent in December 1686 and that no answer had come three months later.",
+        "Search by the site’s author (11 December 2026): neither Kochański’s observations nor a review of the treatise was found in the Paris and Amsterdam editions of the “Journal des Sçavans” for 1687–1688, in their indexes, in the “Nouvelles de la République des Lettres”, in the digital edition of the “Mercure galant” or in vol. XVI of the “Philosophical Transactions”. The “Journal” did not appear from January to October 1687. The main volumes of the collective index, the “Table générale” (entries K, M, P), have not been checked. The go-between in Paris (“ad Amicum quendam”) remains unknown; the editor at the time was Jean-Paul de La Roque."
       ]
     }
   ]

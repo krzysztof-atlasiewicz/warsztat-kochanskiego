@@ -10,12 +10,12 @@ const ETYKIETY = {
         rozstrzygniete: "Rozstrzygnięte tutaj", brakPytan: "Do tego przyrządu nie ma już pytań otwartych.",
         otworzTutaj: "skan otwiera się tutaj", otworzUWydawcy: "tekst otwiera się u wydawcy, w nowej karcie",
         objasnienieObca: "objaśnienie poza serwisem, otwiera się w nowej karcie",
-        naglowekZ: "Pytanie rozstrzygnięte", zmienilo: "Co się zmieniło" },
+        naglowekZ: "Pytanie rozstrzygnięte", zmienilo: "Co się zmieniło", wynik: "Co ustalono dotąd" },
   en: { naglowek: "Open question", dotyczy: "concerns", zmieni: "What will change", gdzie: "Where to look", rejestr: "full entry in the register", url: "/en/agenda/",
         rozstrzygniete: "Settled here", brakPytan: "No open questions remain for this instrument.",
         otworzTutaj: "the scan opens here", otworzUWydawcy: "the text opens at the publisher, in a new tab",
         objasnienieObca: "an explanation outside this site, opens in a new tab",
-        naglowekZ: "Settled question", zmienilo: "What changed" }
+        naglowekZ: "Settled question", zmienilo: "What changed", wynik: "What has been found so far" }
 };
 
 export default function (eleventyConfig) {
@@ -103,6 +103,12 @@ export default function (eleventyConfig) {
   const statusJ = (status, jezyk) => (jezyk === "en" ? STATUS_EN[status] || status : status);
   const pytanieJ = (p, jezyk) => (jezyk === "en" && p.pytanie_en ? p.pytanie_en : p.pytanie);
   const polski = (tekst, jezyk) => (jezyk === "en" ? `<span lang="pl">${tekst}</span>` : tekst);
+  // Krótki wynik dotychczasowej kwerendy, żeby karta na stronie przyrządu
+  // nie odsyłała do rejestru z pustymi rękami. Pole jest opcjonalne.
+  const wynikJ = (p, jezyk) => {
+    if (!p.wynik) return "";
+    return jezyk === "en" ? (p.wynik_en || polski(p.wynik, jezyk)) : p.wynik;
+  };
   eleventyConfig.addFilter("statusJ", statusJ);
   eleventyConfig.addFilter("pytanieJ", pytanieJ);
   const kartaPytania = (p, jezyk) => {
@@ -115,7 +121,8 @@ export default function (eleventyConfig) {
     return `<aside class="pytanie${zamkn ? " rozstrzygnieta" : ""}" id="pytanie-${p.id}" aria-label="${nag} ${p.id}">
   <p class="pytanie-nag"><span class="znak" aria-hidden="true">${zamkn ? "!" : "?"}</span> ${nag} ${p.id} — <span class="dotyczy">${e.dotyczy}: ${polski(p.dotyczy, jezyk)}</span></p>
   <p class="pytanie-tresc">${pytanieJ(p, jezyk)}</p>
-  <p><strong>${zamkn ? e.zmienilo : e.zmieni}:</strong> ${polski(p.zmieni, jezyk)}</p>
+  <p><strong>${zamkn ? e.zmienilo : e.zmieni}:</strong> ${polski(p.zmieni, jezyk)}</p>${wynikJ(p, jezyk) ? `
+  <p><strong>${e.wynik}:</strong> ${wynikJ(p, jezyk)}</p>` : ""}
   <p class="pytanie-stopka"><span class="status">${statusJ(p.status, jezyk)}</span> <a href="${e.url}#${p.id}">${e.rejestr}</a></p>
 </aside>`;
   };
