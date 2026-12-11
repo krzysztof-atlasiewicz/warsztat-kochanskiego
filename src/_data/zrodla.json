@@ -794,6 +794,30 @@
     "frazy": [],
     "uwaga": "Odrys znaku ryby z napisem NATHANAEL BROPSTEY na s. 191; data arkusza nieustalona."
   },
+  "heimatkunde-komotau-9": {
+    "autor": "Ausschuss für Heimatkunde des Bezirkes Komotau",
+    "tytul": "Heimatkunde des Bezirkes Komotau, z. 9",
+    "w": "Heimatkunde des Bezirkes Komotau",
+    "rok": null,
+    "strony": "100/3 (strona 106 pliku PDF): „Wasserzeichen der Komotauer Papiermühle um 1600”",
+    "instytucja": "Muzeum regionalne w Chomutovie",
+    "url": "https://www.muzeumchomutov.cz/publikace/heimatkunde-des-bezirkes-komotau/",
+    "licencja": "za zgodą muzeum regionalnego w Chomutovie (11 XII 2026), z podaniem źródła i odnośnikiem do publikacji",
+    "frazy": [],
+    "uwaga": "Odrys lwa w kręgu z napisem KOMVTAW, wycięty ze skanu muzeum; obok tekst o wariancie z rokiem 1649 (akt archiwum ministerstwa spraw wewnętrznych w Pradze, R 32/28). Zgodę dała bibliotekarka muzeum."
+  },
+  "hab-postille-wz113": {
+    "autor": "Herzog August Bibliothek Wolfenbüttel",
+    "tytul": "Wolfenbütteler Postille: Zwei Wasserzeichentypen, Herkunft des Papieres (wystawa online)",
+    "w": "Cod. Guelf. 11.2 Aug. 2°, k. 113",
+    "rok": 2003,
+    "strony": "113: pionowa ryba, 68 mm, odstęp drutów 29 mm",
+    "instytucja": "Herzog August Bibliothek Wolfenbüttel",
+    "url": "https://www.hab.de/ausstellungen/postille/expo-7.htm",
+    "licencja": "domena publiczna (Public Domain Mark 1.0), według odpowiedzi biblioteki z 11 XII 2026",
+    "frazy": [],
+    "uwaga": "Strona wystawy podaje identyczny znak w dokumencie z 1580 roku (Kansallisarkisto, KA 1374) i za Lindbergiem (1998, nr 381) możliwe pochodzenie papieru z Gdańska. Podpis według prośby biblioteki."
+  },
   "villalpando-1604": {
     "autor": "Juan Bautista Villalpando",
     "tytul": "In Ezechielem explanationes et apparatus urbis ac templi Hierosolymitani, tom III",

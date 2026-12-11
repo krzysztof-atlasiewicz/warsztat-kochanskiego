@@ -123,7 +123,7 @@ export default {
       wpoprzek: "W poprzek: setne cala · milimetry · procent",
       stosunek: "Wzdłuż : w poprzek",
       galeria: "Znaki wodne, które możemy pokazać (wybierz, żeby zobaczyć podpis)",
-      etykiety: { 2: "2 · rycina Villalpanda", 7: "7 · róg pocztowy", 9: "9 · Jáchymov", 11: "11 · Wrocław", 13: "13 · Gdańsk, ryba" },
+      etykiety: { 2: "2 · rycina Villalpanda", 7: "7 · róg pocztowy", 9: "9 · Jáchymov", 10: "10 · Chomutov", 11: "11 · Wrocław", 13: "13 · Gdańsk, ryba" },
       zObrazem: "kółko przy numerze: jest obraz znaku",
       brakZnaku: "Dla tego papieru nie mamy zdjęcia znaku wodnego z tego ośrodka, które wolno pokazać. Kochański znaków nie rysuje; nazywa tylko niektóre.",
       altPrzeswit: "Brązowawy papier w świetle przechodzącym, gęste pionowe prążki i jasny zarys kotwicy między kolumnami druku gotyckiego.",
@@ -132,6 +132,8 @@ export default {
       altJachymov: "Odrys znaku wodnego: dwa skrzyżowane narzędzia górnicze w tarczy pod koroną, w kręgu z napisem.",
       altWroclaw: "Odrys znaku wodnego: litera W pod koroną.",
       altRyba: "Odrys znaku wodnego: ryba w podwójnym kręgu z napisem NATHANAEL BROPSTEY i dwoma krzyżykami.",
+      altChomutov: "Odrys znaku wodnego: lew wspięty w kręgu, wokół litery napisu KOMVTAW i trójliść u góry.",
+      altRybaHab: "Zdjęcie papieru w świetle przechodzącym: jasny zarys pionowo ustawionej ryby, pionowe linie drutów sita i podziałka centymetrowa na brzegach.",
       przecinek: true
     },
     ds: {
@@ -546,7 +548,7 @@ export default {
       wpoprzek: "Across: hundredths of an inch · millimetres · per cent",
       stosunek: "Along : across",
       galeria: "Watermarks we can show (choose one to see its caption)",
-      etykiety: { 2: "2 · Villalpando's engraving", 7: "7 · post horn", 9: "9 · Jáchymov", 11: "11 · Wrocław", 13: "13 · Gdańsk, fish" },
+      etykiety: { 2: "2 · Villalpando's engraving", 7: "7 · post horn", 9: "9 · Jáchymov", 10: "10 · Chomutov", 11: "11 · Wrocław", 13: "13 · Gdańsk, fish" },
       zObrazem: "dot by the number: a watermark picture exists",
       brakZnaku: "For this paper we have no picture of a watermark from the same centre that may be shown. Kochański does not draw the marks; he names only some of them.",
       altPrzeswit: "Brownish paper against the light, dense vertical lines and the pale outline of an anchor between columns of black-letter print.",
@@ -555,6 +557,8 @@ export default {
       altJachymov: "Tracing of a watermark: two crossed mining tools in a shield under a crown, in a circle with a legend.",
       altWroclaw: "Tracing of a watermark: the letter W under a crown.",
       altRyba: "Tracing of a watermark: a fish in a double circle with the legend NATHANAEL BROPSTEY and two small crosses.",
+      altChomutov: "Tracing of a watermark: a rampant lion in a circle, surrounded by the letters KOMVTAW, with a trefoil at the top.",
+      altRybaHab: "Photograph of paper against the light: the pale outline of an upright fish, vertical mould-wire lines and a centimetre scale along the edges.",
       przecinek: false
     },
     ds: {
