@@ -226,15 +226,16 @@
       "pytanie": "Jakie listy z korespondencji z Leibnizem stoją w tomach I,14 i I,16 wydania akademickiego?",
       "pytanie_en": "Which letters exchanged with Leibniz appear in volumes I,14 and I,16 of the Academy edition?",
       "dlaczego": "Tom I,14 przejrzano: stoi w nim pięć listów z 1697 roku, które przyrząd znał tylko z przeglądu Dicksteina, i szósty, list Leibniza z 3/13 czerwca 1697 roku. Tom I,16 listów między nimi nie zawiera. Przyrząd ma 38 listów, a edycja z 2019 roku 39 (24 Kochańskiego, 15 Leibniza). Kwerenda zewnętrzna z 3 grudnia 2026 ustaliła, że załącznik nr 450 (pytania o Chiny) należy do listu Kochańskiego, nie Leibniza, więc różnicy nie tłumaczy. Według opracowań brakującym listem jest koncept Leibniza z 1680 roku (AA III,3 nr 91; Heinekamp 1978, s. 101–103). Tom III,3 nie jest w otwartym repozytorium. Decyzja kierownika projektu z 4 grudnia 2026: strona Listy opisuje to wyjaśnienie, ale punktu na osi nie dodaje.",
-      "zmieni": "Po sprawdzeniu konceptu w tomie III,3 na osi może stanąć 39. list.",
+      "zmieni": "Nic więcej: brulion jest na stronie Listy osobno, a oś zostaje przy 38 listach.",
       "zrodlo": "Akademie-Ausgabe III,3 nr 91; Heinekamp, Organon 14 (1978), s. 101–103; wydanie z 2019 roku",
-      "status": "w toku",
+      "status": "zamknięta",
       "miejsca": [
         "listy"
       ],
       "dotyczy": "liczba listów i 39. list",
       "ustalenia": [
-        "Rękopis brulionu jest otwarty: Gottfried Wilhelm Leibniz Bibliothek, LH 2, 2, 5, k. 4r–4v (strony 7–8 pliku PDF), Public Domain Mark 1.0. Heinekamp (1978, s. 101–103, sprawdzone na skanie) datuje go na maj–październik 1680 roku, a nie na lipiec–sierpień, jak podawała kwerenda z 3 grudnia 2026, i uznaje Kochańskiego za prawdopodobnego adresata. Od cyklu 141 strona Listy pokazuje brulion osobno, z tekstem i skanami, a oś zostaje przy 38 listach. Numeru w tomie III,3 nie sprawdziliśmy. Do zamknięcia decyzją autora serwisu."
+        "Rękopis brulionu jest otwarty: Gottfried Wilhelm Leibniz Bibliothek, LH 2, 2, 5, k. 4r–4v (strony 7–8 pliku PDF), Public Domain Mark 1.0. Heinekamp (1978, s. 101–103, sprawdzone na skanie) datuje go na maj–październik 1680 roku, a nie na lipiec–sierpień, jak podawała kwerenda z 3 grudnia 2026, i uznaje Kochańskiego za prawdopodobnego adresata. Od cyklu 141 strona Listy pokazuje brulion osobno, z tekstem i skanami, a oś zostaje przy 38 listach. Numeru w tomie III,3 nie sprawdziliśmy. Do zamknięcia decyzją autora serwisu.",
+        "Rozstrzygnięta 11 grudnia 2026 decyzją autora serwisu (cykl 142): 39. pozycja wydania z 2019 roku to brulion Leibniza z 1680 roku, pokazany na stronie Listy od cyklu 141."
       ]
     },
     {
@@ -289,16 +290,17 @@
       "pytanie": "Kto był „znakomitym mężem”, autorem twierdzeń w „Acta Eruditorum” ze stycznia 1682 roku, na które odpowiedział Kochański?",
       "pytanie_en": "Who was the “distinguished man” whose theorems in the January 1682 “Acta Eruditorum” Kochański answered?",
       "dlaczego": "Kochański odpowiada w „Acta Eruditorum” 1682 (s. 230–236) na rozwiązanie zadania Hartmana ogłoszone w styczniu (s. 28) przez autora, którego druk nie nazywa. Ten sam autor odpowiedział mu zaraz po rozprawie (s. 237–238) i odesłał do przyrządu Kartezjusza. Przekład Fuksia autora też nie nazywa.",
-      "zmieni": "Nazwisko pozwoliłoby opisać spór jako rozmowę dwóch znanych osób i poszukać dalszej wymiany listów; dziś strona mówi o nienazwanym autorze.",
+      "zmieni": "Nic więcej: strona Dwie średnie nazywa autora od cyklu 140.",
       "zrodlo": "Styczniowy zeszyt „Acta Eruditorum” 1682 (s. 28) i indeksy rocznika; egzemplarze z dopisanymi nazwiskami autorów; opracowania o „Acta Eruditorum” i o matematyce praskich jezuitów",
-      "status": "w toku",
+      "status": "zamknięta",
       "miejsca": [
         "srednie"
       ],
       "dotyczy": "spór o twierdzenia z 1682 roku",
       "ustalenia": [
         "Nota wydawców (s. 236) mówi tylko, że rozwiązanie Kochańskiego pokazano autorowi twierdzeń, a ten przysłał uwagi.",
-        "Indeks autorów „Acta” z 1693 roku (Indices generales, Index I) przypisuje styczniowy tekst ze s. 23 Basiliusowi Titlowi, komendantowi twierdzy Pleissenburg w Lipsku; list Menckego do Leibniza z 10 grudnia 1682 (AA I,3, N. 493, s. 556) mówi o „naszym panu Titlu” w związku z zadaniami ze stycznia. Wykaz Laevena i Laeven-Aretz (2014) podaje B. Titla przy s. 23 i 236. Strona Dwie średnie nazywa Titla od cyklu 140. Do zamknięcia decyzją autora serwisu."
+        "Indeks autorów „Acta” z 1693 roku (Indices generales, Index I) przypisuje styczniowy tekst ze s. 23 Basiliusowi Titlowi, komendantowi twierdzy Pleissenburg w Lipsku; list Menckego do Leibniza z 10 grudnia 1682 (AA I,3, N. 493, s. 556) mówi o „naszym panu Titlu” w związku z zadaniami ze stycznia. Wykaz Laevena i Laeven-Aretz (2014) podaje B. Titla przy s. 23 i 236. Strona Dwie średnie nazywa Titla od cyklu 140. Do zamknięcia decyzją autora serwisu.",
+        "Rozstrzygnięta 11 grudnia 2026 decyzją autora serwisu (cykl 142): autorem twierdzeń ze stycznia 1682 roku był Basilius Titel."
       ]
     },
     {
