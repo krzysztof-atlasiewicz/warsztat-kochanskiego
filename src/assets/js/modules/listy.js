@@ -2,6 +2,13 @@
 // karty, żeby rysunek i tabela w zakładce „Skąd to wiemy” brały je z jednego
 // pliku (src/_data/listy.json), a moduł niczego nie dopisywał od siebie.
 export default function init(root) {
+  // Skany brulionu z 1680 roku wczytują się dopiero po rozwinięciu.
+  for (const d of document.querySelectorAll("details[data-brulion]")) {
+    d.addEventListener("toggle", () => {
+      const img = d.querySelector("img[data-obraz]");
+      if (d.open && img && !img.getAttribute("src")) img.src = img.dataset.obraz;
+    });
+  }
   const karta = root.querySelector(".listy-karta");
   const LISTY = JSON.parse(karta.dataset.listy);
   const E = JSON.parse(karta.dataset.etykiety);
