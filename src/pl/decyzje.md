@@ -948,3 +948,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - W części „Papier” nad podpisem stoi galeria wszystkich pięciu znaków wodnych, które możemy pokazać; kliknięcie wybiera papier. Na wykresie kółko przy numerze oznacza papier z obrazem.
 
 **Skutek:** pasek ma jeden układ i jedną zasadę nazw, a czytelnik od razu widzi, przy których papierach są obrazy.
+
+## 2026-12-11 — Cykl 140: autor twierdzeń z 1682 roku to Basilius Titel
+
+**Kontekst:** strona „Dwie średnie” mówiła o nienazwanym autorze twierdzeń ze stycznia 1682 roku (A15). Autor serwisu zlecił kwerendę zewnętrzną dla A15 i A16 i przekazał raport ze zrzutami stron.
+
+**Decyzja:**
+- Druk z 1682 roku autora nie nazywa. Nazwisko podaje indeks autorów „Acta Eruditorum” z 1693 roku: „Titelii (Basilii) Praefecti arcis Pleissenburgensis, quae est Lipsiae, duplatio trianguli isogoni”. Obraz tej strony w Internet Archive porównaliśmy sami.
+- Potwierdza to list Ottona Menckego do Leibniza z 10 grudnia 1682 roku (Akademie-Ausgabe I,3, N. 493, s. 556), który łączy zadania ze stycznia z Kochańskim i z „naszym panem Titlem”.
+- Strona polska i angielska nazywają Titla i mówią, skąd pochodzi nazwisko. Dwa nowe źródła: indeks z 1693 roku i tom I,3 Akademie-Ausgabe. Wpis odpowiedzi ze s. 236–238 podaje Titla jako autora z zaznaczeniem, że druk jest bez podpisu.
+- A15 i A16 przechodzą w stan „w toku” z ustaleniami. Zamknięcie należy do autora serwisu. Wynik A16 (brak publikacji w „Journal des Sçavans” 1687–1688) zostaje w agendzie, bez zdania na stronie, bo opiera się na kwerendzie, której nie powtórzyliśmy w całości.
+
+**Skutek:** spór z 1682 roku ma po obu stronach osoby z nazwiska. Strona „Miary uniwersalne” bez zmian.

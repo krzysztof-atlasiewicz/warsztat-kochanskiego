@@ -667,7 +667,7 @@
     "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n271/mode/2up"
   },
   "acta-1682-odpowiedz": {
-    "autor": "autor twierdzeń ze stycznia 1682 (nienazwany „Illustris Vir”)",
+    "autor": "Basilius Titel (druk bez podpisu; atrybucja według indeksu z 1693 roku)",
     "tytul": "Ad Art. I; Ad Art. II — odpowiedź na rozwiązanie Kochańskiego",
     "w": "Acta Eruditorum",
     "rok": 1682,
@@ -679,6 +679,32 @@
     "frazy": [],
     "uwaga": "Wydawcy piszą, że pokazali rozwiązanie Kochańskiego autorowi twierdzeń, a ten przysłał uwagi, które drukują zaraz po nim. Przy Propositio III i IV autor odsyła do przyrządu w „Geometrii” Kartezjusza (ks. 2, s. 20 nowego wydania). Porównane z obrazami stron 10 XII 2026.",
     "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n280/mode/2up"
+  },
+  "acta-indices-1693": {
+    "autor": "wydawcy „Acta Eruditorum”",
+    "tytul": "Indices generales auctorum et rerum primi Actorum Eruditorum … decennii",
+    "w": "Acta Eruditorum",
+    "rok": 1693,
+    "strony": "Index I: pod anonimami „Duplatio trianguli isogoni. Vide Titelius.”; hasło „Titelii (Basilii) Praefecti arcis Pleissenburgensis, quae est Lipsiae, duplatio trianguli isogoni. I. 23”; hasło Kochanskii",
+    "instytucja": "Internet Archive (oprawione z Supplementa t. I, 1692)",
+    "url": "https://archive.org/details/s1id13206600/page/n761/mode/1up",
+    "licencja": "domena publiczna (druk z 1693 roku)",
+    "frazy": [],
+    "uwaga": "Hasło Titla na obrazie n761, odesłanie spod anonimów na n684, karta tytułowa indeksu n671, hasło Kochańskiego n725. Obraz n761 porównano 11 XII 2026. Wskazanie z kwerendy autora serwisu.",
+    "osadzenie": "https://archive.org/embed/s1id13206600/page/n761/mode/1up"
+  },
+  "aa-i-3": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 3",
+    "w": "Akademie-Ausgabe",
+    "rok": 1938,
+    "tom": "I,3",
+    "strony": "N. 493: Otto Mencke do Leibniza, Lipsk 10 grudnia 1682, s. 555–556; o Kochańskim i Titlu s. 556, w. 7–13; N. 434 (14 września 1681), s. 502: zapowiedź „der H. Obriste Titel”",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI3.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom w otwartym repozytorium. Ustęp z s. 556 porównano z obrazem strony 11 XII 2026."
   },
   "fuks-2011-solutio": {
     "autor": "Henryk Fukś",
