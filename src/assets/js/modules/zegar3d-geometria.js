@@ -8,16 +8,19 @@
 // Co jest pomiarem, a co nasze, opisuje strona i stała ZRODLA_GEOMETRII:
 // szerokość kompozycji, wysokość dolnej krawędzi, rozstaw okien i azymut ściany
 // pochodzą z odczytów publicznego GIS muzeum zebranych w kwerendzie z 10 grudnia
-// 2026 roku; położenia trzech końcówek wskazówek (nodusów) są naszym
-// dopasowaniem do linii widocznych na fotografiach, bo nikt ich nie zmierzył.
+// 2026 roku. Azymut ściany i odsunięcia trzech końcówek wskazówek (nodusów) od
+// płaszczyzny zegara podaje ekspertyza Tadeusza Przypkowskiego z 22 IX 1957
+// (Muzeum im. Przypkowskich w Jędrzejowie); położenia nodusów na ścianie są
+// naszym dopasowaniem do linii widocznych na fotografiach.
 
 export const STOPIEN = Math.PI / 180;
 
 export const MIEJSCE = { fi: 52.165027, lambda: 21.090588 };
 // Azymut zewnętrznej normalnej ściany od północy zgodnie z ruchem wskazówek.
-// Odczyt z planu parku w GIS muzeum: 177,6° ± 2,0°, czyli ściana odchylona
-// o około 2,4° na wschód od dokładnego południa.
-export const AZYMUT_SCIANY = 177.6;
+// Przypkowski obliczył w 1957 roku odchylenie ściany od linii południowej:
+// 3°28′ w kierunku wschodnim, czyli 176,53°. Odczyt z planu parku w GIS muzeum
+// (177,6° ± 2,0°) mieści się w tej wartości.
+export const AZYMUT_SCIANY = 180 - (3 + 28 / 60);
 // Obrót grupy ściany w świecie, wokół osi pionowej: 180° − A.
 export const OBROT_SCIANY = (180 - AZYMUT_SCIANY) * STOPIEN;
 
@@ -30,8 +33,9 @@ export const zZdjecia = (px, py) => [(px - 775) * SKALA_ZDJECIA, 5.17 + (635 - p
 export const SCIANA = { szerokosc: 9.86, wysokosc: 9.0, glebokosc: 9.5 };
 // Płaszczyzna pól tarcz na draperii, odsunięta od muru.
 export const ZD = 0.06;
-// Odsunięcie nodusów od płaszczyzny tarczy — nasze, takie samo dla trzech.
-export const ODSUNIECIE = 0.33;
+// Odsunięcie nodusów tarcz bocznych od płaszczyzny tarczy według ekspertyzy
+// Przypkowskiego z 1957 roku: 195 mm (do 2026 roku w modelu nasze 0,33 m).
+export const ODSUNIECIE = 0.195;
 
 const TAN_FI = Math.tan(MIEJSCE.fi * STOPIEN);
 
@@ -78,7 +82,9 @@ export const SRODEK = zZdjecia(780, 378);
 // Wysokość i odsunięcie od muru dopasowaliśmy do cienia na fotografii Marka
 // Smolaka z 17 VII 2011, 10:38 UTC: koniec cienia około px 455 przy obserwowanym
 // 452–465. Wcześniej nodus stał 0,42 m pod maską, a cień wypadał o 0,5 m za nisko.
-export const ODSUNIECIE_SRODKOWE = 0.30;
+// Przypkowski podaje 295 mm od płaszczyzny zegara, „nie od wypukłego w tym
+// miejscu stiuku”; nasze dopasowanie (0,30 m) zgadza się z tym pomiarem.
+export const ODSUNIECIE_SRODKOWE = 0.295;
 export const NODUS_SRODKOWY = [...zZdjecia(780, 368), ZD + ODSUNIECIE_SRODKOWE];
 // Oś świata przez nodus przecina ścianę wyżej, za ramieniem Saturna: tam
 // zbiegają się linie godzin równych. Kierunek osi ku biegunowi południowemu:
@@ -180,7 +186,7 @@ export const DEKLINACJE_DAT = [
 // po lewej cyfry 14–18, po prawej 5–10.
 export const TARCZE = [
   { id: "srodkowa", nodus: NODUS_SRODKOWY, pole: POLA.srodkowe, rachuba: "rowne", godziny: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], przesuniecie: 0 },
-  { id: "lewa", nodus: NODUS_LEWY, pole: POLA.lewe, rachuba: "babilonskie", godziny: [6, 7, 8, 9, 10], przesuniecie: 8 },
+  { id: "lewa", nodus: NODUS_LEWY, pole: POLA.lewe, rachuba: "babilonskie", godziny: [6, 7, 8, 9, 10, 11], przesuniecie: 8 },
   { id: "prawa", nodus: NODUS_PRAWY, pole: POLA.prawe, rachuba: "wloskie", godziny: [13, 14, 15, 16, 17, 18], przesuniecie: -8 }
 ];
 
@@ -189,6 +195,6 @@ const RZYM = { 7: "VII", 8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII", 13: "
 export const napisGodziny = (tarcza, n) => (tarcza.rachuba === "rowne" ? RZYM[n] : String(n + tarcza.przesuniecie));
 
 export const ZRODLA_GEOMETRII = {
-  pomiar: ["szerokość kompozycji 7,75 m", "dolna krawędź 5,17 m nad spodem cokołu", "rozstaw osi okien 4,55 m", "azymut normalnej 177,6° ± 2°"],
-  nasze: ["położenia trzech nodusów", "odsunięcie nodusów 0,33 m", "obrys pól z fotografii", "rzeźba, draperia i detale architektury"]
+  pomiar: ["szerokość kompozycji 7,75 m", "dolna krawędź 5,17 m nad spodem cokołu", "rozstaw osi okien 4,55 m", "odchylenie ściany 3°28′ na wschód (Przypkowski 1957)", "odsunięcie nodusów od płaszczyzny zegara: środkowy 295 mm, boczne 195 mm (Przypkowski 1957)"],
+  nasze: ["położenia trzech nodusów na ścianie", "obrys pól z fotografii", "rzeźba, draperia i detale architektury"]
 };
