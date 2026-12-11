@@ -1004,3 +1004,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło przypkowski-1957; strona Zegar opisuje, co pochodzi z ekspertyzy, a co zostaje naszym dopasowaniem. Hipotezy Przypkowskiego o autorstwie Heweliusza i Kochańskiego strona nie przejmuje.
 
 **Skutek:** wymiary, od których zależy cień, pochodzą teraz z pomiaru z epoki konserwacji, a nie z naszego dopasowania; położenia kulek na ścianie zostają nasze.
+
+---
+## 2026-12-11 — Cykl 145: rejestr i strony zgodne z tym, co już wiemy
+
+**Kontekst:** przegląd autora serwisu wykazał miejsca, w których treść nie nadążyła za ustaleniami: strona Zegar i pozycja A1 nadal mówiły, że maszynopisu Przypkowskiego z 1957 roku nie widzieliśmy; przy zamkniętych A11 i A15 zostało zdanie „Do zamknięcia decyzją autora serwisu”; karta A16 na stronie Miary odsyłała do rejestru bez wyniku, a angielski rejestr podawał wynik tylko po polsku; opis praw do zdjęcia z Wolfenbüttel był szerszy niż odpowiedź biblioteki.
+
+**Decyzja (autor serwisu):**
+- Strona Zegar (PL i EN) mówi, że kopię maszynopisu, bez rysunków, przekazało Muzeum im. Przypkowskich w Jędrzejowie, i że rysunków z Wilanowa nie widzieliśmy. A1 dostaje ustalenie z 11 grudnia i status „w toku”.
+- Z ustaleń A11 i A15 znika nieaktualne zdanie o zamknięciu.
+- Pozycja rejestru może mieć krótkie pole „wynik” (i „wynik_en”); karta pytania na stronie przyrządu pokazuje je jako „Co ustalono dotąd”. A16 ma wynik po polsku i po angielsku, a angielski rejestr pokazuje ustalenia po angielsku, gdy pozycja ma ich przekład.
+- Licencja zdjęcia z Wolfenbüttel podaje dokładnie zakres odpowiedzi biblioteki: wymienia ona wprost obrazy z Wolfenbütteler Digitale Bibliothek, samego zdjęcia z wystawy nie nazywa.
+
+**Skutek:** strony i rejestr mówią to samo; geometria modelu 3D bez zmian.
