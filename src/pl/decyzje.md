@@ -973,3 +973,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A11 dostaje ustalenie i czeka na zamknięcie decyzją autora serwisu.
 
 **Skutek:** czytelnik widzi dokument, który tłumaczy 39. pozycję, i wie, dlaczego nie jest kropką na osi.
+
+## 2026-12-11 — Cykl 142: zamknięcie pytań A11 i A15
+
+**Kontekst:** po cyklach 140 i 141 oba pytania miały rozstrzygnięcia sprawdzone na skanach i czekały na decyzję autora serwisu.
+
+**Decyzja:** autor serwisu zamknął A11 (39. list to brulion Leibniza z 1680 roku, pokazany osobno na stronie Listy) i A15 (autorem twierdzeń z 1682 roku był Basilius Titel). A16 zostaje otwarte.
+
+**Skutek:** w agendzie ubywa dwóch otwartych pytań; strony bez zmian w treści.
