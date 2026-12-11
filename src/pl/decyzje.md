@@ -960,3 +960,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A15 i A16 przechodzą w stan „w toku” z ustaleniami. Zamknięcie należy do autora serwisu. Wynik A16 (brak publikacji w „Journal des Sçavans” 1687–1688) zostaje w agendzie, bez zdania na stronie, bo opiera się na kwerendzie, której nie powtórzyliśmy w całości.
 
 **Skutek:** spór z 1682 roku ma po obu stronach osoby z nazwiska. Strona „Miary uniwersalne” bez zmian.
+
+## 2026-12-11 — Cykl 141: brulion Leibniza z 1680 roku na stronie Listy
+
+**Kontekst:** strona Listy tłumaczyła różnicę między 38 listami na osi a 39 w wydaniu z 2019 roku konceptem Leibniza z 1680 roku i pisała, że go nie widzieliśmy (A11). Autor serwisu przekazał paczkę materiałów: rękopis jest dostępny w Gottfried Wilhelm Leibniz Bibliothek (LH 2, 2, 5, k. 4r–4v) na licencji Public Domain Mark, a artykuł Heinekampa z 1978 roku jest w otwartym repozytorium.
+
+**Decyzja:**
+- Oś zostaje przy 38 listach. Brulion stoi osobno, pod przyrządem, w części „Brulion Leibniza z 1680 roku, prawdopodobnie do Kochańskiego” (PL i EN): naprzemienny szereg ułamków na pole koła, zdanie o niemożliwości czysto mechanicznego ruchu wiecznego, przesłanki Heinekampa co do adresata i daty, oraz zastrzeżenie, że nie wiadomo, czy list wysłano.
+- Skany obu stron wczytują się dopiero po rozwinięciu, żeby strona mieściła się w budżecie; obok są odnośniki do pełnych plików i do stron 7–8 pliku PDF biblioteki.
+- Strona Perpetuum mobile dostaje krótki akapit z odsyłaczem do brulionu.
+- Nowe źródło gwlb-lh-2-2-5; wpis heinekamp-1978 dostaje adres w repozytorium. Numer w tomie III,3 Akademie-Ausgabe zostaje poza stroną, bo go nie sprawdziliśmy.
+- A11 dostaje ustalenie i czeka na zamknięcie decyzją autora serwisu.
+
+**Skutek:** czytelnik widzi dokument, który tłumaczy 39. pozycję, i wie, dlaczego nie jest kropką na osi.

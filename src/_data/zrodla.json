@@ -276,11 +276,24 @@
     "w": "Organon",
     "rok": 1978,
     "tom": "14",
-    "strony": "73–106; koncept listu Leibniza z 1680 roku s. 101–103",
-    "instytucja": null,
-    "url": null,
+    "strony": "73–106; brulion listu Leibniza z 1680 roku s. 101–103 (strony 30–32 pliku PDF)",
+    "instytucja": "Bazhum (Muzeum Historii Polski)",
+    "url": "https://bazhum.muzhp.pl/media/texts/organon/1978-tom-14/organon-r1978-t14-s73-106.pdf",
     "frazy": [],
-    "uwaga": "The page references and the account of the article come from research dated 3 December 2026. The authors of this entry could not access the article in the repository. According to that research, the draft was later published as AA III,3, no. 91 (Hanover, July–August 1680)."
+    "uwaga": "Strony 101–103 (strony 30–32 pliku PDF) porównano ze skanem 11 XII 2026, w tym zdanie ze s. 102 o niemożliwości czysto mechanicznego ruchu wiecznego. Heinekamp datuje brulion na maj–październik 1680 roku i wskazuje Kochańskiego jako prawdopodobnego adresata. Wydania w Akademie-Ausgabe III,3 nr 91, podawanego w kwerendzie z 3 XII 2026, nie sprawdziliśmy.",
+    "licencja": "do ustalenia"
+  },
+  "gwlb-lh-2-2-5": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Brulion listu „Admodum Reverende Pater”, prawdopodobnie do Adama Adamandego Kochańskiego",
+    "w": "rękopis, Gottfried Wilhelm Leibniz Bibliothek, LH 2, 2, 5, k. 4r–4v",
+    "rok": 1680,
+    "strony": "k. 4r–4v (strony 7–8 pliku PDF)",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, Hannover",
+    "url": "https://digitale-sammlungen.gwlb.de/content/00068383/00068383.pdf#page=7",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "Skan porównano 11 XII 2026: zwrot „Admodum Reverende Pater”, wzmianka o Morawach, naprzemienny szereg ułamków z oszacowaniem błędu. Data maj–październik 1680 i adresat według Heinekampa 1978; nie wiadomo, czy list wysłano. Wskazanie z paczki materiałów autora serwisu."
   },
   "aa-i-14": {
     "autor": "Gottfried Wilhelm Leibniz",
