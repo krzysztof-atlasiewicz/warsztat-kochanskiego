@@ -992,3 +992,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Oba obrazy są przykładami typu, nie arkuszami Kochańskiego.
 
 **Skutek:** galeria w części „Papier” ma sześć znaków wodnych.
+
+## 2026-12-11 — Cykl 144: model zegara według ekspertyzy Przypkowskiego z 1957 roku
+
+**Kontekst:** Muzeum im. Przypkowskich w Jędrzejowie przesłało kopię ekspertyzy Tadeusza Przypkowskiego z 22 września 1957 roku o zegarach słonecznych pałacu. Podaje ona azymut ściany i odsunięcia trzech kulek od płaszczyzny zegara, czego model dotąd nie miał z pomiaru.
+
+**Decyzja (autor serwisu, karta):**
+- Ściana odchyla się o 3°28′ na wschód od południa (wcześniej odczyt z mapy, 2,4° ± 2°).
+- Kulki tarcz bocznych stoją 195 mm od płaszczyzny tarczy (wcześniej nasze 0,33 m); środkowa 295 mm, co zgadza się z naszym dopasowaniem do zdjęcia z 2011 roku. Cień kulki środkowej na tym zdjęciu wypada dalej w obserwowanym przedziale.
+- Przy bliższych kulkach w polach tarcz bocznych mieści się linia z cyfrą 19 po lewej; model ją rysuje.
+- Nowe źródło przypkowski-1957; strona Zegar opisuje, co pochodzi z ekspertyzy, a co zostaje naszym dopasowaniem. Hipotezy Przypkowskiego o autorstwie Heweliusza i Kochańskiego strona nie przejmuje.
+
+**Skutek:** wymiary, od których zależy cień, pochodzą teraz z pomiaru z epoki konserwacji, a nie z naszego dopasowania; położenia kulek na ścianie zostają nasze.

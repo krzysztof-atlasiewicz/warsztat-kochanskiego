@@ -35,4 +35,6 @@ export const PLIK_SPIS = "src/_data/kroje.json";
 // idzie o pojedyncze symbole we wzorach i strzałki w nawigacji.
 // Znak „θ” dopisany w cyklu 128: oznacza kąt linijki we wzorze przyrządu
 // „Dwie średnie” i stoi wyłącznie w MathML.
-export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±θ";
+// Znak minut kątowych „′” dopisany w cyklu 144: azymut ściany zegara
+// wilanowskiego podajemy tak, jak zapisał go Przypkowski (3°28′).
+export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±θ′";
