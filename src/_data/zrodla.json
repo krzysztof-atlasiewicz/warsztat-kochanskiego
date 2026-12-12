@@ -324,7 +324,7 @@
     "autor": "Gottfried Wilhelm Leibniz",
     "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 15",
     "w": "Akademie-Ausgabe",
-    "rok": 1998,
+    "rok": 1997,
     "tom": "I,15",
     "strony": "N. 410, s. 634: list Kochańskiego z 11 czerwca 1698",
     "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
@@ -484,6 +484,17 @@
     "frazy": [],
     "uwaga": "S. 276 to obraz 0286, tablica V obraz 0288, s. 277 obraz 0289. Tekst i figurę porównano z obrazami stron 12 XII 2026. Wstęp zbioru mówi, że obserwacje otrzymane od Kircha ten ogłosił już w efemerydach na rok 1692, a relacje Kochańskiego i Wurzelbauera wydawcy do nich dołączyli. Efemeryd Kircha nie czytaliśmy.",
     "osadzenie": "https://archive.org/embed/s1id13206660/page/276/mode/2up"
+  },
+  "jpl-de406": {
+    "autor": "Jet Propulsion Laboratory",
+    "tytul": "Planetary and lunar ephemeris DE406",
+    "w": "pakiet de406 w repozytorium PyPI, czytany biblioteką jplephem; redukcje procedurami ERFA (IAU SOFA)",
+    "rok": 1997,
+    "instytucja": "NASA Jet Propulsion Laboratory",
+    "url": "https://pypi.org/project/de406/",
+    "licencja": "serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Z tej efemerydy liczy model 3D na stronie Merkurego: pozycje co minutę 10 XI 1690 dla punktu 52,25° N, 21,00° E, 100 m, precesja i nutacja IAU 2006/2000A, różnica TT − UT1 około 9,6 s według wielomianu Espenaka i Meeusa."
   },
   "espenak-merkury": {
     "autor": "Fred Espenak",
@@ -967,5 +978,16 @@
     "licencja": "CC BY 4.0",
     "frazy": [],
     "uwaga": "Pomiary płomieni świec: pojedyncza świeca w zwykłym powietrzu nie drga okresowo, wiązki świec drgają z częstotliwością około 8–10 Hz. Pozycja S3 walidacji modelu świecy, 10 XII 2026."
+  },
+  "natural-earth": {
+    "autor": "Natural Earth",
+    "tytul": "Natural Earth: land, 1:110 m",
+    "w": "naturalearthdata.com",
+    "rok": null,
+    "instytucja": "North American Cartographic Information Society",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Maska lądów globu w modelu 3D na stronie Merkurego, siatka 0,5°, bez granic państw."
   }
 }
