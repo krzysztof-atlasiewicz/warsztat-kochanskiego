@@ -1,64 +1,10 @@
 {
   "_opis": "Rejestr akapitów, o których ktoś rozstrzygnął, na czym stoją. Kontrola „pokrycieZrodlami” zgłasza akapit, który nosi znamiona twierdzenia o przeszłości — rok, numer strony, cytat łaciński, nazwisko, odwołanie do rozprawy — a nie ma własnego przypisu ani nie stoi w bloku oznaczonym jako nasze dopowiedzenie. Maszyna nie umie rozstrzygnąć, czy taki akapit opiera się na źródle wskazanym w sąsiednim zdaniu, czy na niczym; rozstrzyga to człowiek, raz, i zapis trafia tutaj. Kluczem jest odcisk treści akapitu, nie jego numer: przeredagowany akapit traci akceptację i wraca do przejrzenia, bo przejrzano tamto brzmienie, nie to miejsce. Powód powstania: w cyklu 62 okazało się, że zdanie o trzech rachubach zegara wilanowskiego stało na stronie od początku bez żadnej podstawy, a znaleziono je przypadkiem.",
   "przejrzane": {
-    "0daad3a06408": {
-      "akapit": "Biografia jest tu warstwą poboczną, nie osią. Serwis opowiad",
-      "plik": "src/pl/biografia.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — zdanie o układzie serwisu, złapane na nazwisku",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "4df6099a880f": {
-      "akapit": "Rozprawa nie zostawia tego domysłowi. Cel stoi już w jej tyt",
-      "plik": "src/pl/cyrkiel.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "a32e1d70f919": {
-      "akapit": "Sekcja, w której stoi ta właśnie konstrukcja, ma na stronie ",
-      "plik": "src/pl/cyrkiel.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "b7fca56574f4": {
-      "akapit": "Tamże rozważa granicę dokładności tak, jak rozważa ją warszt",
-      "plik": "src/pl/cyrkiel.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "e885068caf34": {
-      "akapit": "Nie są to ilustracje do tekstu. Cyrkiel kreśli konstrukcję k",
-      "plik": "src/pl/index.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — opis działania czterech przyrządów",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "fbf8e6114c26": {
-      "akapit": "Życiorys jest tu warstwą poboczną i tak jest pomyślany: serw",
-      "plik": "src/pl/index.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — zdanie o układzie serwisu, złapane na nazwisku",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "e91e14f6f308": {
-      "akapit": "Richer podaje liczbę. Miarę wahadła sekundowego odmierzono w",
-      "plik": "src/pl/rejs.njk",
-      "opiera": "opiera się na „richer-1729”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "91382e2b04ee": {
-      "akapit": "Tarcza poniżej jest narzędziem, nie pokazem. Obracaj pierści",
-      "plik": "src/pl/szyfr.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — instrukcja obsługi tarczy; wczytany zapis jest rekonstrukcją oznaczoną jako nasza",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
     "25afaab983f4": {
       "akapit": "W tym samym tomie jest jeszcze jeden zapis szyfrowy — i ten ",
       "plik": "src/pl/szyfr.njk",
       "opiera": "opiera się na „technica-curiosa”, księga VIII, s. 587–588 — źródło przypisane wyżej na tej samej stronie. Uwaga: najbliższy przypis powyżej wskazuje „acta-1685-perpendiculum”, ale podstawą tego akapitu jest druk Schotta",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "d93aba84c339": {
-      "akapit": "The dial below is a tool, not a demonstration. Turn the ring",
-      "plik": "src/en/cipher.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — instrukcja obsługi tarczy; wczytany zapis jest rekonstrukcją oznaczoną jako nasza",
       "przejrzal": "kierownik projektu, 13 października 2026"
     },
     "1055a2c15b9a": {
@@ -66,54 +12,6 @@
       "plik": "src/en/cipher.njk",
       "opiera": "opiera się na „technica-curiosa”, księga VIII, s. 587–588 — źródło przypisane wyżej na tej samej stronie. Uwaga: najbliższy przypis powyżej wskazuje „acta-1685-perpendiculum”, ale podstawą tego akapitu jest druk Schotta",
       "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "0b97f85deb6e": {
-      "akapit": "The treatise leaves nothing to guesswork. The purpose stands",
-      "plik": "src/en/compass.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "63d732122993": {
-      "akapit": "The section holding this very construction carries its own h",
-      "plik": "src/en/compass.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "1816fca811b2": {
-      "akapit": "There too he weighs the limit of accuracy as a workshop weig",
-      "plik": "src/en/compass.njk",
-      "opiera": "opiera się na „acta-1685”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "9d86cb6601e8": {
-      "akapit": "They are not illustrations to a text. The compass strikes th",
-      "plik": "src/en/index.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — opis działania czterech przyrządów",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "6c5b6fb2f977": {
-      "akapit": "The life is a secondary layer here, and deliberately so: thi",
-      "plik": "src/en/index.njk",
-      "opiera": "nie jest twierdzeniem o przeszłości — zdanie o układzie serwisu, złapane na nazwisku",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "3173999fc1f1": {
-      "akapit": "Richer gives the figure. The length of the seconds pendulum ",
-      "plik": "src/en/pendulum.njk",
-      "opiera": "opiera się na „richer-1729”, przypisanym w akapicie wyżej na tej samej stronie",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "da99dbf14bf9": {
-      "akapit": "Ten serwis czyta pracę Adama Adamandego Kochańskiego jako cz",
-      "plik": "src/pl/index.njk",
-      "opiera": "nasze odczytanie jego pracy, nazwane w samym zdaniu — lede mówi „ten serwis czyta”, więc teza nie udaje faktu biograficznego ani cudzej własności",
-      "przejrzal": "kierownik projektu, 3 grudnia 2026"
-    },
-    "57bcc7dc41d0": {
-      "akapit": "This site reads the work of Adam Adamandy Kochański as forty",
-      "plik": "src/en/index.njk",
-      "opiera": "nasze odczytanie jego pracy, nazwane w samym zdaniu — lede mówi „ten serwis czyta”, więc teza nie udaje faktu biograficznego ani cudzej własności",
-      "przejrzal": "kierownik projektu, 3 grudnia 2026"
     },
     "b3d9ebd3ff34": {
       "akapit": "Richer wyszedł z La Rochelle 8 lutego 1672 i dobił do Kajenn",
@@ -137,12 +35,6 @@
       "akapit": "Zegar mechaniczny chodzi według dzisiejszego czasu urzędoweg",
       "plik": "src/_data/i18n.js (kiedyUwaga)",
       "opiera": "nie jest twierdzeniem o przeszłości — zdanie mówi, że zegar urzędowy jest naszym punktem odniesienia, i samo się jako nasze oznacza",
-      "przejrzal": "kierownik projektu, 13 października 2026"
-    },
-    "7123ae265827": {
-      "akapit": "Four instruments Adam Adamandy Kochański worked on, built to",
-      "plik": "src/_data/i18n.js (opis)",
-      "opiera": "opis serwisu — każdy z czterech przyrządów ma własne oznaczenia i źródła na swojej stronie",
       "przejrzal": "kierownik projektu, 13 października 2026"
     },
     "5ff5eeb92980": {
@@ -240,6 +132,516 @@
       "plik": "src/_data/i18n.js",
       "opiera": "miejsce zapisu; opiera się na „schott-1664-amicus” (s. 820–828), przypisanym na tej samej stronie",
       "przejrzal": "kierownik projektu, 4 grudnia 2026"
+    },
+    "d1d1ae3cddfc": {
+      "akapit": "Kalendarium łączy kolejne miejsca pobytu Kochańskiego z prac",
+      "plik": "src/pl/biografia.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "2b50377aef2c": {
+      "akapit": "Autor podaje cel rozprawy już w tytule na stronie 394: Obser",
+      "plik": "src/pl/cyrkiel.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "13da3885f1df": {
+      "akapit": "Na stronie 397 Kochański umieścił konstrukcję pod nagłówkiem",
+      "plik": "src/pl/cyrkiel.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "fc949153fe60": {
+      "akapit": "Jak zmierzyć obwód koła, czas drgania albo ruch Słońca po ni",
+      "plik": "src/pl/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "bc27c84b8ffd": {
+      "akapit": "W każdym przyrządzie możesz zmienić ustawienia i od razu zob",
+      "plik": "src/pl/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "631671a423d4": {
+      "akapit": "Kalendarium pokazuje, gdzie Kochański pracował nad swoimi pr",
+      "plik": "src/pl/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "bf9e8c55f825": {
+      "akapit": "Przyrząd ma siatkę kwadratu i sprawdza ją dwiema regułami. D",
+      "plik": "src/pl/kwadraty.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "621304c25120": {
+      "akapit": "Przyrząd ma trzy części. W pierwszej przerys figury 1 z tabl",
+      "plik": "src/pl/merkury.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b9c3bc226b8c": {
+      "akapit": "Przyrząd ma dwie części. W pierwszej płomień świecy drga w r",
+      "plik": "src/pl/miary.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "873160f54b33": {
+      "akapit": "Richer wiózł do Kajenny dwa zegary wahadłowe Isaaca Thureta:",
+      "plik": "src/pl/rejs.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "5e4552f5dada": {
+      "akapit": "Przyrząd pokazuje kulę o ciężarze 12 uncji, leżącą między dw",
+      "plik": "src/pl/rownie.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d8be05e66dab": {
+      "akapit": "Obróć pierścień, żeby odczytać tekst demonstracyjny. Klucz t",
+      "plik": "src/pl/szyfr.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "43a1bbf066d2": {
+      "akapit": "Zadanie. Uruchom symulację rejsu i porównaj błędy zegara wah",
+      "plik": "src/pl/w-10-minut.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f51b37f2bb6b": {
+      "akapit": "Dziewięć przyrządów zamiast sześciu: doszły Dwie średnie (16",
+      "plik": "src/pl/zmiany.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a700c8f092e7": {
+      "akapit": "The timeline follows Kochański from place to place and shows",
+      "plik": "src/en/biography.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d47eb58673f3": {
+      "akapit": "Nine instruments instead of six: Two means (1682), Magic squ",
+      "plik": "src/en/changes.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "736e1f1d62bd": {
+      "akapit": "Turn the ring to read the demonstration text. The key is the",
+      "plik": "src/en/cipher.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a311ce8cc6e2": {
+      "akapit": "The part “Fractions of π” reproduces the table of ratios of ",
+      "plik": "src/en/compass.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "700bf97e6e37": {
+      "akapit": "The title on page 394 states the purpose of the treatise: Ob",
+      "plik": "src/en/compass.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a2d96d303d4d": {
+      "akapit": "On page 397, Kochański gives this construction under the hea",
+      "plik": "src/en/compass.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "82953d25767d": {
+      "akapit": "How can we measure the circumference of a circle, the durati",
+      "plik": "src/en/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6e573feef20b": {
+      "akapit": "In each instrument you can change the settings and see the r",
+      "plik": "src/en/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "537a138f4ffa": {
+      "akapit": "The timeline shows when and where Kochański worked on his in",
+      "plik": "src/en/index.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b1fc1860a246": {
+      "akapit": "The instrument has a square grid and checks it by two rules.",
+      "plik": "src/en/magic-squares.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1240e282c953": {
+      "akapit": "The instrument has three parts. In the first, a copy of figu",
+      "plik": "src/en/mercury.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "0c371f44caef": {
+      "akapit": "Richer took two pendulum clocks by Isaac Thuret to Cayenne: ",
+      "plik": "src/en/pendulum.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "dcce2c03ded7": {
+      "akapit": "The instrument shows a ball weighing 12 ounces lying between",
+      "plik": "src/en/two-planes.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "eae830dbf363": {
+      "akapit": "The instrument has two parts. In the first, a candle flame f",
+      "plik": "src/en/universal-measures.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "0831db63fa62": {
+      "akapit": "Część rozprawy",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "00fba3ca0a6a": {
+      "akapit": "Kochański proponuje miarę czasu z drgnięć płomienia świecy w",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "c58994835702": {
+      "akapit": "Kochański zmoczył wodą rzeczną paski piętnastu papierów, każ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f7fb91f61d47": {
+      "akapit": "Dla tego papieru nie mamy zdjęcia znaku wodnego z tego ośrod",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "9edd135ba666": {
+      "akapit": "Kochański podaje stosunki średnicy do obwodu, na przemian za",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "4802b84b9580": {
+      "akapit": "To jest para: przy mnożniku {k} stosunek jest jeszcze za mał",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "11e90be4d7c7": {
+      "akapit": "W druku (s. 395) para mnożników {a} i {b} daje stosunki {c} ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "fd366ecc2e83": {
+      "akapit": "W druku (s. 395) przy tym poziomie stoją mnożniki 5448 i 544",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d4fcbf5e6621": {
+      "akapit": "8:45 czy 8:48? Kochański podał dwa możliwe odczyty jednego z",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f201ad724331": {
+      "akapit": "Kochański ocenił położenie Merkurego na oko i narysował figu",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "2a755fe225d5": {
+      "akapit": "Wynik mówi o Twojej pamięci, nie o błędzie obserwacji z 1690",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "cb1a7a448a8d": {
+      "akapit": "Czarny punkt to przecięcie dwóch linii skośnych z figury 1, ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1938b2db161a": {
+      "akapit": "Linie narysował, żeby z ich przecięcia lepiej zapamiętać mie",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "9855c24a3999": {
+      "akapit": "Rachunek jest nasz, figura Kochańskiego. Rysunek obracamy ta",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "21f46ba2f81e": {
+      "akapit": "Tor policzony dla Zamku Królewskiego w Warszawie, minuta po ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d6d511737936": {
+      "akapit": "Oś czasu od 3:45 do 7:45 UT. Szare pole: Słońce pod horyzont",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "14f5756cdb6b": {
+      "akapit": "Data: 31 października starego stylu, czyli 10 listopada nowe",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "85170cc6a0dd": {
+      "akapit": "Kula waży 12 uncji, czyli jeden as. Leży między dwiema gładk",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "4bc93be17b7b": {
+      "akapit": "Autor z Lukki, 1684",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "17880d99b637": {
+      "akapit": "Kochański, 1685",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6516de74d779": {
+      "akapit": "Tak liczy druk na s. 264–265: część złamana 8 2/5 uncji, odł",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "9c31712dbc6b": {
+      "akapit": "Tak ten kwadrat wydrukowano w 1686 roku. Kochański pisze pod",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "849e8601a549": {
+      "akapit": "Poprawka Zofii Pawlikowskiej z 1969 roku: sześć liczb zmieni",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "4a4ad49e4308": {
+      "akapit": "Kwadraty dodawania i odejmowania, które Kochański wydrukował",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "300ed1ceb2cd": {
+      "akapit": "Rozmieść liczby od 1 do 36 tak, żeby reguła odejmowania dawa",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a4d2cdde6e26": {
+      "akapit": "Richer wiózł dwa zegary wahadłowe Thureta, sekundowy i półse",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a2053751349e": {
+      "akapit": "Linia brzegowa z danych Natural Earth (domena publiczna). Ud",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "5973836b61e3": {
+      "akapit": "Suma wszystkich dotychczasowych odchyłek, przeliczona na kil",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "523cf5180f5a": {
+      "akapit": "Stąd pomyłka co do pozycji: {km} kilometrów. Dla porównania:",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "9cc34fd49dff": {
+      "akapit": "Explore Adam Adamandy Kochański’s work through interactive m",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b8d49eb51292": {
+      "akapit": "Kochański proposes a measure of time from the flickers of a ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1aea00c077a4": {
+      "akapit": "Kochański wetted with river water strips of fifteen papers, ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a451f78c2808": {
+      "akapit": "For this paper we have no picture of a watermark from the sa",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "fe23b4ab1e30": {
+      "akapit": "Kochański gives ratios of diameter to circumference, alterna",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6ae077fc1d68": {
+      "akapit": "This is the pair: with multiplier {k} the ratio is still too",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "dde831241855": {
+      "akapit": "In print (p. 395) the multipliers {a} and {b} give the ratio",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6a6836166756": {
+      "akapit": "In print (p. 395) this level shows the multipliers 5448 and ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "fad3e1f2d4f3": {
+      "akapit": "8:45 or 8:48? Kochański gave two possible readings of one di",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6aed46b03450": {
+      "akapit": "Kochański judged Mercury’s position by eye and drew figure 1",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "95beca9176f1": {
+      "akapit": "The result says something about your memory, not about the e",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "41758135c0be": {
+      "akapit": "The black point is where the two oblique lines of figure 1 c",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "e17c6ac19622": {
+      "akapit": "He drew the lines so that their crossing would help him reme",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "4d85012c3d8d": {
+      "akapit": "The calculation is ours, the figure is Kochański’s. We turn ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1eb9e1e78631": {
+      "akapit": "The path is calculated for the Royal Castle in Warsaw, minut",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b72137f0c61b": {
+      "akapit": "Time axis from 3:45 to 7:45 UT. Grey field: Sun below the ho",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f80e876af9e3": {
+      "akapit": "Date: 31 October Old Style, that is 10 November New Style. K",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1e0055ce0df7": {
+      "akapit": "The ball weighs 12 ounces, one as. It lies between two smoot",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "13e0cd3c577a": {
+      "akapit": "The author from Lucca, 1684",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "ff1e1419204f": {
+      "akapit": "This is how the print counts on pp. 264–265: broken part 8 2",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "8bba5b5ec0ec": {
+      "akapit": "This is the square as printed in 1686. Below it Kochański wr",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "546c8ba0517e": {
+      "akapit": "Zofia Pawlikowska’s correction of 1969: six numbers changed,",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "534f7466cf0d": {
+      "akapit": "The addition and subtraction squares Kochański printed in hi",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "407e2e6fe347": {
+      "akapit": "Place the numbers 1 to 36 so that the subtraction rule leave",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "c755b18a2929": {
+      "akapit": "Richer carried two Thuret pendulum clocks, one beating secon",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f0fde7d17dbe": {
+      "akapit": "Coastline from Natural Earth data (public domain). Four poin",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6e3cbeb016e9": {
+      "akapit": "The sum of every departure so far, converted into kilometres",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1f4879d6936d": {
+      "akapit": "Hence the error in position: {km} kilometres. For comparison",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
     }
   }
 }

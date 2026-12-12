@@ -1,0 +1,55 @@
+---
+tytul: Obrót Ziemi
+naglowek: Czy kula wystrzelona pionowo spadnie z powrotem do lufy?
+przyrzad: Obrót Ziemi
+rok: 1685
+kolejnosc: 8
+modul: obrot
+para: obrot
+permalink: /pl/obrot-ziemi/
+tagi:
+  - { typ: zrodlo, etykieta: ze źródła, opis: "Ze źródła pochodzą: armata długa na 12 stóp ustawiona pionowo na szczycie góry z równiną na zachodzie, żołnierze na linii ku zachodowi, wyjaśnienie przez górne powietrze, zarzut zwolennika Ptolemeusza, ryba z perłą i jej liczby oraz relacje o trzęsieniach ziemi i ognistych kulach. Wszystko z listu Kochańskiego w „Acta Eruditorum” z lipca 1685 roku. Odnośniki są w zakładce „Skąd to wiemy”." }
+  - { typ: rekonstrukcja, etykieta: "nasze: rysunki, ruch i dzisiejszy rachunek", opis: "Nasze są: rysunki, animacja, prędkość kuli i szerokość geograficzna, prędkość rzeki i dzisiejszy rachunek odchylenia. Druk nie ma ryciny do tego listu i nie podaje, o ile kula miałaby spaść na zachód." }
+rownowaznik: "<p>Przyrząd ma trzy części. W pierwszej armata stoi pionowo na szczycie góry. Czytelnik wybiera prędkość kuli i szerokość geograficzną, a potem odpowiada, gdzie kula spadnie: na zachód, z powrotem do lufy czy na wschód. Po odpowiedzi widzi trzy wyjaśnienia: górne powietrze, które według listu z 1685 roku nie nadąża za obrotem Ziemi, zarzut zwolennika Ptolemeusza, który też przewiduje zachód, i dzisiejszy rachunek, który bez oporu powietrza daje kilka metrów na zachód, na przykład 5 metrów przy prędkości 200 metrów na sekundę na szerokości 52 stopni. W drugiej części ryba 10 łokci pod wodą rzeki płynącej na wschód wyrzuca perłę: rzucona na 9 łokci wraca do ryby, rzucona na 20 łokci spada 2 łokcie na zachód; obie sytuacje można oglądać jak ryba albo z brzegu. Trzecia część to tabela relacji o trzęsieniach ziemi z lat 1661–1681 i o ognistych kulach z lat 1676–1681, z kierunkami, które podaje list.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/obrot.njk" %}
+<h3>{{ i18n[jezyk].oz.czesc3 }}</h3>
+<p class="dim">Wszystkie relacje przytacza list z 1685 roku {% zrodlo "acta-1685-obrot", "„Acta Eruditorum” 1685, s. 318–326" %}. Kierunki podajemy tak, jak je zapisano.</p>
+<div class="przewijalna" tabindex="0" role="region" aria-label="Relacje o trzęsieniach ziemi i ognistych kulach">
+<table class="rw-tabela">
+<thead><tr><th scope="col">Kiedy i gdzie</th><th scope="col">Kierunek według relacji</th><th scope="col">Skąd o tym wie</th><th scope="col">Strona</th></tr></thead>
+<tbody>
+<tr><th scope="row">17 kwietnia 1667, Florencja</th><td>trzy drgania ze wschodu równonocnego na zachód i z powrotem</td><td>sam, przy wykładzie matematyki w kolegium; potem wypytał współbraci, którzy przeżyli trzęsienia gdzie indziej</td><td>318</td></tr>
+<tr><th scope="row">6 kwietnia 1667, Raguza, odczute w Wenecji</th><td>ze wschodu na zachód i z powrotem</td><td>Francesco Travagini, poznany w Wenecji w styczniu 1670 roku</td><td>319</td></tr>
+<tr><th scope="row">22 kwietnia 1661, Romania</th><td>to samo</td><td>ten sam Travagini</td><td>319</td></tr>
+<tr><th scope="row">od 17 lipca 1670, Innsbruck i Hall w Tyrolu</th><td>ze wschodu na zachód; kominy spadały na wschód albo na zachód</td><td>listy wysłane z Pragi</td><td>319</td></tr>
+<tr><th scope="row">rok, którego nie zapamiętał, Ołomuniec</th><td>ławki w katedrze, ustawione z północy na południe, upadły w stronę ołtarza, czyli na wschód</td><td>jezuici z Ołomuńca</td><td>319</td></tr>
+<tr><th scope="row">19 sierpnia 1681, Jassy w Mołdawii</th><td>ze wschodu na zachód i z powrotem; huk i początek ruchu od zachodu letniego</td><td>list jezuity z Jass, o który poprosił</td><td>319–320</td></tr>
+<tr><th scope="row">listopad i 27 grudnia 1681, Jassy</th><td>huk i ruch od zachodu na wschód</td><td>ten sam jezuita</td><td>320</td></tr>
+<tr><th scope="row">1681, Lyon</th><td>ze wschodu na zachód; inny świadek: z północy na południe</td><td>„Journal des Sçavans”, czerwiec 1681</td><td>320</td></tr>
+<tr><th scope="row">1677, Wrocław</th><td>ognista kula ze wschodu na zachód, pod silny wiatr zachodni</td><td>sam, przy obserwacji komety</td><td>325</td></tr>
+<tr><th scope="row">31 marca 1676, Włochy</th><td>ognista kula od wschodu letniego na zachód zimowy</td><td>relacja dawnych uczniów z Florencji</td><td>325</td></tr>
+<tr><th scope="row">17 grudnia 1680, Gdańsk</th><td>ognista kula z południowego wschodu na północny zachód</td><td>relacja wydrukowana po niemiecku</td><td>326</td></tr>
+<tr><th scope="row">początek stycznia 1681, Warszawa</th><td>ognista kula w tę samą stronę</td><td>nie podaje</td><td>326</td></tr>
+</tbody>
+</table>
+</div>
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>W lipcu 1685 roku „Acta Eruditorum” ogłaszają list Kochańskiego do wydawców: <q lang="la">Considerationes et Observationes Physico-Mathematicae circa Diurnam Telluris Vertiginem</q>, rozważania i obserwacje o dobowym obrocie Ziemi, który wielu twierdzi <q lang="la">absque certis Demonstrationibus</q>, bez pewnych dowodów {% zrodlo "acta-1685-obrot", "„Acta Eruditorum” 1685, s. 317" %}. Kochański pisze, że argumenty zwolenników Kopernika, <q lang="la">populari nostro</q>, naszego rodaka, nie wychodzą poza prawdopodobieństwo. Dopóki nie znajdzie się niewzruszony dowód fizyczno-matematyczny obrotu Ziemi, nie trzeba inaczej czytać słów Pisma o Ziemi, która stoi; szukać takiego dowodu wolno każdemu. Sam dowodu nie obiecuje, ale podaje uczonym Europy sposoby, którymi można go szukać {% zrodlo "acta-1685-obrot", "s. 317–318" %}.</p>
+<p>Pierwszy sposób to trzęsienia ziemi. Gdy w 1667 roku wykładał matematykę w kolegium jezuickim we Florencji, poczuł trzy drgania ze wschodu na zachód i z powrotem i od razu pomyślał, że takie zjawisko dowodziłoby obrotu Ziemi, gdyby zawsze się powtarzało. Rozmawiał o tym z Vincenzem Vivianim, a listownie z Giovannim Battistą Ricciolim; odpowiedź Riccioliego zachował, ale ten, jak pisze, nie wydawał się wiele sobie z tego pomysłu robić {% zrodlo "acta-1685-obrot", "s. 318–319" %}. Potem zbierał relacje z innych miejsc; zestawia je tabela w zakładce „Przyrząd”. Tłumaczy je porównaniem z wielkim obracającym się kołem, do którego przyklejono ciała A, B i C: gdy środkowe B się oderwie, odbija się na przemian od sąsiadów w kierunku obrotu i przeciwnym. Najsilniejszym argumentem byłoby według niego to, że boczne drgania zawsze idą ze wschodu na zachód; odchylenia przypisuje górom, a kierunek północ–południe w Lyonie przechyłowi budynków {% zrodlo "acta-1685-obrot", "s. 320–323" %}.</p>
+<p>Drugi sposób zaczyna się od listu Kartezjusza do Mersenne’a, który Kochański przytacza po francusku: kule armatnie wystrzelone pionowo w zenit nie spadają z powrotem, bo, zdaniem Kartezjusza, oddalone od środka Ziemi tracą ciężar. Kochański proponuje inne wyjaśnienie. Kule wlatują w tę część atmosfery, która jest zbyt rzadka, by mocno trzymać się dolnego powietrza, więc nie nadąża za dobowym obrotem i <q lang="la">occidentem versus rapidissime progredi videtur</q>, zdaje się bardzo szybko płynąć na zachód. Kula zniesiona przez to leniwe powietrze spada gdzieś daleko od armaty {% zrodlo "acta-1685-obrot", "s. 323" %}.</p>
+<p>Ilustruje to rzeką, która bardzo szybko płynie z zachodu na wschód. Ryba porwana prądem 10 łokci pod powierzchnią wyrzuca perłę pionowo w górę. Rzucona na 9 łokci perła wraca tą samą drogą. Rzucona na 20 łokci, czyli 10 nad wodę, zostaje zniesiona przez powietrze, które nie nadąża za wodą, i wpada <q lang="la">cubitis e.g. duobus</q>, na przykład 2 łokcie na zachód, a dalej opada pionowo {% zrodlo "acta-1685-obrot", "s. 323–324" %}. Odpiera zarzut z doświadczeń, które opisał Gassendi: kula z muszkietu wystrzelona pionowo przy maszcie płynącego statku albo jabłko podrzucone z jadącego wozu wracają do ręki. Według Kochańskiego to doświadczenia w jednym ośrodku, a on rozważa dwa ośrodki o różnej gęstości i ruchu {% zrodlo "acta-1685-obrot", "s. 324–325" %}.</p>
+<p>Stąd <q lang="la">Magnum Experimentum</q>, wielki eksperyment, nazwany tak także dlatego, że wymaga hojnego mecenasa. Na szczycie wysokiej góry, pod którą na zachód leży rozległa równina, trzeba ustawić pionowo armatę długą na 12 stóp, od niej poprowadzić linię na zachód i rozstawić na niej żołnierzy, którzy będą patrzeć, gdzie spadają kule. <q lang="la">Si enim repetitis aliquoties explosionibus, compertum fuerit, globos Occidentem versus constanter recidere, Argumento erit, Tellurem diurna vertigine circumagi</q>: jeśli po kilku strzałach okaże się, że kule stale spadają na zachód, będzie to dowodem, że Ziemia obraca się codziennie {% zrodlo "acta-1685-obrot", "s. 325" %}.</p>
+<p>Sam jednak dopisuje zarzut zwolennika systemu Ptolemeusza: kulę mógłby znieść na zachód ruch pierwszego poruszyciela, który porywa górną atmosferę. <q lang="la">Fateor huic Argumento vim inesse, neque mihi nunc occurrere, quod illi solide opponi possit</q>, przyznaję, że ten argument ma siłę i nie przychodzi mi teraz do głowy nic, co można by mu solidnie przeciwstawić. Dlatego większą nadzieję wiąże z obserwacjami trzęsień ziemi w miejscach, gdzie zdarzają się często {% zrodlo "acta-1685-obrot", "s. 326" %}. Dodaje jeszcze ogniste kule, które zwykle lecą ze wschodu na zachód, silniejsze wiatry wschodnie w Moguncji, Bambergu i Ołomuńcu oraz prośbę, by w tropikach sprawdzić, czy wyższe chmury płyną szybciej od niższych {% zrodlo "acta-1685-obrot", "s. 325–326" %}. List kończą wątpliwości wobec Kartezjańskiej grawitacji magnetycznej {% zrodlo "acta-1685-obrot", "s. 326–327" %}.</p>
+<p class="note uwaga">Rysunki, animacja, prędkość kuli, szerokość geograficzna, prędkość rzeki i dzisiejszy rachunek są nasze; list nie ma ryciny. Kochański nie podaje, o ile kula miałaby spaść na zachód, więc dla jego wyjaśnienia i dla zarzutu ptolemejskiego pokazujemy tylko kierunek. Dziś odchylenie liczy się z ruchu na obracającej się Ziemi: kula wylatuje z prędkością gruntu skierowaną na wschód, a w górze obiega oś Ziemi po większym okręgu i zostaje w tyle. Bez oporu powietrza wychodzi kilka metrów na zachód, przy 200 metrach na sekundę na szerokości 52 stopni około 5 metrów. Opór powietrza skraca lot i zmienia ten wynik; pomijamy go. Kierunek Kochańskiego zgadza się więc z dzisiejszym, ale przyczyna jest inna niż wiatr górnego powietrza, a, jak przyznał sam, wynik na zachód nie odróżnia obracającej się Ziemi od obracającego się nieba. Kierunek drgań przy trzęsieniu ziemi dziś wiąże się z położeniem ogniska i budową gruntu, nie z obrotem Ziemi.</p>
+<p class="dim">Polski przekład cytatów i streszczenie są nasze. Tekst czytano w warstwie tekstowej skanu; daty z s. 318 i 319 oraz liczby z s. 324 porównano z obrazami stron. Godziny florenckiego wstrząsu nie podajemy, bo na skanie jest nieczytelna.</p>
+{{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/pl/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}

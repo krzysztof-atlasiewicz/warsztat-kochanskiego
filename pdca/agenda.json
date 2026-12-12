@@ -371,6 +371,20 @@
       ],
       "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
       "ustalenia": []
+    },
+    {
+      "id": "A20",
+      "pytanie": "Czy ktoś odpowiedział na list z 1685 roku o obrocie Ziemi: przeprowadził wielki eksperyment z armatą albo zebrał kierunki drgań przy trzęsieniach ziemi?",
+      "pytanie_en": "Did anyone answer the 1685 letter on the Earth’s rotation: carry out the great cannon experiment or collect the directions of shaking in earthquakes?",
+      "dlaczego": "Kochański kieruje list do uczonych Europy i prosi o obserwacje (s. 317–318, 326). Wspomina też odpowiedź Riccioliego na swój list o trzęsieniu we Florencji, którą zachował (s. 319); nie wiemy, czy się zachowała do dziś.",
+      "zmieni": "Strona mogłaby powiedzieć, czy propozycja miała dalszy ciąg i jak ją przyjęto, a odpowiedź Riccioliego pokazałaby jego zarzuty.",
+      "zrodlo": "Dalsze roczniki „Acta Eruditorum” (1685–1690), „Journal des Sçavans”, korespondencja Riccioliego, edycja listów Kochańskiego (Lisiak i Grzebień 2005)",
+      "status": "otwarta",
+      "miejsca": [
+        "obrot"
+      ],
+      "dotyczy": "obrót Ziemi, 1667–1685",
+      "ustalenia": []
     }
   ]
 }

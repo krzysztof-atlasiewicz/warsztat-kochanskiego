@@ -1,0 +1,55 @@
+{% set s = i18n[jezyk] %}
+<div class="oz" data-oz='{{ s.oz | dump }}'>
+<h3>{{ s.oz.czesc1 }}</h3>
+<p class="dim">{{ s.oz.wstep }}</p>
+<div class="stage">
+<svg id="ozBok" class="duza" viewBox="20 40 560 310" preserveAspectRatio="xMidYMid meet" role="img" aria-describedby="o-oz-bok">
+<desc id="o-oz-bok">{{ s.oz.opisBok }}</desc>
+</svg>
+</div>
+<div class="ctl"><label for="ozV0">{{ s.oz.v0 }}</label><input type="range" id="ozV0" min="50" max="500" step="10" value="200"><output id="ozV0A" for="ozV0">—</output></div>
+<div class="ctl"><label for="ozPhi">{{ s.oz.phi }}</label><input type="range" id="ozPhi" min="0" max="90" step="1" value="52"><output id="ozPhiA" for="ozPhi">—</output></div>
+<p><strong>{{ s.oz.pytanie }}</strong></p>
+<p class="row kw-wybor" role="group" aria-label="{{ s.oz.pytanie }}">
+  <button type="button" data-oz-odp="zachod" aria-pressed="false">{{ s.oz.odpZachod }}</button>
+  <button type="button" data-oz-odp="lufa" aria-pressed="false">{{ s.oz.odpLufa }}</button>
+  <button type="button" data-oz-odp="wschod" aria-pressed="false">{{ s.oz.odpWschod }}</button>
+  <button type="button" id="ozStrzel">{{ s.oz.strzel }}</button>
+</p>
+<p id="ozStan" class="note" aria-live="polite"></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.oz.wys }}</dt><dd id="ozWys">—</dd></div>
+<div><dt>{{ s.oz.czas }}</dt><dd id="ozCzas">—</dd></div>
+<div><dt>{{ s.oz.odchylenie }}</dt><dd id="ozZachod">—</dd></div>
+</dl>
+<p class="dim" id="ozGrunt"></p>
+<div class="stage">
+<svg id="ozGora" viewBox="20 20 560 170" preserveAspectRatio="xMidYMid meet" role="img" aria-describedby="o-oz-gora">
+<desc id="o-oz-gora">{{ s.oz.opisGora }}</desc>
+</svg>
+</div>
+<div id="ozWyjasnienia" hidden>
+<p class="row kw-wybor" role="group" aria-label="{{ s.oz.modele }}">
+  <button type="button" data-oz-model="stoi" aria-pressed="false">{{ s.oz.mStoi }}</button>
+  <button type="button" data-oz-model="kochanski" aria-pressed="false">{{ s.oz.mKochanski }}</button>
+  <button type="button" data-oz-model="ptolemeusz" aria-pressed="false">{{ s.oz.mPtolemeusz }}</button>
+  <button type="button" data-oz-model="dzis" aria-pressed="true">{{ s.oz.mDzis }}</button>
+</p>
+<p id="ozOpisModelu" class="note" aria-live="polite"></p>
+</div>
+
+<h3>{{ s.oz.czesc2 }}</h3>
+<p class="dim">{{ s.oz.wstep2 }}</p>
+<div class="stage">
+<svg id="ozRzeka" viewBox="20 16 560 264" preserveAspectRatio="xMidYMid meet" role="img" aria-describedby="o-oz-rzeka">
+<desc id="o-oz-rzeka">{{ s.oz.opisRzeki }}</desc>
+</svg>
+</div>
+<p class="row kw-wybor" role="group" aria-label="{{ s.oz.czesc2 }}">
+  <button type="button" data-oz-rzut="9" aria-pressed="true">{{ s.oz.rzut9 }}</button>
+  <button type="button" data-oz-rzut="20" aria-pressed="false">{{ s.oz.rzut20 }}</button>
+  <button type="button" data-oz-uklad="ryba" aria-pressed="true">{{ s.oz.ukladRyba }}</button>
+  <button type="button" data-oz-uklad="brzeg" aria-pressed="false">{{ s.oz.ukladBrzeg }}</button>
+</p>
+<p id="ozPerla" class="note" aria-live="polite"></p>
+</div>
