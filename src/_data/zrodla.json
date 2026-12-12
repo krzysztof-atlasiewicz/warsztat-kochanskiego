@@ -15,6 +15,18 @@
     "uwaga": "Skan rocznika 1685. Odnośnik otwiera się na stronie 394. Egzemplarz ma odnotowany błąd paginacji w dalszej części tomu, więc otwarcie trzeba sprawdzić wzrokowo przed powołaniem się na konkretną stronę.",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/394/mode/2up"
   },
+  "fuks-2011-cyclometricae": {
+    "autor": "Henryk Fukś",
+    "tytul": "Observationes Cyclometricae by Adam Adamandy Kochański — Latin text with annotated English translation",
+    "w": "arXiv",
+    "rok": 2011,
+    "strony": "przyp. 6–10 do tablicy ze s. 395",
+    "instytucja": "arXiv",
+    "url": "https://arxiv.org/abs/1106.1808",
+    "licencja": "serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 12 XII 2026 w wersji HTML preprintu. Przypisy 7 i 8: genitory 5448 i 5449 w druku to błąd, powinno być 5548 i 5549. Przypis 9: cc to skrócona postać Cc (71 ad 22 3/5 = 355 ad 113). Ta sama praca weszła do zbioru z 2015 roku (fuks-2015)."
+  },
   "fuks-2015": {
     "autor": "Henryk Fukś",
     "tytul": "Three mathematical papers of Adam Adamandy Kochański — annotated English translation",

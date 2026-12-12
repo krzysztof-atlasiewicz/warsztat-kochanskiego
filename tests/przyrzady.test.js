@@ -345,7 +345,8 @@ describe.skipIf(!zbudowane)("oznaczenia i zakładki", () => {
   // Teraz dopełniamy wyłącznie niedobór potrzebny, by bieżące przewinięcie
   // zostało w mocy — a przy widoku od góry nie dopełniamy wcale.
   const scenaZakladek = async (ustaw) => {
-    document.body.innerHTML = readFileSync(STRONY[0], "utf8")
+    // Strona z trzema kartami; cyrkiel ma od cyklu 149 cztery (doszły „Ułamki π”).
+    document.body.innerHTML = readFileSync("_site/pl/szyfr/index.html", "utf8")
       .replace(/[\s\S]*<body[^>]*>/, "").replace(/<\/body>[\s\S]*/, "");
     // jsdom nie liczy układu, więc wymiary podstawiamy sami
     const karty = [...document.querySelectorAll('[role="tabpanel"]')];

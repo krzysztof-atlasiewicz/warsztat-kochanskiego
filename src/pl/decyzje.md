@@ -1053,3 +1053,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - „Na lekcję” ma dziesięć kart.
 
 **Skutek:** nowe źródła acta-1696-merkury i espenak-merkury; pasek przyrządów ma jedenaście pozycji (pięć w rzędzie przy średniej szerokości).
+
+## 2026-12-12 — Cykl 149: Ułamki π w Cyrklu
+
+**Kontekst:** trzecia pozycja kolejności prac po przeglądzie. Na stronie 395 rozprawy z 1685 roku Kochański drukuje tablicę coraz dokładniejszych stosunków obwodu do średnicy, ułożoną w cztery poziomy (I, V, X, XV), z liczbami, które nazywa „genitores”. Na stronie 396 zapowiada wykład metody w „Cogitata & Inventa Polymathematica”, a wynik sprawdza z liczbami Ludolfa van Ceulena i Grienbergera.
+
+**Decyzja:**
+- Nowa zakładka „Ułamki π” w przyrządzie Cyrkiel (/pl/cyrkiel/, /en/compass/): wybór poziomu, suwak mnożnika, wartość ułamka, błąd względem π, informacja, czy ułamek jest za duży czy za mały, i liczba zgodnych cyfr.
+- Regułę budowy (nowy stosunek = mnożnik × poprzedni stosunek za duży + 3 ad 1) przedstawiamy jako nasze odczytanie tablicy, z oznaczeniem na stronie. Test sprawdza, że odtwarza ona wszystkie wydrukowane pary.
+- Na poziomie X druk podaje mnożniki 5448 i 5449, a stosunki obok nich wymagają 5548 i 5549. Zgadza się to z przypisami 7–8 przekładu Fuksia; na stronie opisujemy to jako błąd druku i podajemy źródło.
+- Układ przyrządu dopuszcza dodatkowe zakładki (pole kartyDodatkowe w nagłówku strony).
+
+**Skutek:** nowe źródło fuks-2011-cyclometricae; test zakładek sprawdza teraz stronę Szyfru, bo Cyrkiel ma cztery panele.

@@ -9,6 +9,9 @@ layout: layouts/base.njk
   </p>
   <div class="zakladki" role="tablist" aria-label="{{ z.opis }}">
     <button type="button" role="tab" id="z-przyrzad" aria-controls="k-przyrzad" aria-selected="true">{{ z[kartaPierwsza] if kartaPierwsza else z.przyrzad }}</button>
+    {%- for k in kartyDodatkowe %}
+    <button type="button" role="tab" id="z-{{ k }}" aria-controls="k-{{ k }}" aria-selected="false">{{ z[k] }}</button>
+    {%- endfor %}
     <button type="button" role="tab" id="z-wiemy" aria-controls="k-wiemy" aria-selected="false">{{ z.wiemy }}</button>
     {%- if modele3d %}
     <button type="button" role="tab" id="z-modele" aria-controls="k-modele" aria-selected="false">{{ z.modele }}</button>
