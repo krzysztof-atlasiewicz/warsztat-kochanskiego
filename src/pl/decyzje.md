@@ -1159,3 +1159,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja:** kierownik projektu przejrzał je i zatwierdził. Twierdzenia w nich mają przypisy w tekście strony w zakładce „Skąd to wiemy”.
 
 **Skutek:** wpisy w sprawdz/pokrycie-przejrzane.json; kontrola pokrycia nie zgłasza ostrzeżeń.
+
+## 2026-12-13 — Cykl 158: Leibniz o dwóch równiach (1685)
+
+**Kontekst:** po przeglądzie została do przeczytania odpowiedź podpisana G. G. L. w listopadowym zeszycie „Acta Eruditorum” z 1685 roku (s. 501–505), wskazana w agendzie A19. Kierownik projektu wybrał tę pracę.
+
+**Decyzja:**
+- Tekst przeczytany w warstwie tekstowej skanu; liczby ze s. 504 i tytuł ze s. 501 porównane z obrazami stron.
+- Na stronie Dwie równie (PL/EN) nowy akapit: dowód prawa równi przez wspólny środek ciężkości, odwołanie do Kochańskiego, „reguła alternatywnych” (połowa z każdej z dwóch przyczyn nacisku), liczby 3/5 i 2/5 oraz 10/13 i 3/13, metoda nazwana tymczasową i „poniekąd metafizyczną”.
+- Inicjały G. G. L. odczytujemy jako Leibniza, bo brulion o tym samym tytule jest w jego spuściźnie; nie twierdzimy, że to on napisał uwagę z 7 października 1684 roku.
+- Przyrząd liczy czwarty rachunek jego wzorem; test pilnuje liczb ze s. 504 i przypadków granicznych.
+
+**Skutek:** nowe źródło acta-1685-leibniz; A19 zostaje otwarta z ustaleniem, że druk z 1685 roku jej nie rozstrzyga.

@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { rachunki, katZBokow, CIEZAR } from "../src/assets/js/modules/rownie.js";
 
-describe("Dwie równie: trzy rachunki kuli między prostopadłymi równiami", () => {
+describe("Dwie równie: cztery rachunki kuli między prostopadłymi równiami", () => {
   const r = rachunki(katZBokow(3, 5));
 
   it("Kochański dla 3–4–5 i 12 uncji: 8 2/5 złamanej i 3 3/5 odłożonej (s. 265)", () => {
@@ -16,6 +16,20 @@ describe("Dwie równie: trzy rachunki kuli między prostopadłymi równiami", ()
     expect(r.autor.razem).toBeCloseTo(12 * 7 / 5, 10);
   });
 
+  it("G. G. L. (XI 1685, s. 504): 3/5 i 2/5 przy 3–4–5, 10/13 i 3/13 przy 5–12–13", () => {
+    expect(r.leibniz.naXC).toBeCloseTo(12 * 3 / 5, 10);
+    expect(r.leibniz.naZC).toBeCloseTo(12 * 2 / 5, 10);
+    const q = rachunki(katZBokow(5, 13));
+    expect(q.leibniz.naXC).toBeCloseTo(12 * 10 / 13, 10);
+    expect(q.leibniz.naZC).toBeCloseTo(12 * 3 / 13, 10);
+    // przypadki graniczne z s. 504: XC poziome bierze cały ciężar, przy 45° po połowie
+    const z = rachunki(0);
+    expect(z.leibniz.naXC).toBeCloseTo(12, 10);
+    expect(z.leibniz.naZC).toBeCloseTo(0, 10);
+    const p = rachunki(Math.PI / 4);
+    expect(p.leibniz.naXC).toBeCloseTo(6, 10);
+  });
+
   it("dziś: naciski 9,6 i 7,2 uncji, jako wektory dokładnie ciężar kuli", () => {
     expect(r.dzis.naXC).toBeCloseTo(9.6, 10);
     expect(r.dzis.naZC).toBeCloseTo(7.2, 10);
@@ -26,6 +40,7 @@ describe("Dwie równie: trzy rachunki kuli między prostopadłymi równiami", ()
     for (let st = 1; st < 90; st += 1) {
       const q = rachunki(st * Math.PI / 180);
       expect(q.kochanski.razem).toBeCloseTo(CIEZAR, 10);
+      expect(q.leibniz.razem).toBeCloseTo(CIEZAR, 10);
       expect(q.dzis.liczby).toBeGreaterThanOrEqual(CIEZAR);
       expect(q.dzis.wektory).toBeCloseTo(CIEZAR, 10);
       // Ładunki autora z Lukki to dzisiejsze naciski przypisane równiom na krzyż.

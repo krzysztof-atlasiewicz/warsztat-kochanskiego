@@ -1,5 +1,5 @@
 // Przyrząd „Dwie równie”: kula leżąca między dwiema prostopadłymi równiami
-// i trzy sposoby rozliczenia jej ciężaru.
+// i cztery sposoby rozliczenia jej ciężaru.
 //
 // Źródła: „Acta Eruditorum” XI 1684, s. 511–513 (autor podpisany J. F. V.
 // z Lukki) i VI 1685, s. 262–265 (odpowiedź Kochańskiego). Litery jak na
@@ -15,6 +15,12 @@
 //    „złamaną” (fracta) W·sin i „odłożoną” (deposita) W·(1 − sin); obie
 //    równie liczy razem, więc całość to dwa ciężary i dzieli przez dwa.
 //    Dla 3–4–5 i 12 uncji: 8 2/5 i 3 3/5, razem 12 (s. 264–265).
+//  • G. G. L. (Leibniz), XI 1685, s. 501–505: na każdą równię działają dwie
+//    przyczyny nacisku, „podtrzymanie” W·(1 − sin własnej równi) i „przejęcie”
+//    W·sin drugiej równi. Razem dałyby dwa ciężary, więc stosuje „regułę
+//    alternatywnych” i bierze połowę każdej: na XC W·((1 − sinA) + sinB)/2,
+//    na ZC W·((1 − sinB) + sinA)/2. Dla 3–4–5: 3/5 i 2/5, dla 5–12–13: 10/13
+//    i 3/13 ciężaru (s. 504).
 //  • Dziś: nacisk na XC jest prostopadły do XC i wynosi W·cosA = W·sinB,
 //    nacisk na CZ W·sinA. Jako liczby dają więcej niż W, jako wektory dokładnie W.
 
@@ -29,9 +35,11 @@ export function rachunki(katA, W = CIEZAR) {
     deposita: W * ((1 - sA) + (1 - sB)) / 2
   };
   kochanski.razem = kochanski.fracta + kochanski.deposita;
+  const leibniz = { naXC: W * ((1 - sA) + sB) / 2, naZC: W * ((1 - sB) + sA) / 2 };
+  leibniz.razem = leibniz.naXC + leibniz.naZC;
   const nXC = W * sB, nZC = W * sA;
   const dzis = { naXC: nXC, naZC: nZC, liczby: nXC + nZC, wektory: Math.hypot(nXC, nZC) };
-  return { autor, kochanski, dzis };
+  return { autor, kochanski, leibniz, dzis };
 }
 
 // Kąt nachylenia równi XC dla trójkąta o wysokości h i przeciwprostokątnej p.
@@ -113,6 +121,9 @@ export default function init(root) {
     $("rwKochFracta").textContent = liczba(r.kochanski.fracta);
     $("rwKochDeposita").textContent = liczba(r.kochanski.deposita);
     $("rwKochRazem").textContent = liczba(r.kochanski.razem);
+    $("rwLeibXC").textContent = liczba(r.leibniz.naXC);
+    $("rwLeibZC").textContent = liczba(r.leibniz.naZC);
+    $("rwLeibRazem").textContent = liczba(r.leibniz.razem);
     $("rwDzisXC").textContent = liczba(r.dzis.naXC);
     $("rwDzisZC").textContent = liczba(r.dzis.naZC);
     $("rwDzisLiczby").textContent = liczba(r.dzis.liczby);
