@@ -1017,3 +1017,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Licencja zdjęcia z Wolfenbüttel podaje dokładnie zakres odpowiedzi biblioteki: wymienia ona wprost obrazy z Wolfenbütteler Digitale Bibliothek, samego zdjęcia z wystawy nie nazywa.
 
 **Skutek:** strony i rejestr mówią to samo; geometria modelu 3D bez zmian.
+
+## 2026-12-12 — Cykl 146: Solski i zegar wilanowski, ostrożniej
+
+**Kontekst:** kierownik projektu przekazał kwerendę zewnętrzną „Solski a zegar słoneczny w Wilanowie — krytyczna weryfikacja techniczna”. Strona Gnomon mówiła, że chronologia budzi wątpliwość, bo druk Solskiego pochodzi z 1686 roku, a zegar z około 1684. Ta sama strona podaje jednak za kartą muzeum datowanie na około 1686, więc argument z dat był sprzeczny z naszym własnym tekstem.
+
+**Decyzja:** zdanie o chronologii zastąpione stwierdzeniem, że daty niczego nie przesądzają. Dopisane, że Fijałkowski odsyła tu do Targosz 1991, s. 354, a nie do dokumentu z epoki, i że karta muzeum wymienia Solskiego ze znakiem zapytania. Za kwerendą, z wyraźnym zastrzeżeniem, że sami tego nie czytaliśmy: rycina Solskiego łączy godziny włoskie i babilońskie na jednej tarczy dla 52°, a Wilanów ma trzy osobne tarcze; ten sam repertuar opisywali Clavius (1581) i Schott, więc podobieństwo świadczy o wiedzy Solskiego, nie o autorstwie. Ustalenie w A8.
+
+**Skutek:** hipoteza o Solskim zostaje na stronie jako możliwa, bez argumentu z dat i z jaśniejszym rodowodem.
