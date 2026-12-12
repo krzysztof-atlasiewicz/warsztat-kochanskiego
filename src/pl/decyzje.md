@@ -1151,3 +1151,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Temat nazywa to, o czym list mówi, bez oceny. List z 29 maja 1697 roku wspomina też własny sposób mnożenia Kochańskiego, niezależny od pałeczek Napiera; zapisujemy go tylko jako temat.
 
 **Skutek:** dane w src/_data/listy.json; bez tematu pięć listów zamiast szesnastu.
+
+## 2026-12-12 — Cykl 157: przejrzane napisy strony Maszyna rachunkowa
+
+**Kontekst:** kontrola pokrycia źródłami oznaczyła siedem napisów strony Maszyna rachunkowa w obu językach: opis dla czytników ekranu, wstępy czterech części i nagłówek kolumny tablicy.
+
+**Decyzja:** kierownik projektu przejrzał je i zatwierdził. Twierdzenia w nich mają przypisy w tekście strony w zakładce „Skąd to wiemy”.
+
+**Skutek:** wpisy w sprawdz/pokrycie-przejrzane.json; kontrola pokrycia nie zgłasza ostrzeżeń.
