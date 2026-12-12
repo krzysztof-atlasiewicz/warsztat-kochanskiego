@@ -224,12 +224,25 @@
     "w": "Akademie-Ausgabe",
     "rok": 1990,
     "tom": "I,12",
-    "strony": "N. 352, s. 547–554: list Kochańskiego z Teplic z 18 kwietnia 1696; o ruchu wiecznym s. 549–552",
+    "strony": "N. 138, 271, 305, 335, 352, 383, 451: listy z lat 1695–1696 (o maszynie rachunkowej s. 184, 412, 470, 519, 553–554, 591, 702); N. 352, s. 547–554: list Kochańskiego z Teplic z 18 kwietnia 1696; o ruchu wiecznym s. 549–552",
     "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
     "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI12.pdf",
     "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
     "frazy": [],
     "uwaga": "Pełny tom w otwartym repozytorium. Cytaty wzięto z warstwy tekstowej pliku: s. 549, w. 6 (zapowiedź rozważań), s. 551, w. 14–16 (wieczny spoczynek), s. 551, w. 23 i 27–28 (własna maszyna, opis zatrzymany), s. 552, w. 1–4 (budowa z mechanikiem z Polski). Wydanie odtwarza też trzy rysunki z autografu (LBr. 487, k. 46)."
+  },
+  "aa-i-11": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 11",
+    "w": "Akademie-Ausgabe",
+    "rok": 1982,
+    "tom": "I,11",
+    "strony": "N. 402, s. 582–585: list Leibniza z 16/26 lipca 1695 (o maszynie s. 583); N. 429, s. 620–622: list Kochańskiego z 8/18 sierpnia 1695 (o maszynie s. 621)",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI11.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom w otwartym repozytorium (wydanie drukowane 1982). Cytaty wzięto z warstwy tekstowej pliku."
   },
   "acta-1692-solski": {
     "autor": "recenzja bez podpisu",
@@ -1028,5 +1041,17 @@
     "licencja": "domena publiczna",
     "frazy": [],
     "uwaga": "Maska lądów globu w modelu 3D na stronie Merkurego, siatka 0,5°, bez granic państw. Ten sam zbiór, przez pakiet world-atlas 2.0.2 (licencja ISC), daje lądy globu w modelach 3D na stronie Obrotu Ziemi."
+  },
+  "napier-1617": {
+    "autor": "John Napier",
+    "tytul": "Rabdologiae, seu numerationis per virgulas libri duo: cum appendice de expeditissimo multiplicationis promptuario",
+    "w": null,
+    "rok": 1617,
+    "strony": "księga I: pałeczki i mnożenie",
+    "instytucja": "Smithsonian Libraries / Internet Archive",
+    "url": "https://archive.org/details/rabdologiaseunu00napi",
+    "licencja": "domena publiczna (druk z 1617 roku)",
+    "frazy": [],
+    "uwaga": "Edynburg 1617. Zasadę pałeczek opisujemy ogólnie; stron druku nie kolacjonowaliśmy."
   }
 }
