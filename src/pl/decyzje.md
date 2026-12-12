@@ -1078,3 +1078,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wzmianka Honolda z 1721 roku czeka, aż sprawdzimy stronę 16 na skanie.
 
 **Skutek:** nowe źródła jpl-de406 i natural-earth.
+
+## 2026-12-12 — Cykl 151: jedenasty przyrząd „Dwie równie” (1685)
+
+**Kontekst:** czwarta pozycja kolejności prac po przeglądzie. Kierownik projektu wybrał zakres „trzy rachunki i obrót równi”. Źródłem jest odpowiedź Kochańskiego w „Acta Eruditorum” z czerwca 1685 roku (s. 262–265) na broszurę autora podpisanego J. F. V. z Lukki, przedrukowaną w listopadzie 1684 roku (s. 511–514).
+
+**Decyzja:**
+- Nowa strona /pl/dwie-rownie/ i /en/two-planes/, rok 1685 na osi przed Cyrklem (czerwiec przed lipcem). Kula 12 uncji między prostopadłymi równiami, suwak nachylenia, trójkąty 3–4–5 i 5–12–13 z druku, pytanie „ile razem pokażą wagi”, strzałki sił i trzy rachunki obok siebie: autora z Lukki, Kochańskiego i dzisiejszy.
+- Rachunek Kochańskiego dla innych kątów liczymy jego regułą i oznaczamy to jako nasze uogólnienie. Nie przypisujemy mu dzisiejszego ujęcia wektorowego; piszemy wprost, że jego suma równa się ciężarowi z samej budowy rachunku.
+- Przy czytaniu rocznika 1684 wyszła uwaga anonimowego uczonego z 7 października (s. 514), która trafnie każe nie dodawać momentów z dwóch równi. Opisujemy ją; autorstwo zostaje otwarte.
+- Nowe pozycje agendy: A18 (kim był J. F. V. z Lukki) i A19 (kto napisał uwagę z 7 października; trop: brulion Leibniza w Akademie-Ausgabe VIII,4).
+
+**Skutek:** nowe źródła acta-1684-specimen i acta-1685-rownie; pasek przyrządów ma dwanaście pozycji (sześć w rzędzie przy średniej szerokości); Cyrkiel, Kwadraty, Miary i Merkury przesunięte o jedno miejsce w kolejności.

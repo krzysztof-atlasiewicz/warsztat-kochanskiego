@@ -1,0 +1,43 @@
+{% set s = i18n[jezyk] %}
+<div class="rw" data-rw='{{ s.rw | dump }}'>
+<p class="dim">{{ s.rw.wstep }}</p>
+<div class="stage">
+<svg id="rwRys" class="duza" viewBox="20 40 560 290" preserveAspectRatio="xMidYMid meet" role="img" aria-describedby="o-rownie">
+<desc id="o-rownie">{{ s.rw.opis }}</desc>
+</svg>
+</div>
+<div class="row kw-wybor" role="group" aria-label="{{ s.rw.trojkaty }}">
+  <button type="button" data-rw-trojkat="3,5" aria-pressed="true">{{ s.rw.t345 }}</button>
+  <button type="button" data-rw-trojkat="5,13" aria-pressed="false">{{ s.rw.t51213 }}</button>
+  <button type="button" data-rw-trojkat="1,1.4142135623730951" aria-pressed="false">{{ s.rw.t45 }}</button>
+</div>
+<div class="ctl"><label for="rwKat">{{ s.rw.kat }}</label><input type="range" id="rwKat" min="5" max="85" step="0.5" value="36.87"><output id="rwKatA" for="rwKat">—</output></div>
+<p class="dim">{{ s.rw.drugiKat }} <span id="rwKatB">—</span></p>
+<p><strong>{{ s.rw.pytanie }}</strong></p>
+<p class="row kw-wybor" role="group" aria-label="{{ s.rw.pytanie }}">
+  <button type="button" data-rw-odp="mniej" aria-pressed="false">{{ s.rw.mniej }}</button>
+  <button type="button" data-rw-odp="rowno" aria-pressed="false">{{ s.rw.rowno }}</button>
+  <button type="button" data-rw-odp="wiecej" aria-pressed="false">{{ s.rw.wiecej }}</button>
+  <button type="button" id="rwSily" aria-pressed="false">{{ s.rw.sily }}</button>
+</p>
+<p id="rwStan" class="note" aria-live="polite"></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.rw.wagaXC }}</dt><dd id="rwWagaXC">—</dd></div>
+<div><dt>{{ s.rw.wagaZC }}</dt><dd id="rwWagaZC">—</dd></div>
+<div><dt>{{ s.rw.wagiRazem }}</dt><dd id="rwWagiRazem">—</dd></div>
+</dl>
+<div id="rwTabela" hidden>
+<h3>{{ s.rw.trzyRachunki }}</h3>
+<div class="przewijalna" tabindex="0" role="region" aria-label="{{ s.rw.trzyRachunki }}">
+<table class="rw-tabela">
+<thead><tr><th scope="col">{{ s.rw.kto }}</th><th scope="col">{{ s.rw.co }}</th><th scope="col">{{ s.rw.razemKol }}</th></tr></thead>
+<tbody>
+<tr><th scope="row">{{ s.rw.autor }}</th><td>{{ s.rw.autorCo | safe }}</td><td><span id="rwAutorRazem">—</span> · {{ s.rw.autorWniosek }}</td></tr>
+<tr><th scope="row">{{ s.rw.kochanski }}</th><td>{{ s.rw.kochCo | safe }}</td><td><span id="rwKochRazem">—</span> · {{ s.rw.kochWniosek }}</td></tr>
+<tr><th scope="row">{{ s.rw.dzis }}</th><td>{{ s.rw.dzisCo | safe }}</td><td><span id="rwDzisLiczby">—</span> · {{ s.rw.dzisWniosek | safe }}</td></tr>
+</tbody>
+</table>
+</div>
+<p id="rwDruk" class="note" hidden>{{ s.rw.druk }}</p>
+</div>
+</div>

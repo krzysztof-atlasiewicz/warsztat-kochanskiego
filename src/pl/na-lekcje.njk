@@ -7,7 +7,7 @@ tylkoJeden: true
 permalink: /pl/na-lekcje/
 ---
 <h1>Na lekcję</h1>
-<p>Dziesięć kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
+<p>Jedenaście kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
 <p>Przyrządy działają bez instalacji i bez kont, a bez skryptu zostają czytelnym tekstem ze wzorami. Serwis nie zbiera żadnych danych uczniów.</p>
 
 <article class="karta-lekcji" id="cyrkiel">
@@ -206,6 +206,28 @@ permalink: /pl/na-lekcje/
 <p><a href="/pl/miary/">Otwórz Miary uniwersalne</a></p>
 <p class="osadzenie-kod"><label for="kod-miary">Kod osadzenia</label>
 <textarea id="kod-miary" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/miary/osadzenie/" title="Miary uniwersalne, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="rownie">
+<h2>Dwie równie: co się dodaje, a co nie</h2>
+<p class="lekcja-meta">Fizyka, matematyka · równia pochyła, rozkład sił, wektory · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń sprawdza, że naciski kuli na dwie równie nie dodają się jak zwykłe liczby, i porównuje trzy rachunki tej samej kuli: autora z Lukki z 1684 roku, Kochańskiego z 1685 roku i dzisiejszy. Odpowiedź Kochańskiego ogłosiły „Acta Eruditorum” {% zrodlo "acta-1685-rownie", "„Acta Eruditorum” 1685, s. 262–265" %}.</p>
+<ol class="zadania">
+<li>Wybierz w przyrządzie trójkąt 3–4–5. Ile pokazuje każda waga i ile obie razem? Czy to więcej, czy mniej niż 12 uncji, które waży kula?</li>
+<li>Policz rachunkiem Kochańskiego część „złamaną” i „odłożoną” dla tej samej kuli. Ile wychodzi razem? Czy wyjdzie tyle samo przy innym kącie i dlaczego?</li>
+<li>Ustaw obie równie po 45°. Ile pokazuje każda waga? Przy jakim ustawieniu wagi razem pokazałyby dokładnie 12 uncji?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Waga pod równią XC pokazuje 9,6 uncji, pod równią CZ 7,2 uncji, razem 16,8 uncji, czyli więcej niż waży kula. Każda waga mierzy nacisk prostopadły do swojej równi; dwa naciski pod kątem prostym składają się w ciężar kuli jak boki prostokąta w przekątną: 9,6 do kwadratu plus 7,2 do kwadratu daje 144, czyli 12 do kwadratu. Liczby pochodzą z naszego rachunku.</li>
+<li>Część złamana: 12 · (3/5 + 4/5) / 2 = 8 2/5 uncji, odłożona: 12 · (2/5 + 1/5) / 2 = 3 3/5 uncji, razem 12, tak jak w druku na s. 265. Przy każdym kącie wyjdzie 12, bo część odłożona to z definicji reszta ciężaru. Dlatego jego rachunek obronił prawo równi, ale nie opisuje sił, które dziś mierzymy wagą.</li>
+<li>Każda waga pokazuje około 8,49 uncji, razem około 16,97, najwięcej ze wszystkich ustawień. Dokładnie 12 uncji wagi pokażą tylko wtedy, gdy jedna równia leży poziomo: kula spoczywa wtedy cała na niej, a druga, pionowa, nic nie dźwiga.</li>
+</ol>
+</details>
+<p><a href="/pl/dwie-rownie/">Otwórz Dwie równie</a></p>
+<p class="osadzenie-kod"><label for="kod-rownie">Kod osadzenia</label>
+<textarea id="kod-rownie" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/dwie-rownie/osadzenie/" title="Dwie równie, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
 </article>
 
 <article class="karta-lekcji" id="merkury">

@@ -1,0 +1,48 @@
+import { describe, it, expect } from "vitest";
+import { rachunki, katZBokow, CIEZAR } from "../src/assets/js/modules/rownie.js";
+
+describe("Dwie równie: trzy rachunki kuli między prostopadłymi równiami", () => {
+  const r = rachunki(katZBokow(3, 5));
+
+  it("Kochański dla 3–4–5 i 12 uncji: 8 2/5 złamanej i 3 3/5 odłożonej (s. 265)", () => {
+    expect(r.kochanski.fracta).toBeCloseTo(8 + 2 / 5, 10);
+    expect(r.kochanski.deposita).toBeCloseTo(3 + 3 / 5, 10);
+    expect(r.kochanski.razem).toBeCloseTo(CIEZAR, 10);
+  });
+
+  it("autor z Lukki dostaje 3/5 i 4/5 ciężaru, razem 7/5 (1684, s. 513)", () => {
+    expect(r.autor.naXC).toBeCloseTo(12 * 3 / 5, 10);
+    expect(r.autor.naZC).toBeCloseTo(12 * 4 / 5, 10);
+    expect(r.autor.razem).toBeCloseTo(12 * 7 / 5, 10);
+  });
+
+  it("dziś: naciski 9,6 i 7,2 uncji, jako wektory dokładnie ciężar kuli", () => {
+    expect(r.dzis.naXC).toBeCloseTo(9.6, 10);
+    expect(r.dzis.naZC).toBeCloseTo(7.2, 10);
+    expect(r.dzis.wektory).toBeCloseTo(CIEZAR, 10);
+  });
+
+  it("przy każdym kącie suma Kochańskiego to ciężar, a suma nacisków co najmniej ciężar", () => {
+    for (let st = 1; st < 90; st += 1) {
+      const q = rachunki(st * Math.PI / 180);
+      expect(q.kochanski.razem).toBeCloseTo(CIEZAR, 10);
+      expect(q.dzis.liczby).toBeGreaterThanOrEqual(CIEZAR);
+      expect(q.dzis.wektory).toBeCloseTo(CIEZAR, 10);
+      // Ładunki autora z Lukki to dzisiejsze naciski przypisane równiom na krzyż.
+      expect(q.autor.naXC).toBeCloseTo(q.dzis.naZC, 10);
+    }
+  });
+});
+
+describe("karta Na lekcję do Dwóch równi", () => {
+  it("odpowiedzi zgadzają się z modelem", async () => {
+    const { readFileSync } = await import("node:fs");
+    const karta = readFileSync("src/pl/na-lekcje.njk", "utf8").split('id="rownie"')[1].split("</article>")[0];
+    const r = rachunki(katZBokow(3, 5)), s = rachunki(Math.PI / 4);
+    const pl = (x, n) => x.toFixed(n).replace(".", ",");
+    expect(karta).toContain(`${pl(r.dzis.naXC, 1)} uncji`);
+    expect(karta).toContain(`${pl(r.dzis.liczby, 1)} uncji`);
+    expect(karta).toContain(pl(s.dzis.naXC, 2));
+    expect(karta).toContain(pl(s.dzis.liczby, 2));
+  });
+});
