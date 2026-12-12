@@ -642,6 +642,42 @@
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6f3973ad6a68": {
+      "akapit": "Przyrząd ma trzy części. W pierwszej armata stoi pionowo na ",
+      "plik": "src/pl/obrot.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "936f5382566c": {
+      "akapit": "The instrument has three parts. In the first a cannon stands",
+      "plik": "src/en/earth-rotation.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "0b292952dbf3": {
+      "akapit": "Dzisiejszy rachunek bez oporu powietrza daje {m} m na zachód",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "8b17f1d38685": {
+      "akapit": "Wyjaśnienie z 1685 roku: górne powietrze, rzadsze i lżejsze,",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "7eeb8062edbc": {
+      "akapit": "Today’s calculation without air resistance gives {m} m to th",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "2ed014257c42": {
+      "akapit": "The explanation of 1685: the upper air, thinner and lighter,",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
     }
   }
 }
