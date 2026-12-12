@@ -1140,3 +1140,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Łańcuch dziewięciu listów i słownik zasłon z 18 IV 1696 w tabelach; list z 1692 roku idzie do agendy jako A22.
 
 **Skutek:** pasek przyrządów ma piętnaście pozycji (pięć kolumn przy średniej szerokości); czternaście kart Na lekcję; nowe źródła aa-i-11 i napier-1617.
+
+## 2026-12-12 — Cykl 156: tematy jedenastu listów
+
+**Kontekst:** po przeglądzie szesnaście listów w części „Listy” nie miało tematu, bo temat dopisujemy dopiero po lekturze samego listu. Kierownik projektu wybrał tę pracę jako następną. Tomy I,9, I,11, I,12, I,14 i I,15 Akademie-Ausgabe są w otwartym repozytorium Leibniz-Archiv.
+
+**Decyzja:**
+- Przeczytano jedenaście listów z tych tomów (styczeń 1693 – maj 1698) i dopisano im po jednym do czterech tematów po polsku i angielsku.
+- Pięć listów zostaje bez tematu: dwa z tomu II,1 (1671), jeden z tomu I,8 (1692) i dwa z tomu I,13 (1696–1697). Tych tomów nie ma w otwartym repozytorium.
+- Temat nazywa to, o czym list mówi, bez oceny. List z 29 maja 1697 roku wspomina też własny sposób mnożenia Kochańskiego, niezależny od pałeczek Napiera; zapisujemy go tylko jako temat.
+
+**Skutek:** dane w src/_data/listy.json; bez tematu pięć listów zamiast szesnastu.
