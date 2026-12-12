@@ -1027,6 +1027,6 @@
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "licencja": "domena publiczna",
     "frazy": [],
-    "uwaga": "Maska lądów globu w modelu 3D na stronie Merkurego, siatka 0,5°, bez granic państw."
+    "uwaga": "Maska lądów globu w modelu 3D na stronie Merkurego, siatka 0,5°, bez granic państw. Ten sam zbiór, przez pakiet world-atlas 2.0.2 (licencja ISC), daje lądy globu w modelach 3D na stronie Obrotu Ziemi."
   }
 }

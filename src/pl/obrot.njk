@@ -6,6 +6,7 @@ rok: 1685
 kolejnosc: 8
 modul: obrot
 para: obrot
+modele3d: true
 permalink: /pl/obrot-ziemi/
 tagi:
   - { typ: zrodlo, etykieta: ze źródła, opis: "Ze źródła pochodzą: armata długa na 12 stóp ustawiona pionowo na szczycie góry z równiną na zachodzie, żołnierze na linii ku zachodowi, wyjaśnienie przez górne powietrze, zarzut zwolennika Ptolemeusza, ryba z perłą i jej liczby oraz relacje o trzęsieniach ziemi i ognistych kulach. Wszystko z listu Kochańskiego w „Acta Eruditorum” z lipca 1685 roku. Odnośniki są w zakładce „Skąd to wiemy”." }
@@ -47,6 +48,11 @@ rownowaznik: "<p>Przyrząd ma trzy części. W pierwszej armata stoi pionowo na 
 <p class="note uwaga">Rysunki, animacja, prędkość kuli, szerokość geograficzna, prędkość rzeki i dzisiejszy rachunek są nasze; list nie ma ryciny. Kochański nie podaje, o ile kula miałaby spaść na zachód, więc dla jego wyjaśnienia i dla zarzutu ptolemejskiego pokazujemy tylko kierunek. Dziś odchylenie liczy się z ruchu na obracającej się Ziemi: kula wylatuje z prędkością gruntu skierowaną na wschód, a w górze obiega oś Ziemi po większym okręgu i zostaje w tyle. Bez oporu powietrza wychodzi kilka metrów na zachód, przy 200 metrach na sekundę na szerokości 52 stopni około 5 metrów. Opór powietrza skraca lot i zmienia ten wynik; pomijamy go. Kierunek Kochańskiego zgadza się więc z dzisiejszym, ale przyczyna jest inna niż wiatr górnego powietrza, a, jak przyznał sam, wynik na zachód nie odróżnia obracającej się Ziemi od obracającego się nieba. Kierunek drgań przy trzęsieniu ziemi dziś wiąże się z położeniem ogniska i budową gruntu, nie z obrotem Ziemi.</p>
 <p class="dim">Polski przekład cytatów i streszczenie są nasze. Tekst czytano w warstwie tekstowej skanu; daty z s. 318 i 319 oraz liczby z s. 324 porównano z obrazami stron. Godziny florenckiego wstrząsu nie podajemy, bo na skanie jest nieczytelna.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/obrot3d.njk" %}
+<p class="note uwaga">Modele są nasze, wykonane w 2026 roku i budowane w przeglądarce. Ze źródła pochodzą tylko: armata długa na 12 stóp ustawiona pionowo na szczycie góry z równiną na zachodzie, żołnierze na linii ku zachodowi, wyjaśnienie przez górne powietrze, zarzut zwolennika Ptolemeusza oraz ryba, perła, 10 łokci głębokości, rzuty na 9 i 20 łokci i przykład 2 łokci {% zrodlo "acta-1685-obrot", "„Acta Eruditorum” 1685, s. 323–326" %}. Krajobraz, postacie, ubrania, tory, przyspieszenie obrotu, łokieć 0,586 m, prąd 0,8 m/s i powiększona perła są naszymi założeniami. Lądy na globie według Natural Earth {% zrodlo "natural-earth", "Natural Earth 1:110 m" %}.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

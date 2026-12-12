@@ -678,6 +678,102 @@
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "582dedf24441": {
+      "akapit": "Przyrząd ma cztery części. W pierwszej czytelnik zgaduje sze",
+      "plik": "src/pl/chiny.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "e0ae653d3402": {
+      "akapit": "The instrument has four parts. In the first the reader guess",
+      "plik": "src/en/questions-about-china.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b40d76e607f3": {
+      "akapit": "Kochański wysłał pytania dla Joachima Bouveta, misjonarza, k",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "9a75c14343b5": {
+      "akapit": "Kochański w czerwcu 1698",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6d5a83aacb8c": {
+      "akapit": "Kronika chińska podaje zaćmienie Słońca w 28. roku 46. cyklu",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "78aa799d808b": {
+      "akapit": "73 cykle po 60 lat to {a} lat; ostatni z nich kończy się w r",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "ddda1ac3da85": {
+      "akapit": "Odejmując 1683, dostajemy {b} lat od początku rachuby do nar",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "6c3fc7d35efc": {
+      "akapit": "Kochański sent his questions for Joachim Bouvet, a missionar",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "f139428c87bd": {
+      "akapit": "Kochański in June 1698",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1e243438b8e5": {
+      "akapit": "A Chinese chronicle records a solar eclipse in the 28th year",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1661b7182369": {
+      "akapit": "73 cycles of 60 years make {a} years; the last of them ends ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "61208f7c0e79": {
+      "akapit": "Subtracting 1683 gives {b} years from the start of the recko",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "26c1389d1cbc": {
+      "akapit": "Trzy trójwymiarowe sceny do listu z 1685 roku: góra z armatą",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "bfc78b48bcf8": {
+      "akapit": "Trójwymiarowa scena do listu Kochańskiego z 1685 roku. Opis ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "a7d105d255b2": {
+      "akapit": "Three 3D scenes for the 1685 letter: a mountain with an upri",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d028a7918d1d": {
+      "akapit": "A 3D scene for Kochański's letter of 1685. The text of each ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
     }
   }
 }
