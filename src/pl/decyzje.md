@@ -1025,3 +1025,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja:** zdanie o chronologii zastąpione stwierdzeniem, że daty niczego nie przesądzają. Dopisane, że Fijałkowski odsyła tu do Targosz 1991, s. 354, a nie do dokumentu z epoki, i że karta muzeum wymienia Solskiego ze znakiem zapytania. Za kwerendą, z wyraźnym zastrzeżeniem, że sami tego nie czytaliśmy: rycina Solskiego łączy godziny włoskie i babilońskie na jednej tarczy dla 52°, a Wilanów ma trzy osobne tarcze; ten sam repertuar opisywali Clavius (1581) i Schott, więc podobieństwo świadczy o wiedzy Solskiego, nie o autorstwie. Ustalenie w A8.
 
 **Skutek:** hipoteza o Solskim zostaje na stronie jako możliwa, bez argumentu z dat i z jaśniejszym rodowodem.
+
+## 2026-12-12 — Cykl 147: poprawki po przeglądzie całości
+
+**Kontekst:** kierownik projektu przekazał przegląd tematyczny serwisu po cyklu 146. Wskazał niespójności: strona startowa zapowiada siedem tematów przy dziewięciu przyrządach, „Na lekcję” ma sześć kart z deklaracją pełnego pokrycia, rejestr zmian kończy się na wydaniu 1.0, nota przy wydaniu akademickim mówi, że tomów I,14 i I,16 nie przejrzano, w „Listach” 17 z 38 listów nie ma tematu, a biografia miesza porządek dat i pomija pobyty w Gdańsku.
+
+**Decyzja:**
+- Strona startowa (PL i EN) nie podaje już liczby tematów: „Wybierz przyrząd na osi czasu powyżej i wypróbuj jeden z pomysłów Kochańskiego”.
+- „Na lekcję” ma dziewięć kart. Nowe karty: Dwie średnie (pierwiastki sześcienne z 2 i 3, kąt linijki), Kwadraty magiczne (reguła odejmowania, błędny kwadrat 5×5 z 1686 roku i poprawka Pawlikowskiej) i Miary uniwersalne (długość wahadła z czasu wahnięcia, papiery z tablicy na s. 263). Test sprawdza liczby w odpowiedziach z modelem przyrządów.
+- Rejestr zmian ma wpis „Stan na 12 grudnia 2026”; wpis o wersji 1.0 zostaje bez zmian.
+- Nota przy wydaniu akademickim mówi, że tom I,14 przejrzano w pełnym wydaniu, a spis treści tomu I,16 listów między Kochańskim a Leibnizem nie zawiera.
+- List z 18 kwietnia 1696 roku (I,12, nr 352) dostał temat z omówienia na stronie Perpetuum mobile. Pozostałe szesnaście listów bez tematu czeka na lekturę samych listów: tematu nie dopisujemy ze spisu treści ani z opracowań.
+- Biografia: daty prac wplecione w porządek chronologiczny; dopisane pobyty w Gdańsku w latach 1683–1684 i 1689–1690 według spisu listów Kircha (miejsce pobytu korespondenta) i listu do Heweliusza z 26 stycznia 1684 roku, zakończonego „Plura alia coram”. Że rozmawiali osobiście, mówi list; o czym, nie wiadomo.
+
+**Skutek:** liczby na stronach zgadzają się z menu; nowe źródła kirch-briefverzeichnis i obspm-c1-16-34.

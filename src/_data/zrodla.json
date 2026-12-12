@@ -326,13 +326,13 @@
     "tytul": "Sämtliche Schriften und Briefe, Reihe I i II",
     "w": "Akademie-Ausgabe",
     "rok": "od 1923",
-    "tom": "I,7–I,15; II,1",
+    "tom": "I,7–I,16; II,1",
     "strony": "spisy treści tomów; numer i strona każdego listu w przyrządzie „Listy”",
     "instytucja": "De Gruyter Brill, Leibniz-Archiv Hannover, Leibniz-Forschungsstelle Münster",
     "url": null,
     "licencja": "zależnie od tomu: CC BY-NC 4.0 w repozytorium Leibniz-Archiv, gdzie indziej wszelkie prawa zastrzeżone; serwis tylko odsyła",
     "frazy": [],
-    "uwaga": "Krytyczne wydanie pism i listów Leibniza. Daty, numery i strony listów wzięto ze spisów treści tomów; tekstów samych listów nie czytano. Każdy list w przyrządzie odsyła do spisu treści swojego tomu. Tomów I,14 (maj–grudzień 1697) i I,16 nie przejrzano."
+    "uwaga": "Krytyczne wydanie pism i listów Leibniza. Daty, numery i strony listów wzięto ze spisów treści tomów; tekstów samych listów nie czytano. Każdy list w przyrządzie odsyła do spisu treści swojego tomu. Tom I,14 (maj–grudzień 1697) przejrzano w pełnym wydaniu w repozytorium, osobna pozycja w wykazie. Spis treści tomu I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera."
   },
   "dickstein-1896": {
     "autor": "Samuel Dickstein",
@@ -459,6 +459,30 @@
     "licencja": "dane inwentarza — serwis tylko odsyła",
     "frazy": [],
     "uwaga": "Sprawdzone 8 XII 2026. W uwagach: „Locci Augustyn kompozycja plastyczna, Kochański Adam Adamandy wykreślił założenie zegara, Heweliusz Jan ?”, datowanie ok. 1684. Znak zapytania przy Heweliuszu stoi w rekordzie."
+  },
+  "kirch-briefverzeichnis": {
+    "autor": "Klaus-Dieter Herbst",
+    "tytul": "Briefverzeichnis. Chronologisches Verzeichnis der Briefe von und an Gottfried Kirch",
+    "w": "Gottfried Kirch (1639–1710). Astronom und Kalendermacher, strona edycji korespondencji",
+    "rok": null,
+    "strony": "listy nr 93–552 wymiany z Kochańskim",
+    "instytucja": "gottfried-kirch-edition.de",
+    "url": "https://gottfried-kirch-edition.de/?page_id=73",
+    "licencja": "serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 12 XII 2026. Spis podaje datę listu (przed 1 marca 1700 według kalendarza juliańskiego), korespondenta z miejscem pobytu i numer w wydaniu: K.-D. Herbst, Die Korrespondenz des Astronomen und Kalendermachers Gottfried Kirch (1639–1710), Jena 2006. Przy Kochańskim miejscem jest Warszawa, z wyjątkiem nr 237, 252*, 259 (X 1683 – II 1684) oraz 400, 424*, 425 (IX 1689 – V 1690): Gdańsk. Tekstów listów nie czytaliśmy."
+  },
+  "obspm-c1-16-34": {
+    "autor": "Adam Adamandy Kochański",
+    "tytul": "List do Jana Heweliusza, 26 stycznia 1684",
+    "w": "Correspondance de Johannes Hevelius, t. 16",
+    "rok": 1684,
+    "strony": "C1/16-34, dwie karty, z rysunkiem ołówkiem",
+    "instytucja": "Bibliothèque de l’Observatoire de Paris",
+    "url": "https://bibnum.obspm.fr/ark:/11287/34TCS",
+    "licencja": "skan do użytku niekomercyjnego — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Skan przeczytany 11 i 12 XII 2026. Krótki list bez miejsca: przesyła rysunek tarczy herbowej króla do nowego gwiazdozbioru, prosi o wykaz prowincji i miast pod Strzelcem i Koziorożcem do wiersza i kończy „Plura alia coram”. Brak miejsca i ta formuła wskazują, że pisał na miejscu, w Gdańsku; to nasz wniosek."
   },
   "fijalkowski-nowe-spojrzenie": {
     "autor": "Wojciech Fijałkowski",
