@@ -7,7 +7,7 @@ tylkoJeden: true
 permalink: /pl/na-lekcje/
 ---
 <h1>Na lekcję</h1>
-<p>Sześć kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
+<p>Dziewięć kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
 <p>Przyrządy działają bez instalacji i bez kont, a bez skryptu zostają czytelnym tekstem ze wzorami. Serwis nie zbiera żadnych danych uczniów.</p>
 
 <article class="karta-lekcji" id="cyrkiel">
@@ -140,6 +140,72 @@ permalink: /pl/na-lekcje/
 <p><a href="/pl/perpetuum/">Otwórz Perpetuum mobile</a></p>
 <p class="osadzenie-kod"><label for="kod-perpetuum">Kod osadzenia</label>
 <textarea id="kod-perpetuum" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/perpetuum/osadzenie/" title="Perpetuum mobile, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="srednie">
+<h2>Dwie średnie: podwój objętość sześcianu</h2>
+<p class="lekcja-meta">Matematyka · proporcja ciągła, pierwiastek trzeciego stopnia · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń znajduje dwie średnie w ciągłej proporcji sposobem z 1682 roku, sprawdza, że sześcian zbudowany na jednej z nich ma podwójną objętość, i odróżnia konstrukcję wykonaną ruchem ręki od rachunku. Sposób ogłosił Kochański w „Acta Eruditorum” {% zrodlo "acta-1682-solutio", "„Acta Eruditorum” 1682, s. 235" %}.</p>
+<ol class="zadania">
+<li>Ustaw w przyrządzie stosunek AC do AB równy 2 i obracaj linijkę, aż kursor trafi w stopę pionu. Ile wynosi wtedy AE, jeśli AB = 1? Ile wynosi AD?</li>
+<li>Sprawdź rachunkiem, że sześcian o krawędzi AE ma objętość dwa razy większą niż sześcian o krawędzi AB. Pod jakim kątem do AC stoi wtedy linijka?</li>
+<li>Ustaw stosunek 3. Ile wynosi AE i jaki sześcian teraz otrzymujesz? Dlaczego wynik jest tak dokładny, jak dokładnie przesuniemy linijkę?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>AE ≈ 1,2599 i AD ≈ 1,5874. Cztery odcinki AB, AE, AD, AC stoją w ciągłej proporcji: każdy jest około 1,2599 raza dłuższy od poprzedniego.</li>
+<li><math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,2599</mn><mn>3</mn></msup><mo>≈</mo><mn>2,000</mn></math>, bo AE to pierwiastek trzeciego stopnia z 2. Linijka stoi pod kątem około 37,5° do AC, z warunku <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>cos</mi><mn>3</mn></msup><mi>θ</mi><mo>=</mo><mfrac><mi>AB</mi><mi>AC</mi></mfrac></math>. Ten wzór jest nasz, Kochański go nie podaje.</li>
+<li>AE ≈ 1,4422, czyli pierwiastek trzeciego stopnia z 3, a sześcian na AE ma trzy razy większą objętość. Punkt D znajduje się ruchem ręki, a nie samym cyrklem i linijką, więc każde niedokładne ustawienie linijki przenosi się na wynik.</li>
+</ol>
+</details>
+<p><a href="/pl/dwie-srednie/">Otwórz Dwie średnie</a></p>
+<p class="osadzenie-kod"><label for="kod-srednie">Kod osadzenia</label>
+<textarea id="kod-srednie" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/dwie-srednie/osadzenie/" title="Dwie średnie, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="kwadraty">
+<h2>Kwadraty magiczne: znajdź wadliwą sumę</h2>
+<p class="lekcja-meta">Matematyka · działania na liczbach, sprawdzanie warunków · około 20 minut</p>
+<p><strong>Cel.</strong> Uczeń stosuje regułę odejmowania Kochańskiego, sprawdza kwadrat magiczny wydrukowany w 1686 roku i znajduje w nim błąd. Kwadraty i reguła pochodzą z artykułu w „Acta Eruditorum” {% zrodlo "acta-1686-kwadraty", "„Acta Eruditorum” 1686, s. 391–395" %}.</p>
+<ol class="zadania">
+<li>Kolumna z artykułu zawiera liczby 4, 6, 11, 19, 23. Ustaw je od najmniejszej, odejmij najmniejszą od następnej, resztę od kolejnej i tak do końca. Jaka reszta zostaje?</li>
+<li>Otwórz w przyrządzie kwadrat 5×5 podpisany w druku „Summa ubique est 1686”, w wersji wydrukowanej. Policz sumy wierszy. Które się nie zgadzają?</li>
+<li>Porównaj go z poprawką Zofii Pawlikowskiej z 1969 roku. Ile liczb trzeba było zmienić i czy wiadomo, kto popełnił błąd?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>6 − 4 = 2, 11 − 2 = 9, 19 − 9 = 10, 23 − 10 = 13. Zostaje 13, tak jak w artykule.</li>
+<li>Sumy wierszy wynoszą 1680, 1688, 1686, 1684 i 1692; kolumny dają te same liczby. Tylko środkowy wiersz, środkowa kolumna i obie przekątne dają 1686. Cztery liczby powtarzają się dwukrotnie.</li>
+<li>Poprawka zmienia sześć liczb i wtedy każdy wiersz i każda kolumna dają 1686 {% zrodlo "pawlikowska-1969", "Pawlikowska 1969, s. 43–45" %}. Autorka zastrzega, że nie wiadomo, czy taki był zamysł Kochańskiego. Czy błąd popełnił autor, czy drukarz, też nie wiadomo.</li>
+</ol>
+</details>
+<p><a href="/pl/kwadraty/">Otwórz Kwadraty magiczne</a></p>
+<p class="osadzenie-kod"><label for="kod-kwadraty">Kod osadzenia</label>
+<textarea id="kod-kwadraty" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/kwadraty/osadzenie/" title="Kwadraty magiczne, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="miary">
+<h2>Miary uniwersalne: świeca, wahadło i mokry papier</h2>
+<p class="lekcja-meta">Fizyka · okres wahadła, wydłużenie względne · około 25 minut</p>
+<p><strong>Cel.</strong> Uczeń liczy długość wahadła z czasu wahnięcia, porównuje wydłużenie papieru po zmoczeniu wzdłuż i w poprzek arkusza i ocenia, czy taka miara nadaje się do przekazania potomnym. Propozycje i tablicę papierów ogłosił Kochański w 1687 roku {% zrodlo "acta-1687-mensurae", "„Acta Eruditorum” 1687, s. 261–263" %}.</p>
+<ol class="zadania">
+<li>Ustaw odstęp między drgnięciami płomienia na 0,125 s i cztery drgnięcia na wahnięcie. Ile trwa jedno wahnięcie i jak długie jest wahadło? Ile to cali reńskich?</li>
+<li>Przy tym samym odstępie wybierz sześć drgnięć. Ile razy dłuższe jest teraz wahadło? Dlaczego nie półtora raza?</li>
+<li>W części o papierze znajdź papier, który wydłużył się wzdłuż najbardziej, i ten, który najmniej. Ile to milimetrów na pasku długości pół stopy? Czy któryś papier wydłużył się w poprzek bardziej niż wzdłuż?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Wahnięcie trwa 4 · 0,125 = 0,5 s. Ze wzoru <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>L</mi><mo>=</mo><mfrac><mrow><mi>g</mi><msup><mi>t</mi><mn>2</mn></msup></mrow><msup><mi>π</mi><mn>2</mn></msup></mfrac></math> wahadło ma około 24,8 cm, czyli około 9,5 cala reńskiego. Odstęp 0,125 s jest nasz: Kochański nie podaje liczby.</li>
+<li>Wahnięcie trwa 0,75 s, a wahadło ma około 55,9 cm, czyli 2,25 raza więcej. Długość rośnie z kwadratem czasu: <math xmlns="http://www.w3.org/1998/Math/MathML"><msup><mn>1,5</mn><mn>2</mn></msup><mo>=</mo><mn>2,25</mn></math>.</li>
+<li>Najbardziej wydłużył się papier z Jáchymova (nr 9): 20 setnych cala, około 5,2 mm, czyli około 3,3 % pół stopy. Najmniej gruby papier gdański ze znakiem karpia (nr 13): 9 setnych cala, około 2,4 mm. Żaden nie wydłużył się w poprzek bardziej niż wzdłuż, tak jak twierdzi Kochański. Liczby odczytaliśmy z tablicy na s. 263, przeliczenie na milimetry jest nasze.</li>
+</ol>
+</details>
+<p><a href="/pl/miary/">Otwórz Miary uniwersalne</a></p>
+<p class="osadzenie-kod"><label for="kod-miary">Kod osadzenia</label>
+<textarea id="kod-miary" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/miary/osadzenie/" title="Miary uniwersalne, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
 </article>
 
 <h2>Zasady osadzania</h2>

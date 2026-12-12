@@ -5,6 +5,9 @@ import { existsSync, readFileSync } from "node:fs";
 import * as M from "../src/assets/js/modules/matematyka.js";
 import * as P from "../src/assets/js/modules/perpetuum.js";
 import listy from "../src/_data/listy.json";
+import * as S from "../src/assets/js/modules/srednie.js";
+import * as K from "../src/assets/js/modules/kwadraty.js";
+import * as Mi from "../src/assets/js/modules/miary.js";
 
 const plik = "_site/pl/na-lekcje/index.html";
 const zbudowane = existsSync(plik);
@@ -12,8 +15,8 @@ const html = zbudowane ? readFileSync(plik, "utf8") : "";
 
 describe.skipIf(!zbudowane)("karty Na lekcję", () => {
   const karty = html.split('<article class="karta-lekcji"').slice(1);
-  it("jest sześć kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
-    expect(karty.length).toBe(6);
+  it("jest dziewięć kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
+    expect(karty.length).toBe(9);
     for (const k of karty) {
       const zadania = k.split('<ol class="zadania">')[1].split("</ol>")[0];
       expect((zadania.match(/<li>/g) || []).length).toBe(3);
@@ -61,6 +64,27 @@ describe.skipIf(!zbudowane)("karty Na lekcję", () => {
     expect(ruszy(31)).toBe(false);
     expect(ruszy(32)).toBe(true);
     expect(html).toContain("około 32");
+  });
+  it("liczby w odpowiedziach do Dwóch średnich, Kwadratów i Miar zgadzają się z modelem", () => {
+    const d = S.srednie(2);
+    expect(d.AE.toFixed(4)).toBe("1.2599");
+    expect(d.AD.toFixed(4)).toBe("1.5874");
+    expect((S.katTrafienia(2) * 180 / Math.PI).toFixed(1)).toBe("37.5");
+    expect(S.srednie(3).AE.toFixed(4)).toBe("1.4422");
+    expect(K.rachunekReszty([4, 6, 11, 19, 23]).reszta).toBe(13);
+    const druk = K.ARTYKUL.find((a) => a.uwaga === "uwagaDruk").kw;
+    expect(druk.map((w) => w.reduce((x, y) => x + y, 0))).toEqual([1680, 1688, 1686, 1684, 1692]);
+    const popr = K.ARTYKUL.find((a) => a.uwaga === "uwagaPawlikowska").kw;
+    expect(popr.flat().filter((v, i) => v !== druk.flat()[i]).length).toBe(6);
+    expect((Mi.dlugoscWahadla(0.5) * 100).toFixed(1)).toBe("24.8");
+    expect((Mi.dlugoscWahadla(0.5) * 1000 / Mi.CAL_RENSKI_MM).toFixed(1)).toBe("9.5");
+    expect((Mi.dlugoscWahadla(0.75) * 100).toFixed(1)).toBe("55.9");
+    const dl = Mi.PAPIERY.map((p) => p[1]);
+    expect(Mi.PAPIERY[dl.indexOf(Math.max(...dl))][0]).toContain("Joachimicae");
+    expect(Mi.PAPIERY[dl.indexOf(Math.min(...dl))][0]).toContain("Dantiscana");
+    expect(Mi.przyrost(20).mm.toFixed(1)).toBe("5.2");
+    expect(Mi.przyrost(9).mm.toFixed(1)).toBe("2.4");
+    expect(Mi.PAPIERY.every((p) => p[1] > p[2])).toBe(true);
   });
   it("ścieżka i strona główna prowadzą do kart", () => {
     expect(readFileSync("_site/pl/w-10-minut/index.html", "utf8")).toContain('href="/pl/na-lekcje/"');
