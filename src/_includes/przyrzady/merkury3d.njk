@@ -1,0 +1,6 @@
+{% set m = i18n[jezyk].m3 %}
+<div class="m3d" data-modul="merkury3d" data-teksty='{{ m | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" data-m3-start>{{ m.start }}</button> <span data-m3-stan class="dim" aria-live="polite"></span></p>
+<div data-m3-scena></div>
+</div>

@@ -9,6 +9,7 @@ const rejestr = {
   srednie: () => import("./modules/srednie.js"),
   miary: () => import("./modules/miary.js"),
   merkury: () => import("./modules/merkury.js"),
+  merkury3d: () => import("./modules/merkury3d.js"),
   swieca3d: () => import("./modules/swieca3d.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),

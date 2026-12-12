@@ -1065,3 +1065,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Układ przyrządu dopuszcza dodatkowe zakładki (pole kartyDodatkowe w nagłówku strony).
 
 **Skutek:** nowe źródło fuks-2011-cyclometricae; test zakładek sprawdza teraz stronę Szyfru, bo Cyrkiel ma cztery panele.
+
+## 2026-12-12 — Cykl 150: model 3D przejścia Merkurego
+
+**Kontekst:** kierownik projektu przekazał pakiet z modelem przestrzennym przejścia Merkurego z 10 listopada 1690 roku (rachunek z efemerydy JPL DE406 i procedur ERFA, glob z maską lądów Natural Earth, tarcza z osią czasu) i wybrał wariant: dodać go do strony Merkurego jako osobną część.
+
+**Decyzja:**
+- Nowa zakładka „Modele 3D” na /pl/merkury/ i /en/mercury/: układ Słońce–Merkury–Ziemia, glob z granicą dnia nad Warszawą, tarcza z powiększeniem ×1, ×8, ×24, oś czasu z dziewięcioma chwilami i porównanie odczytów 8:45 i 8:48. Dane (około 30 kB po kompresji) wczytujemy dopiero po naciśnięciu „Uruchom model”.
+- Model liczy dla innego punktu (52,25° N, 21,00° E) i inną biblioteką niż przyrząd; różnicę kontaktów, najwyżej minutę, podajemy na stronie. Test sprawdza zgodność obu rachunków i katalogu Espenaka.
+- Pakiet uznawał orientację figury 1 za pytanie otwarte. Przy naszym odczytaniu ryciny z zenitem u góry obliczone położenie wypada w lewej górnej części tarczy, jak znak na rycinie, więc piszemy to wprost.
+- Pakiet mówi o oknie zamku; druk podaje salę teatralną („in aula scenica”), zostajemy przy druku. Poprawiamy też średnicę Merkurego względem Słońca: około jednej dwusetnej, nie jednej setnej.
+- Wzmianka Honolda z 1721 roku czeka, aż sprawdzimy stronę 16 na skanie.
+
+**Skutek:** nowe źródła jpl-de406 i natural-earth.
