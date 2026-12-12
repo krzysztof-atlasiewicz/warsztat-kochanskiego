@@ -1039,3 +1039,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Biografia: daty prac wplecione w porządek chronologiczny; dopisane pobyty w Gdańsku w latach 1683–1684 i 1689–1690 według spisu listów Kircha (miejsce pobytu korespondenta) i listu do Heweliusza z 26 stycznia 1684 roku, zakończonego „Plura alia coram”. Że rozmawiali osobiście, mówi list; o czym, nie wiadomo.
 
 **Skutek:** liczby na stronach zgadzają się z menu; nowe źródła kirch-briefverzeichnis i obspm-c1-16-34.
+
+## 2026-12-12 — Cykl 148: dziesiąty przyrząd „Merkury” (1690)
+
+**Kontekst:** kierownik projektu wybrał kolejność prac po przeglądzie: najpierw poprawki (cykl 147), potem przyrząd o obserwacji przejścia Merkurego z 10 listopada 1690 roku, w wersji z torem liczonym minuta po minucie. Źródłem jest wyciąg z listu Kochańskiego w „Actorum Eruditorum Supplementa” t. II (1696), s. 276–277, z tablicą V, fig. 1.
+
+**Decyzja:**
+- Nowa strona /pl/merkury/ i /en/mercury/, rok 1690 na osi, trzy części: zadanie z pamięci (przerys fig. 1 na pięć sekund), jeden punkt i obracana cięciwa z cytatem ze s. 277, tor minuta po minucie z czasem uniwersalnym, średnim warszawskim i prawdziwym słonecznym.
+- Tor liczy scripts/merkury-tor.mjs dla Zamku Królewskiego; Merkurego przesuwamy o stałą poprawkę około 10″, tak by najmniejsza odległość od środka tarczy zgadzała się z katalogiem Espenaka (742,1″). Test sprawdza kontakty z katalogiem co do minuty.
+- Tekst porównano z obrazami stron. Kochański obserwował w sali teatralnej zamku („in aula scenica”), czas odczytał jako czas prawdziwy, 8:45 albo 8:48, a zejście z tarczy, które przegapił, oszacował na około 9:00. Rachunek daje 9:08–9:11 czasu prawdziwego; różnicy nie przedstawiamy jako błędu zegara.
+- Linie figury 1 czytamy jako pion i kierunek ku biegunowi (stroma linia 26°, kąt paralaktyczny o 8:45 około 28°). To nasze odczytanie, oznaczone na stronie.
+- Nowa pozycja agendy A17: czy relacja ukazała się już w efemerydach Kircha na rok 1692.
+- „Na lekcję” ma dziesięć kart.
+
+**Skutek:** nowe źródła acta-1696-merkury i espenak-merkury; pasek przyrządów ma jedenaście pozycji (pięć w rzędzie przy średniej szerokości).
