@@ -460,6 +460,31 @@
     "frazy": [],
     "uwaga": "Sprawdzone 8 XII 2026. W uwagach: „Locci Augustyn kompozycja plastyczna, Kochański Adam Adamandy wykreślił założenie zegara, Heweliusz Jan ?”, datowanie ok. 1684. Znak zapytania przy Heweliuszu stoi w rekordzie."
   },
+  "acta-1696-merkury": {
+    "autor": "Adam Adamandy Kochański (wyciąg z listu)",
+    "tytul": "Mercurii in Sole anno MDCXC, d. XXXI Oct. st. vet. visi, observationes; Excerptum ex literis R. P. A. A. Kochanski Varsavia 10. Nov. st. n. 1690. datis",
+    "w": "Actorum Eruditorum quae Lipsiae publicantur Supplementa, t. II, sect. VI",
+    "rok": 1696,
+    "strony": "276–277 i tablica V, fig. 1 (fig. 2 i 3 należą do innych obserwatorów)",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206660/page/276/mode/2up",
+    "licencja": "domena publiczna (druk z 1696 roku)",
+    "frazy": [],
+    "uwaga": "S. 276 to obraz 0286, tablica V obraz 0288, s. 277 obraz 0289. Tekst i figurę porównano z obrazami stron 12 XII 2026. Wstęp zbioru mówi, że obserwacje otrzymane od Kircha ten ogłosił już w efemerydach na rok 1692, a relacje Kochańskiego i Wurzelbauera wydawcy do nich dołączyli. Efemeryd Kircha nie czytaliśmy.",
+    "osadzenie": "https://archive.org/embed/s1id13206660/page/276/mode/2up"
+  },
+  "espenak-merkury": {
+    "autor": "Fred Espenak",
+    "tytul": "Seven Century Catalog of Mercury Transits: 1601 CE to 2300 CE",
+    "w": "NASA Eclipse Web Site, NASA/GSFC",
+    "rok": null,
+    "strony": "wiersz 1690 Nov 10",
+    "instytucja": "NASA Goddard Space Flight Center",
+    "url": "https://eclipse.gsfc.nasa.gov/transit/catalog/MercuryCatalog.html",
+    "licencja": "serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Sprawdzone 12 XII 2026. Kontakty geocentryczne w UT: I 03:57, II 03:59, największe zbliżenie 05:43, III 07:27, IV 07:29; najmniejsza odległość od środka tarczy 742,1″. Do tej odległości dopasowaliśmy tor liczony w przyrządzie."
+  },
   "kirch-briefverzeichnis": {
     "autor": "Klaus-Dieter Herbst",
     "tytul": "Briefverzeichnis. Chronologisches Verzeichnis der Briefe von und an Gottfried Kirch",

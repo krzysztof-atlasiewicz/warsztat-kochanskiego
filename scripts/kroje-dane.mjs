@@ -37,4 +37,6 @@ export const PLIK_SPIS = "src/_data/kroje.json";
 // „Dwie średnie” i stoi wyłącznie w MathML.
 // Znak minut kątowych „′” dopisany w cyklu 144: azymut ściany zegara
 // wilanowskiego podajemy tak, jak zapisał go Przypkowski (3°28′).
-export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±θ′";
+// Znak sekund kątowych „″” dopisany w cyklu 148: odległości na tarczy Słońca
+// w przyrządzie Merkury.
+export const POZA_KROJEM = "π≈←→↑↓≠≤≥×÷±θ′″";

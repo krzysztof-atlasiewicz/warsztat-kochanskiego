@@ -1,0 +1,78 @@
+{% set s = i18n[jezyk] %}
+<div class="me" data-me='{{ s.me | dump }}'>
+<div class="row kw-wybor" role="group" aria-label="{{ s.me.wybor }}">
+  <button type="button" data-me-tryb="pamiec" aria-pressed="true">{{ s.me.pamiec }}</button>
+  <button type="button" data-me-tryb="punkt" aria-pressed="false">{{ s.me.punkt }}</button>
+  <button type="button" data-me-tryb="tor" aria-pressed="false">{{ s.me.tor }}</button>
+</div>
+
+<div data-me-czesc="pamiec">
+<p class="dim">{{ s.me.opisPamieci }}</p>
+<div class="stage">
+<svg id="mePamiec" class="me-tarcza" viewBox="0 0 600 420" role="img" aria-describedby="o-me-pamiec">
+<desc id="o-me-pamiec">{{ s.me.rysPamieci }}</desc>
+</svg>
+</div>
+<p class="row">
+  <button type="button" id="mePokaz">{{ s.me.pokaz }}</button>
+  <button type="button" id="meOdslon" disabled>{{ s.me.odslon }}</button>
+  <label class="me-pole"><input type="checkbox" id="meLinie"> {{ s.me.zLiniami }}</label>
+</p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.me.stanPamieci }}</dt><dd id="meStanP">—</dd></div>
+<div><dt>{{ s.me.odRyciny }}</dt><dd id="meWynikP">—</dd></div>
+</dl>
+<p class="note">{{ s.me.uwagaPamieci }}</p>
+</div>
+
+<div data-me-czesc="punkt" hidden>
+<p class="dim">{{ s.me.opisPunktu }}</p>
+<div class="stage">
+<svg id="mePunkt" class="me-tarcza" viewBox="0 0 600 420" role="img" aria-describedby="o-me-punkt">
+<desc id="o-me-punkt">{{ s.me.rysPunktu }}</desc>
+</svg>
+</div>
+<div class="ctl"><label for="meKierunek">{{ s.me.kierunek }}</label><input type="range" id="meKierunek" min="0" max="179" step="1" value="60"><output id="meKierunekO" for="meKierunek">60°</output></div>
+<p class="row">
+  <button type="button" id="meMalo">{{ s.me.malo }}</button>
+  <button type="button" id="meRachunek" aria-pressed="false">{{ s.me.rachunek }}</button>
+</p>
+<blockquote id="meCytat" hidden><p lang="la">{{ s.me.cytatLa }}</p><p>{{ s.me.cytat }}</p></blockquote>
+<dl class="read" aria-live="polite" id="mePorownanie" hidden>
+<div><dt>{{ s.me.kierunekRachunku }}</dt><dd id="meKierR">—</dd></div>
+<div><dt>{{ s.me.odlegloscRachunku }}</dt><dd id="meOdlR">—</dd></div>
+</dl>
+<p class="note" id="meUwagaPunktu" hidden>{{ s.me.uwagaPunktu }}</p>
+</div>
+
+<div data-me-czesc="tor" hidden>
+<p class="dim">{{ s.me.opisToru }}</p>
+<div class="row kw-wybor" role="group" aria-label="{{ s.me.orientacja }}">
+  <button type="button" data-me-orient="polnoc" aria-pressed="true">{{ s.me.polnoc }}</button>
+  <button type="button" data-me-orient="zenit" aria-pressed="false">{{ s.me.zenit }}</button>
+</div>
+<div class="stage">
+<svg id="meTor" class="me-tarcza" viewBox="0 0 600 420" role="img" aria-describedby="o-me-tor">
+<desc id="o-me-tor">{{ s.me.rysToru }}</desc>
+</svg>
+<svg id="meOs" viewBox="0 0 600 92" role="img" aria-describedby="o-me-os">
+<desc id="o-me-os">{{ s.me.rysOsi }}</desc>
+</svg>
+</div>
+<div class="ctl"><label for="meCzas">{{ s.me.czas }}</label><input type="range" id="meCzas" min="0" max="240" step="1" value="200"><output id="meCzasO" for="meCzas">—</output></div>
+<p class="row me-skroty">
+  <button type="button" data-me-chwila="525">{{ s.me.k845 }}</button>
+  <button type="button" data-me-chwila="528">{{ s.me.k848 }}</button>
+  <button type="button" data-me-chwila="540">{{ s.me.k900 }}</button>
+  <button type="button" data-me-chwila="III">{{ s.me.wyjscie }}</button>
+</p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.me.ut }}</dt><dd id="meUT">—</dd></div>
+<div><dt>{{ s.me.sredni }}</dt><dd id="meSredni">—</dd></div>
+<div><dt>{{ s.me.prawdziwy }}</dt><dd id="mePrawdziwy">—</dd></div>
+<div><dt>{{ s.me.wysokosc }}</dt><dd id="meWys">—</dd></div>
+<div><dt>{{ s.me.stan }}</dt><dd id="meStan">—</dd></div>
+</dl>
+<p class="dim małe">{{ s.me.daty }}</p>
+</div>
+</div>

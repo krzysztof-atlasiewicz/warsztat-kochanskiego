@@ -327,6 +327,22 @@
         "The Leipzig print (p. 260) says only that the observations were sent in December 1686 and that no answer had come three months later.",
         "Search by the site’s author (11 December 2026): neither Kochański’s observations nor a review of the treatise was found in the Paris and Amsterdam editions of the “Journal des Sçavans” for 1687–1688, in their indexes, in the “Nouvelles de la République des Lettres”, in the digital edition of the “Mercure galant” or in vol. XVI of the “Philosophical Transactions”. The “Journal” did not appear from January to October 1687. The main volumes of the collective index, the “Table générale” (entries K, M, P), have not been checked. The go-between in Paris (“ad Amicum quendam”) remains unknown; the editor at the time was Jean-Paul de La Roque."
       ]
+    },
+    {
+      "id": "A17",
+      "pytanie": "Czy relacja Kochańskiego o Merkurym ukazała się już w efemerydach Kircha na rok 1692, a jeśli tak, czy różni się od wyciągu drukowanego w Lipsku w 1696 roku?",
+      "pytanie_en": "Did Kochański’s account of Mercury already appear in Kirch’s ephemerides for 1692, and if so, does it differ from the extract printed in Leipzig in 1696?",
+      "dlaczego": "Wstęp zbioru w „Actorum Eruditorum Supplementa” (t. II, 1696, s. 276) mówi, że obserwacje otrzymane od Kircha ten ogłosił już w swoich efemerydach na rok 1692, a relacje Kochańskiego i Wurzelbauera wydawcy do nich „dołączyli”. Z samego druku nie wynika, czy list Kochańskiego był w efemerydach. Wcześniejsze wydanie mogłoby mieć pełniejszy tekst albo inną figurę.",
+      "zmieni": "Gdyby efemerydy Kircha miały inny tekst albo rysunek, strona mogłaby pokazać obie wersje i powiedzieć, co wydawcy lipscy skrócili.",
+      "zrodlo": "Efemerydy Gottfrieda Kircha na rok 1692 i jego korespondencja z Kochańskim w wydaniu K.-D. Herbsta (Jena 2006)",
+      "status": "otwarta",
+      "miejsca": [
+        "merkury"
+      ],
+      "dotyczy": "obserwacja przejścia Merkurego 10 listopada 1690 roku",
+      "ustalenia": [
+        "Druk lipski (s. 276) mówi o wcześniejszym ogłoszeniu w efemerydach Kircha na rok 1692 tylko przy obserwacjach otrzymanych od Kircha; po wyciągu z listu Kochańskiego (s. 277) idzie „Excerptum ex Ephemeridibus Godofredi Kirchii Anni 1692”."
+      ]
     }
   ]
 }
