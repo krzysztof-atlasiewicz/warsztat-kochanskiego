@@ -1128,3 +1128,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zatwierdzone przez kierownika projektu ostrzeżenia pokrycia strony „Pytania o Chiny” zapisano jako przejrzane.
 
 **Skutek:** dane wycieczki w /assets/dane/obrot3d-wycieczka.json; test pilnuje drogi perły (powrót do pyska przy 9 łokciach, 2 łokcie na zachód przy 20) i spójności przystanków.
+
+## 2026-12-12 — Cykl 155: czternasty przyrząd „Maszyna rachunkowa” (1696)
+
+**Kontekst:** ostatnia pozycja kolejności prac po przeglądzie. Kierownik projektu wybrał zakres „trzy sposoby i spór w listach”. Listy o maszynie z lat 1695–1696 są w tomach I,11 i I,12 Akademie-Ausgabe w otwartym repozytorium Leibniz-Archiv; tomu I,8 z listem z 30 maja 1692 roku tam nie ma.
+
+**Decyzja:**
+- Nowa strona /pl/maszyna-rachunkowa/ i /en/calculating-machine/, rok 1696 na osi przed „Pytaniami o Chiny”.
+- Jedno mnożenie liczone trzema sposobami: tablicą dziewięciu wielokrotności, którą Kochański przeciwstawił maszynie (14 III 1696), pałeczkami Napiera i zasadą walca schodkowego. Liczniki dodawań i przeniesień w głowie są nasze; walec to model zasady, nie budowa maszyny Leibniza.
+- Pole „ile mnożeń tą samą mnożną” pokazuje, kiedy tablica się opłaca: przy 347 · 26 od szóstego mnożenia.
+- Łańcuch dziewięciu listów i słownik zasłon z 18 IV 1696 w tabelach; list z 1692 roku idzie do agendy jako A22.
+
+**Skutek:** pasek przyrządów ma piętnaście pozycji (pięć kolumn przy średniej szerokości); czternaście kart Na lekcję; nowe źródła aa-i-11 i napier-1617.

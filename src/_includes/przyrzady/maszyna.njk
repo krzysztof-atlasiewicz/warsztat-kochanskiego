@@ -1,0 +1,36 @@
+{% set m = i18n[jezyk].ms %}
+<div class="ms" data-ms='{{ { jezyk: jezyk, czescTab: m.czescTab, czescNap: m.czescNap, krokWal: m.krokWal, rekaTab: m.rekaTab, rekaNap: m.rekaNap, rekaWal: m.rekaWal, wniosekTab: m.wniosekTab, wniosekNap: m.wniosekNap, paleczkiOpis: m.paleczkiOpis } | dump }}'>
+<h3>{{ m.czesc1 }}</h3>
+<p class="dim">{{ m.wstep1 }}</p>
+<div class="ctl"><label for="msA">{{ m.mnozna }}</label><input type="number" id="msA" min="1" max="99999999" step="1" value="347" inputmode="numeric"></div>
+<div class="ctl"><label for="msB">{{ m.mnoznik }}</label><input type="number" id="msB" min="1" max="9999" step="1" value="26" inputmode="numeric"></div>
+<div class="ctl"><label for="msIle">{{ m.ile }}</label><input type="number" id="msIle" min="1" max="50" step="1" value="1" inputmode="numeric"></div>
+<p class="row" role="group" aria-label="{{ m.przyklady }}"><button type="button" data-ms-przyklad="347x6x1">347 × 6</button> <button type="button" data-ms-przyklad="347x26x1">347 × 26</button> <button type="button" data-ms-przyklad="347x26x10">{{ m.dziesiecRazy }}</button> <button type="button" data-ms-przyklad="12345678x9876x1">{{ m.osiemCyfr }}</button></p>
+<p class="note" id="msBlad" hidden>{{ m.blad }}</p>
+<p>{{ m.wynik }} <strong id="msWynik" aria-live="polite">—</strong></p>
+<div class="przewijalna" tabindex="0" role="region" aria-label="{{ m.porownanie }}">
+<table class="rw-tabela ms-tabela">
+<thead><tr><th scope="col"></th><th scope="col">{{ m.kolTab }}</th><th scope="col">{{ m.kolNap }}</th><th scope="col">{{ m.kolWal }}</th></tr></thead>
+<tbody>
+<tr><th scope="row">{{ m.wierszKol }}</th><td id="msTabKol">—</td><td id="msNapKol">—</td><td id="msWalKol">—</td></tr>
+<tr><th scope="row">{{ m.wierszPrz }}</th><td id="msTabPrz">—</td><td id="msNapPrz">—</td><td id="msWalPrz">—</td></tr>
+<tr><th scope="row">{{ m.wierszReka }}</th><td id="msTabRek">—</td><td id="msNapRek">—</td><td id="msWalRek">—</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note" id="msWniosek" aria-live="polite"></p>
+
+<h3>{{ m.czesc2 }}</h3>
+<p class="dim">{{ m.wstep2 }}</p>
+<ol class="ms-wiersze" id="msTabWiersze" aria-label="{{ m.wierszeOpis }}"></ol>
+<ul class="ms-kroki" id="msTabSuma"></ul>
+
+<h3>{{ m.czesc3 }}</h3>
+<p class="dim">{{ m.wstep3 }}</p>
+<svg id="msPaleczki" class="ms-svg" role="img" aria-label=""></svg>
+<ul class="ms-kroki" id="msNapSuma"></ul>
+
+<h3>{{ m.czesc4 }}</h3>
+<p class="dim">{{ m.wstep4 }}</p>
+<ul class="ms-kroki" id="msWalKroki"></ul>
+</div>
