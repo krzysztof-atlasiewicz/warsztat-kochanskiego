@@ -774,6 +774,78 @@
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "180d2379d06f": {
+      "akapit": "Przyrząd ma cztery części. W pierwszej czytelnik wpisuje mno",
+      "plik": "src/pl/maszyna.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "8decb2f8f8e0": {
+      "akapit": "The instrument has four parts. In the first the reader enter",
+      "plik": "src/en/calculating-machine.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d95c7046234d": {
+      "akapit": "Wpisz mnożną i mnożnik. Przyrząd liczy iloczyn trzema sposob",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "7ccbac442f46": {
+      "akapit": "Tablica Kochańskiego",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "46183ceb839c": {
+      "akapit": "Kochański pisał, że tablica mnożenia „novenaria”, czyli o dz",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "579fce5ff523": {
+      "akapit": "John Napier opisał w 1617 roku pałeczki, na których każda cy",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "1d0866a3b9ca": {
+      "akapit": "Leibniz pisał, że do całego mnożenia wystarczy tyle obrotów ",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "ed9d837ad3d9": {
+      "akapit": "Enter the multiplicand and the multiplier. The instrument wo",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "b891b907cfa4": {
+      "akapit": "Kochański’s table",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d67256f0caea": {
+      "akapit": "Kochański wrote that a nine-row multiplication table, a “nov",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "d005a72c19ac": {
+      "akapit": "In 1617 John Napier described rods on which each digit carri",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "cb788899e5ab": {
+      "akapit": "Leibniz wrote that a whole multiplication needs as many turn",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
     }
   }
 }
