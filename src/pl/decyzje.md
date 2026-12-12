@@ -1116,3 +1116,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Dzisiejsze sprawdzenie zaćmienia (10 maja 31 roku, rano, w nowiu) liczymy programem astronomicznym; test pilnuje wyniku.
 
 **Skutek:** dane pytań w src/_data/chiny.json; pasek przyrządów ma czternaście pozycji (siedem kolumn przy średniej szerokości); trzynaście kart Na lekcję; opis tomów I,14 i I,15 w źródłach uzupełniony.
+
+## 2026-12-12 — Cykl 154: modele 3D na stronie Obrotu Ziemi
+
+**Kontekst:** kierownik projektu dostarczył pakiet trzech scen do listu z 1685 roku — góry z armatą, globu i rzeki z rybą — z osiemnastoma przystankami po polsku i angielsku, i wybrał wariant „trzy modele w zakładce”.
+
+**Decyzja:**
+- Nowa zakładka „Modele 3D” na /pl/obrot-ziemi/ i /en/earth-rotation/. Sceny budują się w kodzie (src/assets/js/modules/obrot3d/), bez plików GLB; biblioteka three.js wczytuje się dopiero po kliknięciu.
+- Teksty przystanków porównano z naszym odczytem s. 323–326: armata 12 stóp, rzuty 9 i 20 łokci, przykład 2 łokci, przyznanie z § 22. Wszystko, czego list nie podaje (krajobraz, postacie, przyspieszenie obrotu, łokieć 0,586 m, prąd 0,8 m/s), jest w notce pod modelem nazwane założeniem.
+- Lądy globu z Natural Earth przez world-atlas 2.0.2; opis źródła uzupełniony.
+- Zatwierdzone przez kierownika projektu ostrzeżenia pokrycia strony „Pytania o Chiny” zapisano jako przejrzane.
+
+**Skutek:** dane wycieczki w /assets/dane/obrot3d-wycieczka.json; test pilnuje drogi perły (powrót do pyska przy 9 łokciach, 2 łokcie na zachód przy 20) i spójności przystanków.

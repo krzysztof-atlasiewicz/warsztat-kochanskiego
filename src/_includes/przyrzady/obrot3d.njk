@@ -1,0 +1,23 @@
+{% set m = i18n[jezyk].o3d %}
+<div class="m3d" data-modul="obrot3d" data-teksty='{{ { jezyk: jezyk, plik: "/assets/dane/obrot3d-wycieczka.json", wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, warianty: m.warianty, wariantOpis: m.wariantOpis, uklady: m.uklady, znaki: m.znaki, odczytRzeka: m.odczytRzeka, odczytGlob: m.odczytGlob, odczytNiebo: m.odczytNiebo, odczytGora: m.odczytGora, odczytTor: m.odczytTor, porownaj: m.porownaj, porownajGora: m.porownajGora, porownajRzeka: m.porownajRzeka, przystanek: m.przystanek, dalej: m.dalej, nastepnaScena: m.nastepnaScena, uruchom: m.uruchom, pauza: m.pauza } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="o3Start">{{ m.start }}</button> <span id="o3Stan" class="dim" aria-live="polite"></span></p>
+<div id="o3Panel" hidden>
+<p class="row" role="group" aria-label="{{ m.scenyOpis }}">{% for s in m.sceny %}<button type="button" data-o3-scena="{{ loop.index0 }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s }}</button> {% endfor %}</p>
+<div id="o3Scena" class="m3d-scena o3-scena" data-scena="eksperyment"></div>
+<p class="dim małe"><span id="o3Znak"></span> · <span id="o3Odczyt" aria-live="polite"></span></p>
+<div class="o3-sterowanie">
+<p class="row"><button type="button" id="o3Graj" aria-pressed="false">{{ m.uruchom }}</button> <label for="o3Faza" class="dim małe">{{ m.faza }}</label> <input type="range" id="o3Faza" min="0" max="1000" value="0"> <output id="o3FazaO" for="o3Faza">0 %</output> <button type="button" id="o3Kadr">{{ m.kadr }}</button></p>
+<p class="row" role="group" id="o3Warianty"></p>
+<p class="row" role="group" id="o3Uklad" aria-label="{{ m.ukladOpis }}" hidden></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+<div class="m3d-wycieczka">
+<p class="dim małe" id="o3NrP" aria-live="polite"></p>
+<h4 id="o3Tytul"></h4>
+<p id="o3Tekst"></p>
+<p class="row"><button type="button" id="o3Wstecz">{{ m.wstecz }}</button> <button type="button" id="o3Dalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="o3Spis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>
+</div>

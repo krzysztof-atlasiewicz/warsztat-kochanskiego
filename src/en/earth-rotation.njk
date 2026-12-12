@@ -6,6 +6,7 @@ rok: 1685
 kolejnosc: 8
 modul: obrot
 para: obrot
+modele3d: true
 permalink: /en/earth-rotation/
 tagi:
   - { typ: zrodlo, etykieta: from the source, opis: "From the source come: a cannon 12 feet long set vertically on a mountain top with a plain to the west, soldiers on the line towards the west, the explanation by the upper air, the objection of a follower of Ptolemy, the fish with the pearl and its numbers, and the reports of earthquakes and fireballs. All from Kochański’s letter in the “Acta Eruditorum” of July 1685. The links are in the tab “How we know”." }
@@ -47,6 +48,11 @@ rownowaznik: "<p>The instrument has three parts. In the first a cannon stands ve
 <p class="note uwaga">The drawings, the animation, the speed of the ball, the latitude, the speed of the river and today’s calculation are ours; the letter has no figure. Kochański does not say how far west the ball should fall, so for his explanation and for the Ptolemaic objection we show only the direction. Today the deviation is computed from motion on the rotating Earth: the ball leaves with the ground’s eastward speed, and high up it goes round the Earth’s axis on a larger circle and falls behind. Without air resistance it comes to a few metres west, about 5 metres at 200 metres per second at latitude 52 degrees. Air resistance shortens the flight and changes this result; we leave it out. Kochański’s direction thus agrees with today’s, but the cause is not a wind of the upper air, and, as he admitted himself, a westward result does not tell a rotating Earth from a rotating sky. The direction of shaking in an earthquake is today linked to the position of the focus and to the ground, not to the Earth’s rotation.</p>
 <p class="dim">The translation of the quotations and the summary are ours. The text was read in the text layer of the scan; the dates on pp. 318 and 319 and the numbers on p. 324 were compared with the page images. We do not give the hour of the Florence shock, because it is illegible on the scan.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/obrot3d.njk" %}
+<p class="note uwaga">The models are ours, made in 2026 and built in your browser. Only these come from the source: a cannon 12 feet long set vertically on a mountain top with a plain to the west, soldiers on the line towards the west, the explanation by the upper air, the objection of a follower of Ptolemy, and the fish, the pearl, the depth of 10 cubits, the rises of 9 and 20 cubits and the example of 2 cubits {% zrodlo "acta-1685-obrot", "“Acta Eruditorum” 1685, pp. 323–326" %}. The landscape, figures, clothes, paths, the speeded-up rotation, the cubit of 0.586 m, the current of 0.8 m/s and the enlarged pearl are our assumptions. Land on the globe after Natural Earth {% zrodlo "natural-earth", "Natural Earth 1:110 m" %}.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}
