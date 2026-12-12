@@ -343,6 +343,34 @@
       "ustalenia": [
         "Druk lipski (s. 276) mówi o wcześniejszym ogłoszeniu w efemerydach Kircha na rok 1692 tylko przy obserwacjach otrzymanych od Kircha; po wyciągu z listu Kochańskiego (s. 277) idzie „Excerptum ex Ephemeridibus Godofredi Kirchii Anni 1692”."
       ]
+    },
+    {
+      "id": "A18",
+      "pytanie": "Kto podpisał się inicjałami J. F. V. z Lukki pod rzymską broszurą o momentach ciał ciężkich z 1684 roku?",
+      "pytanie_en": "Who signed the 1684 Roman pamphlet on the moments of heavy bodies with the initials J. F. V. of Lucca?",
+      "dlaczego": "„Acta Eruditorum” (XI 1684, s. 511) podają tylko inicjały i miejsce. Autor zapowiada trzy „Exegeses” o momentach ciał ciężkich, o dźwigni i o ruchu jednostajnie przyspieszonym, gotowe do druku.",
+      "zmieni": "Strona mogłaby nazwać przeciwnika Kochańskiego i sprawdzić, czy zapowiedziana książka się ukazała i czy odpowiedziała na jego zarzuty.",
+      "zrodlo": "Katalogi druków rzymskich z 1684 roku, korespondencja Antonia Magliabechiego (Biblioteca Nazionale Centrale di Firenze)",
+      "status": "otwarta",
+      "miejsca": [
+        "rownie"
+      ],
+      "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
+      "ustalenia": []
+    },
+    {
+      "id": "A19",
+      "pytanie": "Kim był uczony, którego uwagę z 7 października 1684 roku wydawcy „Acta Eruditorum” dodali do broszury z Lukki?",
+      "pytanie_en": "Who was the scholar whose remark of 7 October 1684 the editors of the “Acta Eruditorum” added to the Lucca pamphlet?",
+      "dlaczego": "Wydawcy (XI 1684, s. 514) nie podają nazwiska. Uwaga zawiera trafne rozwiązanie: momentów na dwóch równiach nie wolno dodawać. W spuściźnie Leibniza jest brulion „Demonstratio geometrica regulae apud staticos receptae de momentis gravium in planis inclinatis” (Akademie-Ausgabe VIII,4, nr 60), który może dotyczyć tego samego sporu.",
+      "zmieni": "Gdyby autorem był Leibniz, strona pokazałaby, że w 1684 roku obaj zabrali głos w tym samym sporze.",
+      "zrodlo": "Akademie-Ausgabe VIII,4, nr 60; Heinekamp 1978, s. 80, przyp. 22; listy Leibniza do Ottona Menckego z jesieni 1684",
+      "status": "otwarta",
+      "miejsca": [
+        "rownie"
+      ],
+      "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
+      "ustalenia": []
     }
   ]
 }

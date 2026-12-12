@@ -15,8 +15,8 @@ const html = zbudowane ? readFileSync(plik, "utf8") : "";
 
 describe.skipIf(!zbudowane)("karty Na lekcję", () => {
   const karty = html.split('<article class="karta-lekcji"').slice(1);
-  it("jest dziesięć kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
-    expect(karty.length).toBe(10);
+  it("jest jedenaście kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
+    expect(karty.length).toBe(11);
     for (const k of karty) {
       const zadania = k.split('<ol class="zadania">')[1].split("</ol>")[0];
       expect((zadania.match(/<li>/g) || []).length).toBe(3);

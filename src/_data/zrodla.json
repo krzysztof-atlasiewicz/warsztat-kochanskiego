@@ -125,6 +125,32 @@
     "uwaga": "List Kochańskiego do redakcji „Acta Eruditorum” z 8 sierpnia 1685, ogłoszony w części wrześniowej rocznika. Ten sam skan, co przy „Observationes cyclometricae”, tylko otwarty dalej. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano. Egzemplarz ma odnotowany błąd paginacji w dalszej części tomu, więc otwarcie odnośnika trzeba sprawdzić wzrokowo. Tekst rozstrzyga dwie rzeczy, co do których strona szyfru twierdziła wcześniej co innego, i datuje pomysł regulatora magnetycznego na 1659 rok, a sprężynę osobno na około 1672.",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/428/mode/2up"
   },
+  "acta-1684-specimen": {
+    "autor": "J. F. V. z Lukki (inicjały nierozwiązane); uwaga anonimowego uczonego dodana przez wydawców",
+    "tytul": "Specimen libri de momentis gravium, Autore J. F. V. Lucensi",
+    "w": "Acta Eruditorum, listopad 1684",
+    "rok": 1684,
+    "strony": "511–514",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206500/page/511/mode/2up",
+    "licencja": "domena publiczna (druk z 1684 roku)",
+    "frazy": [],
+    "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; obrazów stron nie kolacjonowano.",
+    "osadzenie": "https://archive.org/embed/s1id13206500/page/511/mode/2up"
+  },
+  "acta-1685-rownie": {
+    "autor": "Adam Adamandy Kochański",
+    "tytul": "Consideratio speciminis libri de momentis gravium, Authore J. F. V. Lucensi",
+    "w": "Acta Eruditorum, czerwiec 1685",
+    "rok": 1685,
+    "strony": "262–265",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206510/page/262/mode/2up",
+    "licencja": "domena publiczna (druk z 1685 roku)",
+    "frazy": [],
+    "uwaga": "Ten sam skan co przy „Observationes cyclometricae”. S. 262 to obraz 0280, s. 263 z ryciną obraz 0281, s. 265 obraz 0283. Rycinę i liczby ze s. 263 i 265 porównano z obrazami stron 12 XII 2026; resztę czytano w warstwie tekstowej. List do autora z Lukki z 24 listopada 1684, ogłoszony przez wydawców.",
+    "osadzenie": "https://archive.org/embed/s1id13206510/page/262/mode/2up"
+  },
   "acta-1686-kwadraty": {
     "autor": "Adam Adamandy Kochański",
     "tytul": "Considerationes quaedam circa Quadrata & Cubos Magicos, nec non aliquot Problemata, omnibus Arithmophilis ad investigandum proposita",
