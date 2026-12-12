@@ -1090,3 +1090,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe pozycje agendy: A18 (kim był J. F. V. z Lukki) i A19 (kto napisał uwagę z 7 października; trop: brulion Leibniza w Akademie-Ausgabe VIII,4).
 
 **Skutek:** nowe źródła acta-1684-specimen i acta-1685-rownie; pasek przyrządów ma dwanaście pozycji (sześć w rzędzie przy średniej szerokości); Cyrkiel, Kwadraty, Miary i Merkury przesunięte o jedno miejsce w kolejności.
+
+## 2026-12-12 — Cykl 152: dwunasty przyrząd „Obrót Ziemi” (1685)
+
+**Kontekst:** piąta pozycja kolejności prac po przeglądzie. Kierownik projektu wybrał zakres „wielki eksperyment i trzy wyjaśnienia”. Źródłem jest list Kochańskiego w „Acta Eruditorum” z lipca 1685 roku (s. 317–327) o dobowym obrocie Ziemi.
+
+**Decyzja:**
+- Nowa strona /pl/obrot-ziemi/ i /en/earth-rotation/, rok 1685 na osi po Dwóch równiach (lipiec po czerwcu), przed Cyrklem.
+- Część pierwsza: armata pionowo na szczycie góry, pytanie „gdzie spadnie kula”, potem cztery wyjaśnienia: Ziemia stoi, górne powietrze Kochańskiego, zarzut ptolemejski i dzisiejszy rachunek. Dla dwóch dawnych wyjaśnień pokazujemy tylko kierunek, bo druk nie podaje odległości. Dzisiejszy rachunek (bez oporu powietrza) sprawdza test przez całkowanie ruchu.
+- Część druga: ryba i perła z liczbami z druku (9 łokci bez znosu, 20 łokci 2 łokcie na zachód), oglądane jak ryba albo z brzegu; prędkość rzeki jest nasza.
+- Część trzecia: tabela relacji o trzęsieniach ziemi i ognistych kulach ze stronami druku.
+- Nowa pozycja agendy A20: czy ktoś odpowiedział na list albo przeprowadził eksperyment; odpowiedź Riccioliego.
+- Kierownik projektu przejrzał zaległe ostrzeżenia pokrycia źródłami („Zatwierdzam”); 85 akapitów i napisów wpisano do rejestru przejrzanych, 18 nieaktualnych wpisów usunięto.
+
+**Skutek:** nowe źródło acta-1685-obrot; pasek przyrządów ma trzynaście pozycji (trzynaście kolumn na szerokim ekranie); Cyrkiel, Kwadraty, Miary i Merkury przesunięte o jedno miejsce w kolejności; dwanaście kart Na lekcję.

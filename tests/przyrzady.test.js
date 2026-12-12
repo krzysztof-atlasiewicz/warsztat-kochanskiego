@@ -21,6 +21,8 @@ const STRONY = [
   { plik: "_site/en/two-means/index.html", modul: "srednie", sprawdz: ["dsAE", "dsAD", "dsIlorazy", "dsStan"] },
   { plik: "_site/pl/dwie-rownie/index.html", modul: "rownie", sprawdz: ["rwKatA", "rwKatB", "rwStan", "rwKochRazem"] },
   { plik: "_site/en/two-planes/index.html", modul: "rownie", sprawdz: ["rwKatA", "rwKatB", "rwStan", "rwKochRazem"] },
+  { plik: "_site/pl/obrot-ziemi/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
+  { plik: "_site/en/earth-rotation/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
   { plik: "_site/pl/miary/index.html", modul: "miary", sprawdz: ["muT", "muL", "muLc", "muWzdluz"] },
   { plik: "_site/en/universal-measures/index.html", modul: "miary", sprawdz: ["muT", "muL", "muLc", "muWzdluz"] },
   { plik: "_site/pl/merkury/index.html", modul: "merkury", sprawdz: ["meUT", "mePrawdziwy", "meWys", "meStan"] },
@@ -626,7 +628,7 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
     it(`${plik} — biografia stoi w rzędzie przyrządów z latami życia`, () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
-      expect(pozycje.length, "pasek ma mieć jedenaście przyrządów i biografię").toBe(12);
+      expect(pozycje.length, "pasek ma mieć dwanaście przyrządów i biografię").toBe(13);
       const z = pozycje[0];
       expect(z.textContent.trim(), "pierwsza pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");
