@@ -1,0 +1,53 @@
+{% set s = i18n[jezyk] %}
+<div class="cn" data-cn='{{ s.cn | dump }}'>
+<h3>{{ s.cn.czesc1 }}</h3>
+<p class="dim">{{ s.cn.wstep1 }}</p>
+<div class="cn-zgadnij">
+{% for z in chiny.zgadnij %}{% for p in chiny.pytania %}{% if p.nr == z.nr %}
+<div class="cn-karta" data-cn-zgadnij="{{ z.dobra }}">
+<p><strong>{{ z[jezyk] }}</strong> <span class="dim małe">({{ s.cn.pytanie }} {{ p.nr }})</span></p>
+<p class="row kw-wybor" role="group" aria-label="{{ z[jezyk] }}">{% for o in z.opcje[jezyk] %}<button type="button" data-cn-opcja="{{ loop.index0 }}" aria-pressed="false">{{ o }}</button>{% endfor %}</p>
+<div class="cn-wynik note" hidden aria-live="polite"><span class="cn-ocena"></span> {{ p.odp[jezyk] }} <span class="dim małe">{% zrodlo "aa-i-15", "I,15 s. " + p.odp.s %}</span></div>
+</div>
+{% endif %}{% endfor %}{% endfor %}
+</div>
+
+<h3>{{ s.cn.czesc2 }}</h3>
+<p class="dim">{{ s.cn.wstep2 }}</p>
+<p class="row kw-wybor" role="group" aria-label="{{ s.cn.grupy }}">
+  <button type="button" data-cn-filtr="wszystkie" aria-pressed="true">{{ s.cn.wszystkie }}</button>
+  {% for g in chiny.grupy %}<button type="button" data-cn-filtr="{{ g.id }}" aria-pressed="false">{{ g[jezyk] }}</button>
+  {% endfor %}<button type="button" id="cnBez" aria-pressed="false">{{ s.cn.bez }}</button>
+</p>
+<p class="dim małe" id="cnLicznik" aria-live="polite"></p>
+<ol class="cn-lista">
+{% for p in chiny.pytania %}
+<li value="{{ p.nr }}" data-cn-grupa="{{ p.grupa }}" data-cn-odp="{{ 'tak' if p.odp else 'nie' }}">
+<div>{{ p[jezyk] }} <span class="dim małe">{% zrodlo "aa-i-14", "I,14 s. " + p.s %}</span></div>
+{% if p.odp %}<div class="cn-odp"><strong>{{ s.cn.odpLG | replace("{n}", p.odp.lg) }}:</strong> {{ p.odp[jezyk] }} <span class="dim małe">{% zrodlo "aa-i-15", "I,15 s. " + p.odp.s %}</span></div>
+{% else %}<div class="cn-odp dim">{{ s.cn.brakOdp }}</div>{% endif %}
+{% if p.koch %}<div class="cn-odp"><strong>{{ s.cn.odpKoch }}:</strong> {{ p.koch[jezyk] }} <span class="dim małe">{% zrodlo "aa-i-15", "I,15 s. " + p.koch.s %}</span></div>{% endif %}
+</li>
+{% endfor %}
+</ol>
+
+<h3>{{ s.cn.czesc3 }}</h3>
+<p class="dim">{{ s.cn.wstep3 }}</p>
+<div class="ctl"><label for="cnCykl">{{ s.cn.cykl }}</label><input type="number" id="cnCykl" min="1" max="80" step="1" value="46"></div>
+<div class="ctl"><label for="cnRok">{{ s.cn.rok }}</label><input type="number" id="cnRok" min="1" max="60" step="1" value="28"></div>
+<ol class="cn-kroki">
+<li id="cnKrok1"></li>
+<li id="cnKrok2"></li>
+<li id="cnKrok3"></li>
+</ol>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.cn.wynikRok }}</dt><dd id="cnRokEry">—</dd></div>
+<div><dt>{{ s.cn.wynikEra }}</dt><dd id="cnPrzes">—</dd></div>
+</dl>
+<div class="ctl"><label for="cnWiek">{{ s.cn.wiek }}</label><input type="range" id="cnWiek" min="30" max="36" step="1" value="33"><output id="cnWiekA" for="cnWiek">—</output></div>
+<div class="ctl"><label for="cnDl">{{ s.cn.dl }}</label><input type="range" id="cnDl" min="45" max="100" step="1" value="75"><output id="cnDlA" for="cnDl">—</output></div>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.cn.wynikGodz }}</dt><dd id="cnGodz">—</dd></div>
+<div><dt>{{ s.cn.wynikWidac }}</dt><dd id="cnWidac">—</dd></div>
+</dl>
+</div>

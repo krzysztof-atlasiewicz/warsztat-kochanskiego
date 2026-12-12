@@ -385,6 +385,20 @@
       ],
       "dotyczy": "obrót Ziemi, 1667–1685",
       "ustalenia": []
+    },
+    {
+      "id": "A21",
+      "pytanie": "Co Bouvet napisał Kochańskiemu z Pekinu w 1699 roku i czy odpowiedział na któreś z 26 pytań?",
+      "pytanie_en": "What did Bouvet write to Kochański from Peking in 1699, and did he answer any of the 26 questions?",
+      "dlaczego": "Akademie-Ausgabe (I,15 s. 570, przypis) podaje list z 30 września 1699 roku, wydany przez Widmaiera (1990, s. 109 n.); przegląd z grudnia 2026 podawał za Heinekampem (1978, s. 105–106) datę 20 września. Le Gobien zapowiadał, że Bouvet odpowie obszerniej z Chin. Dziewięć pytań zostało bez odpowiedzi z Paryża.",
+      "zmieni": "Strona mogłaby powiedzieć, czy któreś z pytań bez odpowiedzi dostało ją z Pekinu, i ustalić datę listu.",
+      "zrodlo": "R. Widmaier (red.), Leibniz korrespondiert mit China, 1990, s. 109 n.; A. Heinekamp, „Organon” 14 (1978), s. 105–106",
+      "status": "otwarta",
+      "miejsca": [
+        "chiny"
+      ],
+      "dotyczy": "pytania o Chiny, 1697–1699",
+      "ustalenia": []
     }
   ]
 }
