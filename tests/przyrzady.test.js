@@ -23,6 +23,8 @@ const STRONY = [
   { plik: "_site/en/two-planes/index.html", modul: "rownie", sprawdz: ["rwKatA", "rwKatB", "rwStan", "rwKochRazem"] },
   { plik: "_site/pl/obrot-ziemi/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
   { plik: "_site/en/earth-rotation/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
+  { plik: "_site/pl/pytania-o-chiny/index.html", modul: "chiny", sprawdz: ["cnRokEry", "cnPrzes", "cnGodz", "cnWidac", "cnLicznik"] },
+  { plik: "_site/en/questions-about-china/index.html", modul: "chiny", sprawdz: ["cnRokEry", "cnPrzes", "cnGodz", "cnWidac", "cnLicznik"] },
   { plik: "_site/pl/miary/index.html", modul: "miary", sprawdz: ["muT", "muL", "muLc", "muWzdluz"] },
   { plik: "_site/en/universal-measures/index.html", modul: "miary", sprawdz: ["muT", "muL", "muLc", "muWzdluz"] },
   { plik: "_site/pl/merkury/index.html", modul: "merkury", sprawdz: ["meUT", "mePrawdziwy", "meWys", "meStan"] },
@@ -628,7 +630,7 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
     it(`${plik} — biografia stoi w rzędzie przyrządów z latami życia`, () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
-      expect(pozycje.length, "pasek ma mieć dwanaście przyrządów i biografię").toBe(13);
+      expect(pozycje.length, "pasek ma mieć trzynaście przyrządów i biografię").toBe(14);
       const z = pozycje[0];
       expect(z.textContent.trim(), "pierwsza pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");

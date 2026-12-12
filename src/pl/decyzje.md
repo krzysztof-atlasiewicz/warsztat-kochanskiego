@@ -1104,3 +1104,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Kierownik projektu przejrzał zaległe ostrzeżenia pokrycia źródłami („Zatwierdzam”); 85 akapitów i napisów wpisano do rejestru przejrzanych, 18 nieaktualnych wpisów usunięto.
 
 **Skutek:** nowe źródło acta-1685-obrot; pasek przyrządów ma trzynaście pozycji (trzynaście kolumn na szerokim ekranie); Cyrkiel, Kwadraty, Miary i Merkury przesunięte o jedno miejsce w kolejności; dwanaście kart Na lekcję.
+
+## 2026-12-12 — Cykl 153: trzynasty przyrząd „Pytania o Chiny” (1697)
+
+**Kontekst:** szósta pozycja kolejności prac po przeglądzie. Kierownik projektu wybrał temat „26 pytań o Chiny”. Pełny tekst pytań (Akademie-Ausgabe I,14 nr 450) i odpowiedzi z Paryża (I,15 nr 367) jest w tomach z repozytorium Leibniz-Archiv, więc materiału wystarczyło na osobny przyrząd.
+
+**Decyzja:**
+- Nowa strona /pl/pytania-o-chiny/ i /en/questions-about-china/, rok 1697 na osi po Merkurym.
+- Cztery części: zgadywanie sześciu odpowiedzi Le Gobiena; katalog 26 pytań ze streszczeniami, stronami i odpowiedziami (dziewięć bez odpowiedzi), z filtrem dziedzin; rachunek zaćmienia z cyklami sześćdziesięcioletnimi i różnicą długości według listu z 11 czerwca 1698; tabela drogi listów.
+- Na pytania odpowiedział Charles Le Gobien, nie Bouvet; piszemy to wprost. Listu Bouveta z Pekinu (1699) nie czytaliśmy; data i treść idą do agendy jako A21.
+- Dzisiejsze sprawdzenie zaćmienia (10 maja 31 roku, rano, w nowiu) liczymy programem astronomicznym; test pilnuje wyniku.
+
+**Skutek:** dane pytań w src/_data/chiny.json; pasek przyrządów ma czternaście pozycji (siedem kolumn przy średniej szerokości); trzynaście kart Na lekcję; opis tomów I,14 i I,15 w źródłach uzupełniony.
