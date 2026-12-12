@@ -288,8 +288,16 @@
   "nr": "152",
   "s": "266",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112640883-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "prośba o polskie dokumenty do kodeksu prawa narodów",
+   "położenie Chin i Nerczyńsk",
+   "maszyna arytmetyczna wznowiona"
+  ],
+  "tematyEn": [
+   "request for Polish documents for the law-of-nations codex",
+   "position of China and Nerchinsk",
+   "arithmetic machine resumed"
+  ],
   "status": "aa",
   "x": 362.3,
   "dy": 0
@@ -401,8 +409,16 @@
   "nr": "429",
   "s": "620",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112708194-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "kuracja w Teplicach",
+   "pochwała maszyny arytmetycznej",
+   "Tatarzy litewscy"
+  ],
+  "tematyEn": [
+   "cure at Teplice",
+   "praise of the arithmetic machine",
+   "Lithuanian Tatars"
+  ],
   "status": "aa",
   "x": 517.8,
   "dy": -16
@@ -420,8 +436,12 @@
   "nr": "464",
   "s": "681",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112708194-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "prośba o nazwiska uczonych jezuitów"
+  ],
+  "tematyEn": [
+   "request for names of learned Jesuits"
+  ],
   "status": "aa",
   "x": 522.4,
   "dy": 16
@@ -439,8 +459,16 @@
   "nr": "138",
   "s": "183",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "kuracja w Teplicach",
+   "Grimaldi w Chinach",
+   "panaceum i laboratorium hrabiego Clary"
+  ],
+  "tematyEn": [
+   "cure at Teplice",
+   "Grimaldi in China",
+   "a panacea and Count Clary's laboratory"
+  ],
   "status": "aa",
   "x": 535.3,
   "dy": 0
@@ -458,8 +486,16 @@
   "nr": "235",
   "s": "347",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "list Grimaldiego z Goa",
+   "zaginiony list",
+   "prośba o uczonych jezuitów"
+  ],
+  "tematyEn": [
+   "Grimaldi's letter from Goa",
+   "a lost letter",
+   "request for learned Jesuits"
+  ],
   "status": "aa",
   "x": 544.1,
   "dy": 0
@@ -477,8 +513,16 @@
   "nr": "271",
   "s": "410",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "poczta do Chin przez Moskwę",
+   "przekłady „Ojcze nasz” od posła Czernina",
+   "nadzieja na lek chemiczny"
+  ],
+  "tematyEn": [
+   "post to China through Muscovy",
+   "Lord's Prayer translations via envoy Czernin",
+   "hope for a chemical remedy"
+  ],
   "status": "aa",
   "x": 546.2,
   "dy": -16
@@ -546,8 +590,14 @@
   "nr": "352",
   "s": "547",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": ["podtrzymanie ruchu: trzy pomysły, które Kochański odrzucił", "maszyna budowana z mechanikiem"],
-  "tematyEn": ["sustaining motion: three ideas Kochański rejected", "a machine built with a mechanic"],
+  "tematyPl": [
+   "podtrzymanie ruchu: trzy pomysły, które Kochański odrzucił",
+   "maszyna budowana z mechanikiem"
+  ],
+  "tematyEn": [
+   "sustaining motion: three ideas Kochański rejected",
+   "a machine built with a mechanic"
+  ],
   "status": "aa",
   "x": 557.8,
   "dy": 16
@@ -565,8 +615,16 @@
   "nr": "382",
   "s": "589",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "ruch wieczny: rurki włoskowate",
+   "sceptycyzm wobec adeptów",
+   "prośba o uczonych jezuitów"
+  ],
+  "tematyEn": [
+   "perpetual motion: capillary tubes",
+   "scepticism towards adepts",
+   "request for learned Jesuits"
+  ],
   "status": "aa",
   "x": 562.5,
   "dy": 0
@@ -584,8 +642,18 @@
   "nr": "451",
   "s": "699",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112771716-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "śmierć Jana III",
+   "relacja z podróży Grimaldiego",
+   "księgi alchemiczne",
+   "spór z mechanikiem"
+  ],
+  "tematyEn": [
+   "death of John III",
+   "account of Grimaldi's journey",
+   "alchemical books",
+   "dispute with the mechanic"
+  ],
   "status": "aa",
   "x": 572.8,
   "dy": 0
@@ -641,8 +709,18 @@
   "nr": "136",
   "s": "232",
   "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI14.pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "„Novissima Sinica”",
+   "klucz do pisma chińskiego",
+   "machina z rtęcią i model w Warszawie",
+   "własny sposób mnożenia"
+  ],
+  "tematyEn": [
+   "“Novissima Sinica”",
+   "a key to Chinese script",
+   "the mercury machine and the model in Warsaw",
+   "his own way of multiplying"
+  ],
   "status": "aa",
   "x": 624.6,
   "dy": -16
@@ -660,8 +738,16 @@
   "nr": "153",
   "s": "258",
   "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI14.pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "klucz do pisma chińskiego",
+   "uwagi o machinie Kochańskiego",
+   "car w podróży po Europie"
+  ],
+  "tematyEn": [
+   "a key to Chinese script",
+   "remarks on Kochański's machine",
+   "the Tsar travelling in Europe"
+  ],
   "status": "aa",
   "x": 627.0,
   "dy": 0
@@ -794,8 +880,16 @@
   "nr": "390",
   "s": "605",
   "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI15.pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "Le Gobien jako pośrednik do Chin",
+   "porcelana chińska",
+   "zaćmienie w kronikach chińskich"
+  ],
+  "tematyEn": [
+   "Le Gobien as go-between to China",
+   "Chinese porcelain",
+   "an eclipse in Chinese annals"
+  ],
   "status": "aa",
   "x": 684.6,
   "dy": 16
