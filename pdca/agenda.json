@@ -399,6 +399,21 @@
       ],
       "dotyczy": "pytania o Chiny, 1697–1699",
       "ustalenia": []
+    },
+    {
+      "id": "A22",
+      "pytanie": "Co Kochański napisał o maszynie rachunkowej w liście z 30 maja 1692 roku?",
+      "pytanie_en": "What did Kochański write about the calculating machine in his letter of 30 May 1692?",
+      "dlaczego": "Opracowania (Heinekamp, „Organon” 14, 1978, s. 82; Pawlikowska-Brożek, tamże, s. 72) wskazują ten list (Akademie-Ausgabe I,8 nr 157, s. 265–267) jako pierwsze miejsce, gdzie mowa o maszynie, i łączą go z pałeczkami Napiera. Tom I,8 nie jest w otwartym repozytorium, więc listu nie czytaliśmy.",
+      "zmieni": "Strona mogłaby powiedzieć, czy Kochański sam projektował maszynę do mnożenia, zanim spierał się z Leibnizem, i czy jego tablica dziewięciu wielokrotności ma starszą historię.",
+      "zrodlo": "Akademie-Ausgabe I,8 nr 157, s. 265–267; A. Heinekamp, „Organon” 14 (1978), s. 82",
+      "status": "otwarta",
+      "miejsca": [
+        "maszyna",
+        "listy"
+      ],
+      "dotyczy": "maszyna rachunkowa, 1692–1696",
+      "ustalenia": []
     }
   ]
 }

@@ -7,7 +7,7 @@ tylkoJeden: true
 permalink: /pl/na-lekcje/
 ---
 <h1>Na lekcję</h1>
-<p>Trzynaście kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
+<p>Czternaście kart, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod, którym przyrząd osadza się na stronie szkoły albo w e-dzienniku. Odpowiedzi liczbowe pochodzą z tego samego modelu, który liczy w przyrządzie, więc uczeń dostanie na ekranie te same wartości. Gdzie model jest nasz, a nie z epoki, karta mówi to wprost, tak jak przyrząd.</p>
 <p>Przyrządy działają bez instalacji i bez kont, a bez skryptu zostają czytelnym tekstem ze wzorami. Serwis nie zbiera żadnych danych uczniów.</p>
 
 <article class="karta-lekcji" id="cyrkiel">
@@ -272,6 +272,28 @@ permalink: /pl/na-lekcje/
 <p><a href="/pl/merkury/">Otwórz Merkurego</a></p>
 <p class="osadzenie-kod"><label for="kod-merkury">Kod osadzenia</label>
 <textarea id="kod-merkury" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/merkury/osadzenie/" title="Merkury, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
+</article>
+
+<article class="karta-lekcji" id="maszyna">
+<h2>Maszyna rachunkowa: trzy sposoby mnożenia</h2>
+<p class="lekcja-meta">Matematyka, informatyka, historia · mnożenie pisemne, algorytm, koszt obliczeń · około 25 minut</p>
+<p><strong>Cel.</strong> Uczeń mnoży tę samą parę liczb tablicą dziewięciu wielokrotności, którą w 1696 roku proponował Kochański, pałeczkami Napiera i zasadą walca schodkowego Leibniza, i liczy, ile dodawań jednocyfrowych zostaje dla głowy. Spór obu uczonych podaje Akademie-Ausgabe listów Leibniza {% zrodlo "aa-i-12", "Akademie-Ausgabe I,12, nr 305 i 335" %}. Liczniki pracy są nasze.</p>
+<ol class="zadania">
+<li>Zbuduj dziewięć wielokrotności liczby 347, dodając ją za każdym razem do poprzedniego wiersza. Ile dodawań wykonałeś? Jaki jest wiersz szósty?</li>
+<li>Policz 347 · 26 tablicą: które dwa wiersze przepisujesz i z jakim przesunięciem? Jaki jest wynik?</li>
+<li>Przyrząd podaje: przy jednym mnożeniu 347 · 26 tablica wymaga 30 dodawań jednocyfrowych, a pałeczki 9; przy dziesięciu mnożeniach tą samą mnożną 66 i 90. Dlaczego przy wielu mnożeniach tablica wygrywa? Ile obrotów koła potrzebuje maszyna Leibniza do jednego mnożenia 347 · 26?</li>
+</ol>
+<details class="odpowiedzi">
+<summary>Odpowiedzi</summary>
+<ol>
+<li>Osiem dodawań: 347, 694, 1041, 1388, 1735, 2082, 2429, 2776, 3123. Wiersz szósty to 2082, czyli 347 · 6.</li>
+<li>Wiersz szósty bez przesunięcia (2082) i wiersz drugi przesunięty o jedno miejsce (6940); razem 9022.</li>
+<li>Tablicę buduje się raz, a potem tylko przepisuje wiersze, więc jej koszt dzieli się na wszystkie mnożenia; pałeczki trzeba czytać od nowa za każdym razem. Maszyna potrzebuje dwóch obrotów, po jednym na każdą cyfrę mnożnika, i żadnego dodawania w głowie.</li>
+</ol>
+</details>
+<p><a href="/pl/maszyna-rachunkowa/">Otwórz Maszynę rachunkową</a></p>
+<p class="osadzenie-kod"><label for="kod-maszyna">Kod osadzenia</label>
+<textarea id="kod-maszyna" readonly rows="2">&lt;iframe src="https://warsztat.adamandy.pl/pl/maszyna-rachunkowa/osadzenie/" title="Maszyna rachunkowa, warsztat.adamandy.pl" width="100%" height="720" loading="lazy"&gt;&lt;/iframe&gt;</textarea></p>
 </article>
 
 <article class="karta-lekcji" id="chiny">

@@ -1,0 +1,66 @@
+---
+tytul: The calculating machine
+naglowek: Does a machine multiply more easily than a good table?
+przyrzad: The calculating machine
+rok: 1696
+kolejnosc: 13
+modul: maszyna
+para: maszyna
+permalink: /en/calculating-machine/
+tagi:
+  - { typ: zrodlo, etykieta: from the source, opis: "From the source come: the description of Leibniz’s machine in his letters of 26 July 1695 and 5 April 1696, Kochański’s doubt of 14 March 1696 that a table of nine multiples does as much, and his dictionary of cover words of 18 April 1696. All after the Akademie-Ausgabe of Leibniz’s letters, volumes I,11 and I,12. The rods were described by John Napier in “Rabdologiae” (1617). The links are in the tab “How we know”." }
+  - { typ: rekonstrukcja, etykieta: "ours: work counters and the drum model", opis: "Ours are: the count of additions and carries left for the head, the drawing of the rods and the model of the stepped-drum principle. We do not reconstruct the build of Leibniz’s machine of 1696." }
+rownowaznik: "<p>The instrument has four parts. In the first the reader enters the multiplicand, the multiplier and the number of multiplications with the same multiplicand, and the instrument works out the product in three ways: with the table of nine multiples that Kochański proposed, with Napier’s rods, and with the stepped drum on which the principle of Leibniz’s machine rests. A table gives how many one-digit additions and carries are left for the head and how much work for the hand. For 347 times 26 the table needs 30 additions, because it has to be built first, the rods 9, and the machine none, only two turns of the wheel. With ten multiplications by the same multiplicand the table needs 66 additions and the rods 90. The second part writes out the nine multiples of the multiplicand, the third draws the rods with the row highlighted, and the fourth shows the counter after each turn.</p>"
+---
+{% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
+{% include "przyrzady/maszyna.njk" %}
+<h3>The dispute in the letters</h3>
+<p class="dim">The letters about the machine from 1695–1696, in order. Leibniz’s letters are dated in the new style.</p>
+<div class="przewijalna" tabindex="0" role="region" aria-label="Letters about the machine">
+<table class="rw-tabela">
+<thead><tr><th scope="col">When and where</th><th scope="col">Who to whom</th><th scope="col">On the machine</th><th scope="col">Edition</th></tr></thead>
+<tbody>
+<tr><th scope="row">26 July 1695, Hanover</th><td>Leibniz to Kochański</td><td>the machine has been finished for some months and has nothing in common with Napier’s rods; product up to 12 digits</td><td>{% zrodlo "aa-i-11", "I,11 no. 402, p. 583" %}</td></tr>
+<tr><th scope="row">18 August 1695, Warsaw</th><td>Kochański to Leibniz</td><td>he likes the description very much and advises publishing it in the Leipzig journal of the learned</td><td>{% zrodlo "aa-i-11", "I,11 no. 429, p. 621" %}</td></tr>
+<tr><th scope="row">2 December 1695, Teplice</th><td>Kochański to Leibniz</td><td>he would gladly hear about the little machine; even thinking about it will console him in his solitude</td><td>{% zrodlo "aa-i-12", "I,12 no. 138, p. 184" %}</td></tr>
+<tr><th scope="row">8 February 1696, Teplice</th><td>Kochański to Leibniz</td><td>he looked for something about the machine in the last letter and found nothing</td><td>{% zrodlo "aa-i-12", "I,12 no. 271, p. 412" %}</td></tr>
+<tr><th scope="row">14 March 1696, Teplice</th><td>Kochański to Leibniz</td><td>he doubts that the machine gives more than a table of nine multiples</td><td>{% zrodlo "aa-i-12", "I,12 no. 305, p. 470" %}</td></tr>
+<tr><th scope="row">5 April 1696, Hanover</th><td>Leibniz to Kochański</td><td>the machine needs no attention, no addition and no times table; a child can manage it</td><td>{% zrodlo "aa-i-12", "I,12 no. 335, p. 519" %}</td></tr>
+<tr><th scope="row">18 April 1696, Teplice</th><td>Kochański to Leibniz</td><td>he asks for the principle, proposes cover words and a little machine for cutting teeth</td><td>{% zrodlo "aa-i-12", "I,12 no. 352, pp. 553–554" %}</td></tr>
+<tr><th scope="row">16 May 1696, Hanover</th><td>Leibniz to Kochański</td><td>he will write more fully about the machine when he has it before him at home</td><td>{% zrodlo "aa-i-12", "I,12 no. 383, p. 591" %}</td></tr>
+<tr><th scope="row">18 July 1696, Teplice</th><td>Kochański to Leibniz</td><td>he advises putting the machine first in a letter to Grimaldi in China</td><td>{% zrodlo "aa-i-12", "I,12 no. 451, p. 702" %}</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Cover words</h3>
+<p class="dim">In his letter of 18 April 1696 Kochański suggests that Leibniz draw him the first model of the machine and describe it in substitute words, so that no one who intercepted the letter would guess what it was about {% zrodlo "aa-i-12", "I,12 no. 352, pp. 553–554" %}.</p>
+<div class="przewijalna" tabindex="0" role="region" aria-label="Cover words">
+<table class="rw-tabela">
+<thead><tr><th scope="col">Meaning</th><th scope="col">Cover word</th></tr></thead>
+<tbody>
+<tr><td>wheel (rota)</td><td lang="la">periodus, peri</td></tr>
+<tr><td>grooved cylinder, pinion (Trieb)</td><td lang="la">Nentrum, Kent</td></tr>
+<tr><td>multiplication</td><td lang="la">Generatio, Prolificatio</td></tr>
+<tr><td>division</td><td lang="la">Amputatio, Applicatio, Sectio, Mensuratio</td></tr>
+<tr><td>teeth of the wheels</td><td lang="la">Passus, Cubiti, Spithamae</td></tr>
+<tr><td>ratchet wheels (Spehr-Räder)</td><td lang="la">SSS, ISS, Deferentes</td></tr>
+</tbody>
+</table>
+</div>
+{% endkarta %}
+
+{% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
+<p>In the summer of 1695 Leibniz tells Kochański that his arithmetical machine has been finished for some months and <q lang="la">nihil habet commune cum Neperianis</q>, has nothing in common with Napier’s rods or with any other known device. The multiplicand or divisor can have 8 digits, the product or dividend 12, and a whole multiplication needs only as many turns of a certain wheel as the multiplier has digits, with no auxiliary additions {% zrodlo "aa-i-11", "Akademie-Ausgabe I,11, no. 402, p. 583" %}. Kochański replies from Warsaw that he likes the description very much and advises publishing the construction and use of the machine in the Leipzig journal of the learned {% zrodlo "aa-i-11", "I,11 no. 429, p. 621" %}.</p>
+<p>From Teplice, after his move to Bohemia, he asks about the machine twice more {% zrodlo "aa-i-12", "Akademie-Ausgabe I,12, nos. 138 and 271" %}, and on 14 March 1696 he says plainly what he thinks of it. The arithmetic of such a machine is easily derived from the usual operations, but building it takes much work. He doubts that the machine will give more in multiplication and division than <q lang="la">Abacus, ut vocant, h. e. Tabella Multiplicationis, vel Divisionis Novenaria</q>, a table of nine multiples, which reduces everything to plain addition and subtraction. The machine, he writes, can do the same, but not without knowing the Pythagorean table for each digit of the multiplicand and the divisor {% zrodlo "aa-i-12", "no. 305, p. 470" %}.</p>
+<p>Leibniz answers on 5 April 1696 that his machine differs <q lang="la">toto coelo</q>, by the whole sky, from existing ones. It needs no attention, for any child who cannot reckon can do everything on it; neither multiplication nor division needs any addition or subtraction, <q lang="la">multo minus Tabula Pythagorica</q>, still less the times table. He had his first model, for three digits, almost twenty years earlier; then, distracted by travels, he long looked for a craftsman, until at last he had an instrument built for 8 and 12 digits, and the craftsman is now making a second copy {% zrodlo "aa-i-12", "no. 335, p. 519" %}. The editors add that the first wooden model was made in Paris in 1673, and that the figures 8 and 12 refer to the lost “older machine”, built from about 1686.</p>
+<p>In his letter of 18 April Kochański asks Leibniz to reveal the principle to him: he would draw a little machine after it and send it back for correction, promising to show it to no one without consent. He proposes that the letter with the drawing be written in cover words, and announces that, for building many copies, he will suggest a way of cutting toothed wheels quickly, several at once, with a little machine he invented long ago but never built. It could be worked by <q lang="la">homo, prorsus iners, puer, aut femina</q>. He closes by remarking that what Leibniz ascribes to the machine can be done with the four operations, but with inconvenience and effort; a system of wheels or cylinders would be much handier for someone who does not want to watch the details of division {% zrodlo "aa-i-12", "no. 352, pp. 553–554" %}. Leibniz promises to write more fully once he has the machine before him {% zrodlo "aa-i-12", "no. 383, p. 591" %}, and in July Kochański advises putting it first in a letter to Grimaldi in China {% zrodlo "aa-i-12", "no. 451, p. 702" %}.</p>
+<p>The rods that Leibniz distances himself from were described in 1617 by John Napier in “Rabdologiae” {% zrodlo "napier-1617", "Edinburgh 1617" %}. Each rod carries the multiples of one digit in squares cut diagonally; the result is read from the diagonals, adding digits and carries in the head. Kochański’s table does the same in another way: the rows of multiples are built once by addition, then only copied and added. That is why it pays off for many multiplications by the same number, for instance when computing tables.</p>
+<p class="note uwaga">The work counters are ours: we count the one-digit additions and carries a person does in each way, and for the table also its building. The stepped-drum model shows the principle Leibniz describes in words, not the build of his machine. The drawing of the rods is ours, after Napier’s principle. We have not read Kochański’s letter of 30 May 1692, in which according to the literature the machine first appears, because volume I,8 is not in the open repository; the matter is on the agenda.</p>
+<p class="dim">The translation of the quotations and the summaries are ours. The text was read in the text layer of the Akademie-Ausgabe (volumes I,11 and I,12 in the Leibniz-Archiv repository).</p>
+{{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "pytania", i18n[jezyk].zakladki.pytania %}
+<p class="dim małe"><a href="/en/agenda/">{{ i18n[jezyk].zakladki.rejestr }}</a></p>
+{% pytaniaTu para, jezyk %}
+{% endkarta %}

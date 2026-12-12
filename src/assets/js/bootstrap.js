@@ -10,6 +10,7 @@ const rejestr = {
   rownie: () => import("./modules/rownie.js"),
   obrot: () => import("./modules/obrot.js"),
   chiny: () => import("./modules/chiny.js"),
+  maszyna: () => import("./modules/maszyna.js"),
   miary: () => import("./modules/miary.js"),
   merkury: () => import("./modules/merkury.js"),
   merkury3d: () => import("./modules/merkury3d.js"),
