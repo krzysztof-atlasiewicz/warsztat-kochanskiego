@@ -6,15 +6,21 @@ rok: 1685
 kolejnosc: 7
 modul: cyrkiel
 kartaPierwsza: konstrukcja
+kartyDodatkowe:
+  - ulamki
 para: cyrkiel
 permalink: /pl/cyrkiel/
 tagi:
   - { typ: zrodlo, etykieta: ze źródła, opis: "Oznaczenie mówi, że ze źródła pochodzi i sama konstrukcja, i to, po co powstała. Rozprawa z 1685 roku nosi tytuł „obserwacje cyklometryczne przystosowane do ułatwienia praktyki”, a nagłówek nad samą konstrukcją brzmi „do użytków mechanicznych”. Cytaty z oryginałem są w zakładce „Skąd to wiemy”." }
   - { typ: rekonstrukcja, etykieta: "nasze: rachunek błędu", opis: "Nasz jest dzisiejszy rachunek błędu: mikrometry przy tarczy zegara, setki metrów przy promieniu Ziemi. Nasza jest też animacja: to współczesna, równoważna wersja konstrukcji, nie jej rysunek z rozprawy." }
-rownowaznik: '<p>Konstrukcja wyznacza odcinek o długości <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>·</mo><msqrt><mfrac><mn>40</mn><mn>3</mn></mfrac><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></msqrt></math> ≈ <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,141533</mn><mo>·</mo><mi>r</mi></math>, czyli krótszy od <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mi>r</mi></math> o około sześćdziesiąt milionowych promienia (dokładniej 59,3 milionowych). Przy promieniu 150 mm błąd wynosi 8,9 µm, przy promieniu Ziemi — blisko 380 metrów.</p>'
+rownowaznik: '<p>Konstrukcja wyznacza odcinek o długości <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>r</mi><mo>·</mo><msqrt><mfrac><mn>40</mn><mn>3</mn></mfrac><mo>−</mo><mn>2</mn><msqrt><mn>3</mn></msqrt></msqrt></math> ≈ <math xmlns="http://www.w3.org/1998/Math/MathML"><mn>3,141533</mn><mo>·</mo><mi>r</mi></math>, czyli krótszy od <math xmlns="http://www.w3.org/1998/Math/MathML"><mi>π</mi><mi>r</mi></math> o około sześćdziesiąt milionowych promienia (dokładniej 59,3 milionowych). Przy promieniu 150 mm błąd wynosi 8,9 µm, przy promieniu Ziemi — blisko 380 metrów.</p><p>Część „Ułamki π” odtwarza tablicę stosunków średnicy do obwodu ze strony 395. Na każdym z czterech poziomów stosunek za duży, na przykład 7 ad 22, mnoży się przez wybrany mnożnik i dodaje 1 do średnicy, 3 do obwodu. Odczyty podają nowy stosunek, jego wartość dziesiętną, różnicę od π i to, czy jest za mały, czy za duży. Mnożniki 15 i 16 dają 106 ad 333 i 113 ad 355, a 4697 i 4698 dają 530762 ad 1667438 i 530875 ad 1667793.</p>'
 ---
 {% karta "przyrzad", i18n[jezyk].zakladki.konstrukcja %}
 {% include "przyrzady/cyrkiel.njk" %}
+{% endkarta %}
+
+{% karta "ulamki", i18n[jezyk].zakladki.ulamki %}
+{% include "przyrzady/ulamki.njk" %}
 {% endkarta %}
 
 {% karta "wiemy", i18n[jezyk].zakladki.wiemy %}
@@ -25,6 +31,10 @@ rownowaznik: '<p>Konstrukcja wyznacza odcinek o długości <math xmlns="http://w
 <p>Na stronie 397 Kochański umieścił konstrukcję pod nagłówkiem: <em lang="la">GRAMMICÆ RATIONES CYCLOMETRICÆ, Ad Usus Mechanicos</em> — liniowe stosunki cyklometryczne, do użytków mechanicznych. <em lang="la">Grammicae</em>, od greckiego słowa oznaczającego „kreskowy, liniowy”, znaczy tu „liniowe” i stoi w opozycji do podanych wcześniej stosunków arytmetycznych. W dopisku na stronie 398 autor nazywa narzędzie wprost: <em lang="la">adjungam alteram Praxin Linearem Mechanicorum Circino opportunissimam</em> — dołożę drugą praktykę liniową, nader dogodną dla cyrkla mechaników.</p>
 <p>Animacja w przyrządzie to współczesna, równoważna wersja konstrukcji. Kochański prowadzi ją przez dwie styczne, wynik oznacza literami IL i uzasadnia go rachunkiem trygonometrycznym {% zrodlo "acta-1685", "s. 397" %}.</p>
 <p>Uwaga o granicy dokładności dotyczy innego przykładu, drugiej praktyki liniowej z dopisku na stronie 398, opartej na stosunku 3217 do 1024 {% zrodlo "acta-1685", "s. 398" %}: <em lang="la">istam Praxin in Majoribus Circulis potissimum locum habere, in parvis aciem oculorum effugere, quoad particulam, postremo addendam</em> — ta praktyka ma miejsce głównie przy większych okręgach, przy małych ostatnia dokładana cząstka umyka ostrości oka. Nie odnosi się więc do konstrukcji z animacji; suwak promienia w przyrządzie liczy błąd tej pierwszej konstrukcji.</p>
+<h3>Ułamki: tablica ze strony 395</h3>
+<p>Na stronie 395 Kochański zestawia <em lang="la">Diametri ad Peripheriam Circuli Rationes Arithmeticæ</em>, stosunki średnicy do obwodu, w dwóch kolumnach: za małe, <em lang="la">defectivæ</em>, i za duże, <em lang="la">excessivæ</em>. Zaczyna od 1 ad 3 i 1 ad 4, przechodzi przez 106 ad 333 i 113 ad 355, a kończy na liczbach piętnastocyfrowych {% zrodlo "acta-1685", "s. 395" %}. Wyjaśnia też, jak powstają: stosunek za duży 7 ad 22 pomnożony przez <em lang="la">Genitor</em> 15, z dodaniem 1 do iloczynu średnicy i 3 do iloczynu obwodu, daje 106 ad 333, za mały; większy genitor 16 daje 113 ad 355, za duży. Tak samo 113 ad 355 z genitorami 4697 i 4698. Pełny wykład tej metody zapowiada w <em lang="la">Cogitata &amp; Inventa Polymathematica</em>, jeśli Bóg przedłuży mu życie. Na stronie 396 dodaje <em lang="la">Examen Rationum Cyclometricarum</em>: każdy stosunek porównuje z prawdziwym, który Ludolf van Ceulen i jezuita Christoph Grienberger podali w ogromnych liczbach, <q lang="la">tanquam ad lapidem Lydium</q>, jak na kamieniu probierczym {% zrodlo "acta-1685", "s. 396" %}.</p>
+<p>Przy trzecim poziomie druk podaje genitory 5448 i 5449, ale wydrukowane obok stosunki, 2945294501 ad 9252915567 i 2945825376 ad 9254583360, powstają z 5548 i 5549. Ten błąd druku wskazał Henryk Fukś w wydaniu tekstu łacińskiego z przekładem {% zrodlo "fuks-2011-cyclometricae", "Fukś 2011, przyp. 7–8" %}; przyrząd sprawdza go rachunkiem.</p>
+<p class="note uwaga">Sposobu znajdowania genitorów Kochański nie podaje. W przyrządzie genitor to największy mnożnik, przy którym stosunek jest jeszcze za mały. Tak odtwarzamy wszystkie cztery pary z tablicy, ale to nasze odczytanie, a nie jego reguła. Rachunek prowadzimy na liczbach całkowitych, bez zaokrągleń.</p>
 <p class="note uwaga">Czego w rozprawie <strong>nie ma</strong>: przeciwstawienia wykreślania rachunkowi. Kochański podaje jedno i drugie — <em lang="la">tam in Numeris, quam Lineis</em> — a trzy z pięciu stron zajmują stosunki arytmetyczne, z których jeden, 113 do 355, zaleca wprost <em lang="la">in Praxi</em>. Poprawność konstrukcji uzasadnia rachunkiem: <em lang="la">Demonstratur calculo Trigonometrico</em>. Serwis mówił dotąd, że przybliżenie zaprojektowano „do wykonania cyrklem, a nie do rachunku”; druga połowa tego zdania była nasza i nietrafna.</p>
 
 {{ rownowaznik | safe }}

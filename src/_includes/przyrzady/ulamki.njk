@@ -1,0 +1,22 @@
+{% set s = i18n[jezyk] %}
+<div class="ul" data-ul='{{ s.ul | dump }}'>
+<p class="dim">{{ s.ul.opis }}</p>
+<div class="row kw-wybor" role="group" aria-label="{{ s.ul.poziom }}">
+  <button type="button" data-ul-poziom="0" aria-pressed="true">Z · 7 ad 22</button>
+  <button type="button" data-ul-poziom="1" aria-pressed="false">Y · 113 ad 355</button>
+  <button type="button" data-ul-poziom="2" aria-pressed="false">X · 530875 ad 1667793</button>
+  <button type="button" data-ul-poziom="3" aria-pressed="false">V · 2945825376 ad 9254583360</button>
+</div>
+<p id="ulPodstawa" class="ul-wzor"></p>
+<div class="ctl"><label for="ulK">{{ s.ul.mnoznik }}</label><input type="range" id="ulK" min="1" max="40" step="1" value="10"><output id="ulKO" for="ulK">10</output></div>
+<p class="row"><button type="button" id="ulMniej">−1</button> <button type="button" id="ulWiecej">+1</button> <button type="button" id="ulDruk">{{ s.ul.druk }}</button></p>
+<dl class="read" aria-live="polite">
+<div><dt>{{ s.ul.stosunek }}</dt><dd id="ulStosunek">—</dd></div>
+<div><dt>{{ s.ul.wartosc }}</dt><dd id="ulWartosc">—</dd></div>
+<div><dt>{{ s.ul.blad }}</dt><dd id="ulBlad">—</dd></div>
+<div><dt>{{ s.ul.rodzaj }}</dt><dd id="ulRodzaj">—</dd></div>
+<div><dt>{{ s.ul.cyfr }}</dt><dd id="ulCyfry">—</dd></div>
+</dl>
+<p id="ulTrafienie" class="note" hidden></p>
+<p id="ulDrukOpis" class="note uwaga" hidden></p>
+</div>
