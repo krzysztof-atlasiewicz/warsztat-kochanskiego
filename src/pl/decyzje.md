@@ -1228,3 +1228,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Test pilnuje liczb w odpowiedziach (półosie 3 i 5, łuki 2,54 i 1,68, stosunki 1,51, 2,25 i 1,20).
 
 **Skutek:** każdy przyrząd ma kartę na lekcję.
+
+## 2026-12-13 — Cykl 164: zamknięcie czterech pozycji agendy
+
+**Kontekst:** przegląd otwartych pozycji agendy; kierownik projektu wybrał zamknięcie czterech, które mają odpowiedź albo jasną granicę tego, co da się ustalić.
+
+**Decyzja:**
+- A6 zamknięta: kosa w lewej dłoni i kłos albo pióro w prawej, oba atrybuty naraz.
+- A9 zamknięta: wizerunku z epoki nie znamy; rysunek Uniechowskiego z XX wieku nie jest portretem. Na biografii karta pytania ustępuje wierszowi z odesłaniem do rejestru.
+- A13 zamknięta: autorstwo „Paradoxum Mechanicum” zostaje naszym wnioskowaniem, zgodnie z decyzją z 4 grudnia 2026.
+- A24 nierozstrzygalna: zapis ze s. 625 to najpewniej anagram swobodny bez ogłoszonego klucza.
+
+**Skutek:** w agendzie zostaje dwanaście pozycji otwartych lub w toku.
