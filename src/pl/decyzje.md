@@ -1218,3 +1218,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A23: ustalenie o zapowiedzi „wynalazków matematycznych albo polimatematycznych” w liście z 1671 roku.
 
 **Skutek:** bez tematów zostają trzy listy z 38.
+
+## 2026-12-13 — Cykl 163: karta „Na lekcję” do Mirabilia chronometrica
+
+**Kontekst:** Mirabilia chronometrica była jedynym przyrządem bez karty na stronie Na lekcję; kierownik projektu wybrał jej dopisanie.
+
+**Decyzja:**
+- Piętnasta karta: elipsa wskazówki, długości łuków godzin i ich stosunek przy odległości wskazówki 2, 4 i 9 promieni otworu; odpowiedzi z modelu przyrządu, rachunek oznaczony jako nasz.
+- Test pilnuje liczb w odpowiedziach (półosie 3 i 5, łuki 2,54 i 1,68, stosunki 1,51, 2,25 i 1,20).
+
+**Skutek:** każdy przyrząd ma kartę na lekcję.

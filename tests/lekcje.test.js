@@ -8,6 +8,7 @@ import listy from "../src/_data/listy.json";
 import * as S from "../src/assets/js/modules/srednie.js";
 import * as K from "../src/assets/js/modules/kwadraty.js";
 import * as Mi from "../src/assets/js/modules/miary.js";
+import * as El from "../src/assets/js/modules/elipsa.js";
 
 const plik = "_site/pl/na-lekcje/index.html";
 const zbudowane = existsSync(plik);
@@ -15,14 +16,24 @@ const html = zbudowane ? readFileSync(plik, "utf8") : "";
 
 describe.skipIf(!zbudowane)("karty Na lekcję", () => {
   const karty = html.split('<article class="karta-lekcji"').slice(1);
-  it("jest czternaście kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
-    expect(karty.length).toBe(14);
+  it("jest piętnaście kart, każda z trzema zadaniami, odpowiedziami i osadzeniem", () => {
+    expect(karty.length).toBe(15);
     for (const k of karty) {
       const zadania = k.split('<ol class="zadania">')[1].split("</ol>")[0];
       expect((zadania.match(/<li>/g) || []).length).toBe(3);
       expect(k).toContain('class="odpowiedzi"');
       expect(k).toMatch(/\/osadzenie\//);
     }
+  });
+  it("liczby w odpowiedziach do Mirabilia zgadzają się z modelem elipsy", () => {
+    const z4 = El.zestawienie(1, 4), z2 = El.zestawienie(1, 2), z9 = El.zestawienie(1, 9);
+    expect([z4.polosPozioma, z4.polosPionowa]).toEqual([3, 5]);
+    expect(Math.max(...z4.luki).toFixed(2)).toBe("2.54");
+    expect(Math.min(...z4.luki).toFixed(2)).toBe("1.68");
+    expect(z4.stosunek.toFixed(2)).toBe("1.51");
+    expect(z2.stosunek.toFixed(2)).toBe("2.25");
+    expect(z9.stosunek.toFixed(2)).toBe("1.20");
+    expect(html).toContain("około 1,51 raza");
   });
   it("odpowiedzi do szyfru zgadzają się z modelem przyrządu", () => {
     expect(html).toContain(M.szyfruj("WILANOW", 3));
