@@ -1182,6 +1182,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Tabela jedenastu rozdziałów księgi według spisu treści tomu.
 - Atrybucja: oprócz oświadczenia Kochańskiego z 1685 roku strona podaje dwie poszlaki z samej księgi: doświadczenie „Amicusa w Moguncji” (s. 624) i odwołanie autora do jego „Analecta” w „Cursus mathematicus” (s. 625), podpisanych przez Kochańskiego.
 - Poprawka: biografia podawała, że druk ma tytuł „Mirabilis chronometrica”. Obrazy s. 617 i spisu treści mają „Mirabilia chronometrica”; poprawiono w obu językach.
-- Agenda: A23 (rękopis „nowej chronometrii mechanicznej”), A24 (zapis „Viode, Viole Nemimne Tibraa Tirisalpon” na s. 625).
+- Agenda: A23 (rękopis „nowej chronometrii mechanicznej”), A24 (zapis „Viode, Viole Neminne Tibraa Tirisalpon” na s. 625; pisownię poprawiono w cyklu 160).
 
 **Skutek:** pasek przyrządów ma szesnaście pozycji (cztery kolumny przy średniej szerokości); moduł elipsa.js z testem.
+
+## 2026-12-13 — Cykl 160: zapis ze s. 625 sprawdzony (A24)
+
+**Kontekst:** kierownik projektu wybrał próbę odczytu zapisu ze s. 625 „Technica curiosa”.
+
+**Decyzja:**
+- Pisownia poprawiona według obrazu strony: „Neminne”, nie „Nemimne” (strona Mirabilia PL/EN, A24).
+- Sprawdzono klucz ze s. 692 (co k-ty wolny punkt, k od 1 do 11, wszystkie starty, w przód i wspak), odwrócenie z przeplotem ze s. 827 i podstawienie liter; żadna metoda nie daje łaciny.
+- Anagram swobodny z 33 liter ma tysiące poprawnych odczytów łacińskich, więc żadnego nie podajemy na stronie.
+
+**Skutek:** A24 zostaje otwarta z sześcioma ustaleniami.
