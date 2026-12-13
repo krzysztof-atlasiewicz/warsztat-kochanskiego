@@ -1196,3 +1196,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Anagram swobodny z 33 liter ma tysiące poprawnych odczytów łacińskich, więc żadnego nie podajemy na stronie.
 
 **Skutek:** A24 zostaje otwarta z sześcioma ustaleniami.
+
+## 2026-12-13 — Cykl 161: ślady rękopisu chronometrii (A23)
+
+**Kontekst:** kierownik projektu wybrał kwerendę o rękopisie „nowej chronometrii mechanicznej” zapowiedzianej przez Schotta w 1664 roku.
+
+**Decyzja:**
+- Przeszukano listy Kochańskiego w sześciu tomach wydania akademickiego Leibniza i jego artykuł z „Acta Eruditorum” 1685: tytułu chronometrii brak, jest wzmianka o niewydanych „Cogitata et Inventa Polymathematica”.
+- Losy rękopisów opisano za Dicksteinem (1896, 1934) i Tatonem (1978): Petersburg, potem Biblioteka Narodowa w Warszawie, zniszczenie w czasie wojny.
+- Wniosek o losie rękopisu chronometrii oznaczono jako roboczy; strona Mirabilia bez zmian.
+
+**Skutek:** A23 zostaje otwarta z pięcioma ustaleniami i wskazaniem katalogów do sprawdzenia.
