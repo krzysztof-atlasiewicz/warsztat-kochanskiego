@@ -436,8 +436,8 @@
     },
     {
       "id": "A24",
-      "pytanie": "Co kryje zapis „Viode, Viole Nemimne Tibraa Tirisalpon” na s. 625 „Technica curiosa”?",
-      "pytanie_en": "What does the record “Viode, Viole Nemimne Tibraa Tirisalpon” on p. 625 of “Technica curiosa” hide?",
+      "pytanie": "Co kryje zapis „Viode, Viole Neminne Tibraa Tirisalpon” na s. 625 „Technica curiosa”?",
+      "pytanie_en": "What does the record “Viode, Viole Neminne Tibraa Tirisalpon” on p. 625 of “Technica curiosa” hide?",
       "dlaczego": "Autor rozdziału III wymienia nim spostrzeżenia o wahadłach, które odkłada na później. Inne zapisy z tej książki okazały się anagramami albo przestawieniami liter (s. 692 i 827).",
       "zmieni": "Odczyt pokazałby, jakie odkrycia o wahadle Kochański zachował dla siebie w 1664 roku.",
       "zrodlo": "„Technica curiosa” 1664, s. 625 (obraz strony); późniejsze listy i druki Kochańskiego, zwłaszcza „Acta Eruditorum” 1685",
@@ -446,7 +446,22 @@
         "mirabilia"
       ],
       "dotyczy": "księga IX „Technica curiosa”, 1664",
-      "ustalenia": []
+      "ustalenia": [
+        "13 grudnia 2026: zapis porównany z obrazem s. 625 przy pełnej rozdzielczości skanu. W druku stoi „Viode, Viole Neminne Tibraa Tirisalpon” (z długim s w „Tirisalpon”), nie „Nemimne”, jak przepisaliśmy w cyklu 159. Warstwa tekstowa skanu przekręca zapis.",
+        "Zapis ma 33 litery: a 3, b 1, d 1, e 4, i 6, l 2, m 1, n 4, o 3, p 1, r 2, s 1, t 2, v 2. Nie ma w nim liter c, f, g, h, q ani u (poza v).",
+        "Sprawdziliśmy dwie metody znane z tej książki. Klucz Kochańskiego do s. 692 (litery wpisywane co k-ty wolny punkt) dla każdego k od 1 do 11, każdego punktu startu, w przód i wspak, nie daje łaciny. Odwrócenie i przeplot liter, które odczytały zapis ze s. 827, też nie.",
+        "Zwykłe podstawienie liter (każda litera zastępuje zawsze tę samą) jest wykluczone na tyle, na ile sięga słownik form łacińskich z korpusu The Latin Library: żaden układ pięciu słów nie pasuje naraz do wszystkich powtórzeń liter.",
+        "Zostaje anagram swobodny. Z tych 33 liter da się ułożyć tysiące poprawnych zdań łacińskich, także zaczynających się od „vibrationes”; bez klucza od autora żadnego nie można uznać za odczyt. Dlatego nie podajemy propozycji na stronie.",
+        "W „Acta Eruditorum” 1685 (s. 428–429) Kochański ujawnił klucz tylko do zapisu ze s. 692. Wspomina tam dwie „przypadkowe” obserwacje o wahadle i o sprężynie balansu z około 1672 roku; czy to one kryją się pod zapisem ze s. 625, nie wiadomo."
+      ],
+      "ustalenia_en": [
+        "13 December 2026: the record was compared with the full-resolution image of p. 625. The print reads “Viode, Viole Neminne Tibraa Tirisalpon” (with a long s in “Tirisalpon”), not “Nemimne” as we transcribed it in cycle 159. The scan's text layer garbles the record.",
+        "The record has 33 letters: a 3, b 1, d 1, e 4, i 6, l 2, m 1, n 4, o 3, p 1, r 2, s 1, t 2, v 2. It has no c, f, g, h, q or u (other than v).",
+        "We tried the two methods known from this book. Kochański's key to p. 692 (letters written into every k-th free place) gives no Latin for any k from 1 to 11, any starting point, forwards or backwards. Reversal and interleaving, which read the record on p. 827, do not either.",
+        "Simple letter substitution is ruled out as far as a dictionary of Latin word forms from The Latin Library corpus reaches: no set of five words matches all the repeated letters at once.",
+        "A free anagram remains. Thousands of correct Latin sentences can be made from these 33 letters, including ones beginning with “vibrationes”; without a key from the author none can count as a reading. So we give no proposal on the page.",
+        "In the Acta Eruditorum of 1685 (pp. 428–429) Kochański gave the key only to the record on p. 692. He mentions there two “chance” observations, on the pendulum and on the balance spring around 1672; whether these lie under the record on p. 625 is unknown."
+      ]
     }
   ]
 }
