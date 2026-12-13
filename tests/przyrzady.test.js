@@ -23,6 +23,8 @@ const STRONY = [
   { plik: "_site/en/two-planes/index.html", modul: "rownie", sprawdz: ["rwKatA", "rwKatB", "rwStan", "rwKochRazem"] },
   { plik: "_site/pl/obrot-ziemi/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
   { plik: "_site/en/earth-rotation/index.html", modul: "obrot", sprawdz: ["ozV0A", "ozPhiA", "ozWys", "ozCzas", "ozStan"] },
+  { plik: "_site/pl/mirabilia/index.html", modul: "elipsa", sprawdz: ["elGodz", "elOsie", "elMaks", "elMin", "elStos"] },
+  { plik: "_site/en/mirabilia/index.html", modul: "elipsa", sprawdz: ["elGodz", "elOsie", "elMaks", "elMin", "elStos"] },
   { plik: "_site/pl/maszyna-rachunkowa/index.html", modul: "maszyna", sprawdz: ["msWynik", "msTabKol", "msNapKol", "msWalRek", "msWniosek"] },
   { plik: "_site/en/calculating-machine/index.html", modul: "maszyna", sprawdz: ["msWynik", "msTabKol", "msNapKol", "msWalRek", "msWniosek"] },
   { plik: "_site/pl/pytania-o-chiny/index.html", modul: "chiny", sprawdz: ["cnRokEry", "cnPrzes", "cnGodz", "cnWidac", "cnLicznik"] },
@@ -632,7 +634,7 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
     it(`${plik} — biografia stoi w rzędzie przyrządów z latami życia`, () => {
       wczytaj(plik);
       const pozycje = [...document.querySelectorAll(".bench a")];
-      expect(pozycje.length, "pasek ma mieć czternaście przyrządów i biografię").toBe(15);
+      expect(pozycje.length, "pasek ma mieć piętnaście przyrządów i biografię").toBe(16);
       const z = pozycje[0];
       expect(z.textContent.trim(), "pierwsza pozycja to nie biografia").toContain(etykieta);
       expect(z.querySelector(".y").textContent.trim(), "brak lat życia").toBe("1631–1700");
