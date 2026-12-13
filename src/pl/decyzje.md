@@ -1207,3 +1207,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wniosek o losie rękopisu chronometrii oznaczono jako roboczy; strona Mirabilia bez zmian.
 
 **Skutek:** A23 zostaje otwarta z pięcioma ustaleniami i wskazaniem katalogów do sprawdzenia.
+
+## 2026-12-13 — Cykl 162: tematy dwóch listów z 1671 roku
+
+**Kontekst:** kierownik projektu wybrał uzupełnienie tematów pięciu listów bez opisu.
+
+**Decyzja:**
+- Listy z 18 listopada i 12 grudnia 1671 roku (AA II,1 N. 91 i 95) przeczytano w wydaniu internetowym tomu II,1 i opisano tematami PL/EN.
+- Trzy pozostałe listy (I,8 N. 207 oraz I,13 N. 118 i 371) zostają bez tematów: tomy I,8 i I,13 nie są dostępne bez opłaty. Z przypisów tomu I,12 wiadomo tylko, że list z 6 marca 1697 roku wymienia w dopisku Harprechta.
+- A23: ustalenie o zapowiedzi „wynalazków matematycznych albo polimatematycznych” w liście z 1671 roku.
+
+**Skutek:** bez tematów zostają trzy listy z 38.
