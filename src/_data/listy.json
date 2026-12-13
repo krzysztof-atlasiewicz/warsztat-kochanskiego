@@ -60,8 +60,20 @@
   "nr": "91",
   "s": "297",
   "url": "https://www.uni-muenster.de/Leibniz/DatenII1/II1_A.pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "ciężkość i magnetyzm w „Hypothesis physica nova”",
+   "pomiar odległości lunetą z jednego stanowiska",
+   "błąd Grandamiego o południku magnesu",
+   "własna maszyna do szlifowania soczewek hiperbolicznych",
+   "„Ars analytica” Renaldiniego"
+  ],
+  "tematyEn": [
+   "gravity and magnetism in the “Hypothesis physica nova”",
+   "measuring distance with a telescope from one station",
+   "Grandami’s error on the magnetic meridian",
+   "his own machine for grinding hyperbolic lenses",
+   "Renaldini’s “Ars analytica”"
+  ],
   "status": "aa",
   "x": 134.0,
   "dy": 0
@@ -79,8 +91,20 @@
   "nr": "95",
   "s": "308",
   "url": "https://www.uni-muenster.de/Leibniz/DatenII1/II1_A.pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "list Lany w załączeniu",
+   "„Ars analytica” Renaldiniego na targi frankfurckie",
+   "słup rtęci a wysokość miejsca",
+   "znów o pomiarze odległości lunetą",
+   "wymiary nowych bastionów Moguncji"
+  ],
+  "tematyEn": [
+   "Lana’s letter enclosed",
+   "Renaldini’s “Ars analytica” for the Frankfurt fair",
+   "the mercury column and altitude",
+   "again on measuring distance with a telescope",
+   "dimensions of the new Mainz bastions"
+  ],
   "status": "aa",
   "x": 137.4,
   "dy": -16
