@@ -1240,3 +1240,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A24 nierozstrzygalna: zapis ze s. 625 to najpewniej anagram swobodny bez ogłoszonego klucza.
 
 **Skutek:** w agendzie zostaje dwanaście pozycji otwartych lub w toku.
+
+## 2026-12-13 — Cykl 165: A16, francuski przekład rozprawy o miarach
+
+**Kontekst:** kierownik projektu wybrał przejrzenie indeksu zbiorczego „Table générale” do „Journal des Sçavans” (A16).
+
+**Decyzja:**
+- Indeksu nie ma w bibliotekach cyfrowych dostępnych z naszego warsztatu; zapisano, gdzie szukano.
+- Znaleziony przy okazji francuski przekład rozprawy z 1687 roku („Collection académique”, t. VI, 1761, s. 463–465) dopisano do A16 jako ustalenie i do wyniku.
+- A16 zostaje w toku.
+
+**Skutek:** wiadomo, że rozprawa trafiła do czytelnika francuskiego, ale dopiero w 1761 roku i z druku lipskiego.
