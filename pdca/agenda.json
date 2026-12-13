@@ -419,6 +419,34 @@
       ],
       "dotyczy": "maszyna rachunkowa, 1692–1696",
       "ustalenia": []
+    },
+    {
+      "id": "A23",
+      "pytanie": "Czy zachował się rękopis „nowej chronometrii mechanicznej”, którą według Schotta zaczął pisać Amicus?",
+      "pytanie_en": "Does the manuscript of the “new mechanical chronometry” survive, which according to Schott the Friend had begun to write?",
+      "dlaczego": "Schott zapowiada w 1664 roku, że Amicus przygotuje to dzieło do druku, z teorią, definicjami i rozprawą o wahadłach („Technica curiosa”, s. 618–619). Druku nie znamy.",
+      "zmieni": "Rękopis pokazałby teorię, którą Schott pominął, i rozstrzygnąłby, które zegary księgi IX są Kochańskiego.",
+      "zrodlo": "„Technica curiosa” 1664, s. 618–619; spuścizna Kochańskiego i Schotta; edycja listów Kochańskiego (Lisiak i Grzebień 2005)",
+      "status": "otwarta",
+      "miejsca": [
+        "mirabilia"
+      ],
+      "dotyczy": "księga IX „Technica curiosa”, 1664",
+      "ustalenia": []
+    },
+    {
+      "id": "A24",
+      "pytanie": "Co kryje zapis „Viode, Viole Nemimne Tibraa Tirisalpon” na s. 625 „Technica curiosa”?",
+      "pytanie_en": "What does the record “Viode, Viole Nemimne Tibraa Tirisalpon” on p. 625 of “Technica curiosa” hide?",
+      "dlaczego": "Autor rozdziału III wymienia nim spostrzeżenia o wahadłach, które odkłada na później. Inne zapisy z tej książki okazały się anagramami albo przestawieniami liter (s. 692 i 827).",
+      "zmieni": "Odczyt pokazałby, jakie odkrycia o wahadle Kochański zachował dla siebie w 1664 roku.",
+      "zrodlo": "„Technica curiosa” 1664, s. 625 (obraz strony); późniejsze listy i druki Kochańskiego, zwłaszcza „Acta Eruditorum” 1685",
+      "status": "otwarta",
+      "miejsca": [
+        "mirabilia"
+      ],
+      "dotyczy": "księga IX „Technica curiosa”, 1664",
+      "ustalenia": []
     }
   ]
 }

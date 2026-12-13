@@ -66,6 +66,21 @@ export default {
       ],
       przecinek: true
     },
+    el: {
+      jezyk: "pl",
+      wstep: "Wskazówka siedzi na krążku, którego dwa kołki chodzą w dwóch wycięciach pod kątem prostym, a środek krąży po brzegu okrągłego otworu razem z kołem zegara. Krążek obraca się jednostajnie, a mimo to wskazówka obiega elipsę.",
+      opis: "Rysunek mechanizmu: okrągły otwór z dwoma wycięciami na krzyż, dwa kołki w wycięciach, ramię krążka ze wskazówką i elipsa z dwunastoma godzinami rozmieszczonymi w nierównych odstępach.",
+      dlugosc: "Odległość wskazówki od środka krążka, w promieniach otworu",
+      czas: "Godzina na zegarze",
+      graj: "Puść zegar",
+      teraz: "Wskazuje",
+      osie: "Półosie elipsy (poziomo × pionowo)",
+      maks: "Najdłuższy łuk godziny (przy III i IX)",
+      min: "Najkrótszy łuk godziny (przy XII i VI)",
+      stos: "Ile razy najdłuższa godzina jest dłuższa od najkrótszej",
+      minut: "{m} min",
+      uwaga: "Każda godzina trwa tyle samo, bo krążek obraca się jednostajnie. Nierówne są tylko odstępy na tarczy. Im bliżej środka krążka siedzi wskazówka, tym bardziej spłaszczona elipsa i tym większa różnica."
+    },
     ms: {
       czesc1: "Trzy sposoby na jedno mnożenie",
       wstep1: "Wpisz mnożną i mnożnik. Przyrząd liczy iloczyn trzema sposobami i pokazuje, ile pracy zostaje dla głowy, a ile dla ręki. Ostatnie pole mówi, ile razy mnożysz tę samą mnożną przez mnożniki tej samej długości: tablicę Kochańskiego buduje się raz.",
@@ -853,6 +868,21 @@ export default {
         { t: "Weights below the case", o: "The driving weight and the counterweight hang on the cord in front of the plane of the pendulum and do not catch the bob. Under the same conditions both clocks gain or lose the same amount a day; that is how the instrument on this page computes it." }
       ],
       przecinek: false
+    },
+    el: {
+      jezyk: "en",
+      wstep: "The hand sits on a disc whose two pins run in two slots at right angles, while its centre travels round the rim of a round opening together with the clock wheel. The disc turns uniformly, yet the hand runs round an ellipse.",
+      opis: "Drawing of the mechanism: a round opening with two crossed slots, two pins in the slots, the arm of the disc carrying the hand, and an ellipse with twelve hours set at unequal distances.",
+      dlugosc: "Distance of the hand from the centre of the disc, in radii of the opening",
+      czas: "Time on the clock",
+      graj: "Run the clock",
+      teraz: "Shows",
+      osie: "Semi-axes of the ellipse (across × up)",
+      maks: "Longest hour arc (at III and IX)",
+      min: "Shortest hour arc (at XII and VI)",
+      stos: "How many times the longest hour is longer than the shortest",
+      minut: "{m} min",
+      uwaga: "Every hour lasts the same time, because the disc turns uniformly. Only the spaces on the dial are unequal. The closer the hand sits to the centre of the disc, the flatter the ellipse and the larger the difference."
     },
     ms: {
       czesc1: "Three ways to do one multiplication",

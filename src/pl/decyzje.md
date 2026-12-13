@@ -1171,3 +1171,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Przyrząd liczy czwarty rachunek jego wzorem; test pilnuje liczb ze s. 504 i przypadków granicznych.
 
 **Skutek:** nowe źródło acta-1685-leibniz; A19 zostaje otwarta z ustaleniem, że druk z 1685 roku jej nie rozstrzyga. Sześć nowych napisów kierownik projektu zatwierdził jako przejrzane; cztery nieaktualne wpisy rejestru usunięto.
+
+## 2026-12-13 — Cykl 159: piętnasty przyrząd „Mirabilia chronometrica” (1664)
+
+**Kontekst:** moduł o księdze IX „Technica curiosa” był odłożony do przeczytania spisu treści. Kierownik projektu wybrał zakres „księga Amicusa i elipsa”.
+
+**Decyzja:**
+- Nowa strona /pl/mirabilia/ i /en/mirabilia/, rok 1664 na osi po Szyfrze; dalsze przyrządy przesunięte o jedno miejsce.
+- Przyrząd: wskazówka eliptyczna z propozycji XVII (s. 655–657, Iconismus VI, fig. 26). Rachunek elipsy i łuków godzin jest nasz; druk nie podaje wymiarów.
+- Tabela jedenastu rozdziałów księgi według spisu treści tomu.
+- Atrybucja: oprócz oświadczenia Kochańskiego z 1685 roku strona podaje dwie poszlaki z samej księgi: doświadczenie „Amicusa w Moguncji” (s. 624) i odwołanie autora do jego „Analecta” w „Cursus mathematicus” (s. 625), podpisanych przez Kochańskiego.
+- Poprawka: biografia podawała, że druk ma tytuł „Mirabilis chronometrica”. Obrazy s. 617 i spisu treści mają „Mirabilia chronometrica”; poprawiono w obu językach.
+- Agenda: A23 (rękopis „nowej chronometrii mechanicznej”), A24 (zapis „Viode, Viole Nemimne Tibraa Tirisalpon” na s. 625).
+
+**Skutek:** pasek przyrządów ma szesnaście pozycji (cztery kolumny przy średniej szerokości); moduł elipsa.js z testem.

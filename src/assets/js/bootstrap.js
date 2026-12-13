@@ -11,6 +11,7 @@ const rejestr = {
   obrot: () => import("./modules/obrot.js"),
   chiny: () => import("./modules/chiny.js"),
   maszyna: () => import("./modules/maszyna.js"),
+  elipsa: () => import("./modules/elipsa.js"),
   miary: () => import("./modules/miary.js"),
   merkury: () => import("./modules/merkury.js"),
   merkury3d: () => import("./modules/merkury3d.js"),
