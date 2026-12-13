@@ -193,12 +193,6 @@
       "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
     },
-    "5e4552f5dada": {
-      "akapit": "Przyrząd pokazuje kulę o ciężarze 12 uncji, leżącą między dw",
-      "plik": "src/pl/rownie.njk",
-      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
     "d8be05e66dab": {
       "akapit": "Obróć pierścień, żeby odczytać tekst demonstracyjny. Klucz t",
       "plik": "src/pl/szyfr.njk",
@@ -286,12 +280,6 @@
     "0c371f44caef": {
       "akapit": "Richer took two pendulum clocks by Isaac Thuret to Cayenne: ",
       "plik": "src/en/pendulum.njk",
-      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
-    "dcce2c03ded7": {
-      "akapit": "The instrument shows a ball weighing 12 ounces lying between",
-      "plik": "src/en/two-planes.njk",
       "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
     },
@@ -417,12 +405,6 @@
     },
     "17880d99b637": {
       "akapit": "Kochański, 1685",
-      "plik": "src/_data/i18n.js",
-      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
-    "6516de74d779": {
-      "akapit": "Tak liczy druk na s. 264–265: część złamana 8 2/5 uncji, odł",
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
@@ -585,12 +567,6 @@
     },
     "13e0cd3c577a": {
       "akapit": "The author from Lucca, 1684",
-      "plik": "src/_data/i18n.js",
-      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
-    "ff1e1419204f": {
-      "akapit": "This is how the print counts on pp. 264–265: broken part 8 2",
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
@@ -843,6 +819,36 @@
     },
     "cb788899e5ab": {
       "akapit": "Leibniz wrote that a whole multiplication needs as many turn",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "568d01f2b233": {
+      "akapit": "Przyrząd pokazuje kulę o ciężarze 12 uncji, leżącą między dw",
+      "plik": "src/pl/rownie.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "97df2c3b506a": {
+      "akapit": "The instrument shows a ball weighing 12 ounces lying between",
+      "plik": "src/en/two-planes.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "56121b925f2d": {
+      "akapit": "G. G. L. (Leibniz), 1685",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "06c7c78e29b2": {
+      "akapit": "Tak liczy druk na s. 264–265: część złamana 8 2/5 uncji, odł",
+      "plik": "src/_data/i18n.js",
+      "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
+      "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "940a62197c15": {
+      "akapit": "This is how the print counts on pp. 264–265: broken part 8 2",
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"

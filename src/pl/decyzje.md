@@ -1170,4 +1170,4 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Inicjały G. G. L. odczytujemy jako Leibniza, bo brulion o tym samym tytule jest w jego spuściźnie; nie twierdzimy, że to on napisał uwagę z 7 października 1684 roku.
 - Przyrząd liczy czwarty rachunek jego wzorem; test pilnuje liczb ze s. 504 i przypadków granicznych.
 
-**Skutek:** nowe źródło acta-1685-leibniz; A19 zostaje otwarta z ustaleniem, że druk z 1685 roku jej nie rozstrzyga.
+**Skutek:** nowe źródło acta-1685-leibniz; A19 zostaje otwarta z ustaleniem, że druk z 1685 roku jej nie rozstrzyga. Sześć nowych napisów kierownik projektu zatwierdził jako przejrzane; cztery nieaktualne wpisy rejestru usunięto.
