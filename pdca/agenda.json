@@ -364,13 +364,18 @@
       "pytanie_en": "Who was the scholar whose remark of 7 October 1684 the editors of the “Acta Eruditorum” added to the Lucca pamphlet?",
       "dlaczego": "Wydawcy (XI 1684, s. 514) nie podają nazwiska. Uwaga zawiera trafne rozwiązanie: momentów na dwóch równiach nie wolno dodawać. W spuściźnie Leibniza jest brulion „Demonstratio geometrica regulae apud staticos receptae de momentis gravium in planis inclinatis” (Akademie-Ausgabe VIII,4, nr 60), który może dotyczyć tego samego sporu.",
       "zmieni": "Gdyby autorem był Leibniz, strona pokazałaby, że w 1684 roku obaj zabrali głos w tym samym sporze.",
-      "zrodlo": "Akademie-Ausgabe VIII,4, nr 60; Heinekamp 1978, s. 80, przyp. 22; listy Leibniza do Ottona Menckego z jesieni 1684",
+      "zrodlo": "Akademie-Ausgabe VIII,4, nr 60; Heinekamp 1978, s. 80, przyp. 22; listy Leibniza do Ottona Menckego z jesieni 1684; „Acta Eruditorum” XI 1685, s. 501–505",
       "status": "otwarta",
       "miejsca": [
         "rownie"
       ],
       "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
-      "ustalenia": []
+      "ustalenia": [
+        "Druk z listopada 1685 roku („Acta Eruditorum”, s. 501–505), podpisany G. G. L., ma ten sam tytuł co brulion z Akademie-Ausgabe VIII,4, nr 60 (przeczytany 13 XII 2026, liczby ze s. 504 porównane z obrazem strony). Jest to osobny głos z 1685 roku, nie uwaga z 7 października 1684: autor nie wspomina tamtej uwagi, odwołuje się do autora z Lukki i do Kochańskiego, a naciski dzieli „regułą alternatywnych”, biorąc połowę z każdej przyczyny, zamiast odrzucić samo dodawanie momentów. Druk nie rozstrzyga więc, kto napisał uwagę z 7 października."
+      ],
+      "ustalenia_en": [
+        "The print of November 1685 (“Acta Eruditorum”, pp. 501–505), signed G. G. L., has the same title as the draft in the Akademie-Ausgabe VIII,4, no. 60 (read on 13 December 2026, the numbers on p. 504 compared with the page image). It is a separate voice of 1685, not the remark of 7 October 1684: the author does not mention that remark, refers to the author from Lucca and to Kochański, and splits the pressures by a “rule of alternatives”, taking half of each cause, instead of rejecting the adding of moments as such. So the print does not settle who wrote the remark of 7 October."
+      ]
     },
     {
       "id": "A20",

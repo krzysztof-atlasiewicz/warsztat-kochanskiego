@@ -385,7 +385,7 @@ export default {
       wagaXC: "Waga pod równią XC",
       wagaZC: "Waga pod równią CZ",
       wagiRazem: "Obie wagi razem",
-      trzyRachunki: "Trzy rachunki tej samej kuli",
+      trzyRachunki: "Cztery rachunki tej samej kuli",
       kto: "Kto liczy",
       co: "Co liczy, w uncjach",
       razemKol: "Razem i wniosek",
@@ -395,10 +395,13 @@ export default {
       kochanski: "Kochański, 1685",
       kochCo: "część „złamana”: <span id=\"rwKochFracta\">—</span>, część „odłożona” na równie: <span id=\"rwKochDeposita\">—</span>",
       kochWniosek: "tyle, ile waży kula, więc prawo stoi",
+      leibniz: "G. G. L. (Leibniz), 1685",
+      leibCo: "na XC: <span id=\"rwLeibXC\">—</span>, na CZ: <span id=\"rwLeibZC\">—</span>; z każdej z dwóch przyczyn nacisku połowa",
+      leibWniosek: "tyle, ile waży kula, ale podział między równie inny niż dzisiejszy",
       dzis: "Dziś",
       dzisCo: "nacisk na XC: <span id=\"rwDzisXC\">—</span>, nacisk na CZ: <span id=\"rwDzisZC\">—</span>",
       dzisWniosek: "jako zwykłe liczby; jako wektory <span id=\"rwDzisWektory\">—</span>, czyli ciężar kuli",
-      druk: "Tak liczy druk na s. 264–265: część złamana 8 2/5 uncji, odłożona 3 3/5, razem 12. Autor z Lukki dostał 3/5 i 4/5 ciężaru, razem 7/5, czyli 16 4/5 uncji."
+      druk: "Tak liczy druk na s. 264–265: część złamana 8 2/5 uncji, odłożona 3 3/5, razem 12. Autor z Lukki dostał 3/5 i 4/5 ciężaru, razem 7/5, czyli 16 4/5 uncji. G. G. L. w listopadzie 1685 roku (s. 504): na XC 3/5, na CZ 2/5 ciężaru, czyli 7 1/5 i 4 4/5 uncji."
     },
     oz: {
       jezyk: "pl-PL",
@@ -1170,7 +1173,7 @@ export default {
       wagaXC: "Scale under plane XC",
       wagaZC: "Scale under plane CZ",
       wagiRazem: "Both scales together",
-      trzyRachunki: "Three calculations of the same ball",
+      trzyRachunki: "Four calculations of the same ball",
       kto: "Who calculates",
       co: "What is counted, in ounces",
       razemKol: "Total and conclusion",
@@ -1180,10 +1183,13 @@ export default {
       kochanski: "Kochański, 1685",
       kochCo: "“broken” part: <span id=\"rwKochFracta\">—</span>, part “laid down” on the planes: <span id=\"rwKochDeposita\">—</span>",
       kochWniosek: "as much as the ball weighs, so the law stands",
+      leibniz: "G. G. L. (Leibniz), 1685",
+      leibCo: "on XC: <span id=\"rwLeibXC\">—</span>, on CZ: <span id=\"rwLeibZC\">—</span>; half of each of the two causes of pressure",
+      leibWniosek: "as much as the ball weighs, but split between the planes differently from today",
       dzis: "Today",
       dzisCo: "pressure on XC: <span id=\"rwDzisXC\">—</span>, pressure on CZ: <span id=\"rwDzisZC\">—</span>",
       dzisWniosek: "as plain numbers; as vectors <span id=\"rwDzisWektory\">—</span>, the weight of the ball",
-      druk: "This is how the print counts on pp. 264–265: broken part 8 2/5 ounces, laid-down part 3 3/5, total 12. The author from Lucca got 3/5 and 4/5 of the weight, together 7/5, that is 16 4/5 ounces."
+      druk: "This is how the print counts on pp. 264–265: broken part 8 2/5 ounces, laid-down part 3 3/5, total 12. The author from Lucca got 3/5 and 4/5 of the weight, together 7/5, that is 16 4/5 ounces. G. G. L. in November 1685 (p. 504): 3/5 of the weight on XC and 2/5 on CZ, that is 7 1/5 and 4 4/5 ounces."
     },
     oz: {
       jezyk: "en-GB",

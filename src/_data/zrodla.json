@@ -138,6 +138,19 @@
     "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; obrazów stron nie kolacjonowano.",
     "osadzenie": "https://archive.org/embed/s1id13206500/page/511/mode/2up"
   },
+  "acta-1685-leibniz": {
+    "autor": "G. G. L. [Gottfried Wilhelm Leibniz]",
+    "tytul": "Demonstratio geometrica regulae apud Staticos receptae de momentis gravium in planis inclinatis",
+    "w": "Acta Eruditorum, listopad 1685",
+    "rok": 1685,
+    "strony": "501–505",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206510/page/501/mode/2up",
+    "licencja": "domena publiczna (druk z 1685 roku)",
+    "frazy": [],
+    "uwaga": "Ten sam skan co przy odpowiedzi Kochańskiego. S. 502 to obraz 0544, s. 504 obraz 0546. Liczby ze s. 504 (3/5 i 2/5, 10/13 i 3/13) porównano z obrazem strony 13 XII 2026; resztę czytano w warstwie tekstowej. Inicjały G. G. L. odczytujemy jako Leibniza, bo brulion o tym samym tytule jest w jego spuściźnie (Akademie-Ausgabe VIII,4, nr 60, według agendy A19).",
+    "osadzenie": "https://archive.org/embed/s1id13206510/page/501/mode/2up"
+  },
   "acta-1685-rownie": {
     "autor": "Adam Adamandy Kochański",
     "tytul": "Consideratio speciminis libri de momentis gravium, Authore J. F. V. Lucensi",
