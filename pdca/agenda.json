@@ -125,9 +125,9 @@
       "pytanie": "Czy Chronos na medalionie zegara wilanowskiego trzyma kosę czy kłos zboża?",
       "pytanie_en": "Does the figure referred to as Chronos on the Wilanów sundial hold a scythe or an ear of grain?",
       "dlaczego": "Opisy ikonograficzne się różnią. Pierwszy sprawdzony opis muzealny mówi o kłosie, ale opiera się na jednym ujęciu fotograficznym i nie jest opisem konserwatorskim.",
-      "zmieni": "Zdanie o medalionie w zakładce „Skąd to wiemy” modułu gnomonu: atrybut w dłoni i to, czy postać wolno nazwać Chronosem. Sam rysunek przyrządu się nie zmieni — celowo nie odtwarza stiukowej dekoracji, tylko geometrię trzech rachub.",
+      "zmieni": "Nic na stronach: rozstrzygnięcie zapisano w rejestrze.",
       "zrodlo": "Fotografia muzealna (Widacka 2008), dokumentacja konserwatorska Muzeum Pałacu Króla Jana III",
-      "status": "w toku",
+      "status": "zamknięta",
       "miejsca": [
         "gnomon"
       ],
@@ -137,8 +137,11 @@
         "Ten sam artykuł nie nazywa postaci Chronosem. Identyfikacja ikonograficzna pozostaje więc osobnym pytaniem — kłos i skrzydła pasują równie dobrze do Saturna i do personifikacji Czasu.",
         "Opis pochodzi z jednego ujęcia fotograficznego, nie z oględzin ani z dokumentacji konserwatorskiej. Atrybut trzymany w dłoni bywa na fotografii z dołu nieczytelny, więc rozstrzygnięcie wymaga zdjęcia z bliska albo karty konserwatorskiej.",
         "Kwerenda 11 października 2026: drugi, niezależny od Widackiej tekst muzealny („Godzina za godziną niepojęcie chodzi”) również mówi o kłosie, nie o kosie — i dodatkowo nazywa postać: to Saturn, nie Chronos. Kłos pełni przy tym funkcję wskazówki tarczy środkowej. Dwa teksty muzealne zgodnie podają kłos; identyfikacja postaci jako Saturna pochodzi wprost z drugiego z nich.",
-        "10 grudnia 2026, kwerenda zewnętrzna i fotografie z 2011 i 2026 roku: postać trzyma kosę w lewej dłoni, a w prawej złoty przedmiot opisywany jako kłos albo pióro; pod prawą dłonią wychodzi cienki pręt wskazówki. Kosa i kłos nie wykluczają się — to dwa różne atrybuty w dwóch rękach. Nazwy postaci w tekstach muzeum są różne: Saturn, Chronos, a na stronie „Elewacje” Kronos. Proponujemy zamknąć pozycję w tym brzmieniu; decyzja należy do kierownika projektu."
-      ]
+        "10 grudnia 2026, kwerenda zewnętrzna i fotografie z 2011 i 2026 roku: postać trzyma kosę w lewej dłoni, a w prawej złoty przedmiot opisywany jako kłos albo pióro; pod prawą dłonią wychodzi cienki pręt wskazówki. Kosa i kłos nie wykluczają się — to dwa różne atrybuty w dwóch rękach. Nazwy postaci w tekstach muzeum są różne: Saturn, Chronos, a na stronie „Elewacje” Kronos. Proponujemy zamknąć pozycję w tym brzmieniu; decyzja należy do kierownika projektu.",
+        "Rozstrzygnięte 13 grudnia 2026 decyzją kierownika projektu na podstawie fotografii z 2011 i 2026 roku: oba atrybuty naraz."
+      ],
+      "wynik": "Jedno i drugie: postać trzyma kosę w lewej dłoni, a złoty przedmiot opisywany jako kłos albo pióro w prawej; pod prawą dłonią wychodzi pręt wskazówki.",
+      "wynik_en": "Both: the figure holds a scythe in the left hand and a golden object described as an ear of grain or a feather in the right; the pointer rod comes out below the right hand."
     },
     {
       "id": "A7",
@@ -189,9 +192,9 @@
       "pytanie": "Czy istnieje jakikolwiek wizerunek Adama Adamandego Kochańskiego, a jeśli nie — czy brak ten jest gdzieś stwierdzony wprost?",
       "pytanie_en": "Does any portrait of Adam Adamandy Kochański survive? If none is known, does a source say so explicitly?",
       "dlaczego": "Strona biografii nie pokazuje twarzy, bo żadnej nie znamy. Dopóki nie wiadomo, czy wizerunek nie istnieje, czy tylko go nie znaleźliśmy, brak jest naszym brakiem, a nie faktem o przeszłości — i tak musi być opisany.",
-      "zmieni": "Miejsce wizerunku na stronie biografii, którego dziś nie ma wcale. Opublikowana identyfikacja pozwoli je wypełnić podobizną i podać, kto tę identyfikację postawił. Potwierdzony brak pozwoli postawić tam ramę pustą i podpisać ją stanowczo, zamiast milczeć.",
+      "zmieni": "Nic na stronach: serwis nie pokazuje żadnego wizerunku jako portretu Kochańskiego.",
       "zrodlo": "Zbiory cyfrowe i katalogi: Polona, Federacja Bibliotek Cyfrowych, Cyfrowe MNW, zbiory Muzeum Pałacu Króla Jana III, Europeana, zbiory grafiki Rijksmuseum i British Museum; encyklopedyczne opracowania o jezuitach w Polsce; katalogi malarstwa wilanowskiego z identyfikacją postaci",
-      "status": "otwarta",
+      "status": "zamknięta",
       "miejsca": [
         "biografia"
       ],
@@ -201,8 +204,11 @@
         "Kwerenda ma szukać opublikowanej identyfikacji, nie podobieństwa. Postać w stroju duchownego na scenie dworskiej pasuje do kilkunastu osób tego dworu naraz; wskazanie jej jako Kochańskiego byłoby naszym domysłem postawionym w miejscu twierdzenia o przeszłości.",
         "W zbiorach siedemnastowiecznych rycin nazwisko występuje w postaci łacińskiej. Szukać trzeba form: Adamandus, Adam Adamandus Kochanski, Kochanski, Cochanski — polska pisownia sama w sobie niczego tam nie znajdzie.",
         "Wynik przeczący jest wynikiem. Jeżeli standardowe opracowanie o jezuitach w Polsce nie podaje wizerunku, a katalogi malarstwa wilanowskiego nie identyfikują żadnej postaci jako Kochańskiego, pozycję można zamknąć jako nierozstrzygalną z wykazem sprawdzonych miejsc.",
-        "Kwerenda zewnętrzna z 4 grudnia 2026: istnieje opublikowany rysunek Antoniego Uniechowskiego (1903–1976) podpisany jako wizerunek Kochańskiego (reprodukcja w recenzji książki Z. Mrugalskiego „Królewski zegarmistrz”, 2014; ilustrator wydań „Bibliotekarza króla Jana” T. Twarogowskiego, 1965 i 1971). Wzorca historycznego tej twarzy nie ustalono, więc nie jest to portret z epoki. Postać na okładce Mrugalskiego to Chronos z zegara wilanowskiego, a rycina przy biogramie muzeum to anonimowy zegarmistrz z XVIII wieku. Listy Locciego i opracowania Starzyńskiego, Fijałkowskiego i Krzywego dokumentują udział Kochańskiego w programie dekoracji Wilanowa, ale nie wskazują go jako przedstawionej postaci. Zdania, że wizerunek nie istnieje, nie znaleziono; monografii Lisiaka (2005) i katalogu Gutowskiego (2010) nie przeczytano."
-      ]
+        "Kwerenda zewnętrzna z 4 grudnia 2026: istnieje opublikowany rysunek Antoniego Uniechowskiego (1903–1976) podpisany jako wizerunek Kochańskiego (reprodukcja w recenzji książki Z. Mrugalskiego „Królewski zegarmistrz”, 2014; ilustrator wydań „Bibliotekarza króla Jana” T. Twarogowskiego, 1965 i 1971). Wzorca historycznego tej twarzy nie ustalono, więc nie jest to portret z epoki. Postać na okładce Mrugalskiego to Chronos z zegara wilanowskiego, a rycina przy biogramie muzeum to anonimowy zegarmistrz z XVIII wieku. Listy Locciego i opracowania Starzyńskiego, Fijałkowskiego i Krzywego dokumentują udział Kochańskiego w programie dekoracji Wilanowa, ale nie wskazują go jako przedstawionej postaci. Zdania, że wizerunek nie istnieje, nie znaleziono; monografii Lisiaka (2005) i katalogu Gutowskiego (2010) nie przeczytano.",
+        "Rozstrzygnięte 13 grudnia 2026 decyzją kierownika projektu na podstawie kwerendy z 4 grudnia 2026: wizerunku z epoki nie znamy."
+      ],
+      "wynik": "Wizerunku z epoki nie znamy. Jedyny publikowany rysunek podpisany jako Kochański wykonał w XX wieku Antoni Uniechowski, bez wskazanego wzorca historycznego; serwis nie pokazuje go jako portretu.",
+      "wynik_en": "No contemporary likeness is known. The only published drawing captioned as Kochański was made in the 20th century by Antoni Uniechowski, with no historical model given; the site does not show it as a portrait."
     },
     {
       "id": "A10",
@@ -263,13 +269,21 @@
       "pytanie": "Czy autorem „Paradoxum Mechanicum” z księgi X Schotta (1664, s. 820–828) jest Kochański?",
       "pytanie_en": "Did Kochański write the “Paradoxum Mechanicum” in Book X of Schott’s 1664 work (pp. 820–828)?",
       "dlaczego": "Schott drukuje w rozdziale V części II księgi X projekt ruchu wiecznego bezimiennego Amicusa: dwie prasy hydrauliczne poruszane opadającymi wiadrami przez dźwignie, z rachunkiem nacisku cieczy i zapisem zagadkowym. Schott pisze, że to ten sam Amicus, który przysłał maszyny z rozdziałów II i III; rozdział III buduje na zegarze z księgi IX (Propositio XXXIII, „Horometrum Ambidextrum”, s. 693–694), a księgę IX Kochański przypisał sobie w liście w „Acta Eruditorum” 1685. To przesłanka, nie dowód: na zegarze z księgi IX mógł budować ktoś inny. Kwerenda zewnętrzna z 3 grudnia 2026 dołożyła dwa świadectwa, oba sprawdzone u nas w warstwie tekstowej skanów: epilog księgi IX (s. 727) zapowiada, że w księdze X znajdą się „bina Motus perpetui Physico-Mechanici specimina, ex hisce derivata”, czyli dwa projekty wyprowadzone z materiałów Amicusa z księgi IX; a Johann Joachim Becher w „Närrische Weißheit und weise Narrheit” (1682; czytano wydanie z 1725, s. 161) pisze z nazwiska o „P. Cochansky”, który chciał pójść za swoim rodakiem Solskim i też dał wydrukować swój rysunek, a po krytyce Bechera „zum Anfang eine höffliche revocation gemacht”. Becher nie podaje tytułu ani rozdziału. Rozstrzygnięcie kierownika projektu z 4 grudnia 2026: strona pokazuje projekt jako Kochańskiego z oznaczeniem, że to wnioskowanie. Zostaje otwarte: zapis zagadkowy z s. 827 i korespondencja Kochańskiego ze Schottem z lat 1658–1666. Pierwodruk Bechera (1682, s. 159) porównał z obrazem strony kierownik projektu 4 grudnia 2026; zdanie brzmi tak samo jak w wydaniu z 1725 roku. Cykl 97 dołożył tło, nie dowód: w „Analecta” (list do Schotta datowany w Moguncji w 1660 roku, druk w „Cursus mathematicus”, czytano wydanie z 1677 roku, s. 623–655) Kochański pod własnym nazwiskiem rozważa możliwość sztucznego ruchu wiecznego, szkicuje trzy maszyny na ciężarach, wspomina, że ciecz nadawałaby się lepiej niż kule, i obiecuje Schottowi dalsze pomysły. Cykl 100: obraz s. 827–828 przysłał kierownik projektu 4 grudnia 2026. Zapis zagadkowy to ukryte rozwiązanie drugiego paradoksu (podnieść ciężką ciecz bez oporu): „Erp, npa. alplme, apuppa. mma. anniah, icmaim. erb. enp.”, 39 liter bez „o”, „s” i „t”; prostych szyfrów przesuwnych, odwróconego alfabetu i czytania wspak sprawdzono bez skutku, zapis pozostaje nieodczytany. Monitio Schotta (s. 828) nie nazywa autora; porównuje jego regułę z maszyną Solskiego. Odczytanie zapisu mogłoby dać nazwisko albo podpis. Cykl 101: zapowiedzianej w „Monitio” oceny Schotta („alio in Opere, si DEUS vitam dabit”) nie znaleziono w warstwie tekstowej „Cursus mathematicus” (wyd. 1677) ani „Organum mathematicum” (1668); „Schola steganographica” (1665) nie jest w otwartym repozytorium. Kwerenda z 3 grudnia 2026 nie znalazła opublikowanego rozwiązania zapisu. Cykl 102: kwerenda zewnętrzna z 4 grudnia 2026 odczytała zapis. Wcześniejsza transkrypcja miała trzy błędy (druk: „Etp”, „apupqa”, „erh”); po odwróceniu ciągu i odczycie liter z miejsc nieparzystych, potem parzystych wychodzi „Per machinam quam Pappenheimianam appellant” (pompa zębata, Reuleaux 1868, s. 436). Odczyt powtórzono u nas; dawnej publikacji rozwiązania nie znaleziono, oceny zapowiedzianej w „Monitio” nie ma też w „Schola steganographica” (1665) ani w „Ioco-seriorum” (1666). „Ioco-seriorum”, s. 112, mówi natomiast, że Kochański jako profesor w Moguncji wymyślił nowy sposób ukrywania tekstu i że Schott może go ogłosić w „Technica curiosa”. To wzmacnia wnioskowanie o Kochańskim jako autorze zapisów w „Technica curiosa”, ale nie wskazuje zapisu z s. 827.",
-      "zmieni": "Podpis albo list Kochańskiego zamieniłby wnioskowanie w ustalenie; świadectwo przeciwne zdjęłoby projekt ze strony.",
+      "zmieni": "Strona perpetuum podała „Paradoxum Mechanicum” jako dzieło Kochańskiego z oznaczeniem naszego wnioskowania.",
       "zrodlo": "Schott, Technica curiosa 1664, s. 747–771 i 820–828 (warstwa tekstowa skanu Internet Archive); korespondencja Kochańskiego ze Schottem; Kochański, „Analecta” w: Schott, Cursus mathematicus (wyd. 1677, s. 623–655)",
-      "status": "w toku",
+      "status": "zamknięta",
       "miejsca": [
         "perpetuum"
       ],
-      "dotyczy": "możliwy wcześniejszy projekt Kochańskiego"
+      "dotyczy": "możliwy wcześniejszy projekt Kochańskiego",
+      "wynik": "Przyjęte jako nasze wnioskowanie (decyzja kierownika projektu z 4 grudnia 2026): strona perpetuum przypisuje „Paradoxum Mechanicum” Kochańskiemu z wyraźnym oznaczeniem, że druk go nie nazywa.",
+      "wynik_en": "Accepted as our inference (project lead's decision of 4 December 2026): the perpetual motion page attributes the “Paradoxum Mechanicum” to Kochański, clearly marked as not named in the print.",
+      "ustalenia": [
+        "Rozstrzygnięte 13 grudnia 2026 decyzją kierownika projektu. Podstawą są poszlaki opisane na stronie perpetuum: Amicus jako autor projektu (s. 820–828), sposób ukrywania tekstu, który według Schotta wymyślił Kochański w Moguncji („Ioco-seriorum” 1666, s. 112), i odczytany zapis ze s. 827. Bezpośredniego dowodu w druku nie ma."
+      ],
+      "ustalenia_en": [
+        "Settled on 13 December 2026 by the project lead's decision. The basis is the circumstantial evidence described on the perpetual motion page: the Friend as the author of the design (pp. 820–828), the method of hiding text which according to Schott Kochański devised at Mainz (“Ioco-seriorum” 1666, p. 112), and the decoded record on p. 827. There is no direct proof in the print."
+      ]
     },
     {
       "id": "A14",
@@ -454,9 +468,9 @@
       "pytanie": "Co kryje zapis „Viode, Viole Neminne Tibraa Tirisalpon” na s. 625 „Technica curiosa”?",
       "pytanie_en": "What does the record “Viode, Viole Neminne Tibraa Tirisalpon” on p. 625 of “Technica curiosa” hide?",
       "dlaczego": "Autor rozdziału III wymienia nim spostrzeżenia o wahadłach, które odkłada na później. Inne zapisy z tej książki okazały się anagramami albo przestawieniami liter (s. 692 i 827).",
-      "zmieni": "Odczyt pokazałby, jakie odkrycia o wahadle Kochański zachował dla siebie w 1664 roku.",
+      "zmieni": "Strona Mirabilia podaje zapis jako nieodczytany; odczytu nie dodano.",
       "zrodlo": "„Technica curiosa” 1664, s. 625 (obraz strony); późniejsze listy i druki Kochańskiego, zwłaszcza „Acta Eruditorum” 1685",
-      "status": "otwarta",
+      "status": "nierozstrzygalna",
       "miejsca": [
         "mirabilia"
       ],
@@ -467,7 +481,8 @@
         "Sprawdziliśmy dwie metody znane z tej książki. Klucz Kochańskiego do s. 692 (litery wpisywane co k-ty wolny punkt) dla każdego k od 1 do 11, każdego punktu startu, w przód i wspak, nie daje łaciny. Odwrócenie i przeplot liter, które odczytały zapis ze s. 827, też nie.",
         "Zwykłe podstawienie liter (każda litera zastępuje zawsze tę samą) jest wykluczone na tyle, na ile sięga słownik form łacińskich z korpusu The Latin Library: żaden układ pięciu słów nie pasuje naraz do wszystkich powtórzeń liter.",
         "Zostaje anagram swobodny. Z tych 33 liter da się ułożyć tysiące poprawnych zdań łacińskich, także zaczynających się od „vibrationes”; bez klucza od autora żadnego nie można uznać za odczyt. Dlatego nie podajemy propozycji na stronie.",
-        "W „Acta Eruditorum” 1685 (s. 428–429) Kochański ujawnił klucz tylko do zapisu ze s. 692. Wspomina tam dwie „przypadkowe” obserwacje o wahadle i o sprężynie balansu z około 1672 roku; czy to one kryją się pod zapisem ze s. 625, nie wiadomo."
+        "W „Acta Eruditorum” 1685 (s. 428–429) Kochański ujawnił klucz tylko do zapisu ze s. 692. Wspomina tam dwie „przypadkowe” obserwacje o wahadle i o sprężynie balansu z około 1672 roku; czy to one kryją się pod zapisem ze s. 625, nie wiadomo.",
+        "Rozstrzygnięte 13 grudnia 2026 decyzją kierownika projektu jako nierozstrzygalne: wszystkie metody znane z tej księgi zawiodły, a anagram swobodny nie ma jednego odczytu."
       ],
       "ustalenia_en": [
         "13 December 2026: the record was compared with the full-resolution image of p. 625. The print reads “Viode, Viole Neminne Tibraa Tirisalpon” (with a long s in “Tirisalpon”), not “Nemimne” as we transcribed it in cycle 159. The scan's text layer garbles the record.",
@@ -475,8 +490,11 @@
         "We tried the two methods known from this book. Kochański's key to p. 692 (letters written into every k-th free place) gives no Latin for any k from 1 to 11, any starting point, forwards or backwards. Reversal and interleaving, which read the record on p. 827, do not either.",
         "Simple letter substitution is ruled out as far as a dictionary of Latin word forms from The Latin Library corpus reaches: no set of five words matches all the repeated letters at once.",
         "A free anagram remains. Thousands of correct Latin sentences can be made from these 33 letters, including ones beginning with “vibrationes”; without a key from the author none can count as a reading. So we give no proposal on the page.",
-        "In the Acta Eruditorum of 1685 (pp. 428–429) Kochański gave the key only to the record on p. 692. He mentions there two “chance” observations, on the pendulum and on the balance spring around 1672; whether these lie under the record on p. 625 is unknown."
-      ]
+        "In the Acta Eruditorum of 1685 (pp. 428–429) Kochański gave the key only to the record on p. 692. He mentions there two “chance” observations, on the pendulum and on the balance spring around 1672; whether these lie under the record on p. 625 is unknown.",
+        "Settled on 13 December 2026 by the project lead's decision as undecidable: every method known from this book failed, and a free anagram has no single reading."
+      ],
+      "wynik": "Nierozstrzygalne obecnymi środkami: zapis to najpewniej anagram swobodny, z którego da się ułożyć tysiące zdań łacińskich, a klucza autor nie ogłosił.",
+      "wynik_en": "Undecidable with present means: the record is most likely a free anagram from which thousands of Latin sentences can be made, and the author never published a key."
     }
   ]
 }
