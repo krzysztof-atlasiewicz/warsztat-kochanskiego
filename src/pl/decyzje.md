@@ -1262,3 +1262,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Obrót Ziemi PL/EN: akapit o streszczeniu i przypisie wydawcy o trzęsieniach ziemi.
 
 **Skutek:** strony pokazują, jak dwie rozprawy przeczytano we Francji sto lat później.
+
+## 2026-12-14 — Cykl 167: Kochański w „Miscellanea curiosa”
+
+**Kontekst:** francuski wybór z 1755 roku pokazał Kochańskiego jako pośrednika Akademii Ciekawych Natury; kierownik projektu wybrał dopisanie tego do biografii.
+
+**Decyzja:**
+- Trzy nowe źródła: roczniki „Miscellanea curiosa” 1671, 1672 i 1680 (strony 139, 447, 439 i 389 porównane z obrazami skanów) oraz „Collection académique” t. III.
+- Biografia PL/EN: wpisy 1671–1672 (Bellini, Redi, Talducci) i 1680 (wyciągi Lorenziniego o drętwach).
+- Przekład prac Rediego przypisuje Kochańskiemu dopiero wybór francuski z 1755 roku; druk z 1671 roku tłumacza nie wymienia. Biografia mówi to wprost.
+
+**Skutek:** lata praskie mają w biografii konkretną treść ze źródeł.
