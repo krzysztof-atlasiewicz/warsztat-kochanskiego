@@ -1361,3 +1361,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Koło: przystanek 1 dodaje pokaz w Tower przed Karolem I i „o stopę” dalej od osi; wymiary 14 stóp, 40 ciężarów po 50 funtów i ramię stopy zgadzają się z drukiem.
 
 **Skutek:** opisy modeli perpetuum nie przypisują Wilkinsowi młyna, którego nie opisał; kod modeli bez zmian.
+
+## 2026-12-14 — Cykl 176: data śmierci i pochówek w źródłach archiwalnych
+
+**Kontekst:** punkt A10 agendy (17 czy 19 maja 1700). Archiwum ARSI przysłało do studium skan wykazu zmarłych Hist. Soc. 49, k. 25r. Przejrzeliśmy też dostępne cyfrowo księgi metrykalne parafii wokół Cieplic w Państwowym Archiwum Obwodowym w Litomierzycach.
+
+**Decyzja:**
+- W A10 dochodzi odczyt wpisu ARSI („P. Adamus Kochanski — Teplitij — 19. Maij Lith.”), sama sygnatura i przepis, bez obrazu, bo publikacja skanu wymaga zgody archiwum.
+- W A10 dochodzi druga sygnatura z monografii Lisiaka (Hist. Soc. 50, k. 49v), zamówiona w ARSI.
+- W A10 dochodzi wynik ujemny: brak pochówku w księgach Chomutov (sygn. 62/5, maj–czerwiec 1700) i Krupka z Bohosudovem (sygn. 83/2, rok 1700); księga zgonów Cieplic z tych lat się nie zachowała. Podajemy tylko sygnatury.
+- A10 zostaje otwarta do czasu skanu Hist. Soc. 50.
+
+**Skutek:** data 19 maja ma potwierdzenie w zakonnym wykazie zmarłych; miejsce pochówku pozostaje nieznane.
