@@ -7,7 +7,7 @@
 <div class="o3-sterowanie">
 <p class="row"><button type="button" id="m3Graj" aria-pressed="false">{{ m.uruchom }}</button> <label for="m3Faza" class="dim małe">{{ m.faza }}</label> <input type="range" id="m3Faza" min="0" max="12" step="0.0166667" value="0"> <output id="m3FazaO" for="m3Faza">12:00</output></p>
 <p class="row"><label for="m3D" class="dim małe">{{ m.d }}</label> <input type="range" id="m3D" min="1.5" max="9" step="0.05" value="4"> <output id="m3DO" for="m3D">4</output></p>
-<p class="row" role="group" aria-label="{{ m.dWarianty }}"><button type="button" data-m3-d="4" aria-pressed="true">{{ m.d4 }}</button> <button type="button" data-m3-d="8.6" aria-pressed="false">{{ m.d86 }}</button></p>
+<p class="row" role="group" aria-label="{{ m.dWarianty }}"><button type="button" data-m3-d="4" aria-pressed="true">{{ m.d4 }}</button> <button type="button" data-m3-d="8.4" aria-pressed="false">{{ m.d86 }}</button></p>
 <p class="dim małe" id="m3Polosie" aria-live="polite"></p>
 <p class="row"><label for="m3Rozl" class="dim małe">{{ m.rozlozenie }}</label> <input type="range" id="m3Rozl" min="0" max="1" step="0.01" value="0"> <label for="m3Ozdoba" class="dim małe">{{ m.ozdoba }}</label> <select id="m3Ozdoba">{% for k, v in m.ozdoby %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></p>
 <p class="row"><label><input type="checkbox" id="m3Slad"> {{ m.slad }}</label> <label><input type="checkbox" id="m3Przekroj"> {{ m.przekroj }}</label> <button type="button" id="m3Przod">{{ m.przod }}</button> <button type="button" id="m3Tyl">{{ m.tyl }}</button> <button type="button" id="m3Kadr">{{ m.kadr }}</button></p>
