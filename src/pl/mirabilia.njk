@@ -6,6 +6,7 @@ rok: 1664
 kolejnosc: 4
 modul: elipsa
 para: mirabilia
+modele3d: true
 permalink: /pl/mirabilia/
 tagi:
   - { typ: zrodlo, etykieta: ze źródła, opis: "Ze źródła pochodzą: tytuł i spis księgi IX „Technica curiosa” Caspara Schotta (1664), zapowiedź „nowej chronometrii mechanicznej” Amicusa, doświadczenie Amicusa w Moguncji, odwołanie autora do jego „Analecta” i budowa wskazówki eliptycznej z propozycji XVII z ryciną. Odnośniki są w zakładce „Skąd to wiemy”." }
@@ -44,6 +45,11 @@ rownowaznik: "<p>Przyrząd pokazuje wskazówkę zegara z księgi IX „Technica 
 <p class="note uwaga">Rachunek jest nasz: wskazówka w odległości d od środka krążka, przy otworze o promieniu r, kreśli elipsę o półosiach d − r i d + r, a godziny wypadają co trzydzieści stopni obrotu ukrytego krążka. Proporcje mechanizmu dobraliśmy sami; druk nie podaje ani wymiarów, ani długości łuków. Rycina pokazuje elipsę wydłużoną w pionie, z godziną XII u góry, tak jak przyrząd.</p>
 <p class="dim">Przekład cytatów i streszczenia są nasze. Tytuł, wstęp, s. 624–625, 655 i 657 oraz rycinę porównaliśmy z obrazami stron egzemplarza Getty Research Institute; resztę czytano w warstwie tekstowej skanu.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/mirabilia3d.njk" %}
+<p class="note uwaga">Model jest nasz, wykonany w 2026 roku i budowany w przeglądarce. Ze źródła pochodzą tylko: trzy płyty, okrągły otwór z czterema wycięciami pod kątem prostym, dwa kołki odległe o średnicę otworu, lilia P, zabierak R, dwanaście godzin w nierównych odstępach z XII u góry oraz ozdoba z siedmiu planet albo dwunastu znaków zodiaku {% zrodlo "technica-curiosa", "„Technica curiosa”, s. 655–657, rycina: Iconismus VI, fig. 26" %}. Obudowa, materiały, wymiary (otwór o promieniu 18 mm, tarcza 210 na 246 mm), kształt koła godzinowego i osi oraz rysunek ozdób są naszymi założeniami, wzorowanymi ogólnie na zegarach stołowych z połowy XVII wieku. Druk nie mówi, że taki zegar zbudowano. Na rycinie wewnętrzny brzeg pasa godzin ma stosunek osi około 1,27 do 1, co odpowiada lilii odsuniętej o około 8,6 promienia otworu; przyrząd i model zaczynają od 4 promieni, przy których różnica między łukami godzin jest lepiej widoczna. Pomiar ryciny jest nasz.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

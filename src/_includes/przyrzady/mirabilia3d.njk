@@ -1,0 +1,24 @@
+{% set m = i18n[jezyk].mir3d %}
+<div class="m3d" data-modul="mirabilia3d" data-teksty='{{ { jezyk: jezyk, plik: "/assets/dane/mirabilia3d-wycieczka.json", wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, uruchom: m.uruchom, pauza: m.pauza, polosie: m.polosie, przystanek: m.przystanek } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="m3Start">{{ m.start }}</button> <span id="m3Stan" class="dim" aria-live="polite"></span></p>
+<div id="m3Panel" hidden>
+<div id="m3Scena" class="m3d-scena m3-scena"></div>
+<div class="o3-sterowanie">
+<p class="row"><button type="button" id="m3Graj" aria-pressed="false">{{ m.uruchom }}</button> <label for="m3Faza" class="dim małe">{{ m.faza }}</label> <input type="range" id="m3Faza" min="0" max="12" step="0.0166667" value="0"> <output id="m3FazaO" for="m3Faza">12:00</output></p>
+<p class="row"><label for="m3D" class="dim małe">{{ m.d }}</label> <input type="range" id="m3D" min="1.5" max="9" step="0.05" value="4"> <output id="m3DO" for="m3D">4</output></p>
+<p class="row" role="group" aria-label="{{ m.dWarianty }}"><button type="button" data-m3-d="4" aria-pressed="true">{{ m.d4 }}</button> <button type="button" data-m3-d="8.6" aria-pressed="false">{{ m.d86 }}</button></p>
+<p class="dim małe" id="m3Polosie" aria-live="polite"></p>
+<p class="row"><label for="m3Rozl" class="dim małe">{{ m.rozlozenie }}</label> <input type="range" id="m3Rozl" min="0" max="1" step="0.01" value="0"> <label for="m3Ozdoba" class="dim małe">{{ m.ozdoba }}</label> <select id="m3Ozdoba">{% for k, v in m.ozdoby %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select></p>
+<p class="row"><label><input type="checkbox" id="m3Slad"> {{ m.slad }}</label> <label><input type="checkbox" id="m3Przekroj"> {{ m.przekroj }}</label> <button type="button" id="m3Przod">{{ m.przod }}</button> <button type="button" id="m3Tyl">{{ m.tyl }}</button> <button type="button" id="m3Kadr">{{ m.kadr }}</button></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+<div class="m3d-wycieczka">
+<p class="dim małe" id="m3NrP" aria-live="polite"></p>
+<h4 id="m3Tytul"></h4>
+<p id="m3Tekst"></p>
+<p class="row"><button type="button" id="m3Wstecz">{{ m.wstecz }}</button> <button type="button" id="m3Dalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="m3Spis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>
+</div>

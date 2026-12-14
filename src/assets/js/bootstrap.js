@@ -17,6 +17,7 @@ const rejestr = {
   merkury3d: () => import("./modules/merkury3d.js"),
   swieca3d: () => import("./modules/swieca3d.js"),
   obrot3d: () => import("./modules/obrot3d.js"),
+  mirabilia3d: () => import("./modules/mirabilia3d.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),
   zegar3d: () => import("./modules/zegar3d.js")
