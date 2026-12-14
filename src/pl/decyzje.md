@@ -1338,3 +1338,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zdjęcie Panka z 2026 roku posłużyło tylko za wzór położenia wskazówek, żaden jego fragment nie trafił do modelu, więc warunek tej samej licencji go nie dotyczy.
 
 **Skutek:** zamyka punkt Z13 rejestru walidacji modeli; wykorzystanie zdjęcia spełnia warunki licencji.
+
+## 2026-12-14 — Cykl 174: model zegara Mirabilia sprawdzony z drukiem i ryciną
+
+**Kontekst:** walidacja modelu 3D z cyklu 170 z tekstem propozycji XVII („Technica curiosa”, s. 655–657) i z ryciną (Iconismus VI, fig. 26, wklejona przy s. 653 egzemplarza Getty). Geometria modelu zgadza się z drukiem: trzy płyty, wycięcia długości promienia otworu, dwa segmenty na ukrytym krążku grube jak płyta środkowa, szczelina F–H, środek widocznego krążka na obwodzie otworu, kołki odległe o średnicę otworu, zabierak R w lewej górnej ćwiartce, ukryty krążek idzie od R ku M, lilia w przeciwną stronę, XII u góry.
+
+**Decyzja:**
+- Rycina nie jest w skali. W jej własnych proporcjach lilia stoi około 4 promieni otworu od środka widocznego krążka i wtedy górny wierzchołek elipsy wypada na wewnętrznym brzegu pasa godzin; szerzej narysowana jest tylko oś pozioma. Notka pod modelem (PL i EN) podaje oba odczyty; przycisk 4 r opisuje proporcje ryciny, drugi przycisk odczyt z samej elipsy. Stosunek osi 1,27 daje 8,4 promienia, a nie 8,6, więc przycisk ustawia 8,4.
+- Zdanie o ukrytym krążku w opisie propozycji (PL) mówi teraz jednoznacznie, że obraca go koło dobowe zegara, jak w druku.
+- Lista elementów ze źródła w notce obejmuje dwa segmenty E i G i szczelinę F–H.
+- Opis propozycji mówi, że druk dopuszcza koło obracające się raz na 12 albo raz na 24 godziny, a przyrząd i model przyjmują 12.
+
+**Skutek:** teksty przy modelu Mirabilia zgadzają się z drukiem i z ryciną; kod modelu bez zmian.

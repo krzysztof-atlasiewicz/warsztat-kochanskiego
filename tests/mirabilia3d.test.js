@@ -17,7 +17,7 @@ describe("model 3D Mirabilia", () => {
     const g = Z.createModel();
     const r = Z.R * 1000;
     expect(r).toBe(18);
-    for (const q of [4, 8.6]) {
+    for (const q of [4, 8.4]) {
       Z.setD(g, q);
       for (let h = 0; h < 12; h++) {
         Z.setPhase(g, h);
@@ -59,7 +59,7 @@ describe("model 3D Mirabilia", () => {
       const s = readFileSync(p, "utf8");
       expect(s).toMatch(/modele3d: true/);
       expect(s).toMatch(/przyrzady\/mirabilia3d\.njk/);
-      expect(s).toMatch(/8[,.]6/);
+      expect(s).toMatch(/8[,.]4/);
     }
   });
 });
