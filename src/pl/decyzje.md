@@ -1251,3 +1251,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A16 zostaje w toku.
 
 **Skutek:** wiadomo, że rozprawa trafiła do czytelnika francuskiego, ale dopiero w 1761 roku i z druku lipskiego.
+
+## 2026-12-14 — Cykl 166: francuskie streszczenia z 1761 roku
+
+**Kontekst:** przy kwerendzie do A16 znaleziono francuskie przekłady dwóch listów Kochańskiego w „Collection académique” (t. VI, 1761); kierownik projektu wybrał ich pokazanie na stronach.
+
+**Decyzja:**
+- Nowe źródło „Collection académique” t. VI; strony 446 i 463–465 porównane z obrazami skanu.
+- Miary uniwersalne PL/EN: akapit o skróconym przekładzie i przypisie wydawcy o mierze z piór.
+- Obrót Ziemi PL/EN: akapit o streszczeniu i przypisie wydawcy o trzęsieniach ziemi.
+
+**Skutek:** strony pokazują, jak dwie rozprawy przeczytano we Francji sto lat później.
