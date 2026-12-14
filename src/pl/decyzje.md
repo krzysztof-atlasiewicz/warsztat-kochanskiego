@@ -1350,3 +1350,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Opis propozycji mówi, że druk dopuszcza koło obracające się raz na 12 albo raz na 24 godziny, a przyrząd i model przyjmują 12.
 
 **Skutek:** teksty przy modelu Mirabilia zgadzają się z drukiem i z ryciną; kod modelu bez zmian.
+
+## 2026-12-14 — Cykl 175: modele perpetuum mobile sprawdzone z Wilkinsem i Worcesterem
+
+**Kontekst:** walidacja trzech modeli 3D ze strony Perpetuum z drukiem: Worcester 1663, wynalazek nr 56 (transkrypcja Text Creation Partnership), i Wilkins 1648, s. 258–262 i 283–288 (obrazy stron egzemplarza Wellcome Collection).
+
+**Decyzja:**
+- Młyn: projekt Wilkinsa (rycina s. 286, opis s. 287–288) to pochyła śruba z trzema kołami wodnymi H, I, K osadzonymi na niej samej i naczyniami E, F, G, bez mielenia zboża. Nasz model pokazuje inny, typowy układ z jednym kołem, przekładnią i kamieniami. Model zostaje (decyzja kierownika projektu); oznaczenia, akapit o Wilkinsie, notka i wycieczka (PL i EN) mówią teraz, czym się różni, a cytat „insufficient” odnosi się do projektu Wilkinsa.
+- Pochylnia: kula jest stalowa i namagnesowana, jak u Wilkinsa i w przyrządzie; wycieczka podaje trzy jego zarzuty; notka i przystanek o rynnie mówią o klapce na końcu rynny (s. 260), której model nie ma; przystanek o obiegu mówi, że projekt liczy na przewagę ciężaru kuli przy otworze.
+- Koło: przystanek 1 dodaje pokaz w Tower przed Karolem I i „o stopę” dalej od osi; wymiary 14 stóp, 40 ciężarów po 50 funtów i ramię stopy zgadzają się z drukiem.
+
+**Skutek:** opisy modeli perpetuum nie przypisują Wilkinsowi młyna, którego nie opisał; kod modeli bez zmian.
