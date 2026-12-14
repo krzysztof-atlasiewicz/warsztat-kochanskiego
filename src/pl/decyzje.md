@@ -1326,3 +1326,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Podpis mówi wprost, że katalog lokalizuje papiernię we Włoszech, a Kochański pisze o papierze hiszpańskim, więc to nie musi być jego arkusz.
 
 **Skutek:** przy papierze Villalpanda widać nie tylko rycinę, ale i znak wodny tej samej odbitki z innego egzemplarza.
+
+## 2026-12-14 — Cykl 173: licencja wycinków ze zdjęcia Marka Smolaka
+
+**Kontekst:** rzeźby w modelu 3D zegara wilanowskiego to wycinki fotografii Marka Smolaka z Wikimedia Commons, na licencji CC BY-SA 3.0 PL (sprawdzone na stronie pliku 14 grudnia 2026). Pliki rzezby.jpg i glebia.png są opracowaniem tego zdjęcia i serwis je publikuje. Licencja wymaga przy opracowaniu: podania autora, odnośnika do licencji, informacji o zmianach i udostępnienia opracowania na tej samej licencji. Strona podawała tylko autora i nazwę licencji, a wykaz źródeł mówił, że fotografii serwis nie publikuje.
+
+**Decyzja:**
+- Uwaga pod modelem na stronie zegara (PL i EN) ma odnośnik do licencji, mówi, co zmieniliśmy, i że oba pliki z wycinkami są na CC BY-SA 3.0 PL.
+- Regulamin (PL i EN) ma wyjątek: opracowania zdjęć z warunkiem „na tych samych warunkach” serwis udostępnia na tej samej licencji. Teksty, kod i reszta modelu zostają na dotychczasowych zasadach.
+- Wpis źródła fot-smolak-2011, rzezby.json i skrypt plaskorzezba-zegara.py podają licencję, adres pliku źródłowego i opis zmian.
+- Zdjęcie Panka z 2026 roku posłużyło tylko za wzór położenia wskazówek, żaden jego fragment nie trafił do modelu, więc warunek tej samej licencji go nie dotyczy.
+
+**Skutek:** zamyka punkt Z13 rejestru walidacji modeli; wykorzystanie zdjęcia spełnia warunki licencji.
