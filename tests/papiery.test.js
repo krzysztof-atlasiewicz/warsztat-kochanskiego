@@ -8,8 +8,8 @@ describe("znaki wodne papierów z tablicy 1687", () => {
   const szablon = readFileSync("src/_includes/przyrzady/miary.njk", "utf8");
   const pliki = [...szablon.matchAll(/data-obraz="([^"]+)"/g)].map((m) => m[1]);
 
-  it("dziewięć obrazów (ryba z Wolfenbüttel w obu wersjach językowych), każdy istnieje i waży mniej niż 200 kB", () => {
-    expect(pliki).toHaveLength(9);
+  it("jedenaście obrazów (ryba z Wolfenbüttel i znak z Madrytu w obu wersjach językowych), każdy istnieje i waży mniej niż 200 kB", () => {
+    expect(pliki).toHaveLength(11);
     for (const p of pliki) {
       expect(existsSync("src" + p), p).toBe(true);
       expect(statSync("src" + p).size, p).toBeLessThan(200e3);

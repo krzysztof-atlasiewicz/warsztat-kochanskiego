@@ -1316,3 +1316,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Test pilnuje, żeby pozycje wypełniały pełne rzędy; przy siedemnastej pozycji trzeba będzie ułożyć pasek na nowo.
 
 **Skutek:** pasek mieści się w ramce przy każdej szerokości ekranu.
+
+## 2026-12-14 — Cykl 172: znak wodny ryciny Villalpanda z Madrytu
+
+**Kontekst:** Real Academia de Bellas Artes de San Fernando zgodziła się na pokazanie na stronie zdjęcia znaku wodnego z egzemplarza ryciny congius Villalpanda (C-32-015, Rzym 1604). Zgodę podpisał akademik bibliotekarz.
+
+**Decyzja:**
+- W galerii papierów przy papierze hiszpańskim dochodzi zdjęcie znaku wodnego z podpisem wymaganym przez RABASF i odnośnikiem do karty katalogowej.
+- Podpis mówi wprost, że katalog lokalizuje papiernię we Włoszech, a Kochański pisze o papierze hiszpańskim, więc to nie musi być jego arkusz.
+
+**Skutek:** przy papierze Villalpanda widać nie tylko rycinę, ale i znak wodny tej samej odbitki z innego egzemplarza.
