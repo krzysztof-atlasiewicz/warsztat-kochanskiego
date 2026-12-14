@@ -6,6 +6,7 @@ rok: 1664
 kolejnosc: 4
 modul: elipsa
 para: mirabilia
+modele3d: true
 permalink: /en/mirabilia/
 tagi:
   - { typ: zrodlo, etykieta: from the source, opis: "From the source come: the title and contents of book IX of Caspar Schott’s “Technica curiosa” (1664), the announcement of Amicus’s “new mechanical chronometry”, Amicus’s experiment at Mainz, the author’s reference to his “Analecta”, and the construction of the elliptical hand in proposition XVII with its figure. The links are in the tab “How we know”." }
@@ -44,6 +45,11 @@ rownowaznik: "<p>The instrument shows the clock hand from book IX of “Technica
 <p class="note uwaga">The calculation is ours: a hand at distance d from the centre of the disc, with an opening of radius r, draws an ellipse with semi-axes d − r and d + r, and the hours fall at every thirty degrees of turn of the hidden disc. We chose the proportions of the mechanism ourselves; the print gives neither dimensions nor arc lengths. The figure shows an ellipse elongated vertically, with XII at the top, as in the instrument.</p>
 <p class="dim">The translation of the quotations and the summaries are ours. The title, the preface, pp. 624–625, 655 and 657 and the figure were compared with the page images of the Getty Research Institute copy; the rest was read in the text layer of the scan.</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/mirabilia3d.njk" %}
+<p class="note uwaga">The model is ours, made in 2026 and built in your browser. Only these come from the source: three plates, a round opening with four slots at right angles, two pins one diameter of the opening apart, the lily P, the driving pin R, twelve hours at unequal intervals with XII at the top, and the decoration of seven planets or twelve signs of the zodiac {% zrodlo "technica-curiosa", "“Technica curiosa”, pp. 655–657, plate: Iconismus VI, fig. 26" %}. The case, materials, dimensions (an opening of radius 18 mm, a dial of 210 by 246 mm), the shape of the hour wheel and shaft, and the drawing of the decoration are our assumptions, loosely based on table clocks of the mid-seventeenth century. The print does not say that such a clock was built. In the plate the inner edge of the hour ring has an axis ratio of about 1.27 to 1, which corresponds to a lily set about 8.6 radii of the opening from the disc centre; the instrument and the model start at 4 radii, where the difference between the hour arcs is easier to see. The measurement of the plate is ours.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

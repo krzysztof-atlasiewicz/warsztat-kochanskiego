@@ -1295,3 +1295,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło „honold-1721”.
 
 **Skutek:** szacunek Kochańskiego „około dziewiątej” ma niezależne porównanie z pomiarem z epoki.
+
+## 2026-12-14 — Cykl 170: model 3D zegara Mirabilia
+
+**Kontekst:** kierownik projektu przekazał pakiet z modelem 3D zegara ze wskazówką eliptyczną (propozycja XVII, „Technica curiosa”, s. 655–657, fig. 26) i dossier z pomiarem ryciny.
+
+**Decyzja:**
+- Geometrię modelu porównano z drukiem i z rachunkiem przyrządu: czubek lilii kreśli elipsę o półosiach d − r i d + r, XII u góry, III po prawej, wskazówka idzie przeciwnie do ukrytego krążka. Test sprawdza dwanaście godzin dla d = 4r i d = 8,6r.
+- Strony Mirabilia PL/EN dostają zakładkę „Modele 3D”: zegar budowany w przeglądarce (bez pliku GLB), siedem przystanków, suwaki godziny, odsunięcia lilii i rozsunięcia płyt, ozdoba planet albo zodiaku, ślad i przekrój.
+- Notka rozdziela to, co ze źródła, od rekonstrukcji (obudowa, wymiary, koło godzinowe) i podaje nasz pomiar ryciny: stosunek osi około 1,27, czyli lilia odsunięta o około 8,6 promienia otworu.
+
+**Skutek:** trzy płyty i podwójny ruch krążka, opisane na s. 656–657, można obejrzeć z każdej strony.

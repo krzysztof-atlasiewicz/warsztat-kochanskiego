@@ -701,6 +701,7 @@ html.js .zakladki:not(.gotowe) ~ .karta-przyrzadu ~ .karta-przyrzadu{display:non
 .me-strona{font-style:italic}
 .me-male{font-size:11px}
 .me-pole{font-size:.9rem;color:var(--ink-soft)}
+.m3-scena{background:radial-gradient(ellipse at 50% 35%,#f4ecdc,#d9ccb1 70%,#bfae8c)}
 .o3-scena{background:linear-gradient(#90b7c1,#eddfbc 66%,#c4b38e)}
 .o3-scena[data-scena="glob"]{background:radial-gradient(ellipse at 38% 30%,#1f4659,#0c212f 65%,#081d27)}
 .o3-scena[data-scena="rzeka"]{background:linear-gradient(#658f9e,#cbdac1 53%,#22545b 62%,#143643)}
