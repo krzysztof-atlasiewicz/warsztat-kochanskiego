@@ -1306,3 +1306,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Notka rozdziela to, co ze źródła, od rekonstrukcji (obudowa, wymiary, koło godzinowe) i podaje nasz pomiar ryciny: stosunek osi około 1,27, czyli lilia odsunięta o około 8,6 promienia otworu.
 
 **Skutek:** trzy płyty i podwójny ruch krążka, opisane na s. 656–657, można obejrzeć z każdej strony.
+
+## 2026-12-14 — Cykl 171: pasek przyrządów w dwóch rzędach
+
+**Kontekst:** kierownik projektu zgłosił, że na szerokim ekranie ostatnia pozycja paska przyrządów („Pytania o Chiny”) wychodzi poza ramkę. Szesnaście kolumn w jednym rzędzie nie mieściło długich nazw.
+
+**Decyzja:**
+- Na szerokim ekranie pasek ma osiem kolumn, czyli dwa pełne rzędy po osiem pozycji; nazwy mogą się zawijać wewnątrz komórki.
+- Test pilnuje, żeby pozycje wypełniały pełne rzędy; przy siedemnastej pozycji trzeba będzie ułożyć pasek na nowo.
+
+**Skutek:** pasek mieści się w ramce przy każdej szerokości ekranu.
