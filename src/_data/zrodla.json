@@ -896,6 +896,57 @@
     "uwaga": "S. 446 to obraz 0496, s. 463 obraz 0513, s. 465 obraz 0515. Tytuły, przypisy wydawcy i daty porównano z obrazami stron 14 XII 2026; resztę czytano w warstwie tekstowej skanu. Przekład francuski z łacińskich „Acta Eruditorum”, skrócony; autor podpisany jako „P. Adam Adamandus”.",
     "osadzenie": "https://archive.org/embed/collectionacad06soci/page/463/mode/2up"
   },
+  "collection-academique-1755": {
+    "autor": "praca zbiorowa („une Société de Gens de Lettres”)",
+    "tytul": "Collection académique, composée des mémoires, actes ou journaux des plus célèbres académies et sociétés littéraires étrangères. Partie étrangère, t. III",
+    "w": "Dijon–Paryż",
+    "rok": 1755,
+    "strony": "wybór z „Éphémérides des Curieux de la Nature”, dekuria I",
+    "instytucja": "Natural History Museum Library, London / Internet Archive",
+    "url": "https://archive.org/details/collectionacad03soci",
+    "licencja": "domena publiczna (druk z 1755 roku)",
+    "frazy": [],
+    "uwaga": "Francuski przekład wyboru z „Miscellanea curiosa”. Przy pracach Rediego o żmijach i o szklanych łzach podaje, że z włoskiego na łaciński przełożył je Kochański, profesor matematyki w Pradze. Czytano w warstwie tekstowej skanu 14 XII 2026."
+  },
+  "miscellanea-1671": {
+    "autor": "Academia Naturae Curiosorum (red. Philipp Jakob Sachs von Lewenhaimb i in.)",
+    "tytul": "Miscellanea curiosa medico-physica Academiae Naturae Curiosorum, sive Ephemeridum medico-physicarum Germanicarum annus secundus (Decuria I, Annus II, 1671)",
+    "w": "Lipsk–Frankfurt",
+    "rok": 1671,
+    "strony": "139 (list Belliniego), 447 (przedmowa do dodatku z pracami Rediego)",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/miscellaneacurio21671acad/page/139/mode/2up",
+    "licencja": "domena publiczna (druk z 1671 roku)",
+    "frazy": [],
+    "uwaga": "S. 139 to obraz 0265, s. 447 obraz 0645; obie strony porównano z obrazami 14 XII 2026. Przedmowa dziękuje Kochańskiemu, profesorowi matematyki w Pradze, za przesłanie pracy Rediego o żmijach z Pragi do Wrocławia; tłumacza nie wymienia.",
+    "osadzenie": "https://archive.org/embed/miscellaneacurio21671acad/page/139/mode/2up"
+  },
+  "miscellanea-1672": {
+    "autor": "Academia Naturae Curiosorum (red. Philipp Jakob Sachs von Lewenhaimb i in.)",
+    "tytul": "Miscellanea curiosa medico-physica Academiae Naturae Curiosorum, sive Ephemeridum medico-physicarum Germanicarum annus tertius (Decuria I, Annus III, 1672)",
+    "w": "Lipsk–Frankfurt",
+    "rok": 1672,
+    "strony": "439 (obserwacja 247)",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/miscellaneacurio31672acad/page/439/mode/2up",
+    "licencja": "domena publiczna (druk z 1672 roku)",
+    "frazy": [],
+    "uwaga": "S. 439 to obraz 0511, porównana z obrazem 14 XII 2026. Obserwacja 247: Philippus Talducci a Domo, „De variis experimentis chymicis”, list do Kochańskiego.",
+    "osadzenie": "https://archive.org/embed/miscellaneacurio31672acad/page/439/mode/2up"
+  },
+  "miscellanea-1680": {
+    "autor": "Academia Naturae Curiosorum (red. Philipp Jakob Sachs von Lewenhaimb i in.)",
+    "tytul": "Miscellanea curiosa medico-physica Academiae Naturae Curiosorum, sive Ephemeridum medico-physicarum Germanicarum annus nonus et decimus (Decuria I, Annus IX–X, 1678–1679)",
+    "w": "Lipsk–Frankfurt",
+    "rok": 1680,
+    "strony": "389 (obserwacja 172)",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/miscellaneacurio9101acad/page/389/mode/2up",
+    "licencja": "domena publiczna (druk z 1680 roku)",
+    "frazy": [],
+    "uwaga": "S. 389 to obraz 0461, porównana z obrazem 14 XII 2026. Obserwacje 172–176: wyciągi z książki Stefana Lorenziniego „Osservazioni intorno alle torpedini” (Florencja 1678), „primum exhibito” przez Kochańskiego.",
+    "osadzenie": "https://archive.org/embed/miscellaneacurio9101acad/page/389/mode/2up"
+  },
   "fuks-2021-mensurae": {
     "autor": "Henryk Fukś",
     "tytul": "„Mensurae universales magnitudinum ac temporum” by Adam Adamandy Kochański: Latin text with annotated English translation",
