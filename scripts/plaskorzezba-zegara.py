@@ -178,6 +178,11 @@ def main(sciezka):
     kolor = np.zeros((H, W, 3), np.uint8)
     glebia = np.zeros((H, W, 3), np.uint8)
     meta = {"zrodlo": "Marek Smolak, Wilanów Palace, sundial, 2011, CC BY-SA 3.0 PL",
+            "zrodloUrl": "https://commons.wikimedia.org/wiki/File:Wilan%C3%B3w_Palace,_sundial.jpg",
+            "licencja": "CC BY-SA 3.0 PL, https://creativecommons.org/licenses/by-sa/3.0/pl/",
+            "zmiany": "Postacie wycięte z tła (rzezby.jpg); mapa wysokości i maska obliczone "
+                      "z obrysu i jasności postaci (glebia.png). Oba pliki udostępnione "
+                      "na licencji CC BY-SA 3.0 PL.",
             "szerokoscZdjecia": 2848, "krok": KROK, "atlas": [W, H], "wycinki": {}}
     for nazwa, ((x0, y0, x1, y1), tlo, czesci) in WYCINKI.items():
         wyc = zdj[y0:y1, x0:x1]
