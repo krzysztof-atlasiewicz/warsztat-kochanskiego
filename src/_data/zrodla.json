@@ -883,6 +883,19 @@
     "uwaga": "Rocznik 1687 z Wellcome Collection; s. 259 to obraz 0275, s. 266 to obraz 0282. Cytaty i liczby w tablicy papierów porównano z obrazami stron 10 XII 2026; tekst rozpoznany maszynowo przekręca cyfry tablicy. Podpis: „Adami Adamandi Kochanski e Soc. Jesu, Sereniss. Poloniae Regis Mathematici”.",
     "osadzenie": "https://archive.org/embed/s1id13206530/page/259/mode/2up"
   },
+  "collection-academique-1761": {
+    "autor": "praca zbiorowa („une Société de Gens de Lettres”)",
+    "tytul": "Collection académique, composée des mémoires, actes ou journaux des plus célèbres académies et sociétés littéraires étrangères. Partie étrangère, t. VI",
+    "w": "Dijon: François Desventes; Paryż: Jean Desaint i Charles Saillant i in.",
+    "rok": 1761,
+    "strony": "446 (trzęsienia ziemi, „Acta” lipiec 1685); 463–465 (miary uniwersalne, „Acta” maj 1687)",
+    "instytucja": "Natural History Museum Library, London / Internet Archive",
+    "url": "https://archive.org/details/collectionacad06soci/page/463/mode/2up",
+    "licencja": "domena publiczna (druk z 1761 roku)",
+    "frazy": [],
+    "uwaga": "S. 446 to obraz 0496, s. 463 obraz 0513, s. 465 obraz 0515. Tytuły, przypisy wydawcy i daty porównano z obrazami stron 14 XII 2026; resztę czytano w warstwie tekstowej skanu. Przekład francuski z łacińskich „Acta Eruditorum”, skrócony; autor podpisany jako „P. Adam Adamandus”.",
+    "osadzenie": "https://archive.org/embed/collectionacad06soci/page/463/mode/2up"
+  },
   "fuks-2021-mensurae": {
     "autor": "Henryk Fukś",
     "tytul": "„Mensurae universales magnitudinum ac temporum” by Adam Adamandy Kochański: Latin text with annotated English translation",
