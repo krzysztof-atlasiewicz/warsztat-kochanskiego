@@ -550,6 +550,18 @@
     "uwaga": "S. 276 to obraz 0286, tablica V obraz 0288, s. 277 obraz 0289. Tekst i figurę porównano z obrazami stron 12 XII 2026. Wstęp zbioru mówi, że obserwacje otrzymane od Kircha ten ogłosił już w efemerydach na rok 1692, a relacje Kochańskiego i Wurzelbauera wydawcy do nich dołączyli. Efemeryd Kircha nie czytaliśmy.",
     "osadzenie": "https://archive.org/embed/s1id13206660/page/276/mode/2up"
   },
+  "honold-1721": {
+    "autor": "Matthaeus Honold (praeses), Johann Paul Pfitzer (respondent)",
+    "tytul": "Dissertatio astronomica de transitu Mercurii sub Sole d. IX. Nov. anno MDCCXXIII. expectando",
+    "w": "Lipsk: Officina Fleischeriana",
+    "rok": 1721,
+    "strony": "15–16 (§ XXV)",
+    "instytucja": "Zentralbibliothek Zürich / e-rara",
+    "url": "https://doi.org/10.3931/e-rara-55763",
+    "licencja": "domena publiczna (druk z 1721 roku)",
+    "frazy": [],
+    "uwaga": "Sygnatura NE 1951,14. § XXV zaczyna się na s. 15 (obraz 26 pliku PDF), relacje Kochańskiego i Kircha są na s. 16 (obraz 27); liczby porównano z obrazami stron 14 XII 2026. Honold powołuje się na „Acta Eruditorum”, Suplementy t. II, i na efemerydy Kircha na rok 1692."
+  },
   "jpl-de406": {
     "autor": "Jet Propulsion Laboratory",
     "tytul": "Planetary and lunar ephemeris DE406",

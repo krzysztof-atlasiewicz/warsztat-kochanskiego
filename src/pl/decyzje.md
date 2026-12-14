@@ -1284,3 +1284,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Ograniczenie: wyszukiwanie zależy od jakości rozpoznania tekstu, więc wzmianka zapisana zniekształconą formą nazwiska mogła umknąć.
 
 **Skutek:** biografia wymienia wszystkie znalezione teksty Kochańskiego w rocznikach Akademii.
+
+## 2026-12-14 — Cykl 169: Honold 1721 o przejściu Merkurego
+
+**Kontekst:** kierownik projektu zapisał dysertację Honolda (e-rara, Zurych) i wybrał jej odczytanie dla strony Merkurego.
+
+**Decyzja:**
+- § XXV (s. 15–16) porównano z obrazami stron. Honold powtarza relację Kochańskiego (8:45 albo 8:48, zejście około 9:00) i podaje czasy Kircha z Erfurtu.
+- Strona Merkurego PL/EN: akapit o Honoldzie i nasze przeliczenie zejścia Kircha na czas warszawski, około 9:08, zgodne z naszym rachunkiem.
+- Nowe źródło „honold-1721”.
+
+**Skutek:** szacunek Kochańskiego „około dziewiątej” ma niezależne porównanie z pomiarem z epoki.
