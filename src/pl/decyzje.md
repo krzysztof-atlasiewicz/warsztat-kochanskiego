@@ -1373,3 +1373,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A10 zostaje otwarta do czasu skanu Hist. Soc. 50.
 
 **Skutek:** data 19 maja ma potwierdzenie w zakonnym wykazie zmarłych; miejsce pochówku pozostaje nieznane.
+
+## 2026-12-14 — Cykl 177: źródła do zegara wilanowskiego w bibliografii
+
+**Kontekst:** w odpowiedzi do Muzeum im. Przypkowskich w Jędrzejowie powołujemy się na źródła do zegara słonecznego w Wilanowie, których nie było jeszcze na stronie źródeł. Muzeum zastrzegło, że przy sprawozdaniu Tadeusza Przypkowskiego z 1957 roku podajemy je jako źródło kopii.
+
+**Decyzja:**
+- Dochodzą wpisy: tablica zegara ściennego z „Geometry polskiej” Solskiego (1686, skan BUW w domenie publicznej), wydanie korespondencji Kochańskiego (Lisiak, Grzebień 2005), listy Kochańskiego i Heweliusza w Obserwatorium Paryskim (C1/12–C1/16, wszystkie przeczytane, bez wzmianki o zegarze), książka Karoliny Targosz (1991, znana tylko z omówienia) oraz dwa wydania listów Kircha i Kochańskiego (Herbst 2006, Döring), oznaczone jako nieczytane.
+- Wpis sprawozdania Przypkowskiego z 1957 roku mówi, że kopia pochodzi ze zbiorów Muzeum im. Przypkowskich w Jędrzejowie.
+
+**Skutek:** wszystko, na co powołujemy się w rozmowie z muzeum, jest na stronie źródeł; przy każdym wpisie widać, czy go czytaliśmy.
