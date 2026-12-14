@@ -1273,3 +1273,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Przekład prac Rediego przypisuje Kochańskiemu dopiero wybór francuski z 1755 roku; druk z 1671 roku tłumacza nie wymienia. Biografia mówi to wprost.
 
 **Skutek:** lata praskie mają w biografii konkretną treść ze źródeł.
+
+## 2026-12-14 — Cykl 168: pełna lista tekstów w „Miscellanea curiosa”
+
+**Kontekst:** kierownik projektu wybrał przejrzenie wszystkich roczników dekurii I (1670–1680) i II (1682–1691) pod kątem Kochańskiego.
+
+**Decyzja:**
+- Przeszukano warstwę tekstową piętnastu tomów w Internet Archive pod formami Kochanski, Kochansky, Adamandus, Adamandi i Adamando; trafienia sprawdzono na obrazach stron.
+- Jedyny własny tekst to obserwacja 132 „De Gallina reviviscente” (dekuria II, rok I, druk 1683, s. 333–334); zbiorczy indeks podaje omyłkowo dekurię I. Nowe źródło i wpis w biografii PL/EN.
+- Ograniczenie: wyszukiwanie zależy od jakości rozpoznania tekstu, więc wzmianka zapisana zniekształconą formą nazwiska mogła umknąć.
+
+**Skutek:** biografia wymienia wszystkie znalezione teksty Kochańskiego w rocznikach Akademii.
