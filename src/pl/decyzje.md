@@ -1400,5 +1400,6 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Strony Maszyna rachunkowa PL/EN dostają zakładkę „Modele 3D”: komplet dziesięciu pałeczek w korytku, pałeczki ułożone do mnożenia, pasek odczytywanego wiersza i karta z tablicą, wszystko budowane w przeglądarce (bez pliku GLB), z siedmioma przystankami.
 - Pałeczki są zrobione według „Rabdologiae”, księga I, rozdział I: przekrój kwadratowy, szerokość jedna dziesiąta długości, dziewięć pól z marginesami, przekątne, kolejność ścian, dopełnienie do dziewięciu na ścianie przeciwległej, zapisane odwrotnie, i przydział cyfr do pałeczek. Test sprawdza, że dziesięć pałeczek układa każdą liczbę mniejszą od 11111, a 11111 nie, jak pisze Napier.
 - Notka rozdziela to, co z druku, od naszego: przeliczenia trzech palców na 60 mm, kolorów, stołu, korytka i karty. List Kochańskiego z 14 marca 1696 roku nazywa tablicę, ale nie opisuje jej wyglądu.
+- Dwa napisy z opisem modelu (PL i EN) przejrzał kierownik projektu; wpisy w `sprawdz/pokrycie-przejrzane.json`.
 
 **Skutek:** obie strony sporu z listów, pałeczki, od których Leibniz się odcina, i tablicę Kochańskiego, można ułożyć i przeczytać na stole.

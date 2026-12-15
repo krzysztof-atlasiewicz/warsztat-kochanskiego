@@ -852,6 +852,18 @@
       "plik": "src/_data/i18n.js",
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
+    },
+    "af30cfe7509c": {
+      "akapit": "Trójwymiarowy model pałeczek Napiera według „Rabdologiae” (1",
+      "plik": "src/_data/i18n.js (opis)",
+      "opiera": "opis modelu 3D; opiera się na „Rabdologiae” Napiera (napier-1617) i liście Kochańskiego z 14 marca 1696 (aa-i-12), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "da7694d1f6d8": {
+      "akapit": "A 3D model of Napier’s rods after “Rabdologiae” (1617) and o",
+      "plik": "src/_data/i18n.js (opis)",
+      "opiera": "opis modelu 3D; opiera się na „Rabdologiae” Napiera (napier-1617) i liście Kochańskiego z 14 marca 1696 (aa-i-12), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
     }
   }
 }
