@@ -1,0 +1,238 @@
+[
+  {
+    "liczba": 0,
+    "nastawa": 0,
+    "tryb": "leibniz",
+    "obrot": false,
+    "czesc": null,
+    "kamera": [
+      0.14,
+      0.22,
+      0.3
+    ],
+    "cel": [
+      0.0,
+      0.035,
+      -0.005
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Wnętrze na pięć miejsc",
+      "o": "Leupold nie opisuje, co jest w środku. Wnętrze pokazujemy według zachowanej maszyny Leibniza w Hanowerze, budowanej w latach 1692–1698, tak jak opisał ją Erwin Stein. To schemat bez skrzyni: walce, koła i przeniesienia dla pięciu miejsc zamiast ośmiu. Czy starsza maszyna z listów miała w środku to samo, nie wiadomo. Liczba miejsc, wymiary, kolory i napęd od korby są nasze."
+    },
+    "en": {
+      "t": "The inside, five places",
+      "o": "Leupold does not describe what is inside. We show the inside after Leibniz’s surviving machine in Hanover, built in 1692–1698, as described by Erwin Stein. It is a diagram without the case: drums, wheels and carries for five places instead of eight. Whether the older machine of the letters had the same inside is not known. The number of places, the dimensions, the colours and the drive from the crank are ours."
+    }
+  },
+  {
+    "liczba": 0,
+    "nastawa": 0,
+    "tryb": "leibniz",
+    "obrot": false,
+    "czesc": "walec",
+    "kamera": [
+      0.21,
+      0.11,
+      0.15
+    ],
+    "cel": [
+      0.1,
+      0.035,
+      -0.005
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Walec schodkowy",
+      "o": "Na połowie obwodu walca stoi dziewięć zębów, co 22,5 stopnia, razem 180 stopni. Zęby mają różną długość: pierwszy biegnie przez cały walec, dziewiąty jest najkrótszy. Nad walcem jest koło odbierające o dziesięciu zębach."
+    },
+    "en": {
+      "t": "The stepped drum",
+      "o": "Nine teeth stand on half the circumference of the drum, 22.5 degrees apart, 180 degrees in all. The teeth differ in length: the first runs the whole length of the drum, the ninth is the shortest. Above the drum sits a receiving wheel with ten teeth."
+    }
+  },
+  {
+    "liczba": 0,
+    "nastawa": 3,
+    "tryb": "leibniz",
+    "obrot": false,
+    "czesc": "walec",
+    "kamera": [
+      0.24,
+      0.07,
+      0.02
+    ],
+    "cel": [
+      0.1,
+      0.035,
+      -0.005
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Nastawianie cyfry",
+      "o": "Gałka nastawcza przesuwa walec wzdłuż osi pod kołem odbierającym. Przy cyfrze 3 koła dosięgają tylko trzy najdłuższe zęby, przy 9 wszystkie, przy 0 żaden."
+    },
+    "en": {
+      "t": "Setting a digit",
+      "o": "The setting knob moves the drum along its axis under the receiving wheel. At digit 3 only the three longest teeth reach the wheel, at 9 all of them, at 0 none."
+    }
+  },
+  {
+    "liczba": 0,
+    "nastawa": 345,
+    "tryb": "leibniz",
+    "obrot": true,
+    "czesc": "korba",
+    "kamera": [
+      0.25,
+      0.13,
+      0.2
+    ],
+    "cel": [
+      0.08,
+      0.04,
+      0.0
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Obrót korby",
+      "o": "Korba obraca wszystkie walce raz dookoła. Każde koło odbierające obraca się o tyle zębów, ile wynosi cyfra nastawiona na jego walcu, a razem z nim koło wyniku z przodu. Cała liczba wchodzi więc naraz, tu 345. Obrót w drugą stronę odejmuje."
+    },
+    "en": {
+      "t": "A turn of the crank",
+      "o": "The crank turns all the drums once round. Each receiving wheel turns by as many teeth as the digit set on its drum, and the result wheel in front turns with it. The whole number goes in at once, here 345. A turn the other way subtracts."
+    }
+  },
+  {
+    "liczba": 345,
+    "nastawa": 67,
+    "tryb": "leibniz",
+    "obrot": true,
+    "czesc": "przeniesienie",
+    "kamera": [
+      0.0,
+      0.15,
+      -0.22
+    ],
+    "cel": [
+      0.03,
+      0.06,
+      -0.07
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Przeniesienie dziesiątek",
+      "o": "Gdy koło wyniku przechodzi z 9 na 0, jego pojedynczy ząb popycha oś przeniesienia następnego miejsca. Koło z wgłębieniem obraca się o 18 stopni, pięciorożec niesie ruch dalej i koło następnego miejsca przesuwa się o jedną cyfrę. Na tej osi siedzi tarcza pięciokątna. Tu 345 plus 67 daje 412 z dwoma przeniesieniami. Koło z wgłębieniem i koło zapadkowe pomijamy; kąt na osi pięciorożca jest nasz."
+    },
+    "en": {
+      "t": "Carrying the tens",
+      "o": "When a result wheel passes from 9 to 0, its single tooth pushes the carry axle of the next place. A notched wheel turns by 18 degrees, the five-horned wheel passes the motion on, and the wheel of the next place moves on by one digit. A pentagonal disc sits on that axle. Here 345 plus 67 gives 412 with two carries. We leave out the notched wheel and the detent wheel; the angle on the axle of the five-horned wheel is ours."
+    }
+  },
+  {
+    "liczba": 9999,
+    "nastawa": 1,
+    "tryb": "leibniz",
+    "obrot": true,
+    "czesc": "przeniesienie",
+    "kamera": [
+      0.02,
+      0.16,
+      -0.24
+    ],
+    "cel": [
+      0.02,
+      0.06,
+      -0.07
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Dwa przeniesienia i koniec",
+      "o": "Wszystkie cyfry wchodzą naraz, więc między przeniesieniami nie ma przerw jak w maszynie Pascala. Według Steina przy jednym obrocie udają się tylko dwa przeniesienia po sobie. 9999 plus 1: jedności i dziesiątki przenoszą, setki się zerują, ale przeniesienie do tysięcy staje w pół drogi. Tarcza pięciokątna stoi skręcona o 18 stopni, a koła pokazują 9000. To, że model urywa łańcuch dokładnie po dwóch przeniesieniach, jest naszym uproszczeniem."
+    },
+    "en": {
+      "t": "Two carries and no more",
+      "o": "All digits go in at once, so there are no pauses between carries as in Pascal’s machine. According to Stein, only two carries in a row succeed in one turn. 9999 plus 1: the units and the tens carry, the hundreds go to zero, but the carry into the thousands stops halfway. The pentagonal disc stands turned by 18 degrees and the wheels show 9000. That the model breaks the chain after exactly two carries is our simplification."
+    }
+  },
+  {
+    "liczba": 9000,
+    "nastawa": 0,
+    "tryb": "leibniz",
+    "obrot": true,
+    "czesc": "korba",
+    "kamera": [
+      0.25,
+      0.13,
+      0.2
+    ],
+    "cel": [
+      0.06,
+      0.04,
+      0.0
+    ],
+    "zawieszone": [
+      3
+    ],
+    "pl": {
+      "t": "Obrót na pusto",
+      "o": "Klaus Badur znalazł w 2004 roku sposób: na końcu ustawić zero na wszystkich walcach i kręcić korbą na pusto, aż wszystkie tarcze pięciokątne wrócą na miejsce. Według Steina przy pracy nad książką z 2014 roku wykazano, że znał to już sam Leibniz. Tu wystarcza jeden obrót: wychodzi 10000."
+    },
+    "en": {
+      "t": "An idle turn",
+      "o": "In 2004 Klaus Badur found the remedy: at the end set zero on all the drums and turn the crank idle until all the pentagonal discs are back in place. According to Stein, work on the 2014 book showed that Leibniz himself already knew this. Here one turn is enough: the result is 10000."
+    }
+  },
+  {
+    "liczba": 9999,
+    "nastawa": 1,
+    "tryb": "lehmann",
+    "obrot": true,
+    "czesc": "przeniesienie",
+    "kamera": [
+      0.02,
+      0.16,
+      -0.24
+    ],
+    "cel": [
+      0.02,
+      0.06,
+      -0.07
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Poprawka Lehmanna",
+      "o": "Nikolaus Joachim Lehmann z Drezna zbudował w latach osiemdziesiątych odtworzenia, w których koła z dwoma rogami między walcami mają coraz mniejsze rozwarcie. Przeniesienia idą wtedy po kolei, jak u Pascala, i kończą się w jednym obrocie: 9999 plus 1 daje od razu 10000. Przełącznik pod sceną zmienia tryb. Stein dodaje, że i te odtworzenia miały usterki."
+    },
+    "en": {
+      "t": "Lehmann’s correction",
+      "o": "In the 1980s Nikolaus Joachim Lehmann of Dresden built reconstructions in which the two-horned wheels between the drums open less and less from place to place. The carries then go one after another, as in Pascal’s machine, and finish within one turn: 9999 plus 1 gives 10000 at once. The switch under the scene changes the mode. Stein adds that these reconstructions had faults too."
+    }
+  },
+  {
+    "liczba": 0,
+    "nastawa": 0,
+    "tryb": "leibniz",
+    "obrot": false,
+    "czesc": "kolo",
+    "kamera": [
+      0.14,
+      0.22,
+      0.3
+    ],
+    "cel": [
+      0.0,
+      0.035,
+      -0.005
+    ],
+    "zawieszone": [],
+    "pl": {
+      "t": "Słowami Kochańskiego",
+      "o": "W liście z 18 kwietnia 1696 roku Kochański prosi, żeby Leibniz narysował mu choćby pierwszą maszynkę na trzy cyfry i opisał ją słowami zastępczymi: koło miało się nazywać periodus, walec żłobkowany albo zębnik Kent, zęby passus, cubiti albo spithamae, a liczbę zębów pisało się jako palmi 10. Opisane tak to wnętrze miałoby walce Kent, koła periodus i koło odbierające o palmi 10. To nasze zestawienie; takiego rysunku nie znamy."
+    },
+    "en": {
+      "t": "In Kochański’s words",
+      "o": "In his letter of 18 April 1696 Kochański asks Leibniz to draw him at least the first little machine for three digits and to describe it in cover words: a wheel was to be called periodus, a grooved cylinder or pinion Kent, teeth passus, cubiti or spithamae, and the number of teeth was to be written as palmi 10. Described that way, this inside would have drums called Kent, wheels called periodus and a receiving wheel of palmi 10. The juxtaposition is ours; no such drawing is known to us."
+    }
+  }
+]
