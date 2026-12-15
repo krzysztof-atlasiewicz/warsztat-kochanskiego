@@ -1416,3 +1416,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Sześć napisów interfejsu modelu (PL i EN) przejrzał kierownik projektu; wpisy w `sprawdz/pokrycie-przejrzane.json`.
 
 **Skutek:** obok pałeczek i tablicy Kochańskiego stoi maszyna, o której Leibniz mu pisał, i da się na niej przeliczyć przykład z 1727 roku.
+
+## 2026-12-15 — Cykl 181: wnętrze maszyny Leibniza w modelu 3D
+
+**Kontekst:** trzeci z trzech cykli przyjętej koncepcji, na znak kierownika projektu. Leupold wnętrza maszyny nie opisuje; opis zachowanej „młodszej” maszyny w Hanowerze (budowanej 1692–1698) i jej odtworzeń podał Erwin Stein w tekście i planszach z lutego 2016 roku, udostępnionych przez miasto Hanower.
+
+**Decyzja:**
+- Zakładka „Modele 3D” na stronach Maszyna rachunkowa PL/EN dostaje trzeci model: schemat wnętrza na pięć miejsc, budowany w przeglądarce, z dziewięcioma przystankami: walec schodkowy (dziewięć zębów co 22,5 stopnia), nastawianie przesunięciem walca, obrót korby, przeniesienie przez pojedynczy ząb, pięciorożec i tarczę pięciokątną, wada (dwa przeniesienia po sobie w jednym obrocie, tarcza skręcona o 18 stopni), dokończenie obrotami na pusto, poprawka Lehmanna i opis części słowami zastępczymi z listu Kochańskiego z 18 kwietnia 1696 roku.
+- Przełącznik pod sceną zmienia przeniesienie: jak w maszynie albo z poprawką Lehmanna, zgodnie z decyzją z komentarza do koncepcji.
+- Notka rozdziela opis Steina od naszego: pięciu miejsc, wymiarów, kolorów, napędu, pominiętych kół i zasady, że łańcuch urywa się dokładnie po dwóch przeniesieniach. Przyłożenie słów zastępczych do części jest nasze.
+- Nowe źródło `stein-2016` (hannover.de). Test sprawdza zęby walca, sumy w obu trybach i dokończenie obrotami na pusto.
+
+**Skutek:** koncepcja modeli maszyny rachunkowej jest wykonana w całości: pałeczki i tablica, maszyna z zewnątrz według ryciny i jej wnętrze.

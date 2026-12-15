@@ -1257,5 +1257,17 @@
     "licencja": "domena publiczna (druk z 1727 roku)",
     "frazy": [],
     "uwaga": "Tom 7 „Theatrum machinarum”. Tekst rozdziału X czytano w warstwie tekstowej skanu, tablicę VIII porównano z obrazem skanu (liść 234) 15 XII 2026. Leupold podaje, że zachował opis samego Leibniza i dodał tylko litery na rycinie."
+  },
+  "stein-2016": {
+    "autor": "Erwin Stein",
+    "tytul": "Erläuterungen zum Videoclip der Landeshauptstadt Hannover „Rechnen mit der leibnizschen Vier-Spezies-Rechenmaschine“",
+    "w": "Landeshauptstadt Hannover, hannover.de",
+    "rok": 2016,
+    "strony": "s. 1–4 (tekst z 16 lutego 2016); do tego plansze z 15 lutego 2016 „Die dezimale Vier-Spezies-Rechenmaschine von G. W. Leibniz” (walec schodkowy według rysunku F.-O. Koppa, przeniesienie dziesiątek)",
+    "instytucja": "Landeshauptstadt Hannover",
+    "url": "https://www.hannover.de/content/download/580527/file/Erg%C3%A4nzender%20Text%20zum%20Videoclip%20Leibniz-dez.%20RM_korrigiert.pdf",
+    "licencja": "tekst udostępniony publicznie na stronie miasta; przytaczamy tylko fakty, bez rysunków",
+    "frazy": [],
+    "uwaga": "Opis zachowanej „młodszej” maszyny Leibniza (budowanej 1692–1698, Gottfried Wilhelm Leibniz Bibliothek w Hanowerze) i jej odtworzeń. Plansze: https://www.hannover.de/content/download/580529/file/5%20Bilder%20Dezimale%20Rechenmasch..pdf. Czytane 15 XII 2026."
   }
 }

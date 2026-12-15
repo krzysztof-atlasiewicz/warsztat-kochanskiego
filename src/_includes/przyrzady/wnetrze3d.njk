@@ -1,0 +1,23 @@
+{% set m = i18n[jezyk].wn3d %}
+<div class="m3d" data-modul="wnetrze3d" data-teksty='{{ { jezyk: jezyk, plik: "/assets/dane/wnetrze3d-wycieczka.json", wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, przystanek: m.przystanek, stan: m.stan, trybLeibniz: m.trybLeibniz, trybLehmann: m.trybLehmann, wisi: m.wisi, poza: m.poza } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="wnStart">{{ m.start }}</button> <span id="wnStan" class="dim" aria-live="polite"></span></p>
+<div id="wnPanel" hidden>
+<div id="wnScena" class="m3d-scena m3-scena"></div>
+<div class="o3-sterowanie">
+<p class="row"><label for="wnNastawa" class="dim małe">{{ m.nastawa }}</label> <input type="number" id="wnNastawa" min="0" max="99999" step="1" value="0" inputmode="numeric"> <button type="button" id="wnKrec">{{ m.krec }}</button> <button type="button" id="wnPusto">{{ m.pusto }}</button> <button type="button" id="wnZeruj">{{ m.zeruj }}</button></p>
+<p class="row"><label><input type="checkbox" id="wnLehmann"> {{ m.lehmann }}</label></p>
+<p class="note" id="wnBlad" hidden>{{ m.bladLiczb }}</p>
+<p id="wnOdczyt" aria-live="polite"></p>
+<p class="row"><button type="button" id="wnWidokC">{{ m.widokC }}</button> <button type="button" id="wnWidokW">{{ m.widokW }}</button> <button type="button" id="wnWidokP">{{ m.widokP }}</button></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+<div class="m3d-wycieczka">
+<p class="dim małe" id="wnNrP" aria-live="polite"></p>
+<h4 id="wnTytul"></h4>
+<p id="wnTekst"></p>
+<p class="row"><button type="button" id="wnWstecz">{{ m.wstecz }}</button> <button type="button" id="wnDalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="wnSpis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>
+</div>

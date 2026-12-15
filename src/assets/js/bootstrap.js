@@ -20,6 +20,7 @@ const rejestr = {
   mirabilia3d: () => import("./modules/mirabilia3d.js"),
   maszyna3d: () => import("./modules/maszyna3d.js"),
   leibniz3d: () => import("./modules/leibniz3d.js"),
+  wnetrze3d: () => import("./modules/wnetrze3d.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),
   zegar3d: () => import("./modules/zegar3d.js")
