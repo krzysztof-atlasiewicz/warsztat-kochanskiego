@@ -1,0 +1,279 @@
+[
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": null,
+    "obrot": 0,
+    "czesc": null,
+    "kamera": [
+      0.06,
+      0.4,
+      0.62
+    ],
+    "cel": [
+      0,
+      0.06,
+      -0.01
+    ],
+    "pl": {
+      "t": "Maszyna z tablicy VIII",
+      "o": "Jacob Leupold przedrukował w 1727 roku opis i rycinę maszyny rachunkowej Leibniza. Pisze, że zachował opis samego Leibniza, a na rycinie dodał tylko litery. Model ustawiamy tak jak rycinę: wieko podniesione, wózek cofnięty o dwa miejsca w lewo, na tarczach wózka 1709, w okienkach 111085. Wymiary, drewno, mosiądz i kolory są nasze."
+    },
+    "en": {
+      "t": "The machine of Plate VIII",
+      "o": "In 1727 Jacob Leupold reprinted the description and the engraving of Leibniz’s calculating machine. He says he kept Leibniz’s own description and only added letters to the figure. The model is set as in the engraving: lid raised, carriage moved two places to the left, 1709 on the carriage dials, 111085 in the windows. The dimensions, wood, brass and colours are ours."
+    },
+    "zrobione": 2
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": null,
+    "obrot": 0,
+    "czesc": "nieruchoma",
+    "kamera": [
+      0.04,
+      0.29,
+      0.2
+    ],
+    "cel": [
+      0.02,
+      0.13,
+      -0.06
+    ],
+    "pl": {
+      "t": "Część nieruchoma i dwanaście okienek",
+      "o": "Część nieruchoma A–B ma dwanaście okienek; na rycinie pięć pierwszych od prawej podpisano a, b, c, d, e. Za każdym okienkiem jest ruchoma tarcza z cyframi, w modelu pokazana jako bęben. W okienkach pojawia się iloczyn albo dzielna, więc wynik może mieć do dwunastu cyfr."
+    },
+    "en": {
+      "t": "The fixed part and its twelve windows",
+      "o": "The fixed part A–B has twelve windows; in the engraving the first five from the right are lettered a, b, c, d, e. Behind each window is a movable disc with digits, shown in the model as a drum. The product or the dividend appears in the windows, so a result can have up to twelve digits."
+    },
+    "zrobione": 2
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": null,
+    "obrot": 0,
+    "czesc": "wozek",
+    "kamera": [
+      0.0,
+      0.16,
+      0.36
+    ],
+    "cel": [
+      0.03,
+      0.07,
+      0.03
+    ],
+    "pl": {
+      "t": "Wózek i osiem tarcz",
+      "o": "Ruchoma część E–F–G niesie osiem małych tarcz z cyframi i obracaną wskazówką. Wskazówkami nastawia się mnożną albo dzielnik, najwyżej osiem cyfr. Tu na czterech tarczach od prawej stoi 1709, na pozostałych zero. Uchwytem E z lewej przesuwa się cały wózek."
+    },
+    "en": {
+      "t": "The carriage and its eight dials",
+      "o": "The movable part E–F–G carries eight small dials with digits and a turning pointer. The pointers set the multiplicand or the divisor, at most eight digits. Here the four dials from the right show 1709 and the rest show zero. The grip E on the left moves the whole carriage."
+    },
+    "zrobione": 2
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": 3,
+    "obrot": 0,
+    "czesc": "tarcza",
+    "kamera": [
+      0.235,
+      0.095,
+      0.13
+    ],
+    "cel": [
+      0.222,
+      0.07,
+      0.04
+    ],
+    "pl": {
+      "t": "Tarcza o czterech kręgach",
+      "o": "Na wózku jest też większa tarcza o czterech kręgach. W zewnętrznym i w trzecim stoją cyfry od 0 do 9. Drugi krąg, K, obraca się i ma otwory naprzeciw cyfr. W otwór przy cyfrze mnożnika wkłada się niezbyt długi kołek, tu przy 3. Między 0 a 9 sterczy czop, o który kołek się zatrzymuje. Kolejność cyfr w trzecim kręgu jest nasza."
+    },
+    "en": {
+      "t": "The dial with four circles",
+      "o": "The carriage also has a larger dial with four circles. The outer one and the third one carry the digits 0 to 9. The second circle, K, turns and has holes opposite the digits. A not too long peg goes into the hole at the digit of the multiplier, here at 3. Between 0 and 9 stands a pin that stops the peg. The order of the digits in the third circle is ours."
+    },
+    "zrobione": 2
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": 3,
+    "obrot": 0,
+    "czesc": "kolo",
+    "kamera": [
+      0.0,
+      0.12,
+      0.28
+    ],
+    "cel": [
+      0.02,
+      0.06,
+      0.05
+    ],
+    "pl": {
+      "t": "Wielkie koło z rękojeścią",
+      "o": "Prawie pośrodku wózka stoi wielkie koło z rękojeścią. Kręci się nim, a razem z nim obraca się krąg K, aż kołek oprze się o czop. Ani rycina, ani opis nie pokazują, jak koło łączy się z krągiem i z okienkami. W modelu koło i krąg obracają się o ten sam kąt; to nasze uproszczenie."
+    },
+    "en": {
+      "t": "The great wheel with its handle",
+      "o": "Almost in the middle of the carriage stands a great wheel with a handle. It is turned, and the circle K turns with it until the peg comes up against the pin. Neither the engraving nor the description shows how the wheel is linked to the circle and to the windows. In the model the wheel and the circle turn through the same angle; that simplification is ours."
+    },
+    "zrobione": 2
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 0,
+    "wynik": 0,
+    "kolek": 5,
+    "obrot": 5,
+    "czesc": null,
+    "kamera": [
+      0.14,
+      0.28,
+      0.44
+    ],
+    "cel": [
+      0.1,
+      0.07,
+      -0.01
+    ],
+    "pl": {
+      "t": "1709 razy 5",
+      "o": "Przykład Leupolda: 1709 razy 365. Na początku wszystkie okienka stoją na zerze, a wózek tak, że tarcza jedności jest pod okienkiem a. Kołek idzie w otwór przy 5. Kręci się kołem, aż kołek stanie przy czopie. W okienkach z prawej jest teraz 8545."
+    },
+    "en": {
+      "t": "1709 times 5",
+      "o": "Leupold’s example: 1709 times 365. At the start all windows show zero and the carriage stands so that the units dial is under window a. The peg goes into the hole at 5. The wheel is turned until the peg stops at the pin. The windows on the right now show 8545."
+    }
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 1,
+    "wynik": 8545,
+    "kolek": 6,
+    "obrot": 6,
+    "czesc": null,
+    "kamera": [
+      0.12,
+      0.28,
+      0.44
+    ],
+    "cel": [
+      0.08,
+      0.07,
+      -0.01
+    ],
+    "pl": {
+      "t": "O miejsce w lewo, cyfra 6",
+      "o": "Wózek cofa się o jedno miejsce, tak że tarcza jedności staje pod okienkiem b. Kołek przechodzi z otworu 5 do otworu 6 i koło obraca się znowu. Maszyna mnoży 1709 przez 6 i od razu dodaje to do poprzedniego wyniku: w okienkach jest 111085."
+    },
+    "en": {
+      "t": "One place to the left, digit 6",
+      "o": "The carriage is moved back one place, so that the units dial stands under window b. The peg moves from hole 5 to hole 6 and the wheel is turned again. The machine multiplies 1709 by 6 and adds it at once to the previous result: the windows show 111085."
+    }
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 111085,
+    "kolek": 3,
+    "obrot": 3,
+    "czesc": null,
+    "kamera": [
+      0.1,
+      0.28,
+      0.44
+    ],
+    "cel": [
+      0.06,
+      0.07,
+      -0.01
+    ],
+    "pl": {
+      "t": "Cyfra 3 i gotowy iloczyn",
+      "o": "Jeszcze jedno miejsce w lewo, tak jak na rycinie, kołek w otworze 3 i obrót koła. W okienkach staje 623785, czyli 1709 razy 365. Leupold zauważa, że duża liczba zajmuje tyle samo czasu co mała i że nie trzeba przy tym myśleć, więc nazywa to zabawą dla dziecka."
+    },
+    "en": {
+      "t": "Digit 3 and the finished product",
+      "o": "One more place to the left, as in the engraving, the peg in hole 3 and a turn of the wheel. The windows now show 623785, that is 1709 times 365. Leupold remarks that a large number takes as long as a small one and needs no thought, and so he calls it child’s play."
+    }
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 623785,
+    "kolek": 3,
+    "obrot": 0,
+    "czesc": "tarcza",
+    "kamera": [
+      0.235,
+      0.095,
+      0.13
+    ],
+    "cel": [
+      0.222,
+      0.07,
+      0.04
+    ],
+    "pl": {
+      "t": "Dzielenie, dodawanie, odejmowanie",
+      "o": "Przy dzieleniu dzielną pokazują okienka, dzielnik nastawia się na tarczach wózka, a wózek przesuwa się w prawo. Cyfrę ilorazu czyta się w trzecim kręgu, naprzeciw kołka po obrocie; reszta zostaje w okienkach. Dodaje się tak, jakby mnożyć przez 1, a odejmuje tak, jakby iloraz wynosił 1. Leupold dodaje, że da się też dodawać i odejmować bez przesuwania wózka, ale nie pisze jak. Tego w modelu nie pokazujemy."
+    },
+    "en": {
+      "t": "Division, addition, subtraction",
+      "o": "In division the windows show the dividend, the divisor is set on the carriage dials and the carriage moves to the right. Each digit of the quotient is read in the third circle, opposite the peg after the turn; the remainder stays in the windows. Addition goes as multiplication by 1, subtraction as if the quotient were 1. Leupold adds that one can also add and subtract without moving the carriage, but does not say how. The model does not show this."
+    },
+    "zrobione": 3
+  },
+  {
+    "a": 1709,
+    "b": 365,
+    "s": 2,
+    "wynik": 623785,
+    "kolek": null,
+    "obrot": 0,
+    "czesc": null,
+    "kamera": [
+      0.06,
+      0.4,
+      0.62
+    ],
+    "cel": [
+      0,
+      0.06,
+      -0.01
+    ],
+    "pl": {
+      "t": "Ta sama maszyna co w listach?",
+      "o": "Leibniz pisał do Kochańskiego 26 lipca 1695 roku, że w jego maszynie iloczyn albo dzielna może mieć dwanaście cyfr, mnożna albo dzielnik osiem, a na całe mnożenie wystarcza tyle obrotów pewnego koła, ile cyfr ma mnożnik. Rycina ma dokładnie dwanaście okienek i osiem tarcz. Że chodzi o tę samą maszynę, wnioskujemy z tej zgodności; żadne źródło nie mówi tego wprost. Według Leupolda Leibniz wymyślił maszynę w młodości, w 1673 roku pokazał ją Towarzystwu Królewskiemu w Londynie, a ulepszoną potem Akademii w Paryżu."
+    },
+    "en": {
+      "t": "The same machine as in the letters?",
+      "o": "On 26 July 1695 Leibniz wrote to Kochański that in his machine the product or the dividend can have twelve digits and the multiplicand or the divisor eight, and that a whole multiplication needs as many turns of a certain wheel as the multiplier has digits. The engraving has exactly twelve windows and eight dials. That this is the same machine is our inference from that agreement; no source says so directly. According to Leupold, Leibniz invented the machine in his youth, showed it to the Royal Society in London in 1673 and, improved, later to the Academy in Paris."
+    },
+    "zrobione": 3
+  }
+]

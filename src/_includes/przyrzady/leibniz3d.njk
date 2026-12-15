@@ -1,0 +1,22 @@
+{% set m = i18n[jezyk].lb3d %}
+<div class="m3d" data-modul="leibniz3d" data-teksty='{{ { jezyk: jezyk, plik: "/assets/dane/leibniz3d-wycieczka.json", wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, przystanek: m.przystanek, stan: m.stan, kolek: m.kolek, bezKolka: m.bezKolka, gotowe: m.gotowe, dalej: m.dalejCyfry } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="lbStart">{{ m.start }}</button> <span id="lbStan" class="dim" aria-live="polite"></span></p>
+<div id="lbPanel" hidden>
+<div id="lbScena" class="m3d-scena m3-scena"></div>
+<div class="o3-sterowanie">
+<p class="row"><label for="lbA" class="dim małe">{{ m.mnozna }}</label> <input type="number" id="lbA" min="1" max="99999999" step="1" value="1709" inputmode="numeric"> <label for="lbB" class="dim małe">{{ m.mnoznik }}</label> <input type="number" id="lbB" min="1" max="99999" step="1" value="365" inputmode="numeric"> <button type="button" id="lbNastaw">{{ m.nastaw }}</button> <button type="button" id="lbKrec">{{ m.krec }}</button></p>
+<p class="note" id="lbBlad" hidden>{{ m.bladLiczb }}</p>
+<p id="lbOdczyt" aria-live="polite"></p>
+<p class="row"><button type="button" id="lbWidokC">{{ m.widokC }}</button> <button type="button" id="lbWidokO">{{ m.widokO }}</button> <button type="button" id="lbWidokT">{{ m.widokT }}</button></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+<div class="m3d-wycieczka">
+<p class="dim małe" id="lbNrP" aria-live="polite"></p>
+<h4 id="lbTytul"></h4>
+<p id="lbTekst"></p>
+<p class="row"><button type="button" id="lbWstecz">{{ m.wstecz }}</button> <button type="button" id="lbDalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="lbSpis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>
+</div>
