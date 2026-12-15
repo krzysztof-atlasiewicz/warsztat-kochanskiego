@@ -1403,3 +1403,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Dwa napisy z opisem modelu (PL i EN) przejrzał kierownik projektu; wpisy w `sprawdz/pokrycie-przejrzane.json`.
 
 **Skutek:** obie strony sporu z listów, pałeczki, od których Leibniz się odcina, i tablicę Kochańskiego, można ułożyć i przeczytać na stole.
+
+## 2026-12-15 — Cykl 180: maszyna Leibniza według ryciny Leupolda w modelu 3D
+
+**Kontekst:** drugi z trzech cykli przyjętej koncepcji. Kierownik projektu potwierdził, że model pałeczek działa, i poprosił, żeby maszynę pokazać najpierw w całości, a potem po kolei jej części. Rycinę maszyny i jej opis przedrukował Jacob Leupold w „Theatrum arithmetico-geometricum” (Lipsk 1727), rozdział X, § 41–42, tablica VIII, figura I; Leupold pisze, że zachował opis samego Leibniza i dodał tylko litery.
+
+**Decyzja:**
+- Zakładka „Modele 3D” na stronach Maszyna rachunkowa PL/EN dostaje drugi model: maszynę Leibniza z zewnątrz, budowaną w przeglądarce (bez pliku GLB), z dziesięcioma przystankami: cała maszyna jak na rycinie, część nieruchoma z dwunastoma okienkami, wózek z ośmioma tarczami, tarcza o czterech kręgach z krągiem K, kołkiem i czopem, wielkie koło z rękojeścią, trzy kroki przykładu 1709 razy 365 (8545, 111085, 623785), dzielenie z dodawaniem i odejmowaniem, zgodność z listem Leibniza do Kochańskiego z 26 lipca 1695 roku.
+- Czytelnik może nastawić własną mnożną (do ośmiu cyfr) i mnożnik (do pięciu cyfr, iloczyn do dwunastu) i przerabiać mnożnik cyfra po cyfrze.
+- Notka rozdziela to, co z druku, od naszego: wymiarów, materiałów, kolorów, bębnów w okienkach, kolejności cyfr w trzecim kręgu i tego, że koło i krąg K obracają się o ten sam kąt. To, że rycina pokazuje maszynę z listów, jest naszym wnioskiem ze zgodności liczby okienek i tarcz.
+- Nowe źródło `leupold-1727` (Internet Archive, domena publiczna). Wnętrza maszyny w tym cyklu nie odtwarzamy.
+
+**Skutek:** obok pałeczek i tablicy Kochańskiego stoi maszyna, o której Leibniz mu pisał, i da się na niej przeliczyć przykład z 1727 roku.
