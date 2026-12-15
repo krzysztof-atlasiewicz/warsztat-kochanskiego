@@ -864,6 +864,42 @@
       "plik": "src/_data/i18n.js (opis)",
       "opiera": "opis modelu 3D; opiera się na „Rabdologiae” Napiera (napier-1617) i liście Kochańskiego z 14 marca 1696 (aa-i-12), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
       "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "53f0cea0f3f2": {
+      "akapit": "Trójwymiarowy model maszyny rachunkowej Leibniza z zewnątrz,",
+      "plik": "src/_data/i18n.js (opis)",
+      "opiera": "opis modelu 3D maszyny Leibniza; opiera się na Leupoldzie 1727 (leupold-1727) i liście Leibniza z 26 lipca 1695 (aa-i-11), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "b5ed08617ceb": {
+      "akapit": "Wczytaj model maszyny Leibniza (rysuje się w przeglądarce)",
+      "plik": "src/_data/i18n.js (start)",
+      "opiera": "napis interfejsu modelu 3D maszyny Leibniza; źródła w notce zakładki „Modele 3D” na tej samej stronie (leupold-1727)",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "9f24105b5f43": {
+      "akapit": "Przystanki wycieczki po maszynie Leibniza",
+      "plik": "src/_data/i18n.js (spisPrzystankow)",
+      "opiera": "napis interfejsu modelu 3D maszyny Leibniza; źródła w notce zakładki „Modele 3D” na tej samej stronie (leupold-1727)",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "d53b64abfbd1": {
+      "akapit": "A 3D model of the outside of Leibniz’s calculating machine, ",
+      "plik": "src/_data/i18n.js (opis)",
+      "opiera": "opis modelu 3D maszyny Leibniza; opiera się na Leupoldzie 1727 (leupold-1727) i liście Leibniza z 26 lipca 1695 (aa-i-11), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "d920851cb094": {
+      "akapit": "Load the model of Leibniz’s machine (drawn in the browser)",
+      "plik": "src/_data/i18n.js (start)",
+      "opiera": "napis interfejsu modelu 3D maszyny Leibniza; źródła w notce zakładki „Modele 3D” na tej samej stronie (leupold-1727)",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
+    },
+    "fbff76c0958b": {
+      "akapit": "Stops of the tour of Leibniz’s machine",
+      "plik": "src/_data/i18n.js (spisPrzystankow)",
+      "opiera": "napis interfejsu modelu 3D maszyny Leibniza; źródła w notce zakładki „Modele 3D” na tej samej stronie (leupold-1727)",
+      "przejrzal": "kierownik projektu, 15 grudnia 2026"
     }
   }
 }

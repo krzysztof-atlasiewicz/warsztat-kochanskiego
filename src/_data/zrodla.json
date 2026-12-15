@@ -1245,5 +1245,17 @@
     "licencja": "domena publiczna (druk z 1617 roku)",
     "frazy": [],
     "uwaga": "Edynburg 1617. Zasadę pałeczek opisujemy ogólnie; stron druku nie kolacjonowaliśmy."
+  },
+  "leupold-1727": {
+    "autor": "Jacob Leupold",
+    "tytul": "Theatrum arithmetico-geometricum, das ist: Schau-Platz der Rechen- und Meß-Kunst",
+    "w": "Lipsk (Christoph Zunkel)",
+    "rok": 1727,
+    "strony": "rozdział X, § 41–43, s. 35–37; tablica VIII, figura I",
+    "instytucja": "University of Alberta Libraries / Internet Archive",
+    "url": "https://archive.org/details/theatrummachinar00jaco_6",
+    "licencja": "domena publiczna (druk z 1727 roku)",
+    "frazy": [],
+    "uwaga": "Tom 7 „Theatrum machinarum”. Tekst rozdziału X czytano w warstwie tekstowej skanu, tablicę VIII porównano z obrazem skanu (liść 234) 15 XII 2026. Leupold podaje, że zachował opis samego Leibniza i dodał tylko litery na rycinie."
   }
 }
