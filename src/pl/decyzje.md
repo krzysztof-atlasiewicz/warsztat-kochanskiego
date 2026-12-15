@@ -1428,3 +1428,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło `stein-2016` (hannover.de). Test sprawdza zęby walca, sumy w obu trybach i dokończenie obrotami na pusto.
 
 **Skutek:** koncepcja modeli maszyny rachunkowej jest wykonana w całości: pałeczki i tablica, maszyna z zewnątrz według ryciny i jej wnętrze.
+
+## 2026-12-15 — Cykl 182: zgoda Herzog August Bibliothek na zdjęcie ryby z k. 113
+
+**Decyzja:**
+- Opis licencji źródła `hab-postille-wz113` zostaje uzupełniony o odpowiedź biblioteki z 15 grudnia 2026 roku. Po otrzymaniu samego zdjęcia z wystawy biblioteka potwierdziła, że Public Domain Mark 1.0 obejmuje także je, bo pochodzi z jej zbiorów. Wymaga podania instytucji i sygnatury.
+- Podpis na stronie Miary już spełnia ten warunek, więc zostaje bez zmian.
+
+**Skutek:** zastrzeżenie, że odpowiedź z 11 grudnia nie nazywała wprost zdjęcia z wystawy, jest nieaktualne. Zdjęcie zostaje w galerii znaków wodnych.
