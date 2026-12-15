@@ -6,10 +6,11 @@ rok: 1696
 kolejnosc: 14
 modul: maszyna
 para: maszyna
+modele3d: true
 permalink: /en/calculating-machine/
 tagi:
   - { typ: zrodlo, etykieta: from the source, opis: "From the source come: the description of Leibniz’s machine in his letters of 26 July 1695 and 5 April 1696, Kochański’s doubt of 14 March 1696 that a table of nine multiples does as much, and his dictionary of cover words of 18 April 1696. All after the Akademie-Ausgabe of Leibniz’s letters, volumes I,11 and I,12. The rods were described by John Napier in “Rabdologiae” (1617). The links are in the tab “How we know”." }
-  - { typ: rekonstrukcja, etykieta: "ours: work counters and the drum model", opis: "Ours are: the count of additions and carries left for the head, the drawing of the rods and the model of the stepped-drum principle. We do not reconstruct the build of Leibniz’s machine of 1696." }
+  - { typ: rekonstrukcja, etykieta: "ours: work counters and the drum model", opis: "Ours are: the count of additions and carries left for the head, the drawing of the rods, the model of the stepped-drum principle, and the desk, tray and card in the 3D model. We do not reconstruct the build of Leibniz’s machine of 1696." }
 rownowaznik: "<p>The instrument has four parts. In the first the reader enters the multiplicand, the multiplier and the number of multiplications with the same multiplicand, and the instrument works out the product in three ways: with the table of nine multiples that Kochański proposed, with Napier’s rods, and with the stepped drum on which the principle of Leibniz’s machine rests. A table gives how many one-digit additions and carries are left for the head and how much work for the hand. For 347 times 26 the table needs 30 additions, because it has to be built first, the rods 9, and the machine none, only two turns of the wheel. With ten multiplications by the same multiplicand the table needs 66 additions and the rods 90. The second part writes out the nine multiples of the multiplicand, the third draws the rods with the row highlighted, and the fourth shows the counter after each turn.</p>"
 ---
 {% karta "przyrzad", i18n[jezyk].zakladki.przyrzad %}
@@ -58,6 +59,11 @@ rownowaznik: "<p>The instrument has four parts. In the first the reader enters t
 <p class="note uwaga">The work counters are ours: we count the one-digit additions and carries a person does in each way, and for the table also its building. The stepped-drum model shows the principle Leibniz describes in words, not the build of his machine. The drawing of the rods is ours, after Napier’s principle. We have not read Kochański’s letter of 30 May 1692, in which according to the literature the machine first appears, because volume I,8 is not in the open repository; the matter is on the agenda.</p>
 <p class="dim">The translation of the quotations and the summaries are ours. The text was read in the text layer of the Akademie-Ausgabe (volumes I,11 and I,12 in the Leibniz-Archiv repository).</p>
 {{ rownowaznik | safe }}
+{% endkarta %}
+
+{% karta "modele", i18n[jezyk].zakladki.modele %}
+{% include "przyrzady/maszyna3d.njk" %}
+<p class="note uwaga">The model is ours, made in 2026 and built in the browser. From Napier’s print come: ten rods of square section, a length of “three fingers, more or less”, a width and thickness of one tenth of the length, nine square fields with half a field as a margin at the top and at the bottom, diagonals from the lower left to the upper right corner, the position of the digits in the fields, the order of the faces, the complement to nine on the opposite face, written the other way up, and the allotment of digits to the ten rods {% zrodlo "napier-1617", "“Rabdologiae”, book I, chapter I" %}. Ours are: the conversion of three fingers to 60 mm, the colours, the desk and the tray, and the card with the table of nine multiples. Kochański’s letter of 14 March 1696 names the table but does not describe what it looked like {% zrodlo "aa-i-12", "I,12 no. 305, p. 470" %}; the layout of the card is ours.</p>
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}

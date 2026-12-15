@@ -1,0 +1,25 @@
+{% set m = i18n[jezyk].mz3d %}
+<div class="m3d" data-modul="maszyna3d" data-teksty='{{ { jezyk: jezyk, plik: "/assets/dane/maszyna3d-wycieczka.json", wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, przystanek: m.przystanek, paleczki: m.paleczki, paleczka: m.paleczka, zaMalo: m.zaMalo, wybierzKrok: m.wybierzKrok, odczyt: m.odczyt, suma: m.suma } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" id="mzStart">{{ m.start }}</button> <span id="mzStan" class="dim" aria-live="polite"></span></p>
+<div id="mzPanel" hidden>
+<div id="mzScena" class="m3d-scena m3-scena"></div>
+<div class="o3-sterowanie">
+<p class="row"><label for="mzA" class="dim małe">{{ m.mnozna }}</label> <input type="number" id="mzA" min="1" max="99999" step="1" value="347" inputmode="numeric"> <label for="mzB" class="dim małe">{{ m.mnoznik }}</label> <input type="number" id="mzB" min="1" max="9999" step="1" value="26" inputmode="numeric"> <button type="button" id="mzUloz">{{ m.uloz }}</button> <button type="button" id="mzZloz">{{ m.zloz }}</button></p>
+<p class="note" id="mzBlad" hidden>{{ m.bladLiczb }}</p>
+<p class="row"><label for="mzKrok" class="dim małe">{{ m.krok }}</label> <input type="range" id="mzKrok" min="0" max="2" step="1" value="0"> <output id="mzKrokO" for="mzKrok">—</output></p>
+<p class="dim małe" id="mzPaleczki" aria-live="polite"></p>
+<p id="mzOdczyt" aria-live="polite"></p>
+<p id="mzSuma" aria-live="polite"></p>
+<p class="row"><button type="button" id="mzWidokP">{{ m.widokP }}</button> <button type="button" id="mzWidokK">{{ m.widokK }}</button> <button type="button" id="mzKadr">{{ m.kadr }}</button></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+<div class="m3d-wycieczka">
+<p class="dim małe" id="mzNrP" aria-live="polite"></p>
+<h4 id="mzTytul"></h4>
+<p id="mzTekst"></p>
+<p class="row"><button type="button" id="mzWstecz">{{ m.wstecz }}</button> <button type="button" id="mzDalej">{{ m.dalej }}</button></p>
+<ol class="m3d-spis" id="mzSpis" aria-label="{{ m.spisPrzystankow }}"></ol>
+</div>
+</div>
+</div>

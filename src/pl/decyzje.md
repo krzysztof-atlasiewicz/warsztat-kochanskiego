@@ -1391,3 +1391,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Decyzja:** przystanek 7 wycieczki po żaglowcu (PL i EN) mówi, że kołysanie poszerza łuk, łuki cykloidalne miały to wyrównać, ale ruch okrętu i tak zakłóca wahadło, jak pisał Kochański w „Mensurae universales” (1687), a przyrząd liczy ten wpływ z założonym współczynnikiem.
 
 **Skutek:** dwie wycieczki po modelach na stronie Rejs nie przeczą sobie.
+
+## 2026-12-15 — Cykl 179: pałeczki Napiera i tablica Kochańskiego w modelu 3D
+
+**Kontekst:** kierownik projektu zapytał, czy da się odtworzyć wygląd maszyny rachunkowej. Własnej maszyny Kochańskiego źródła nie opisują, więc przyjął koncepcję trzech cykli: najpierw pałeczki Napiera i tablica dziewięciu wielokrotności, potem maszyna Leibniza według ryciny z 1710 roku, na końcu jej wnętrze.
+
+**Decyzja:**
+- Strony Maszyna rachunkowa PL/EN dostają zakładkę „Modele 3D”: komplet dziesięciu pałeczek w korytku, pałeczki ułożone do mnożenia, pasek odczytywanego wiersza i karta z tablicą, wszystko budowane w przeglądarce (bez pliku GLB), z siedmioma przystankami.
+- Pałeczki są zrobione według „Rabdologiae”, księga I, rozdział I: przekrój kwadratowy, szerokość jedna dziesiąta długości, dziewięć pól z marginesami, przekątne, kolejność ścian, dopełnienie do dziewięciu na ścianie przeciwległej, zapisane odwrotnie, i przydział cyfr do pałeczek. Test sprawdza, że dziesięć pałeczek układa każdą liczbę mniejszą od 11111, a 11111 nie, jak pisze Napier.
+- Notka rozdziela to, co z druku, od naszego: przeliczenia trzech palców na 60 mm, kolorów, stołu, korytka i karty. List Kochańskiego z 14 marca 1696 roku nazywa tablicę, ale nie opisuje jej wyglądu.
+
+**Skutek:** obie strony sporu z listów, pałeczki, od których Leibniz się odcina, i tablicę Kochańskiego, można ułożyć i przeczytać na stole.
