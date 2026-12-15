@@ -1413,5 +1413,6 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Czytelnik może nastawić własną mnożną (do ośmiu cyfr) i mnożnik (do pięciu cyfr, iloczyn do dwunastu) i przerabiać mnożnik cyfra po cyfrze.
 - Notka rozdziela to, co z druku, od naszego: wymiarów, materiałów, kolorów, bębnów w okienkach, kolejności cyfr w trzecim kręgu i tego, że koło i krąg K obracają się o ten sam kąt. To, że rycina pokazuje maszynę z listów, jest naszym wnioskiem ze zgodności liczby okienek i tarcz.
 - Nowe źródło `leupold-1727` (Internet Archive, domena publiczna). Wnętrza maszyny w tym cyklu nie odtwarzamy.
+- Sześć napisów interfejsu modelu (PL i EN) przejrzał kierownik projektu; wpisy w `sprawdz/pokrycie-przejrzane.json`.
 
 **Skutek:** obok pałeczek i tablicy Kochańskiego stoi maszyna, o której Leibniz mu pisał, i da się na niej przeliczyć przykład z 1727 roku.
