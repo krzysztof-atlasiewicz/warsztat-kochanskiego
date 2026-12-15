@@ -1383,3 +1383,11 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wpis sprawozdania Przypkowskiego z 1957 roku mówi, że kopia pochodzi ze zbiorów Muzeum im. Przypkowskich w Jędrzejowie.
 
 **Skutek:** wszystko, na co powołujemy się w rozmowie z muzeum, jest na stronie źródeł; przy każdym wpisie widać, czy go czytaliśmy.
+
+## 2026-12-15 — Cykl 178: kołysanie a łuki cykloidalne w wycieczce po żaglowcu
+
+**Kontekst:** walidacja modeli 3D ze strony Rejs. Para zegarów (Richer 1679, s. 3), wahadło półsekundowe 25 cm, poprawka 2,8 mm w Kajennie i szczegóły mechanizmu według Huygensa 1673 zgadzają się ze źródłami. Przystanek 7 wycieczki po żaglowcu mówił, że na kołyszącym się pokładzie wahadło zatacza szerszy łuk i chodzi wolniej, a przystanek 7 wycieczki po zegarze sekundowym, że łuki cykloidalne miały wyrównać czas dużych i małych wahnięć.
+
+**Decyzja:** przystanek 7 wycieczki po żaglowcu (PL i EN) mówi, że kołysanie poszerza łuk, łuki cykloidalne miały to wyrównać, ale ruch okrętu i tak zakłóca wahadło, jak pisał Kochański w „Mensurae universales” (1687), a przyrząd liczy ten wpływ z założonym współczynnikiem.
+
+**Skutek:** dwie wycieczki po modelach na stronie Rejs nie przeczą sobie.
