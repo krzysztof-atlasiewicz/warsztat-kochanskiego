@@ -1559,3 +1559,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zapisać wynik jako ustalenie A8; pozycja pozostaje otwarta.
 
 **Skutek:** zegar Wizytek ma zwykłe godziny i jeden gnomon, bez godzin włoskich, babilońskich i linii dat, a jego data i autor są nieznane. Nie wspiera przypisania zegara w Wilanowie Solskiemu.
+
+## 2026-12-16 — Cykl 194: czasopisma francuskie a list o obrocie Ziemi (A20)
+
+**Kontekst:** pozycja A20 pyta, czy ktoś odpowiedział na list Kochańskiego o obrocie Ziemi z „Acta Eruditorum” (lipiec 1685). Roczniki „Acta” 1686–1691 sprawdzono w cyklu 185; zostały czasopisma francuskie.
+
+**Decyzja:**
+- Przeszukać warstwę tekstową dostępnych na Internet Archive roczników „Journal des Sçavans”, „Nouvelles de la République des Lettres”, „Bibliothèque universelle et historique” i „Histoire des ouvrages des sçavans”.
+- Wynik zapisać jako ustalenie A20; pozycja pozostaje w toku, bo roczniki „Journal des Sçavans” 1686–1690 są niedostępne.
+
+**Skutek:** w sprawdzonych tomach nie ma wzmianki o Kochańskim ani o jego liście. Strona „Obrót Ziemi” bez zmian.
