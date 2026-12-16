@@ -1468,3 +1468,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło acta-indices-1693. A20 w toku (zostają „Journal des Sçavans” i korespondencja), A16 z nowym ustaleniem o niedostępnej „Table générale” i śladzie u Parenta (1705).
 
 **Skutek:** strona mówi wprost, że w czasopiśmie, w którym list się ukazał, nikt na niego publicznie nie odpowiedział.
+
+## 2026-12-16 — Cykl 186: rycina zegara ściennego Solskiego przy zegarze wilanowskim
+
+**Kontekst:** strona zegara podawała opis tablicy XX z „Geometry polskiego” Solskiego za kwerendą zewnętrzną, z zastrzeżeniem, że ryciny nie widzieliśmy. Egzemplarz Biblioteki Uniwersyteckiej w Warszawie jest w domenie publicznej.
+
+**Decyzja:**
+- Opis ryciny (PL i EN) opiera się teraz na własnym odczycie: jedna tarcza z godzinami włoskimi i babilońskimi, linie dat między Koziorożcem a Rakiem, dolne pole godzin nierównych z drugim gnomonem, wysokość bieguna 52°.
+- Rycina jest na stronie, w zwijanym polu, z podpisem i sygnaturą repozytorium.
+- Uwaga o starszych podręcznikach (Clavius, Schott) zostaje przy kwerendzie zewnętrznej.
+
+**Skutek:** porównanie trzech tarcz wilanowskich z jedną tarczą Solskiego czytelnik sprawdzi sam; autorstwa to nie rozstrzyga.
