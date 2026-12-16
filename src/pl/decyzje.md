@@ -1593,3 +1593,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 - A10 zamknięta decyzją kierownika projektu: Kochański zmarł 19 maja 1700 roku. Rozstrzygają wykaz zmarłych ARSI Hist. Soc. 49, k. 25r i naoczny zapis z dnia śmierci w dzienniku superiorów w Bohosudovie.
 - Na biografii (PL i EN) karta pytania ustępuje wierszowi z odesłaniem do rejestru. Skan ARSI Hist. Soc. 50, k. 49v pozostaje zamówiony i, gdy nadejdzie, zostanie dopisany jako kolejne świadectwo.
+
+## 2026-12-16 — Cykl 197: papier 8 na stronie Miary tylko z odsyłaczem do archiwum Gravella
+
+**Kontekst:** Special Collections University of Delaware odpisały 16 XII 2026 na prośbę o zgodę na obraz SLD.090.1 z archiwum znaków wodnych Gravella: obraz to reprodukcja Dylux, prawa ma prawdopodobnie spadkobierca Gravella, z którym biblioteka nie ma kontaktu; ostateczną decyzję zostawiły nam. Krzysztof wybrał sam odsyłacz, bez obrazu.
+
+**Decyzja:**
+- Przyrząd Miary (PL i EN): przy papierze 8 (holenderski papier naśladujący francuski z rogiem pocztowym) opis znaku i odsyłacz do rekordu SLD.090.1 zamiast zdania o braku zdjęcia; obrazu nie kopiujemy. Galeria pomija figury bez obrazu.
+- Nowe źródło gravell-sld-090-1 z licencją „serwis tylko odsyła”; test papierów dopuszcza takie źródło tylko w figurze bez obrazu.
+
+**Skutek:** czytelnik dostaje przykład znaku dla papieru 8, a serwis nie kopiuje reprodukcji o niewyjaśnionych prawach.
