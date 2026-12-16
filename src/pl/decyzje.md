@@ -1436,3 +1436,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Podpis na stronie Miary już spełnia ten warunek, więc zostaje bez zmian.
 
 **Skutek:** zastrzeżenie, że odpowiedź z 11 grudnia nie nazywała wprost zdjęcia z wystawy, jest nieaktualne. Zdjęcie zostaje w galerii znaków wodnych.
+
+## 2026-12-16 — Cykl 183: pytanie o nagrodę za ruch wieczny (1692–1693) i maszyna w styczniu 1693
+
+**Kontekst:** kwerenda do A22 w otwartych tomach wydania akademickiego: III,5 (listy matematyczne 1691–1693) i I,9 (1693). Tom I,8 z listem z 30 maja 1692 roku nadal nie jest dostępny.
+
+**Decyzja:**
+- Strona Perpetuum (PL i EN, „Skąd to wiemy”) dostaje akapit o pytaniu Kochańskiego z 1692 roku, czy Stany Generalne wyznaczyły nagrodę za ruch wieczny, wysłanym za namową królewskiego geodety Aichmana; o odpowiedzi Leibniza, pytaniu Leibniza do Huygensa, odpowiedzi Huygensa z 12 I 1693 i liście Leibniza do Kochańskiego ze stycznia 1693. Treść listów Kochańskiego podajemy za objaśnieniami wydawców, bo ich samych nie czytaliśmy.
+- Tabela listów o maszynie (PL i EN) zaczyna się od listu Leibniza ze stycznia 1693, w którym pisze, że wrócił do maszyny arytmetycznej.
+- Listy z 1692–1693 na stronie Listy dostają tematy o nagrodzie; list ze stycznia 1693 odsyła do otwartego pliku tomu I,9.
+- Nowe źródła aa-i-9 i aa-iii-5; A22 w toku z ustaleniem.
+
+**Skutek:** wątek ruchu wiecznego w korespondencji z Leibnizem ma ciąg dalszy po 1680 roku, a historia maszyny zaczyna się w listach dwa lata wcześniej niż dotąd.

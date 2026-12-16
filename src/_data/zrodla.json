@@ -1269,5 +1269,31 @@
     "licencja": "tekst udostępniony publicznie na stronie miasta; przytaczamy tylko fakty, bez rysunków",
     "frazy": [],
     "uwaga": "Opis zachowanej „młodszej” maszyny Leibniza (budowanej 1692–1698, Gottfried Wilhelm Leibniz Bibliothek w Hanowerze) i jej odtworzeń. Plansze: https://www.hannover.de/content/download/580529/file/5%20Bilder%20Dezimale%20Rechenmasch..pdf. Czytane 15 XII 2026."
+  },
+  "aa-i-9": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 9",
+    "w": "Akademie-Ausgabe",
+    "rok": 1975,
+    "tom": "I,9",
+    "strony": "N. 152, s. 266–270: list Leibniza do Kochańskiego z drugiej połowy stycznia 1693 (maszyna arytmetyczna i odpowiedź Huygensa o nagrodzie s. 269)",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI9.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom w otwartym repozytorium (wydanie drukowane 1975). Cytaty wzięto z warstwy tekstowej pliku, sprawdzone 16 XII 2026."
+  },
+  "aa-iii-5": {
+    "autor": "Gottfried Wilhelm Leibniz",
+    "tytul": "Sämtliche Schriften und Briefe, Reihe III: Mathematischer, naturwissenschaftlicher und technischer Briefwechsel, Band 5",
+    "w": "Akademie-Ausgabe",
+    "rok": 2003,
+    "tom": "III,5",
+    "strony": "N. 91, s. 342 (dopisek Leibniza o Kochańskim); N. 122, s. 452–453 (Leibniz do Huygensa, 20/30 XII 1692); N. 123, s. 455–456 (Huygens do Leibniza, 12 I 1693)",
+    "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
+    "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/III5B.pdf",
+    "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
+    "frazy": [],
+    "uwaga": "Pełny tom w otwartym repozytorium (wydanie drukowane 2003), dwa pliki: III5A.pdf i III5B.pdf. Objaśnienia wydawców wskazują listy Kochańskiego z 30 V 1692 (I,8 N. 157, s. 267) i z 31 X 1692 (I,8 N. 301, s. 495 n.) jako źródło pytania o nagrodę; samych tych listów, z tomu I,8, nie czytaliśmy. Sprawdzone 16 XII 2026."
   }
 }

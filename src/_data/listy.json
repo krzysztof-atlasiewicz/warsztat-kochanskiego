@@ -246,10 +246,12 @@
   "s": "265",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112649565-toc/pdf",
   "tematyPl": [
-   "przekłady „Ojcze nasz”"
+   "przekłady „Ojcze nasz”",
+   "pytanie o nagrodę za ruch wieczny"
   ],
   "tematyEn": [
-   "translations of the Lord's Prayer"
+   "translations of the Lord's Prayer",
+   "question about a prize for perpetual motion"
   ],
   "status": "aa",
   "x": 324.8,
@@ -268,8 +270,12 @@
   "nr": "207",
   "s": "349",
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112649565-toc/pdf",
-  "tematyPl": [],
-  "tematyEn": [],
+  "tematyPl": [
+   "nagroda za długość geograficzną według Grotiusa"
+  ],
+  "tematyEn": [
+   "the longitude prize according to Grotius"
+  ],
   "status": "aa",
   "x": 332.3,
   "dy": 0
@@ -289,11 +295,13 @@
   "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112649565-toc/pdf",
   "tematyPl": [
    "położenie Chin",
-   "druki polskie"
+   "druki polskie",
+   "ponownie o nagrodę za ruch wieczny (geodeta Aichman)"
   ],
   "tematyEn": [
    "position of China",
-   "Polish prints"
+   "Polish prints",
+   "again the perpetual-motion prize (the geodesist Aichman)"
   ],
   "status": "aa",
   "x": 349.9,
@@ -311,16 +319,18 @@
   "tom": "I,9",
   "nr": "152",
   "s": "266",
-  "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783112640883-toc/pdf",
+  "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI9.pdf",
   "tematyPl": [
    "prośba o polskie dokumenty do kodeksu prawa narodów",
    "położenie Chin i Nerczyńsk",
-   "maszyna arytmetyczna wznowiona"
+   "maszyna arytmetyczna wznowiona",
+   "odpowiedź Huygensa: nagrody za ruch wieczny nie ma"
   ],
   "tematyEn": [
    "request for Polish documents for the law-of-nations codex",
    "position of China and Nerchinsk",
-   "arithmetic machine resumed"
+   "arithmetic machine resumed",
+   "Huygens’s answer: there is no perpetual-motion prize"
   ],
   "status": "aa",
   "x": 362.3,
