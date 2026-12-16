@@ -1448,3 +1448,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródła aa-i-9 i aa-iii-5; A22 w toku z ustaleniem.
 
 **Skutek:** wątek ruchu wiecznego w korespondencji z Leibnizem ma ciąg dalszy po 1680 roku, a historia maszyny zaczyna się w listach dwa lata wcześniej niż dotąd.
+
+## 2026-12-16 — Cykl 184: relacji Kochańskiego o Merkurym nie było w efemerydach Kircha (A17)
+
+**Kontekst:** pytanie A17, czy relacja Kochańskiego o przejściu Merkurego 10 listopada 1690 roku ukazała się już w efemerydach Kircha na rok 1692. Wykaz druków Kircha w edycji K.-D. Herbsta podaje zawartość dodatku do tego rocznika.
+
+**Decyzja:**
+- Strona Merkury 1690 (PL i EN) dostaje zdanie, że dodatek do efemeryd na 1692 rok ma tylko obserwację Kircha z Erfurtu i zaćmienie księżyca Jowisza, więc druk lipski z 1696 roku jest pierwszym wydaniem relacji Kochańskiego.
+- Nowe źródło herbst-kirch-druki; A17 zamknięte.
+
+**Skutek:** nie ma wcześniejszej wersji tekstu ani rysunku Kochańskiego do pokazania obok druku z 1696 roku.
