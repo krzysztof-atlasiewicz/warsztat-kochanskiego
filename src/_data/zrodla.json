@@ -1158,14 +1158,27 @@
     "autor": "Muzeum Pałacu Króla Jana III w Wilanowie",
     "tytul": "Fotografia zegara słonecznego na alkierzu, MPWil-Wil.Zb.Ikon.0336 (dokumentacja ikonograficzna obiektu P072)",
     "w": "System informacji przestrzennej elewacji pałacu, obiekt P072",
-    "rok": null,
+    "rok": 1944,
     "tom": null,
     "strony": null,
     "instytucja": "Muzeum Pałacu Króla Jana III w Wilanowie",
     "url": "https://gis.muzeum-wilanow.pl/files/Zalaczniki_elewacje/dok_ikon/MPWil-dok.ikon.P072.pdf",
     "licencja": "dokument muzeum udostępniony w publicznym systemie elewacji, bez wolnej licencji — serwis tylko odsyła",
     "frazy": [],
-    "uwaga": "Fotografia bez daty. Lewa tarcza ma cyfry od 1 do 10 (godziny babilońskie), cień w letnie południe na 8; linie prawej tarczy mają nachylenie godzin włoskich. Odczyt redakcji z pliku PDF pobranego 10 XII 2026."
+    "uwaga": "Fotografia z lipca 1944 roku; datę podał Dział Dokumentacji i Cyfryzacji muzeum w liście z 16 XII 2026 (widoczna też w opisie zdjęcia w systemie elewacji). Lewa tarcza ma cyfry od 1 do 10 (godziny babilońskie), cień w letnie południe na 8; linie prawej tarczy mają nachylenie godzin włoskich. Odczyt redakcji z pliku PDF pobranego 10 XII 2026. Muzeum zaproponowało bezpłatną licencję na publikację zdjęcia; do czasu jej zawarcia serwis tylko odsyła."
+  },
+  "zegary-wilanow-2000": {
+    "autor": "Ewa Birkenmajer (red.); hasło o zegarze na alkierzu podpisane JM",
+    "tytul": "Zegary słoneczne. 1. Zegar słoneczny pionowy na elewacji południowej płd.-wsch. alkierza pałacu w Wilanowie",
+    "w": "Zegary w zbiorach wilanowskich",
+    "rok": 2000,
+    "tom": null,
+    "strony": "67–71 (hasło 1); cały rozdział s. 67–76",
+    "instytucja": "Muzeum Pałac w Wilanowie, Warszawa",
+    "url": null,
+    "licencja": "skan rozdziału przesłany redakcji przez muzeum 16 XII 2026 — serwis podaje tylko źródło",
+    "frazy": [],
+    "uwaga": "Katalog muzealny, wersja polska i angielska. Datuje zegar na około 1684, wymiary 304 × 760 cm. Podaje: dwa projekty „kompasów” Locciego z 1681 roku dla frontu pałacu; przypisanie Heweliuszowi najpierw u Skimborowicza, potem u Czajewskiego; według ekspertyzy Przypkowskiego koncepcja Heweliusza, wykonanie Kochańskiego; Heweliusz nigdy nie był w Warszawie; według Targosz możliwy udział Stanisława Solskiego, który miał też wykonać zegar na ścianie klasztoru Wizytek w Krakowie; przy każdej tarczy dzwonek oznacza porę dzwonienia rannego, południowego i wieczornego. Zdanie, że Kochański był w Gdańsku w 1679 roku, nie ma potwierdzenia w jego korespondencji."
   },
   "wil-kons-0022": {
     "autor": "Muzeum Pałacu Króla Jana III w Wilanowie",

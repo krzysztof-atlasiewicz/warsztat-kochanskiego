@@ -1521,3 +1521,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Test sprawdza wartości dla 3–4–5, 45° i sumę przy każdym kącie.
 
 **Skutek:** przyrząd pokazuje wszystkie stanowiska sporu, w tym własną regułę przeciwnika Kochańskiego.
+
+## 2026-12-16 — Cykl 191: odpowiedź muzeum w Wilanowie o zegarze słonecznym
+
+**Kontekst:** 16 grudnia 2026 Dział Dokumentacji i Cyfryzacji Muzeum Pałacu Króla Jana III w Wilanowie odpowiedział na pytania z 10 grudnia: podał datę fotografii Ikon.0336, długość wskazówki Chronosa, zdanie kustosza o autorstwie i przesłał rozdział katalogu „Zegary w zbiorach wilanowskich” (2000).
+
+**Decyzja:**
+- Fotografia Ikon.0336 ma na stronie zegara i w rejestrze źródeł datę: lipiec 1944.
+- Katalog z 2000 roku jest nowym źródłem; strona zegara podaje za nim, że przypisanie Heweliuszowi powtórzył po Skimborowiczu Czajewski, i że Heweliusz nigdy nie był w Warszawie.
+- A1: wskazówka Chronosa ma około 31 cm, zgodnie z modelem; nowszych pomiarów muzeum nie ma.
+- A8: zdanie kustosza i tropy (zegar Solskiego u Wizytek w Krakowie, fotografie z początku XX wieku w Instytucie Sztuki PAN) dopisane jako ustalenia; obie pozycje zostają otwarte.
+
+**Skutek:** strona zegara korzysta z odpowiedzi muzeum; licencja na fotografię z 1944 roku idzie osobnym torem.
