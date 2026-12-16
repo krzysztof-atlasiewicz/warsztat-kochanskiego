@@ -354,13 +354,14 @@
       "dlaczego": "Wstęp zbioru w „Actorum Eruditorum Supplementa” (t. II, 1696, s. 276) mówi, że obserwacje otrzymane od Kircha ten ogłosił już w swoich efemerydach na rok 1692, a relacje Kochańskiego i Wurzelbauera wydawcy do nich „dołączyli”. Z samego druku nie wynika, czy list Kochańskiego był w efemerydach. Wcześniejsze wydanie mogłoby mieć pełniejszy tekst albo inną figurę.",
       "zmieni": "Gdyby efemerydy Kircha miały inny tekst albo rysunek, strona mogłaby pokazać obie wersje i powiedzieć, co wydawcy lipscy skrócili.",
       "zrodlo": "Efemerydy Gottfrieda Kircha na rok 1692 i jego korespondencja z Kochańskim w wydaniu K.-D. Herbsta (Jena 2006)",
-      "status": "otwarta",
+      "status": "zamknięta",
       "miejsca": [
         "merkury"
       ],
       "dotyczy": "obserwacja przejścia Merkurego 10 listopada 1690 roku",
       "ustalenia": [
-        "Druk lipski (s. 276) mówi o wcześniejszym ogłoszeniu w efemerydach Kircha na rok 1692 tylko przy obserwacjach otrzymanych od Kircha; po wyciągu z listu Kochańskiego (s. 277) idzie „Excerptum ex Ephemeridibus Godofredi Kirchii Anni 1692”."
+        "Druk lipski (s. 276) mówi o wcześniejszym ogłoszeniu w efemerydach Kircha na rok 1692 tylko przy obserwacjach otrzymanych od Kircha; po wyciągu z listu Kochańskiego (s. 277) idzie „Excerptum ex Ephemeridibus Godofredi Kirchii Anni 1692”.",
+        "Rozstrzygnięta 16 XII 2026 na podstawie wykazu druków Kircha w edycji K.-D. Herbsta (według egzemplarza UB Jena): dodatek do rocznika XII na rok 1692 ma tylko zaćmienie czwartego księżyca Jowisza w Lipsku i „Mercurius In Sole Visus Erfordiae d. 31. Oct. st. vet. Anno 1690. ante merid. à Gottfrido Kirchio”. Relacji Kochańskiego w efemerydach nie było; druk lipski z 1696 roku jest jej pierwszym wydaniem."
       ]
     },
     {
