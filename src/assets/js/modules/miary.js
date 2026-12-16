@@ -183,6 +183,7 @@ export default function init(root) {
   // Galeria: wszystkie znaki naraz, każdy wybiera swój papier.
   const galeria = $("muGaleria");
   if (galeria) for (const f of root.querySelectorAll("[data-papier]")) {
+    if (!f.querySelector("img")) continue; // papier 8: tylko odsyłacz, bez obrazu
     const nr = f.dataset.papier, b = document.createElement("button");
     b.type = "button"; b.dataset.galeria = nr;
     const im = document.createElement("img");

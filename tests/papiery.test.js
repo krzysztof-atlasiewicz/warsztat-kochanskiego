@@ -25,12 +25,18 @@ describe("znaki wodne papierów z tablicy 1687", () => {
     expect(ids.size).toBeGreaterThanOrEqual(5);
     for (const id of ids) {
       expect(zrodla[id], id).toBeTruthy();
-      expect(zrodla[id].licencja, id).toMatch(/domena publiczna|za zgodą/);
+      expect(zrodla[id].licencja, id).toMatch(/domena publiczna|za zgodą|tylko odsyła; obrazu nie pokazujemy/);
     }
   });
 
+  it("papier 8 tylko odsyła do rekordu Gravella, bez obrazu", () => {
+    const f = szablon.split('data-papier="8"')[1].split("</figure>")[0];
+    expect(f).not.toMatch(/<img/);
+    expect(f).toMatch(/gravell-sld-090-1/);
+  });
+
   it("podpisy mówią, że to przykład, a nie arkusz Kochańskiego", () => {
-    for (const nr of ["2", "7", "9", "10", "11", "13"]) expect(szablon).toContain(`data-papier="${nr}"`);
+    for (const nr of ["2", "7", "8", "9", "10", "11", "13"]) expect(szablon).toContain(`data-papier="${nr}"`);
     expect(szablon).toMatch(/nie jest jego arkuszem/);
     expect(szablon).toMatch(/not his sheet/);
   });
