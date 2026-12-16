@@ -1588,3 +1588,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Czego nie twierdzimy:** że grób przetrwał do dziś. Dziennik zapisuje także „Trium Votorum Professus” — profes trzech ślubów; tego szczegółu na stronie nie podajemy, póki nie porównamy go z katalogami prowincji.
 
 **Skutek:** wcześniejsze zastrzeżenie z cyklu 192, że wpis nie mówi o pochówku, jest nieaktualne.
+
+## 2026-12-16 — Cykl 196: list Bouveta z Pekinu 1699 (A21)
+
+**Kontekst:** strona „Pytania o Chiny” podawała, za przypisem w Akademie-Ausgabe I,15, list Bouveta do Kochańskiego z 30 września 1699 roku i zastrzegała, że go nie czytaliśmy. Tom I,17 drukuje list Bouveta do Leibniza z 19 września 1699 roku, do którego list do Kochańskiego był dołączony.
+
+**Decyzja:**
+- Poprawić datę na 20 września 1699 według I,17 i odnotować rozbieżność z I,15.
+- Przytoczyć zdanie Bouveta, że odpowiedź na pytania odkłada, oraz datę odpowiedzi Leibniza (15 lutego 1701).
+- Dodać źródło aa-i-17; A21 przechodzi w stan „w toku”, bo treści samego listu do Kochańskiego nie czytaliśmy.
+
+**Skutek:** strona mówi teraz, że z Pekinu przyszła zapowiedź, a nie odpowiedzi na 26 pytań.
