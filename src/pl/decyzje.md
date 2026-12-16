@@ -1536,15 +1536,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 ## 2026-12-16 — Cykl 192: egzekwie za Kochańskiego w Bohosudovie (A10)
 
-**Kontekst:** 16 grudnia 2026 dr Petr Kopička z Państwowego Archiwum Obwodowego w Litomierzycach przysłał zdjęcie strony dziennika superiorów rezydencji jezuitów w Bohosudovie (NAD 758, rkp. 3) z wpisami od 21 do 30 maja 1700. Tom odnalazła w magazynie i stronę sfotografowała archiwistka Mgr. Hana Barusová. Zdjęcie przysłano bezpłatnie.
+**Kontekst:** 16 grudnia 2026 Państwowe Archiwum Obwodowe w Litomierzycach przysłało zdjęcie strony dziennika superiorów rezydencji jezuitów w Bohosudovie (NAD 758, rkp. 3) z wpisami od 21 do 30 maja 1700. Tom odnaleziono w magazynie archiwum, zdjęcie przysłano bezpłatnie. Nazwiska archiwistów podamy, gdy się na to zgodzą.
 
-**Odczyt:** wpis z 21 maja zaczyna się od słów „Exequiae institutae pro anima P. Adami Kochansky”. O dziewiątej requiem śpiewał proboszcz z Krupki; z Cieplic przyjechali dziekan i kanonik regularny z Pragi. Pośrodku kościoła stały mary (*sandapila*) okryte czarnym całunem i szatami kapłańskimi. Archiwista odczytał to miejsce jako „porta”, bramę; w rękopisie stoi raczej *posita sandapila*. Wpis z 22 maja mówi o rzeczach po zmarłym, zebranych w opieczętowanym pokoju w Cieplicach, a wpis z 25 maja o zapłacie dla lekarza.
+**Odczyt:** wpis z 21 maja zaczyna się od słów „Exequiae institutae pro anima P. Adami Kochansky”. O dziewiątej requiem śpiewał proboszcz z Krupki; z Cieplic przyjechali dziekan i kanonik regularny z Pragi. Pośrodku kościoła stały mary (*sandapila*) okryte czarnym całunem i szatami kapłańskimi. Archiwum odczytało to miejsce jako „porta”, bramę; w rękopisie stoi raczej *posita sandapila*. Wpis z 22 maja mówi o rzeczach po zmarłym, zebranych w opieczętowanym pokoju w Cieplicach, a wpis z 25 maja o zapłacie dla lekarza.
 
 **Decyzja:**
 - Nowe źródło soal-bohosudov-1700 z sygnaturą i odczytem; obrazu nie publikujemy bez zgody archiwum.
 - Biografia (PL i EN) podaje przy roku 1700 egzekwie z 21 maja i dodaje, że miejsce pochówku jest nieznane.
 - A10: nowe ustalenie. Pozycja zostaje otwarta.
-- Obcięty krój dostaje znak „č” (nazwisko archiwisty w rejestrze). Pozostałe czeskie znaki zostają poza krojem, bo strona zegara stoi przy budżecie wagi; nazwy archiwum podajemy po polsku.
+- Obcięty krój dostaje znak „č”. Pozostałe czeskie znaki zostają poza krojem, bo strona zegara stoi przy budżecie wagi; nazwy archiwum podajemy po polsku.
 
 **Czego nie twierdzimy:** że Kochańskiego pochowano w Bohosudovie. Wpis nie mówi o grobie, a jedno zdanie, które mogłoby dotyczyć przeniesienia ciała, jest na zdjęciu nieczytelne.
 
