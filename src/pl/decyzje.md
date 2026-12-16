@@ -1480,7 +1480,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** porównanie trzech tarcz wilanowskich z jedną tarczą Solskiego czytelnik sprawdzi sam; autorstwa to nie rozstrzyga.
 
-## 2026-12-16 — Cykl 187: autor z Lukki to Giovanni Francesco Vanni SJ (A18)
+## 2026-12-16 — Cykl 187: co tekst Solskiego mówi o 52° i o kolorach linii
+
+**Kontekst:** po dodaniu ryciny Solskiego (cykl 186) przeczytaliśmy w pliku PDF egzemplarza BUW tekst nauk do niej i tablicę miast z tej samej księgi.
+
+**Decyzja:**
+- Zdanie, że 52° to szerokość Warszawy i rycina pasuje do Wilanowa lepiej niż do Krakowa, zastępujemy odczytem: nauki L–LII liczą dla 52°, a tablica miast Solskiego daje Warszawie 52°30′, Krakowowi 49°55′, więc 52° jest liczbą okrągłą.
+- Dopisujemy radę Solskiego o kolorach (godziny od zachodu czerwone, od wschodu zielone) i zestawiamy ją z kolorami w Wilanowie według Przypkowskiego.
+
+**Skutek:** strona nie sugeruje już związku ryciny z Wilanowem, którego tekst Solskiego nie potwierdza.
+
+## 2026-12-16 — Cykl 188: autor z Lukki to Giovanni Francesco Vanni SJ (A18)
 
 **Kontekst:** kwerenda do A14 i A19 w kolejnych rocznikach „Acta Eruditorum” natrafiła na recenzję „Investigatio momentorum” Vanniego (1694) i rozwiązanie Bernoulliego (1686). Bibliografia Sommervogela rozwiązuje inicjały J. F. V.
 
