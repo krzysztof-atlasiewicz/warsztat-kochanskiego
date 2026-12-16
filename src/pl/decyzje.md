@@ -1569,3 +1569,22 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wynik zapisać jako ustalenie A20; pozycja pozostaje w toku, bo roczniki „Journal des Sçavans” 1686–1690 są niedostępne.
 
 **Skutek:** w sprawdzonych tomach nie ma wzmianki o Kochańskim ani o jego liście. Strona „Obrót Ziemi” bez zmian.
+
+## 2026-12-16 — Cykl 195: śmierć i pogrzeb Kochańskiego według dziennika z Bohosudova (A10)
+
+**Kontekst:** Państwowe Archiwum Obwodowe w Litomierzycach przysłało po południu 16 grudnia ostrzejsze zdjęcie strony z 21–30 maja i poprzednią stronę dziennika superiorów w Bohosudovie, z wpisami od 14 do 20 maja 1700. Według archiwum dalsze strony rękopisu nazwiska Kochańskiego nie wymieniają.
+
+**Odczyt:**
+- 14–18 maja: superior odwiedza chorego w Cieplicach; Kochański przyjmuje wiatyk i ostatnie namaszczenie, przy nim czuwa o. Zachariasz Hänel.
+- 19 maja: <q lang="la">Hora 8½ Töpliciis in arce … obiit … P. Adamus Adamandus Kochansky</q> — zmarł o wpół do dziewiątej na zamku w Cieplicach, w 70. roku życia, od pięciu lat gość hrabiego Jana Marka Clary. Diariusz nazywa go matematykiem sławnym w całej Europie, który ostatnie lata strawił <q lang="la">in perficiendo Mobili Perpetuo</q>. Tej nocy ciało po cichu przewieziono do rezydencji.
+- 20 maja, Wniebowstąpienie: pogrzeb o wpół do czwartej po południu według zwyczaju Towarzystwa; <q lang="la">Defossum corpus ad portam Ecclesiae septentrionalem sub sinistro Confessionali</q>.
+- 21 maja: końcówkę wpisu archiwum odczytało jako „Libertini Scheinenses”, poddani rezydencji, od dawnej nazwy Bohosudova. Ciało przenieśli więc wcześniej, a egzekwie odbyły się dzień po pogrzebie.
+
+**Decyzja:**
+- Biografia PL i EN podaje godzinę i miejsce śmierci, gościnę u Clarych, pogrzeb 20 maja i miejsce grobu. Zdanie „Gdzie go pochowano, nie wiemy” zastępuje „Czy grób się zachował, nie wiemy”.
+- Strona perpetuum mobile dostaje zapis z dnia śmierci jako drugie, źródłowe potwierdzenie prac w Cieplicach.
+- Opis źródła soal-bohosudov-1700 obejmuje wpisy z 14–25 maja. A10: nowe ustalenie; zamknięcie należy do kierownika projektu.
+
+**Czego nie twierdzimy:** że grób przetrwał do dziś. Dziennik zapisuje także „Trium Votorum Professus” — profes trzech ślubów; tego szczegółu na stronie nie podajemy, póki nie porównamy go z katalogami prowincji.
+
+**Skutek:** wcześniejsze zastrzeżenie z cyklu 192, że wpis nie mówi o pochówku, jest nieaktualne.
