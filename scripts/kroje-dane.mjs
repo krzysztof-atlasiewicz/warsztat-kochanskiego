@@ -16,6 +16,7 @@ export const ZNAKI = [
   "ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`",
   "abcdefghijklmnopqrstuvwxyz{|}~",
   "ĄĆĘŁŃÓŚŹŻąćęłńóśźż",
+  "č",
   "ÀÁÂÄÇÈÉÊËÎÏÔÖÙÛÜàáâäçèéêëîïôöùûü",
   "°±·×÷µ−≈≠≤≥½Ææß",
   "–—‘’‚“”„†‡…§¶",
