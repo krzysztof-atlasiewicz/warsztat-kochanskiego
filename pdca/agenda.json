@@ -431,13 +431,18 @@
       "dlaczego": "Opracowania (Heinekamp, „Organon” 14, 1978, s. 82; Pawlikowska-Brożek, tamże, s. 72) wskazują ten list (Akademie-Ausgabe I,8 nr 157, s. 265–267) jako pierwsze miejsce, gdzie mowa o maszynie, i łączą go z pałeczkami Napiera. Tom I,8 nie jest w otwartym repozytorium, więc listu nie czytaliśmy.",
       "zmieni": "Strona mogłaby powiedzieć, czy Kochański sam projektował maszynę do mnożenia, zanim spierał się z Leibnizem, i czy jego tablica dziewięciu wielokrotności ma starszą historię.",
       "zrodlo": "Akademie-Ausgabe I,8 nr 157, s. 265–267; A. Heinekamp, „Organon” 14 (1978), s. 82",
-      "status": "otwarta",
+      "status": "w toku",
       "miejsca": [
         "maszyna",
         "listy"
       ],
       "dotyczy": "maszyna rachunkowa, 1692–1696",
-      "ustalenia": []
+      "ustalenia": [
+        "Objaśnienia tomu III,5 wydania akademickiego (s. 342 i 453, sprawdzone 16 XII 2026) wskazują stronę 267 tego listu jako miejsce pytania o nagrodę Stanów Generalnych za ruch wieczny i za wahadła („dena millia an pro pendulis numerata ut scripsit Cochanskius”, dopisek Leibniza). Czy list mówi też o maszynie, nadal nie wiemy; tom I,8 nie jest w otwartym repozytorium. Leibniz pisze do Kochańskiego o wznowionej maszynie arytmetycznej w styczniu 1693 (I,9 nr 152, s. 269), co jest najwcześniejszym przeczytanym przez nas miejscem."
+      ],
+      "ustalenia_en": [
+        "The notes of volume III,5 of the Academy edition (pp. 342 and 453, checked 16 Dec 2026) point to page 267 of this letter for the question about a prize from the States General for perpetual motion and for pendulums (“dena millia an pro pendulis numerata ut scripsit Cochanskius”, a note in Leibniz’s hand). Whether the letter also mentions the machine is still unknown; volume I,8 is not in the open repository. Leibniz writes to Kochański about his resumed arithmetic machine in January 1693 (I,9 no. 152, p. 269), the earliest place we have read."
+      ]
     },
     {
       "id": "A23",
