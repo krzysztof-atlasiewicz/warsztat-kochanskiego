@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { rachunki, katZBokow, CIEZAR } from "../src/assets/js/modules/rownie.js";
 
-describe("Dwie równie: cztery rachunki kuli między prostopadłymi równiami", () => {
+describe("Dwie równie: pięć rachunków kuli między prostopadłymi równiami", () => {
   const r = rachunki(katZBokow(3, 5));
 
   it("Kochański dla 3–4–5 i 12 uncji: 8 2/5 złamanej i 3 3/5 odłożonej (s. 265)", () => {
@@ -28,6 +28,14 @@ describe("Dwie równie: cztery rachunki kuli między prostopadłymi równiami", 
     expect(z.leibniz.naZC).toBeCloseTo(0, 10);
     const p = rachunki(Math.PI / 4);
     expect(p.leibniz.naXC).toBeCloseTo(6, 10);
+  });
+
+  it("Vanni 1693 (prop. XLVIII, s. 93): momenty jak kąty nachylenia, razem zawsze cały ciężar", () => {
+    expect(r.vanni.naXC).toBeCloseTo(12 * Math.atan2(3, 4) / (Math.PI / 2), 10);
+    expect(r.vanni.naXC).toBeCloseTo(4.92, 2);
+    expect(r.vanni.naZC).toBeCloseTo(7.08, 2);
+    for (let st = 1; st < 90; st += 1) expect(rachunki(st * Math.PI / 180).vanni.razem).toBeCloseTo(CIEZAR, 10);
+    expect(rachunki(Math.PI / 4).vanni.naXC).toBeCloseTo(6, 10);
   });
 
   it("dziś: naciski 9,6 i 7,2 uncji, jako wektory dokładnie ciężar kuli", () => {

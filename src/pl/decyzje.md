@@ -1510,3 +1510,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Zdanie „Samej książki z 1693 roku nie czytaliśmy” usunięte; nowe źródło vanni-1693-investigatio.
 
 **Skutek:** strona pokazuje obie strony sporu: zarzut z 1684 roku, odpowiedź Kochańskiego i replikę Vanniego.
+
+## 2026-12-16 — Cykl 190: reguła kątów Vanniego jako piąty rachunek przyrządu Dwie równie
+
+**Kontekst:** po odczytaniu odpowiedzi Vanniego (cykl 189) Krzysztof polecił ją uwzględnić. Twierdzenie XLVIII „Investigatio momentorum” (Rzym 1693, s. 93) mówi, że momenty staczania po dwóch prostopadłych równiach razem równają się momentowi całkowitemu i mają się jak kąty nachylenia, a nie jak wysokości.
+
+**Decyzja:**
+- Przyrząd Dwie równie (PL i EN) dostaje piąty wiersz tabeli: Vanni 1693, moment na XC = ciężar × A/90°, na ZC = ciężar × B/90°, razem zawsze 12 uncji; przy 3–4–5 to 4,92 i 7,08 uncji. Nagłówek tabeli: „Pięć rachunków”.
+- „Skąd to wiemy” (PL i EN) dostaje zdanie z cytatem z twierdzenia XLVIII; opisy tagów i tekst zastępczy przyrządu wymieniają nowy rachunek.
+- Test sprawdza wartości dla 3–4–5, 45° i sumę przy każdym kącie.
+
+**Skutek:** przyrząd pokazuje wszystkie stanowiska sporu, w tym własną regułę przeciwnika Kochańskiego.
