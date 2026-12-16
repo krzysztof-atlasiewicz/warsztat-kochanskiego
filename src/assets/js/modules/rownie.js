@@ -1,5 +1,5 @@
 // Przyrząd „Dwie równie”: kula leżąca między dwiema prostopadłymi równiami
-// i cztery sposoby rozliczenia jej ciężaru.
+// i pięć sposobów rozliczenia jej ciężaru.
 //
 // Źródła: „Acta Eruditorum” XI 1684, s. 511–513 (autor podpisany J. F. V.
 // z Lukki) i VI 1685, s. 262–265 (odpowiedź Kochańskiego). Litery jak na
@@ -21,6 +21,10 @@
 //    alternatywnych” i bierze połowę każdej: na XC W·((1 − sinA) + sinB)/2,
 //    na ZC W·((1 − sinB) + sinA)/2. Dla 3–4–5: 3/5 i 2/5, dla 5–12–13: 10/13
 //    i 3/13 ciężaru (s. 504).
+//  • Vanni (autor z Lukki), „Investigatio momentorum”, Rzym 1693, prop. XLVIII,
+//    s. 93: momenty staczania po obu równiach „simul sumpta per intellectum”
+//    równają się momentowi całkowitemu, więc mają się jak kąty nachylenia, a nie
+//    jak wysokości (za Cardanem). Na XC W·A/90°, na ZC W·B/90°, razem zawsze W.
 //  • Dziś: nacisk na XC jest prostopadły do XC i wynosi W·cosA = W·sinB,
 //    nacisk na CZ W·sinA. Jako liczby dają więcej niż W, jako wektory dokładnie W.
 
@@ -37,9 +41,11 @@ export function rachunki(katA, W = CIEZAR) {
   kochanski.razem = kochanski.fracta + kochanski.deposita;
   const leibniz = { naXC: W * ((1 - sA) + sB) / 2, naZC: W * ((1 - sB) + sA) / 2 };
   leibniz.razem = leibniz.naXC + leibniz.naZC;
+  const vanni = { naXC: W * katA / (Math.PI / 2), naZC: W * (Math.PI / 2 - katA) / (Math.PI / 2) };
+  vanni.razem = vanni.naXC + vanni.naZC;
   const nXC = W * sB, nZC = W * sA;
   const dzis = { naXC: nXC, naZC: nZC, liczby: nXC + nZC, wektory: Math.hypot(nXC, nZC) };
-  return { autor, kochanski, leibniz, dzis };
+  return { autor, kochanski, leibniz, vanni, dzis };
 }
 
 // Kąt nachylenia równi XC dla trójkąta o wysokości h i przeciwprostokątnej p.
@@ -124,6 +130,9 @@ export default function init(root) {
     $("rwLeibXC").textContent = liczba(r.leibniz.naXC);
     $("rwLeibZC").textContent = liczba(r.leibniz.naZC);
     $("rwLeibRazem").textContent = liczba(r.leibniz.razem);
+    $("rwVanniXC").textContent = liczba(r.vanni.naXC);
+    $("rwVanniZC").textContent = liczba(r.vanni.naZC);
+    $("rwVanniRazem").textContent = liczba(r.vanni.razem);
     $("rwDzisXC").textContent = liczba(r.dzis.naXC);
     $("rwDzisZC").textContent = liczba(r.dzis.naZC);
     $("rwDzisLiczby").textContent = liczba(r.dzis.liczby);
