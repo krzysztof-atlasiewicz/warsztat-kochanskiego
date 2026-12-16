@@ -1614,3 +1614,15 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Dodać źródło aa-i-17; A21 przechodzi w stan „w toku”, bo treści samego listu do Kochańskiego nie czytaliśmy.
 
 **Skutek:** strona mówi teraz, że z Pekinu przyszła zapowiedź, a nie odpowiedzi na 26 pytań.
+
+## 2026-12-16 — Cykl 199: portret Kochańskiego w liście Leibniza do Morella, 1699
+
+**Kontekst:** Przy czytaniu tomu I,17 wydania akademickiego (cykl 196) wyszedł list Leibniza do numizmatyka Andreasa Morella z 17/27 grudnia 1699 roku z krótkim portretem Kochańskiego. Krzysztof wybrał ten trop jako następny.
+
+**Decyzja:**
+- Odczytano trzy listy z t. I,17: Morell do Leibniza, Arnstadt, 10/20 października 1699 (nr 342, s. 569: rozmowa w Cieplicach z „jezuitą polskim”, który pracuje nad ruchem wiecznym; wydawcy identyfikują go jako Kochańskiego); Mencke do Leibniza, 1/11 listopada 1699 (nr 373, s. 628: Kochański żyje i mieszka u hrabiego Clary); Leibniz do Morella (nr 422, s. 719, koncept; wysłana wersja nie odnaleziona).
+- Biografia (PL i EN): nowy punkt 1699 z rozmową Morella i portretem Leibniza.
+- Perpetuum mobile (PL i EN): akapit o rozmowie w Cieplicach i zdaniu Leibniza o „rzeczach, których nie da się znaleźć”, które wydawcy odnoszą do perpetuum mobile.
+- Źródło aa-i-17: dopisane nr 342, 373 i 422.
+
+**Skutek:** biografia ma ostatnie świadectwa z życia Kochańskiego, a strona o perpetuum mobile kończy się oceną Leibniza z ostatniej zimy przed jego śmiercią.
