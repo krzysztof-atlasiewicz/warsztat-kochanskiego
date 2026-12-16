@@ -126,7 +126,7 @@
     "osadzenie": "https://archive.org/embed/s1id13206510/page/428/mode/2up"
   },
   "acta-1684-specimen": {
-    "autor": "J. F. V. z Lukki (inicjały nierozwiązane); uwaga anonimowego uczonego dodana przez wydawców",
+    "autor": "Giovanni Francesco Vanni SJ z Lukki (podpisany J. F. V.); uwaga anonimowego uczonego dodana przez wydawców",
     "tytul": "Specimen libri de momentis gravium, Autore J. F. V. Lucensi",
     "w": "Acta Eruditorum, listopad 1684",
     "rok": 1684,
@@ -135,7 +135,7 @@
     "url": "https://archive.org/details/s1id13206500/page/511/mode/2up",
     "licencja": "domena publiczna (druk z 1684 roku)",
     "frazy": [],
-    "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; obrazów stron nie kolacjonowano.",
+    "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; obrazów stron nie kolacjonowano. Inicjały rozwiązuje Sommervogel (t. VIII, kol. 453): „Specimen libri de momentis gravium J. F. V. Lucensis” to druk Giovanniego Francesca Vanniego.",
     "osadzenie": "https://archive.org/embed/s1id13206500/page/511/mode/2up"
   },
   "acta-1685-leibniz": {
@@ -150,6 +150,55 @@
     "frazy": [],
     "uwaga": "Ten sam skan co przy odpowiedzi Kochańskiego. S. 502 to obraz 0544, s. 504 obraz 0546. Liczby ze s. 504 (3/5 i 2/5, 10/13 i 3/13) porównano z obrazem strony 13 XII 2026; resztę czytano w warstwie tekstowej. Inicjały G. G. L. odczytujemy jako Leibniza, bo brulion o tym samym tytule jest w jego spuściźnie (Akademie-Ausgabe VIII,4, nr 60, według agendy A19).",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/501/mode/2up"
+  },
+  "acta-1686-bernoulli": {
+    "autor": "Jacob Bernoulli",
+    "tytul": "Ejusdem Dn. Bernoulli solutio difficultatis contra propositionem quandam mechanicam authore J. F. V. Lucensi propositae insertaeque Actis Lipsiensibus mense Novembri 1684",
+    "w": "Acta Eruditorum, luty 1686",
+    "rok": 1686,
+    "strony": "96–98",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206520/page/96/mode/2up",
+    "licencja": "domena publiczna (druk z 1686 roku)",
+    "frazy": [],
+    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; obrazów stron nie kolacjonowano. Bernoulli omawia uwagę anonimowego uczonego z 1684 roku, ale jej autora nie nazywa.",
+    "osadzenie": "https://archive.org/embed/s1id13206520/page/96/mode/2up"
+  },
+  "vanni-1685-exegeses": {
+    "autor": "Giovanni Francesco Vanni SJ (bez nazwiska na karcie tytułowej)",
+    "tytul": "Exegeses physico-mathematicae, de momentis gravium, de vecte, ac de motu aequabiliter accelerato",
+    "w": "Rzym, Typographia Rev. Cam. Apost.",
+    "rok": 1685,
+    "instytucja": "Göttinger Digitalisierungszentrum (SUB Göttingen, 8 PHYS II, 1743)",
+    "url": "https://gdz.sub.uni-goettingen.de/id/PPN623015625",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "Karta tytułowa bez nazwiska, w dedykacji autor prosi o wybaczenie, że je ukrywa; na egzemplarzu dopisek ręczny „Io. Franc. Vannii”. W przedmowie autor pisze, że do napisania trzech „Exegeses” skłoniło go wykrycie fałszywości „celeberrimae propositionis de momentis gravium”. Obrazy karty tytułowej, dedykacji i przedmowy oglądane 16 XII 2026."
+  },
+  "acta-1694-vanni": {
+    "autor": "wydawcy „Acta Eruditorum” (recenzja)",
+    "tytul": "Investigatio momentorum, quibus gravia tendunt deorsum, autore Jo. Franc. Vannio e Soc. Jesu (Rzym 1693)",
+    "w": "Acta Eruditorum, marzec 1694",
+    "rok": 1694,
+    "strony": "112–114",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/s1id13206610/page/112/mode/2up",
+    "licencja": "domena publiczna (druk z 1694 roku)",
+    "frazy": [],
+    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; obrazów stron nie kolacjonowano. Recenzja podaje, że Vanni na s. 94 swojej książki odpowiada na zarzuty Kochańskiego z „Acta”.",
+    "osadzenie": "https://archive.org/embed/s1id13206610/page/112/mode/2up"
+  },
+  "sommervogel-viii": {
+    "autor": "Carlos Sommervogel",
+    "tytul": "Bibliothèque de la Compagnie de Jésus, t. VIII",
+    "w": "Bruksela–Paryż",
+    "rok": 1898,
+    "strony": "kol. 452–455 (Vanni)",
+    "instytucja": "Internet Archive",
+    "url": "https://archive.org/details/bibliothquedelac08back",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Hasło „Vanni, Jean François”: urodzony w Lukce 1 XI 1638, w zakonie od 31 V 1653, zmarł w Rzymie 30 IX 1709; nr 4 to „Specimen libri de momentis gravium J. F. V. Lucensis” (Rzym 1684). Czytano warstwę tekstową skanu 16 XII 2026."
   },
   "acta-1685-rownie": {
     "autor": "Adam Adamandy Kochański",

@@ -301,7 +301,8 @@
       ],
       "dotyczy": "zadania Kochańskiego z 1686 roku",
       "ustalenia": [
-        "Cztery kwadraty 4×4 ze s. 394 sprawdzono rachunkiem: w wierszach i kolumnach reszta 8, na przekątnych 4, tak jak pisze Kochański. Kwadratów z rokiem 1686 (s. 395) nie odczytano pewnie z dostępnego obrazu."
+        "Cztery kwadraty 4×4 ze s. 394 sprawdzono rachunkiem: w wierszach i kolumnach reszta 8, na przekątnych 4, tak jak pisze Kochański. Kwadratów z rokiem 1686 (s. 395) nie odczytano pewnie z dostępnego obrazu.",
+        "Kwerenda 16 XII 2026 w warstwie tekstowej roczników „Acta Eruditorum” 1686–1699 (bez 1689, którego skan ma tekst tylko do kwietnia): poza samym artykułem Kochańskiego i indeksem z 1693 roku kwadraty magiczne pojawiają się tylko w recenzjach cudzych książek, bez wzmianki o Kochańskim ani o kwadratach odejmowania: 1690 (podręcznik z rozwiązaniem zadania o budowie kwadratów magicznych), 1692 (wzmianka o kwadracie magicznym Arnaulda) i 1695, s. 128 (traktat Frénicle’a w paryskich „Divers ouvrages” z 880 odmianami kwadratu 4×4). Odpowiedzi na zadania z 1686 roku nie znaleziono."
       ]
     },
     {
@@ -372,12 +373,14 @@
       "dlaczego": "„Acta Eruditorum” (XI 1684, s. 511) podają tylko inicjały i miejsce. Autor zapowiada trzy „Exegeses” o momentach ciał ciężkich, o dźwigni i o ruchu jednostajnie przyspieszonym, gotowe do druku.",
       "zmieni": "Strona mogłaby nazwać przeciwnika Kochańskiego i sprawdzić, czy zapowiedziana książka się ukazała i czy odpowiedziała na jego zarzuty.",
       "zrodlo": "Katalogi druków rzymskich z 1684 roku, korespondencja Antonia Magliabechiego (Biblioteca Nazionale Centrale di Firenze)",
-      "status": "otwarta",
+      "status": "zamknięta",
       "miejsca": [
         "rownie"
       ],
       "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
-      "ustalenia": []
+      "ustalenia": [
+        "Rozstrzygnięta 16 XII 2026: Sommervogel, „Bibliothèque de la Compagnie de Jésus”, t. VIII, kol. 452–453, notuje „Specimen libri de momentis gravium J. F. V. Lucensis” (Rzym 1684, przedruk w „Acta” 1684, s. 511) jako druk jezuity Giovanniego Francesca Vanniego (Lukka 1 XI 1638 – Rzym 30 IX 1709). Zgadzają się z tym zapowiedziane trzy „Exegeses”, wydane w Rzymie w 1685 roku bez nazwiska (egzemplarz w Getyndze z dopiskiem „Io. Franc. Vannii”), i recenzja jego „Investigatio momentorum” (Rzym 1693) w „Acta” 1694, s. 112–114, z odpowiedzią na zarzuty Kochańskiego."
+      ]
     },
     {
       "id": "A19",
@@ -392,7 +395,8 @@
       ],
       "dotyczy": "spór o prawo równi pochyłej, 1684–1685",
       "ustalenia": [
-        "Druk z listopada 1685 roku („Acta Eruditorum”, s. 501–505), podpisany G. G. L., ma ten sam tytuł co brulion z Akademie-Ausgabe VIII,4, nr 60 (przeczytany 13 XII 2026, liczby ze s. 504 porównane z obrazem strony). Jest to osobny głos z 1685 roku, nie uwaga z 7 października 1684: autor nie wspomina tamtej uwagi, odwołuje się do autora z Lukki i do Kochańskiego, a naciski dzieli „regułą alternatywnych”, biorąc połowę z każdej przyczyny, zamiast odrzucić samo dodawanie momentów. Druk nie rozstrzyga więc, kto napisał uwagę z 7 października."
+        "Druk z listopada 1685 roku („Acta Eruditorum”, s. 501–505), podpisany G. G. L., ma ten sam tytuł co brulion z Akademie-Ausgabe VIII,4, nr 60 (przeczytany 13 XII 2026, liczby ze s. 504 porównane z obrazem strony). Jest to osobny głos z 1685 roku, nie uwaga z 7 października 1684: autor nie wspomina tamtej uwagi, odwołuje się do autora z Lukki i do Kochańskiego, a naciski dzieli „regułą alternatywnych”, biorąc połowę z każdej przyczyny, zamiast odrzucić samo dodawanie momentów. Druk nie rozstrzyga więc, kto napisał uwagę z 7 października.",
+        "Kwerenda 16 XII 2026: Jakob Bernoulli w „Acta Eruditorum” (II 1686, s. 96–98) omawia „brevis cujusdam Viri Responsio” z 1684 roku i uzupełnia ją, ale autora nie nazywa; to czwarty głos w sporze, nie autor uwagi. Sommervogel przy Vannim (t. VIII, kol. 453) też go nie podaje."
       ],
       "ustalenia_en": [
         "The print of November 1685 (“Acta Eruditorum”, pp. 501–505), signed G. G. L., has the same title as the draft in the Akademie-Ausgabe VIII,4, no. 60 (read on 13 December 2026, the numbers on p. 504 compared with the page image). It is a separate voice of 1685, not the remark of 7 October 1684: the author does not mention that remark, refers to the author from Lucca and to Kochański, and splits the pressures by a “rule of alternatives”, taking half of each cause, instead of rejecting the adding of moments as such. So the print does not settle who wrote the remark of 7 October."

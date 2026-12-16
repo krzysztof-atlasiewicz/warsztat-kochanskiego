@@ -1479,3 +1479,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Uwaga o starszych podręcznikach (Clavius, Schott) zostaje przy kwerendzie zewnętrznej.
 
 **Skutek:** porównanie trzech tarcz wilanowskich z jedną tarczą Solskiego czytelnik sprawdzi sam; autorstwa to nie rozstrzyga.
+
+## 2026-12-16 — Cykl 187: autor z Lukki to Giovanni Francesco Vanni SJ (A18)
+
+**Kontekst:** kwerenda do A14 i A19 w kolejnych rocznikach „Acta Eruditorum” natrafiła na recenzję „Investigatio momentorum” Vanniego (1694) i rozwiązanie Bernoulliego (1686). Bibliografia Sommervogela rozwiązuje inicjały J. F. V.
+
+**Decyzja:**
+- Strona Dwie równie (PL i EN, „Skąd to wiemy”) dostaje akapit o dalszym ciągu sporu: Bernoulli 1686, autor z Lukki to Giovanni Francesco Vanni SJ, jego „Exegeses” z 1685 roku i „Investigatio momentorum” z 1693 roku z odpowiedzią na zarzuty Kochańskiego; zdanie o nierozwiązanych inicjałach zastąpione.
+- Nowe źródła: acta-1686-bernoulli, vanni-1685-exegeses, acta-1694-vanni, sommervogel-viii; acta-1684-specimen podaje autora.
+- A18 zamknięte. A19 z ustaleniem: Bernoulli nie nazywa autora uwagi z 7 października. A14 bez zmian: w warstwie tekstowej „Acta” 1686–1699 nie ma odpowiedzi na zadania o kwadratach i sześcianach.
+
+**Skutek:** przeciwnik Kochańskiego ma nazwisko, a spór o dwie równie ma na stronie ciąg dalszy do 1694 roku.
