@@ -1549,3 +1549,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Czego nie twierdzimy:** że Kochańskiego pochowano w Bohosudovie. Wpis nie mówi o grobie, a jedno zdanie, które mogłoby dotyczyć przeniesienia ciała, jest na zdjęciu nieczytelne.
 
 **Skutek:** biografia ma drugi zapis z epoki, po wykazie ARSI. Dnia śmierci nie podaje, ale jest z 19 maja zgodny i jako pierwszy mówi, co działo się po śmierci.
+
+## 2026-12-16 — Cykl 193: zegar Wizytek w Krakowie (A8)
+
+**Kontekst:** katalog „Zegary w zbiorach wilanowskich” (2000) przytacza za Targosz, że Solski miał wykonać zegar na ścianie klasztoru Wizytek w Krakowie. Gdyby układ był podobny do wilanowskiego, wzmacniałoby to hipotezę o udziale Solskiego.
+
+**Decyzja:**
+- Porównać zegar Wizytek z Wilanowem i z tablicą XX Solskiego na podstawie fotografii Małopolskiego Instytutu Kultury (2014), użytej tylko pomocniczo, bez publikacji.
+- Zapisać wynik jako ustalenie A8; pozycja pozostaje otwarta.
+
+**Skutek:** zegar Wizytek ma zwykłe godziny i jeden gnomon, bez godzin włoskich, babilońskich i linii dat, a jego data i autor są nieznane. Nie wspiera przypisania zegara w Wilanowie Solskiemu.
