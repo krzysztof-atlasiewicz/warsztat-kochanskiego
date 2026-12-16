@@ -177,6 +177,19 @@
     "uwaga": "Ten sam skan co przy „Observationes cyclometricae”. S. 318 to obraz 0338, s. 319 obraz 0339, s. 324 obraz 0344. Daty z s. 318–319 i liczby rzutu perły z s. 324 porównano z obrazami stron 12 XII 2026; resztę czytano w warstwie tekstowej skanu. List nie ma ryciny.",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/317/mode/2up"
   },
+  "acta-indices-1693": {
+    "autor": "wydawcy „Acta Eruditorum”",
+    "tytul": "Indices generales auctorum et rerum primi Actorum Eruditorum … decennii",
+    "w": "Acta Eruditorum",
+    "rok": 1693,
+    "strony": "Index I: pod anonimami „Duplatio trianguli isogoni. Vide Titelius.”; hasło „Titelii (Basilii) Praefecti arcis Pleissenburgensis, quae est Lipsiae, duplatio trianguli isogoni. I. 23”; hasło Kochanskii",
+    "instytucja": "Internet Archive (oprawione z Supplementa t. I, 1692)",
+    "url": "https://archive.org/details/s1id13206600/page/n761/mode/1up",
+    "licencja": "domena publiczna (druk z 1693 roku)",
+    "frazy": [],
+    "uwaga": "Hasło Titla na obrazie n761, odesłanie spod anonimów na n684, karta tytułowa indeksu n671, hasło Kochańskiego n725. Obraz n761 porównano 11 XII 2026. Wskazanie z kwerendy autora serwisu.",
+    "osadzenie": "https://archive.org/embed/s1id13206600/page/n761/mode/1up"
+  },
   "acta-1686-kwadraty": {
     "autor": "Adam Adamandy Kochański",
     "tytul": "Considerationes quaedam circa Quadrata & Cubos Magicos, nec non aliquot Problemata, omnibus Arithmophilis ad investigandum proposita",
@@ -854,19 +867,6 @@
     "frazy": [],
     "uwaga": "Wydawcy piszą, że pokazali rozwiązanie Kochańskiego autorowi twierdzeń, a ten przysłał uwagi, które drukują zaraz po nim. Przy Propositio III i IV autor odsyła do przyrządu w „Geometrii” Kartezjusza (ks. 2, s. 20 nowego wydania). Porównane z obrazami stron 10 XII 2026.",
     "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n280/mode/2up"
-  },
-  "acta-indices-1693": {
-    "autor": "wydawcy „Acta Eruditorum”",
-    "tytul": "Indices generales auctorum et rerum primi Actorum Eruditorum … decennii",
-    "w": "Acta Eruditorum",
-    "rok": 1693,
-    "strony": "Index I: pod anonimami „Duplatio trianguli isogoni. Vide Titelius.”; hasło „Titelii (Basilii) Praefecti arcis Pleissenburgensis, quae est Lipsiae, duplatio trianguli isogoni. I. 23”; hasło Kochanskii",
-    "instytucja": "Internet Archive (oprawione z Supplementa t. I, 1692)",
-    "url": "https://archive.org/details/s1id13206600/page/n761/mode/1up",
-    "licencja": "domena publiczna (druk z 1693 roku)",
-    "frazy": [],
-    "uwaga": "Hasło Titla na obrazie n761, odesłanie spod anonimów na n684, karta tytułowa indeksu n671, hasło Kochańskiego n725. Obraz n761 porównano 11 XII 2026. Wskazanie z kwerendy autora serwisu.",
-    "osadzenie": "https://archive.org/embed/s1id13206600/page/n761/mode/1up"
   },
   "aa-i-3": {
     "autor": "Gottfried Wilhelm Leibniz",

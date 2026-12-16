@@ -1459,7 +1459,17 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** nie ma wcześniejszej wersji tekstu ani rysunku Kochańskiego do pokazania obok druku z 1696 roku.
 
-## 2026-12-16 — Cykl 185: rycina zegara ściennego Solskiego przy zegarze wilanowskim
+## 2026-12-16 — Cykl 185: brak odpowiedzi w „Acta Eruditorum” na list o obrocie Ziemi (A20)
+
+**Kontekst:** pytanie A20, czy ktoś odpowiedział na list Kochańskiego z 1685 roku o obrocie Ziemi. Sprawdzone: indeks „Indices generales” roczników 1682–1691 (1693) i warstwa tekstowa roczników 1686–1691.
+
+**Decyzja:**
+- Strona Obrót Ziemi (PL i EN, „Skąd to wiemy”) dostaje akapit: w „Acta Eruditorum” do 1691 roku odpowiedzi nie ma, indeks przy kierunku wstrząsów i ognistych kulach odsyła tylko do listu Kochańskiego; czy ktoś odpisał listownie, nie wiemy.
+- Nowe źródło acta-indices-1693. A20 w toku (zostają „Journal des Sçavans” i korespondencja), A16 z nowym ustaleniem o niedostępnej „Table générale” i śladzie u Parenta (1705).
+
+**Skutek:** strona mówi wprost, że w czasopiśmie, w którym list się ukazał, nikt na niego publicznie nie odpowiedział.
+
+## 2026-12-16 — Cykl 186: rycina zegara ściennego Solskiego przy zegarze wilanowskim
 
 **Kontekst:** strona zegara podawała opis tablicy XX z „Geometry polskiego” Solskiego za kwerendą zewnętrzną, z zastrzeżeniem, że ryciny nie widzieliśmy. Egzemplarz Biblioteki Uniwersyteckiej w Warszawie jest w domenie publicznej.
 
