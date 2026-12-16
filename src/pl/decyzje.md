@@ -1500,3 +1500,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - A18 zamknięte. A19 z ustaleniem: Bernoulli nie nazywa autora uwagi z 7 października. A14 bez zmian: w warstwie tekstowej „Acta” 1686–1699 nie ma odpowiedzi na zadania o kwadratach i sześcianach.
 
 **Skutek:** przeciwnik Kochańskiego ma nazwisko, a spór o dwie równie ma na stronie ciąg dalszy do 1694 roku.
+
+## 2026-12-16 — Cykl 189: odpowiedź Vanniego na rozprawę Kochańskiego (1693)
+
+**Kontekst:** po rozwiązaniu inicjałów J. F. V. (cykl 188) Krzysztof wybrał odczytanie odpowiedzi Vanniego. Skan „Investigatio momentorum” (Rzym 1693) jest w Getyndze; scholion o Kochańskim stoi na s. 94–95.
+
+**Decyzja:**
+- Strona Dwie równie (PL i EN, „Skąd to wiemy”) dostaje akapit ze streszczeniem scholionu i trzema krótkimi cytatami, odczytanymi z obrazów stron, oraz zdanie, w czym Vanni ma rację według dzisiejszego rachunku, a w czym nie.
+- Zdanie „Samej książki z 1693 roku nie czytaliśmy” usunięte; nowe źródło vanni-1693-investigatio.
+
+**Skutek:** strona pokazuje obie strony sporu: zarzut z 1684 roku, odpowiedź Kochańskiego i replikę Vanniego.
