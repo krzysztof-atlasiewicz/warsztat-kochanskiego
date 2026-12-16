@@ -188,6 +188,18 @@
     "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; obrazów stron nie kolacjonowano. Recenzja podaje, że Vanni na s. 94 swojej książki odpowiada na zarzuty Kochańskiego z „Acta”.",
     "osadzenie": "https://archive.org/embed/s1id13206610/page/112/mode/2up"
   },
+  "vanni-1693-investigatio": {
+    "autor": "Giovanni Francesco Vanni SJ",
+    "tytul": "Investigatio momentorum quibus gravia tendunt deorsum",
+    "w": "Rzym, D. A. Hercules",
+    "rok": 1693,
+    "strony": "scholion 94–95",
+    "instytucja": "Göttinger Digitalisierungszentrum (SUB Göttingen)",
+    "url": "https://gdz.sub.uni-goettingen.de/id/PPN623026171",
+    "licencja": "Public Domain Mark 1.0",
+    "frazy": [],
+    "uwaga": "Scholion o rozprawie Kochańskiego z 1685 roku na s. 94–95 (obrazy 94 i 95 skanu, numeracja obrazów zgodna z paginacją), odczytany z obrazów stron 16 XII 2026."
+  },
   "sommervogel-viii": {
     "autor": "Carlos Sommervogel",
     "tytul": "Bibliothèque de la Compagnie de Jésus, t. VIII",
