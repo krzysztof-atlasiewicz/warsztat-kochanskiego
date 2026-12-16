@@ -181,6 +181,14 @@ function rysujTarcze(rodzic, tarcza, rodzaj, linie, napisy, opisy) {
 }
 
 export default function init(root) {
+  // Rycina Solskiego w zakładce „Skąd to wiemy” wczytuje się dopiero po
+  // rozwinięciu, żeby nie obciążać strony (budżet kontroli).
+  for (const d of document.querySelectorAll("details[data-brulion]")) {
+    d.addEventListener("toggle", () => {
+      const img = d.querySelector("img[data-obraz]");
+      if (d.open && img && !img.getAttribute("src")) img.src = img.dataset.obraz;
+    });
+  }
   const $ = (id) => root.querySelector(`#${id}`);
   const N = JSON.parse(root.querySelector("[data-napisy]").dataset.napisy);
   const fi = WILANOW.fi;

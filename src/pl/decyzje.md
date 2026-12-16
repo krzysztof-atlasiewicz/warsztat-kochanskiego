@@ -1458,3 +1458,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Nowe źródło herbst-kirch-druki; A17 zamknięte.
 
 **Skutek:** nie ma wcześniejszej wersji tekstu ani rysunku Kochańskiego do pokazania obok druku z 1696 roku.
+
+## 2026-12-16 — Cykl 185: rycina zegara ściennego Solskiego przy zegarze wilanowskim
+
+**Kontekst:** strona zegara podawała opis tablicy XX z „Geometry polskiego” Solskiego za kwerendą zewnętrzną, z zastrzeżeniem, że ryciny nie widzieliśmy. Egzemplarz Biblioteki Uniwersyteckiej w Warszawie jest w domenie publicznej.
+
+**Decyzja:**
+- Opis ryciny (PL i EN) opiera się teraz na własnym odczycie: jedna tarcza z godzinami włoskimi i babilońskimi, linie dat między Koziorożcem a Rakiem, dolne pole godzin nierównych z drugim gnomonem, wysokość bieguna 52°.
+- Rycina jest na stronie, w zwijanym polu, z podpisem i sygnaturą repozytorium.
+- Uwaga o starszych podręcznikach (Clavius, Schott) zostaje przy kwerendzie zewnętrznej.
+
+**Skutek:** porównanie trzech tarcz wilanowskich z jedną tarczą Solskiego czytelnik sprawdzi sam; autorstwa to nie rozstrzyga.
