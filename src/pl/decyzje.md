@@ -1588,3 +1588,8 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Czego nie twierdzimy:** że grób przetrwał do dziś. Dziennik zapisuje także „Trium Votorum Professus” — profes trzech ślubów; tego szczegółu na stronie nie podajemy, póki nie porównamy go z katalogami prowincji.
 
 **Skutek:** wcześniejsze zastrzeżenie z cyklu 192, że wpis nie mówi o pochówku, jest nieaktualne.
+
+## 2026-12-16 — Cykl 196: A10 zamknięta — data śmierci 19 maja 1700
+
+- A10 zamknięta decyzją kierownika projektu: Kochański zmarł 19 maja 1700 roku. Rozstrzygają wykaz zmarłych ARSI Hist. Soc. 49, k. 25r i naoczny zapis z dnia śmierci w dzienniku superiorów w Bohosudovie.
+- Na biografii (PL i EN) karta pytania ustępuje wierszowi z odesłaniem do rejestru. Skan ARSI Hist. Soc. 50, k. 49v pozostaje zamówiony i, gdy nadejdzie, zostanie dopisany jako kolejne świadectwo.
