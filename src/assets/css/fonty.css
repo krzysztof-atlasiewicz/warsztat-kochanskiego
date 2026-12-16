@@ -8,7 +8,7 @@
 }
 @font-face{
   font-family:"EB Garamond";
-  src:url("/assets/fonts/EBGaramond-latin-ext.1e63ae43.woff2") format("woff2");
+  src:url("/assets/fonts/EBGaramond-latin-ext.d3d81bb1.woff2") format("woff2");
   font-weight:400 700;
   font-style:normal;
   font-display:optional;
@@ -24,7 +24,7 @@
 }
 @font-face{
   font-family:"EB Garamond";
-  src:url("/assets/fonts/EBGaramond-Italic-latin-ext.41ad2fcc.woff2") format("woff2");
+  src:url("/assets/fonts/EBGaramond-Italic-latin-ext.da776b77.woff2") format("woff2");
   font-weight:400 700;
   font-style:italic;
   font-display:optional;
@@ -40,7 +40,7 @@
 }
 @font-face{
   font-family:"IBM Plex Mono";
-  src:url("/assets/fonts/IBMPlexMono-latin-ext.267160aa.woff2") format("woff2");
+  src:url("/assets/fonts/IBMPlexMono-latin-ext.52004ac2.woff2") format("woff2");
   font-weight:400 500;
   font-style:normal;
   font-display:optional;
