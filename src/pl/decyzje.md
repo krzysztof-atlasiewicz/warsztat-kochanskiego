@@ -1637,7 +1637,19 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 **Skutek:** strona pokazuje, że wymiana z 1682 roku była znana w Paryżu w 1705 roku; sprawa obserwacji z 1686 roku pozostaje otwarta.
 
-## 2026-12-17 — Cykl 201: francuskie prace o kwadratach magicznych 1693–1710 (A14)
+## 2026-12-17 — Cykl 201: profesja trzech ślubów, 15 sierpnia 1673
+
+- Biografia PL i EN (wiersz 1670–1676): 15 sierpnia 1673 Kochański złożył profesję trzech ślubów; według Grzebienia (1978, s. 55, za ARSI Lith. 19, k. 110) mógł złożyć cztery, ale wolał stopień mniej wiążący.
+- Dziennik superiorów z Bohosudova z 1700 roku nazywa go tak samo, „Trium Votorum Professus”. Dwa niezależne zapisy są zgodne, więc szczegół trafia na stronę.
+
+**Czego nie twierdzimy:** gdzie złożył śluby. Grzebień umieszcza go wtedy w Ołomuńcu, ale miejsca ślubów nie podaje.
+
+## 2026-12-17 — Cykl 202: podziękowanie dla archiwum w Litomierzycach
+
+- Opis źródła soal-bohosudov-1700 dziękuje dr. Petrowi Kopičce z Państwowego Archiwum Obwodowego w Litomierzycach, który 17 grudnia 2026 zgodził się na wymienienie z nazwiska.
+- Archiwistkę, która odnalazła i sfotografowała dziennik, wymienimy, kiedy sama się na to zgodzi. Zdjęć stron nadal nie publikujemy; o zgodę na kilka wycinków prosimy dyrekcję archiwum.
+
+## 2026-12-17 — Cykl 203: francuskie prace o kwadratach magicznych 1693–1710 (A14)
 
 **Kontekst:** A14 pyta, czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach odejmowania i sześcianach z „Acta Eruditorum” 1686. Roczniki „Acta” 1686–1699 sprawdzono w grudniu; zostały główne prace o kwadratach magicznych z przełomu wieków.
 
