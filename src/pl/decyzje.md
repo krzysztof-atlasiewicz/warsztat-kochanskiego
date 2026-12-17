@@ -1648,3 +1648,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 - Opis źródła soal-bohosudov-1700 dziękuje dr. Petrowi Kopičce z Państwowego Archiwum Obwodowego w Litomierzycach, który 17 grudnia 2026 zgodził się na wymienienie z nazwiska.
 - Archiwistkę, która odnalazła i sfotografowała dziennik, wymienimy, kiedy sama się na to zgodzi. Zdjęć stron nadal nie publikujemy; o zgodę na kilka wycinków prosimy dyrekcję archiwum.
+
+## 2026-12-17 — Cykl 203: francuskie prace o kwadratach magicznych 1693–1710 (A14)
+
+**Kontekst:** A14 pyta, czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach odejmowania i sześcianach z „Acta Eruditorum” 1686. Roczniki „Acta” 1686–1699 sprawdzono w grudniu; zostały główne prace o kwadratach magicznych z przełomu wieków.
+
+**Decyzja:**
+- Przeszukać warstwę tekstową: „Divers ouvrages” (1693, Frénicle), „Récréations” Ozanama (1694, 1696, 1698, 1735), pamiętniki La Hire’a (1705) i Sauveura (1710) w tomach Akademii Nauk.
+- Wynik zapisać jako ustalenie A14; pozycja przechodzi w stan „w toku”.
+
+**Skutek:** w żadnej z tych prac nie ma Kochańskiego ani kwadratów odejmowania. Strona „Kwadraty magiczne” bez zmian.
