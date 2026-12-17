@@ -1643,3 +1643,8 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Dziennik superiorów z Bohosudova z 1700 roku nazywa go tak samo, „Trium Votorum Professus”. Dwa niezależne zapisy są zgodne, więc szczegół trafia na stronę.
 
 **Czego nie twierdzimy:** gdzie złożył śluby. Grzebień umieszcza go wtedy w Ołomuńcu, ale miejsca ślubów nie podaje.
+
+## 2026-12-17 — Cykl 202: podziękowanie dla archiwum w Litomierzycach
+
+- Opis źródła soal-bohosudov-1700 dziękuje dr. Petrowi Kopičce z Państwowego Archiwum Obwodowego w Litomierzycach, który 17 grudnia 2026 zgodził się na wymienienie z nazwiska.
+- Archiwistkę, która odnalazła i sfotografowała dziennik, wymienimy, kiedy sama się na to zgodzi. Zdjęć stron nadal nie publikujemy; o zgodę na kilka wycinków prosimy dyrekcję archiwum.
