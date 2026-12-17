@@ -1626,3 +1626,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Źródło aa-i-17: dopisane nr 342, 373 i 422.
 
 **Skutek:** biografia ma ostatnie świadectwa z życia Kochańskiego, a strona o perpetuum mobile kończy się oceną Leibniza z ostatniej zimy przed jego śmiercią.
+
+## 2026-12-17 — Cykl 200: Parent 1705 o wymianie z 1682 roku (A16)
+
+**Kontekst:** A16 wskazywała ślad: Google Books podawał wzmiankę o Kochańskim w „Recherches de mathématique et de physique” Antoine’a Parenta (Paryż 1705). Krzysztof zapisał plik PDF egzemplarza.
+
+**Decyzja:**
+- Odczytano wzmiankę (t. I, s. 54–57): to francuskie streszczenie wymiany Kochańskiego z anonimowym autorem w „Acta Eruditorum” 1682, a nie obserwacji wysłanych do Paryża w 1686 roku. Zapisano jako ustalenie A16; pozycja pozostaje w toku.
+- Na stronie „Dwie średnie” (PL i EN) dodano akapit o streszczeniu Parenta: „Jesuite de Pologne”, jego uwaga o własnym użyciu twierdzenia o ostrosłupie i pominięcie przyrządów. Nowe źródło parent-1705-recherches.
+
+**Skutek:** strona pokazuje, że wymiana z 1682 roku była znana w Paryżu w 1705 roku; sprawa obserwacji z 1686 roku pozostaje otwarta.
