@@ -1636,3 +1636,10 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Na stronie „Dwie średnie” (PL i EN) dodano akapit o streszczeniu Parenta: „Jesuite de Pologne”, jego uwaga o własnym użyciu twierdzenia o ostrosłupie i pominięcie przyrządów. Nowe źródło parent-1705-recherches.
 
 **Skutek:** strona pokazuje, że wymiana z 1682 roku była znana w Paryżu w 1705 roku; sprawa obserwacji z 1686 roku pozostaje otwarta.
+
+## 2026-12-17 — Cykl 201: profesja trzech ślubów, 15 sierpnia 1673
+
+- Biografia PL i EN (wiersz 1670–1676): 15 sierpnia 1673 Kochański złożył profesję trzech ślubów; według Grzebienia (1978, s. 55, za ARSI Lith. 19, k. 110) mógł złożyć cztery, ale wolał stopień mniej wiążący.
+- Dziennik superiorów z Bohosudova z 1700 roku nazywa go tak samo, „Trium Votorum Professus”. Dwa niezależne zapisy są zgodne, więc szczegół trafia na stronę.
+
+**Czego nie twierdzimy:** gdzie złożył śluby. Grzebień umieszcza go wtedy w Ołomuńcu, ale miejsca ślubów nie podaje.
