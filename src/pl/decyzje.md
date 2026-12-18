@@ -1380,3 +1380,13 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Inicjały A·A·K·S·I ma tylko Iconismus XIII. Iconismus XII (do s. 777) ma w kartuszu podpis wynalazcy „P. Stanislaus Solski Soc. IESU invenit” z datą 22 października 1660. Pozostałe ryciny, w tym zegar z księgi IX (Iconismus VI), są bez podpisu. Na wybór kierownika projektu dopisujemy to jednym zdaniem na stronie Perpetuum (PL i EN).
 
 **Skutek:** Podpis na Iconismus XIII jest wyjątkiem, a nie manierą rytownika, co wzmacnia atrybucję. Rozwinięcie inicjałów pozostaje naszym odczytem.
+
+## 2026-12-18 — Cykl 207: indeks „Acta” 1693 a autor uwagi z 7 października 1684 (A19)
+
+**Kontekst:** A19 pyta, kto napisał uwagę z 7 października 1684 roku dodaną przez wydawców „Acta Eruditorum” do broszury z Lukki. Indeks z 1693 roku ujawnił już autora innego anonimu (Titel), więc sprawdzono go pod tym kątem.
+
+**Decyzja:**
+- Przejrzeć w warstwie tekstowej indeks rzeczy, indeks autorów, spis anonimów z ujawnionymi autorami i spis anonimów matematycznych.
+- Wynik zapisać jako ustalenie A19 (PL i EN); pozycja przechodzi w stan „w toku”.
+
+**Skutek:** indeks z 1693 roku nikomu uwagi nie przypisuje. Strona „Dwie równie” bez zmian; zostaje korespondencja Leibniza i Menckego z 1684 roku.
