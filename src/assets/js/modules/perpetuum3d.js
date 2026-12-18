@@ -1,5 +1,7 @@
 // Modele 3D na stronie Perpetuum: nasze rekonstrukcje maszyn opisanych przez
-// Worcestera i Wilkinsa. Każdy plik GLB ma dwa klipy: „zamysl” (obieg, jaki
+// Worcestera i Wilkinsa, „Paradoxum Mechanicum” z „Technica curiosa” (1664,
+// według ryciny Iconismus XIII)
+// i trzech maszyn z „Analectów” Kochańskiego. Każdy plik GLB ma dwa klipy: „zamysl” (obieg, jaki
 // przewidywał projekt, wymuszony dla objaśnienia) i „rzeczywistosc”
 // (zamieranie ruchu przy przyjętych założeniach). Faza 0–1 to ułamek klipu.
 // Przystanek: cel i położenie kamery w metrach (+Y w górę, widok od +Z),
@@ -44,6 +46,54 @@ const MODELE = {
       { cel: [1.0, 1.27, 0.65], kamera: [2.0, 3.0, 3.25], ukryj: ["Hopper", "StoneCasing"], faza: 0.22, wariant: "zamysl", ruch: true },
       { cel: [0, 1.55, 0], kamera: [7.4, 5.2, 9.0], faza: 0, wariant: "zamysl", ruch: true },
       { cel: [0, 1.55, 0], kamera: [7.4, 5.2, 9.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  },
+  paradoxum: {
+    plik: "/assets/modele/perpetuum_paradoxum.glb", teksty: "wycieczkaParadoxum",
+    kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
+    trasa: [
+      { cel: [0, 0.95, 0], kamera: [1.5, 1.6, 3.9], faza: 0, wariant: "zamysl", ruch: true },
+      { cel: [1.03, 1.55, 0], kamera: [1.85, 1.95, 1.45], faza: 0.1, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.85, 0], kamera: [0.9, 1.35, 2.7], faza: 0.25, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.2, 0.05], kamera: [0.55, 0.6, 1.15], faza: 0.36, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.75, 0], kamera: [1.3, 1.15, 2.5], faza: 0.5, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.95, 0], kamera: [1.5, 1.6, 3.9], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  },
+  pragmatia1: {
+    plik: "/assets/modele/perpetuum_pragmatia1.glb", teksty: "wycieczkaPragmatia1",
+    kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
+    trasa: [
+      { cel: [0, 1.05, 0], kamera: [3.1, 2.4, 4.0], faza: 0.0, wariant: "zamysl", ruch: true },
+      { cel: [-0.78, 1.0, 0], kamera: [-1.6, 1.45, 1.65], faza: 0.13, wariant: "zamysl", ruch: false },
+      { cel: [-0.75, 0.48, 0], kamera: [-1.35, 0.8, 1.0], ukryj: ["Sciana_tyl_AC"], faza: 0.23, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.25, 0], kamera: [1.0, 1.6, 2.1], faza: 0.4, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.1, 0], kamera: [2.5, 1.8, 2.6], faza: 0.7, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.0, 0], kamera: [3.1, 2.4, 4.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  },
+  pragmatia2: {
+    plik: "/assets/modele/perpetuum_pragmatia2.glb", teksty: "wycieczkaPragmatia2",
+    kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
+    trasa: [
+      { cel: [0, 1.28, 0], kamera: [3.3, 2.65, 4.0], faza: 0.0, wariant: "zamysl", ruch: true },
+      { cel: [0, 1.38, 0], kamera: [1.2, 2.35, 1.45], faza: 0.15, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.38, 0], kamera: [1.65, 1.9, 1.55], faza: 0.29, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.38, 0], kamera: [2.65, 2.75, 2.85], faza: 0.5, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.4, 0], kamera: [1.8, 2.6, 1.8], faza: 0.8, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.28, 0], kamera: [3.3, 2.65, 4.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
+    ]
+  },
+  pragmatia3: {
+    plik: "/assets/modele/perpetuum_pragmatia3.glb", teksty: "wycieczkaPragmatia3",
+    kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
+    trasa: [
+      { cel: [0, 1.25, 0], kamera: [3.2, 2.8, 4.0], faza: 0.0, wariant: "zamysl", ruch: true },
+      { cel: [0, 1.3, 0.16], kamera: [1.0, 1.9, 1.1], faza: 0.14, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.77, 0.16], kamera: [1.15, 0.85, 1.2], faza: 0.25, wariant: "zamysl", ruch: false },
+      { cel: [0.48, 0.8, 0], kamera: [2.3, 1.5, 2.1], faza: 0.5, wariant: "zamysl", ruch: false },
+      { cel: [0.55, 1.4, 0.15], kamera: [1.6, 1.95, 1.3], faza: 0.75, wariant: "zamysl", ruch: false },
+      { cel: [0, 1.25, 0], kamera: [3.2, 2.8, 4.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
     ]
   }
 };
