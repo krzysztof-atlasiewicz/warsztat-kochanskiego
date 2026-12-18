@@ -1454,3 +1454,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Odnalezione w liście odsyłacze przeczytaliśmy na obrazach wydania z 1677 roku (s. 637–646) i porównaliśmy z planszą Iconismus L z egzemplarza z 1699 roku. Figury 15–16 to trójkąt równoramienny przy sporze o środek ciężkości (s. 637). Figury 17–20 to cztery ułożenia dźwigni, a Kochański nie przyjmuje trzech klasycznych rodzajów: fig. 20 zalicza do 17, a 19 do 18, więc zostają dwa rodzaje, każdy użyteczny albo nieużyteczny; trzecim jest dźwignia kątowa z fig. 21, potrzebna do ruchu poprzecznego (s. 638–640). Fig. 22 to waga z ciężarami na giętkich linkach (s. 638; tekst odsyła tam raz omyłkowo do fig. 23), fig. 23 koło z dwiema średnicami do zestawienia sił (s. 640), fig. 24 bęben ze stycznymi jako dźwignie nieustanne (s. 640), fig. 29 dźwignia złożona A N C B w średnicy krążka (s. 643), fig. 30 dwa walce z liną zamiast krążków (s. 645), fig. 31 klin jako dźwignia drugiego rodzaju (s. 646).
 
 **Skutek:** Akapit PL/EN wymienia wszystkie figury 1–34 ze stronami listu, a zdanie o trzech rodzajach dźwigni zastąpiono podziałem Kochańskiego.
+
+## 2026-12-18 — Cykl 216: wahadło w liście z 1660 roku na stronie Rejs i w biografii
+
+**Kontekst:** Przy sprawdzaniu stron „Analectów” (cykl 213) na s. 652 wydania z 1677 roku znaleźliśmy zdanie Kochańskiego o wahadle, z odniesieniem do Huygensa. Strona Rejs opisuje jego wahadła dopiero od relacji z 1685 roku, a biografia przy latach 1657–1664 wymienia rozprawę dla Schotta bez treści.
+
+**Decyzja:** Kochański pisze, że ma przemyślanych kilka zastosowań wahadła, *„longe diversas ab ea, quam Christianus Hugenius publicavit, applicato Perpendiculo ad Horologium vulgare rotatum”*, i że wahadło może dać ruch *„si non Perpetuum, Longaevum saltem”*. Podajemy to jako różnicę wobec Huygensa, nie jako pierwszeństwo, zgodnie z cyklem 68, i zaznaczamy, że list nie mówi, na czym te zastosowania polegały.
+
+**Skutek:** Jedno zdanie PL/EN na stronie Rejs po cytacie z 1685 roku i jedno w biografii przy latach 1657–1664, oba z odsyłaczem do s. 652.
