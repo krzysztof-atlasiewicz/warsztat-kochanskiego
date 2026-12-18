@@ -370,6 +370,19 @@
     "frazy": [],
     "uwaga": "Druk bez daty na karcie tytułowej, datowany katalogowo na 1666 (VD17 3:308608S); część tekstu pochodzi z ok. 1661, bo s. 114 nazywa 1660 „rokiem poprzednim”. Zdanie o Kochańskim przepisano z obrazu s. 112 dostarczonego przez kwerendę zewnętrzną z 4 XII 2026, która potwierdziła też adres; z naszej sieci e-rara się nie otwiera."
   },
+  "schott-1699-plansza-analecta": {
+    "autor": "Adam Adamandy Kochański (ryciny do „Analecta”)",
+    "tytul": "Plansza z figurami 1–44 do „Analecta. Theoreses mechanicae novae”",
+    "w": "Caspar Schott, Cursus mathematicus, Frankfurt nad Menem 1699, egzemplarz Staatsbibliothek Bamberg, sygn. Ma.f.6",
+    "rok": 1699,
+    "tom": null,
+    "strony": "Iconismus L, „ponatur è regione fol. 629”; skan nr 734",
+    "instytucja": "Münchener DigitalisierungsZentrum (Bayerische Staatsbibliothek)",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb11739635?page=734",
+    "licencja": "No Copyright – Non-Commercial Use Only (rightsstatements.org NoC-NC 1.0); serwis tylko odsyła, obrazu nie pokazujemy",
+    "frazy": [],
+    "uwaga": "W skanach wydania z 1677 roku w Internet Archive plansza jest złożona (część figur zakryta) albo jej brak; rozłożoną znaleźliśmy tylko w tym egzemplarzu. Maszyny z „Analectów”: Pragmatia I fig. 41, 42, 36–38, Pragmatia II fig. 43, 39, 40, Pragmatia III fig. 44. Zakładamy, że plansza w wydaniu z 1699 roku powtarza wcześniejszą; nie kolacjonowaliśmy jej z wydaniem z 1661 roku."
+  },
   "schott-analecta": {
     "autor": "Adam Adamandy Kochański (wstęp Caspara Schotta)",
     "tytul": "Analecta. Theoreses mechanicae novae. De natura Machinarum fundamentalium; et novo motionum machinalium Principio Universali et Unico; de Motus artificialis perpetui possibilitate",

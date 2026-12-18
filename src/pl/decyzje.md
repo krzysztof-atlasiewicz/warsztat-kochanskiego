@@ -1398,3 +1398,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Na wybór kierownika projektu poprawiamy akapit PL i EN oraz opis A13: naczynia C i D na ukośnych dźwigniach połączonych w równoległobok, nieruchome zbiorniki A i B u góry, powrót cieczy syfonem. Rachunek autora (180 funtów przeciw około 45 i nasze 360) się nie zmienia.
 
 **Skutek:** Tekst strony, model i wycieczka opisują tę samą maszynę, tak jak na rycinie.
+
+## 2026-12-18 — Cykl 209: modele „Analectów” według planszy rycin
+
+**Kontekst:** Trzy modele maszyn z „Analectów” (cykl 204) zbudowano według opisu słownego, bo planszy rycin nie dało się odczytać: w skanach wydania z 1677 roku w Internet Archive jest złożona albo jej brak. Rozłożoną planszę (Iconismus L, fig. 1–44) znaleźliśmy w egzemplarzu wydania z 1699 roku w Münchener DigitalisierungsZentrum (Staatsbibliothek Bamberg, Ma.f.6). Porównanie pokazało trzy rozbieżności. Pragmatia I: wahadła mają kwadratowe ciężarki I i K na długich prętach, zwisające pod belką CD i prowadzone przez płytkę z wycięciem (fig. 38), a nie kulki w połowie ramy. Pragmatia II: walec stoi w skrzyni z półką, pierścienie są osadzone w półce (fig. 39), a końce osi chodzą po torach w górnej płycie i w podstawie (fig. 43), a nie na dwóch słupkach. Pragmatia III: dziesięć kul siedzi na jednej gałęzi zamkniętego łańcucha, przy drugiej jest podziałka promienia na dziesięć części (fig. 44), a nie kule na obu gałęziach.
+
+**Decyzja:** Na wybór kierownika projektu przebudowujemy modele i teksty. Pragmatia I dostaje kwadratowe ciężarki pod belką CD i płytkę prowadzącą, Pragmatia II skrzynię z półką, pierścienie w półce i tory końców osi (w modelu mosiężne obręcze), Pragmatia III kule tylko na gałęzi podnoszonej i podziałkę. W modelu III łańcuch biegnie teraz zgodnie z obrotem bębna: gdy kula C opada, gałąź z kulami idzie w górę. Wymiary i szczegóły pozostają nasze. Opisy, wycieczki PL i EN, etykieta rekonstrukcji i akapit o „Analectach” mówią teraz o modelach według opisu i ryciny; nowe źródło schott-1699-plansza-analecta (serwis tylko odsyła do skanu).
+
+**Skutek:** Wszystkie cztery modele z drugiej grupy na stronie Perpetuum idą za rycinami. Plansza z 1699 roku nie była kolacjonowana z wydaniem z 1661 roku; zakładamy, że ją powtarza.
