@@ -1372,3 +1372,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Rejestr decyzji: cykle 60–79 przeniesione do archiwum, bo strona rejestru przekroczyła budżet wagi.
 
 **Skutek:** przypisanie „Paradoxum Mechanicum” Kochańskiemu przestaje być samym wnioskowaniem; ma bezpośrednie oparcie w druku z 1664 roku.
+
+## 2026-12-18 — Cykl 206: podpisy na rycinach ksiąg IX i X
+
+**Kontekst:** Po cyklu 205 atrybucja „Paradoxum Mechanicum” opiera się na podpisie A·A·K·S·I na rycinie Iconismus XIII. Kierownik projektu zapytał, czy podobne inicjały są na innych rycinach Schotta. Przejrzeliśmy w skanie „Technica curiosa” wszystkie trzynaście rycin ksiąg IX i X (Iconismus I–XIII).
+
+**Decyzja:** Inicjały A·A·K·S·I ma tylko Iconismus XIII. Iconismus XII (do s. 777) ma w kartuszu podpis wynalazcy „P. Stanislaus Solski Soc. IESU invenit” z datą 22 października 1660. Pozostałe ryciny, w tym zegar z księgi IX (Iconismus VI), są bez podpisu. Na wybór kierownika projektu dopisujemy to jednym zdaniem na stronie Perpetuum (PL i EN).
+
+**Skutek:** Podpis na Iconismus XIII jest wyjątkiem, a nie manierą rytownika, co wzmacnia atrybucję. Rozwinięcie inicjałów pozostaje naszym odczytem.
