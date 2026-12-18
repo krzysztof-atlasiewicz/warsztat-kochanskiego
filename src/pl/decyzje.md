@@ -1390,3 +1390,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Wynik zapisać jako ustalenie A19 (PL i EN); pozycja przechodzi w stan „w toku”.
 
 **Skutek:** indeks z 1693 roku nikomu uwagi nie przypisuje. Strona „Dwie równie” bez zmian; zostaje korespondencja Leibniza i Menckego z 1684 roku.
+
+## 2026-12-18 — Cykl 208: naczynia zamiast wiader w opisie „Paradoxum Mechanicum”
+
+**Kontekst:** Od cyklu 205 model i wycieczka „Paradoxum Mechanicum” idą za ryciną Iconismus XIII: naczynia C i D wiszą na ukośnych dźwigniach IKL i MNO. Akapit na stronie Perpetuum i opis A13 w agendzie wciąż mówiły o dwóch wiadrach na dźwigniach, zgodnie ze starszym modelem.
+
+**Decyzja:** Na wybór kierownika projektu poprawiamy akapit PL i EN oraz opis A13: naczynia C i D na ukośnych dźwigniach połączonych w równoległobok, nieruchome zbiorniki A i B u góry, powrót cieczy syfonem. Rachunek autora (180 funtów przeciw około 45 i nasze 360) się nie zmienia.
+
+**Skutek:** Tekst strony, model i wycieczka opisują tę samą maszynę, tak jak na rycinie.
