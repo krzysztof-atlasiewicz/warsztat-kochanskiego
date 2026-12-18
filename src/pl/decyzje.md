@@ -1439,6 +1439,14 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** Akapit PL/EN ma numery stron przy każdym twierdzeniu z listu i zakres s. 623–657, wycieczki Pragmatii I–III mają strony przy liczbach, rejestr źródeł podaje rok 1657 i opis kolacji. Model się nie zmienia.
 
+## 2026-12-18 — Cykl 214: rękopis chronometrii u Sommervogla
+
+**Kontekst:** Pytanie A23 pyta, czy zachował się rękopis „nowej chronometrii mechanicznej”, którą według Schotta zaczął pisać Kochański. Dotychczasowe ustalenia kończyły się na literaturze o losach rękopisów (Dickstein, Taton). Kierownik projektu wybrał kwerendę w bibliografiach i katalogach.
+
+**Decyzja:** Przejrzeliśmy hasło „Kochanski” w bibliografii jezuickiej Sommervogla (t. IV, kol. 1139–1141) i jego uzupełnienie (t. IX, kol. 552). Hasło wymienia tylko druki, bez chronometrii i bez rękopisów prac. Uzupełnienie podaje listy u Renaldiniego (1682), w rękopisie BnF nouv. acq. lat. 1640, k. 61–76, w Obserwatorium Paryskim oraz artykuł w „Rocznikach Towarzystwa Naukowego Krakowskiego”, t. 30 (1862). Dopisujemy to jako ustalenie A23 i zmieniamy jej stan na „w toku”. Na stronach nic się nie zmienia.
+
+**Skutek:** A23 ma dwa nowe ślady do sprawdzenia: rękopis paryski i rocznik krakowski z 1862 roku.
+
 ## 2026-12-18 — Cykl 215: wszystkie figury 1–34 planszy Analectów nazwane
 
 **Kontekst:** Akapit o „Analectach” na stronie Perpetuum nazywał tylko część figur planszy (1–14, 17–19, 25–28, 32–34), a figury 17–19 opisywał jako trzy rodzaje dźwigni. Cykl 214 zajmuje równolegle inny wątek.
