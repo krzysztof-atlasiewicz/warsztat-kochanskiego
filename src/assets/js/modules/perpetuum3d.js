@@ -76,12 +76,12 @@ const MODELE = {
     plik: "/assets/modele/perpetuum_pragmatia2.glb", teksty: "wycieczkaPragmatia2",
     kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
     trasa: [
-      { cel: [0, 0.85, 0], kamera: [3.0, 2.5, 3.7], faza: 0.0, wariant: "zamysl", ruch: true },
-      { cel: [0, 0.85, 0], kamera: [0.15, 1.55, 1.55], faza: 0.15, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.85, 0], kamera: [1.6, 1.05, 0.2], faza: 0.29, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.9, 0], kamera: [0.45, 1.5, 2.6], faza: 0.5, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.85, 0], kamera: [2.3, 3.0, 2.3], faza: 0.8, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.85, 0], kamera: [3.0, 2.5, 3.7], faza: 0, wariant: "rzeczywistosc", ruch: true }
+      { cel: [0, 0.92, 0], kamera: [3.0, 2.57, 3.7], faza: 0.0, wariant: "zamysl", ruch: true },
+      { cel: [0, 0.92, 0], kamera: [0.15, 1.62, 1.55], faza: 0.15, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.92, 0], kamera: [1.6, 1.12, 0.2], faza: 0.29, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.97, 0], kamera: [0.45, 1.57, 2.6], faza: 0.5, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.92, 0], kamera: [2.3, 3.07, 2.3], faza: 0.8, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.92, 0], kamera: [3.0, 2.57, 3.7], faza: 0, wariant: "rzeczywistosc", ruch: true }
     ]
   },
   pragmatia3: {
