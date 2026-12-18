@@ -1462,3 +1462,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Kochański pisze, że ma przemyślanych kilka zastosowań wahadła, *„longe diversas ab ea, quam Christianus Hugenius publicavit, applicato Perpendiculo ad Horologium vulgare rotatum”*, i że wahadło może dać ruch *„si non Perpetuum, Longaevum saltem”*. Podajemy to jako różnicę wobec Huygensa, nie jako pierwszeństwo, zgodnie z cyklem 68, i zaznaczamy, że list nie mówi, na czym te zastosowania polegały.
 
 **Skutek:** Jedno zdanie PL/EN na stronie Rejs po cytacie z 1685 roku i jedno w biografii przy latach 1657–1664, oba z odsyłaczem do s. 652.
+
+## 2026-12-18 — Cykl 217: próba z kółkiem magnetycznym (1657) na osi czasu
+
+**Kontekst:** W cyklu 213 odczytaliśmy z obrazu s. 623 wydania z 1677 roku rok próby z kółkiem magnetycznym, który w warstwie tekstowej był nieczytelny: *„Anno hujus saeculi 57”*. Oś czasu w biografii zaczynała prace Kochańskiego nad ruchem od pomysłu wahadła magnetycznego z 1659 roku.
+
+**Decyzja:** Dodajemy punkt 1657 według jego własnych słów (s. 623–624): *„summa diligentia evinceram, ut Rotula quadam exigua (in maiori enim successus nullus) ex Magnetico artificio motu circulari ferretur, sed eo tam debili, ut aegre ipsi Rotulae circumagendae sufficeret”*. Miejsca próby nie podajemy, bo list go nie wymienia.
+
+**Skutek:** Nowy punkt na osi czasu w biografii PL/EN z odsyłaczem do s. 623–624.
