@@ -345,17 +345,17 @@
     "uwaga": "Recenzja dzieła Solskiego (Kraków 1683–1690). Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Recenzent pisze, że Solski przytacza maszynę ogłoszoną dawniej w osobnej broszurze i drugą, różną od niej. Opracowania przypisują recenzję Kochańskiemu na podstawie listu Menckego do Leibniza z 1691 roku; tego listu nie czytano, więc strona autora nie podaje."
   },
   "schott-1664-amicus": {
-    "autor": "Caspar Schott (projekty bezimiennego Amicusa; utożsamienie z Kochańskim jest wnioskowaniem serwisu)",
+    "autor": "Caspar Schott (projekty bezimiennego w tekście Amicusa; rycina „Paradoxum Mechanicum” podpisana A·A·K·S·I· Inven: & Delineavit)",
     "tytul": "Technica curiosa, sive Mirabilia artis, libris XII comprehensa, księga X, cz. I, rozdz. II–III, i cz. II, rozdz. V: Machinamentum Polonicum alterum Motus perpetui pure Artificialis",
     "w": null,
     "rok": 1664,
     "tom": null,
-    "strony": "746–771 (rozdz. II–III), 820–828 (rozdz. V: rachunek s. 825–827, list autora s. 828); epilog księgi IX s. 727",
+    "strony": "746–771 (rozdz. II–III), 820–828 (rozdz. V: rachunek s. 825–827, list autora s. 828); epilog księgi IX s. 727; rycina Iconismus XIII do s. 823",
     "instytucja": "Getty Research Institute / Internet Archive",
     "url": "https://archive.org/details/gri_pgasparissch00scho/page/820/mode/2up",
     "licencja": "domena publiczna",
     "frazy": [],
-    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). Na s. 827 stoi zapis zagadkowy z rozwiązaniem drugiego paradoksu. Jego litery („Etp. npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”) porównano z obrazem strony w egzemplarzu ETH-Bibliothek Zürich (Rar 1182, e-rara) i z obrazem przysłanym przez kierownika projektu 4 XII 2026. Odczyt „Per machinam quam Pappenheimianam appellant” (odwrócenie ciągu, potem litery z miejsc nieparzystych i parzystych) dała kwerenda zewnętrzna z 4 XII 2026; powtórzono go u nas. Dawnej publikacji rozwiązania nie znamy."
+    "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). 18 XII 2026 na obrazie ryciny Iconismus XIII odczytano w kartuszu u stóp kolumny podpis „A·A·K·S·I· Inven: & Delineavit”; rozwinięcie inicjałów (Adamus Adamandus Kochański Societatis Iesu) jest nasze. Na s. 827 stoi zapis zagadkowy z rozwiązaniem drugiego paradoksu. Jego litery („Etp. npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”) porównano z obrazem strony w egzemplarzu ETH-Bibliothek Zürich (Rar 1182, e-rara) i z obrazem przysłanym przez kierownika projektu 4 XII 2026. Odczyt „Per machinam quam Pappenheimianam appellant” (odwrócenie ciągu, potem litery z miejsc nieparzystych i parzystych) dała kwerenda zewnętrzna z 4 XII 2026; powtórzono go u nas. Dawnej publikacji rozwiązania nie znamy."
   },
   "schott-1666-joco": {
     "autor": "Caspar Schott",
