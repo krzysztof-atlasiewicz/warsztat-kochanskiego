@@ -389,12 +389,12 @@
     "w": "Caspar Schott, Cursus mathematicus, wydanie z 1677 roku",
     "rok": 1677,
     "tom": null,
-    "strony": "623–655; wstęp Schotta i początek listu s. 623–624, ruch wieczny s. 648–655, data i podpis na końcu",
+    "strony": "623–657; wstęp Schotta i początek listu s. 623–624, ruch wieczny od s. 648, trzy maszyny („Pragmatia I–III”) s. 652–656, data i podpis s. 657",
     "instytucja": "Google Books / Internet Archive",
     "url": "https://archive.org/details/bub_gb_6NQasVP4_CUC/page/n1/mode/2up",
     "licencja": "Public Domain Mark 1.0",
     "frazy": [],
-    "uwaga": "List Kochańskiego do Schotta, datowany w Moguncji w 1660 roku. Pierwsze wydanie „Cursus mathematicus” ukazało się w 1661 roku; czytano wydanie z 1677 roku, które według kwerendy zewnętrznej ma tę samą paginację. Odczytano warstwę tekstową skanu; obrazów stron nie kolacjonowano. Numery stron odczytano z żywej paginy w warstwie tekstowej, a odnośnik otwiera początek skanu, nie konkretną stronę. Rok próby z kółkiem magnetycznym jest w warstwie tekstowej nieczytelny, dlatego strona go nie podaje."
+    "uwaga": "List Kochańskiego do Schotta, datowany w Moguncji w 1660 roku. Pierwsze wydanie „Cursus mathematicus” ukazało się w 1661 roku; czytano wydanie z 1677 roku, które według kwerendy zewnętrznej ma tę samą paginację. Strony 623–624 i 638–657 sprawdzono na obrazach skanu archive.org bub_gb_UDk1xrrkLVEC; strony 652 brakuje w nim i w skanie, do którego prowadzi odnośnik, dlatego odczytano ją z egzemplarza MDZ bsb11057850 (skan 782). Na s. 651 żywa pagina ma błąd druku „615”. Odnośnik otwiera początek skanu, nie konkretną stronę. Próbę z kółkiem magnetycznym list datuje słowami „Anno hujus saeculi 57”, czyli na 1657 rok (s. 623)."
   },
   "becher-1682": {
     "autor": "Johann Joachim Becher",
