@@ -1658,3 +1658,14 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wynik zapisać jako ustalenie A14; pozycja przechodzi w stan „w toku”.
 
 **Skutek:** w żadnej z tych prac nie ma Kochańskiego ani kwadratów odejmowania. Strona „Kwadraty magiczne” bez zmian.
+
+## 2026-12-18 — Cykl 204: cztery modele 3D polskich projektów ruchu wiecznego
+
+**Kontekst:** Krzysztof przekazał pakiet czterech modeli 3D (wersja 0.1, 17 XII 2026): „Paradoxum Mechanicum” z „Technica curiosa” Schotta (1664) i trzy maszyny z „Analectów” Kochańskiego. Pakiet sam zaznacza, że modele powstały według opisu słownego, bez porównania z rycinami, i że wymaga kontroli przed publikacją.
+
+**Decyzja:**
+- Opisy w wycieczkach sprawdzono z tekstem „Analectów” w wydaniu „Cursus mathematicus” z 1677 roku: dwadzieścia kul w jednej rurze i dziewiętnaście w drugiej, cztery albo sześć spiralnych rur, zawieszenie jak igła magnetyczna w puszce i lampa, która nie rozlewa oleju, obwód bębna równy czterem dziesiątym promienia, dziesięć kul na wysokości promienia i jedenasta w punkcie C, doświadczenia Ricciolego. Rachunek „Paradoxum” (180 funtów przeciw około 360) zgadza się z tym, co strona już mówi.
+- Zakładka „Modele 3D” (PL i EN): druga grupa przycisków z czterema modelami, każdy z wycieczką w sześciu przystankach i dwoma wariantami ruchu. Teksty przystanków zredagowane; w „Paradoxum” przypisanie Kochańskiemu nazwane naszym wnioskowaniem.
+- Etykieta „nasze: modele 3D” i akapit o „Analectach” mówią, że te modele są dydaktyczne i zbudowane według opisu, nie według rycin.
+
+**Skutek:** wszystkie projekty ruchu wiecznego omawiane na stronie da się obejrzeć w trzech wymiarach. Kontrola z rycinami (Iconismus XIII, plansza N) pozostaje do zrobienia.

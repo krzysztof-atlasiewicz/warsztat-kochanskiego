@@ -1,9 +1,17 @@
 {% set m = i18n[jezyk].p3d %}
 <div class="m3d" data-modul="perpetuum3d" data-teksty='{{ m | dump }}'>
-<div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}">
+<p class="dim małe">{{ m.grupa1 }}</p>
+<div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}: {{ m.grupa1 }}">
   <button type="button" data-p3d="kolo" aria-pressed="true">{{ m.kolo }}</button>
   <button type="button" data-p3d="pochylnia" aria-pressed="false">{{ m.pochylnia }}</button>
   <button type="button" data-p3d="mlyn" aria-pressed="false">{{ m.mlyn }}</button>
+</div>
+<p class="dim małe">{{ m.grupa2 }}</p>
+<div class="row m3d-wybor" role="group" aria-label="{{ m.wybor }}: {{ m.grupa2 }}">
+  <button type="button" data-p3d="paradoxum" aria-pressed="false">{{ m.paradoxum }}</button>
+  <button type="button" data-p3d="pragmatia1" aria-pressed="false">{{ m.pragmatia1 }}</button>
+  <button type="button" data-p3d="pragmatia2" aria-pressed="false">{{ m.pragmatia2 }}</button>
+  <button type="button" data-p3d="pragmatia3" aria-pressed="false">{{ m.pragmatia3 }}</button>
 </div>
 <p id="p3dOpis" class="dim">{{ m.opis_kolo }}</p>
 <p class="row"><button type="button" id="p3dStart">{{ m.start }}</button> <span id="p3dStan" class="dim" aria-live="polite"></span></p>
@@ -13,7 +21,7 @@
 <h4 id="p3dTytul">{{ m.wycieczkaKolo[0].t }}</h4>
 <p id="p3dTekst">{{ m.wycieczkaKolo[0].o }}</p>
 <p class="row"><button type="button" id="p3dWstecz">{{ m.wstecz }}</button> <button type="button" id="p3dDalej">{{ m.dalej }}</button></p>
-{% for w in [["kolo", m.wycieczkaKolo], ["pochylnia", m.wycieczkaPochylnia], ["mlyn", m.wycieczkaMlyn]] %}
+{% for w in [["kolo", m.wycieczkaKolo], ["pochylnia", m.wycieczkaPochylnia], ["mlyn", m.wycieczkaMlyn], ["paradoxum", m.wycieczkaParadoxum], ["pragmatia1", m.wycieczkaPragmatia1], ["pragmatia2", m.wycieczkaPragmatia2], ["pragmatia3", m.wycieczkaPragmatia3]] %}
 <ol class="m3d-spis" data-wycieczka-p3d="{{ w[0] }}" aria-label="{{ m.spisPrzystankow }}"{% if not loop.first %} hidden{% endif %}>{% for p in w[1] %}<li><button type="button" data-przystanek="{{ loop.index0 }}" aria-pressed="false">{{ p.t }}</button></li>{% endfor %}</ol>
 {% endfor %}
 </div>
