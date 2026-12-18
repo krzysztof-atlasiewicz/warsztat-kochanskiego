@@ -1406,3 +1406,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Na wybór kierownika projektu przebudowujemy modele i teksty. Pragmatia I dostaje kwadratowe ciężarki pod belką CD i płytkę prowadzącą, Pragmatia II skrzynię z półką, pierścienie w półce i tory końców osi (w modelu mosiężne obręcze), Pragmatia III kule tylko na gałęzi podnoszonej i podziałkę. W modelu III łańcuch biegnie teraz zgodnie z obrotem bębna: gdy kula C opada, gałąź z kulami idzie w górę. Wymiary i szczegóły pozostają nasze. Opisy, wycieczki PL i EN, etykieta rekonstrukcji i akapit o „Analectach” mówią teraz o modelach według opisu i ryciny; nowe źródło schott-1699-plansza-analecta (serwis tylko odsyła do skanu).
 
 **Skutek:** Wszystkie cztery modele z drugiej grupy na stronie Perpetuum idą za rycinami. Plansza z 1699 roku nie była kolacjonowana z wydaniem z 1661 roku; zakładamy, że ją powtarza.
+
+## 2026-12-18 — Cykl 210: plansza „Analectów” w wydaniu z 1661 roku
+
+**Kontekst:** W cyklu 209 modele maszyn z „Analectów” przebudowaliśmy według rozłożonej planszy z wydania „Cursus mathematicus” z 1699 roku i zastrzegliśmy, że nie porównaliśmy jej z pierwszym wydaniem z 1661 roku. Kierownik projektu wybrał to sprawdzenie jako następny krok.
+
+**Decyzja:** W egzemplarzu wydania z 1661 roku w Bayerische Staatsbibliothek (2 Math.u. 24, skan nr 749 w MDZ) plansza jest wszyta złożona, więc część figur zasłania zagięcie. Wszystkie widoczne figury (1–14, 28, 33–40, w tym fig. 38 z ciężarkami I i K, fig. 39 z pierścieniami i fig. 40 z walcem) zgadzają się z egzemplarzem z 1699 roku rysunkiem, literami i numeracją. Uznajemy, że to ta sama rycina, i usuwamy zastrzeżenie z opisu źródła.
+
+**Skutek:** Modele Pragmatii opierają się na rycinie z pierwszego wydania, znanej z rozłożonego egzemplarza późniejszego.
