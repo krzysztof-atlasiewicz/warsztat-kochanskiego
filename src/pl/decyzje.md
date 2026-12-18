@@ -1422,3 +1422,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Według warstwy tekstowej wydania z 1677 roku zasadą jest waga: <q lang="la">Vectes nihil aliud esse quam Libram</q>, a nieruchome krążki <q lang="la">nihil sint aliud quam Libra brachiorum aequalium perpetua sive continua</q>. Plansza idzie tym samym porządkiem: fig. 1–14 ciężary na wadze, 17–19 trzy rodzaje dźwigni (podpora H, siła P, ciężar G), 24–26 koło na osi, 27–28 wielokrążki, 32–34 równia pochyła. Dopisujemy to w akapicie o „Analectach” (PL i EN). Figur 15–16, 20–23 i 29–31 nie nazywamy, bo nie odczytaliśmy tekstu, który je objaśnia.
 
 **Skutek:** Strona podaje treść zasady i jej związek z ryciną; cytaty łacińskie pochodzą z warstwy tekstowej skanu, nie z kolacji obrazu stron.
+
+## 2026-12-18 — Cykl 212: cytaty o wadze sprawdzone na obrazie stron
+
+**Kontekst:** Dwa łacińskie cytaty z cyklu 211 pochodziły z warstwy tekstowej skanu. Kierownik projektu wybrał ich kolację z obrazem stron.
+
+**Decyzja:** W egzemplarzu wydania z 1677 roku (Internet Archive bub_gb_UDk1xrrkLVEC) oba cytaty stoją dosłownie: s. 638, teza 4: <q lang="la">Vectes nihil aliud esse quàm Libram</q>, a dalej <q lang="la">Vectes dici posse Libras Potentiis inaequalium & dissimilium momentorum expendendis accommodatas</q>; s. 642 o krążkach stałych: <q lang="la">nihil sint aliud, quam Libra brachiorum aequalium perpetua sive continua</q>. Dopisujemy numery stron, a przekład pierwszego cytatu zbliżamy do oryginału (waga przystosowana do sił o nierównych momentach). Margines s. 640 i 642 poprawia też podział figur z cyklu 211: fig. 25 to koło na osi (<span lang="la">Axis in peritrochio</span>), fig. 26 krążek ruchomy (<span lang="la">Trochlea Inconstans</span> AMBQ), fig. 27–28 wielokrążki. Margines nazywa planszę „Iconism. N”; dopisujemy to w opisie źródła planszy.
+
+**Skutek:** Cytaty na stronie Perpetuum mają strony i są sprawdzone na obrazie.
