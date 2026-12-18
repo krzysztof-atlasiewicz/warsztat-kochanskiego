@@ -1470,3 +1470,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Dodajemy punkt 1657 według jego własnych słów (s. 623–624): *„summa diligentia evinceram, ut Rotula quadam exigua (in maiori enim successus nullus) ex Magnetico artificio motu circulari ferretur, sed eo tam debili, ut aegre ipsi Rotulae circumagendae sufficeret”*. Miejsca próby nie podajemy, bo list go nie wymienia.
 
 **Skutek:** Nowy punkt na osi czasu w biografii PL/EN z odsyłaczem do s. 623–624.
+
+## 2026-12-18 — Cykl 218: Pragmatia I kołysze się o 45°, jak w liście i na fig. 42
+
+**Kontekst:** Model Pragmatii I w zakładce „Modele 3D” kołysał belki AB i CD o ±19°, a poprzeczkę NOPQ o ±30°, więc w skrajnych położeniach poprzeczka odrywała się od rur. Bęben wahadła spełniał warunek z s. 652 (ćwierć obwodu 5,5 cm przy kuli 4,8 cm).
+
+**Decyzja:** Na karcie kierownik projektu wybrał „Tak, 45° jak w źródle”. List mówi o kołysaniu w ćwiartce koła i podaje kąt BPQ 45° (s. 653–654), a fig. 42 pokazuje wszystkie trzy belki równoległe pod kątem 45° przy pionowych rurach. Belki i poprzeczka kołyszą się teraz razem o ±45°. Rama i cała maszyna są wyżej, żeby rury i ciężarki nie schodziły pod podstawę. Wahadła i płytka prowadząca (fig. 38) stoją przed poprzeczką, a płytkę podpierają dwa słupki. Cięgno biegnie jak w liście (s. 652): z bębna wzdłuż belki AB do osi B i rurą w dół do podstawy C. Kamery wycieczki podniesiono razem z modelem.
+
+**Skutek:** Nowy plik perpetuum_pragmatia1.glb, kamery wycieczki Pragmatii I, przystanki 1 i 4 wycieczki PL/EN z odsyłaczami do s. 652 i 654.
