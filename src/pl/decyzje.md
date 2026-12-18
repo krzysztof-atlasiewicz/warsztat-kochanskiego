@@ -1414,3 +1414,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** W egzemplarzu wydania z 1661 roku w Bayerische Staatsbibliothek (2 Math.u. 24, skan nr 749 w MDZ) plansza jest wszyta złożona, więc część figur zasłania zagięcie. Wszystkie widoczne figury (1–14, 28, 33–40, w tym fig. 38 z ciężarkami I i K, fig. 39 z pierścieniami i fig. 40 z walcem) zgadzają się z egzemplarzem z 1699 roku rysunkiem, literami i numeracją. Uznajemy, że to ta sama rycina, i usuwamy zastrzeżenie z opisu źródła.
 
 **Skutek:** Modele Pragmatii opierają się na rycinie z pierwszego wydania, znanej z rozłożonego egzemplarza późniejszego.
+
+## 2026-12-18 — Cykl 211: zasada maszyn w „Analectach” i figury 1–34
+
+**Kontekst:** Strona Perpetuum mówiła tylko, że Kochański proponuje w „Analectach” jedną zasadę wszystkich maszyn, bez jej treści. Kierownik projektu wybrał porównanie tej części z figurami 1–34 planszy, którą sprawdziliśmy w cyklach 209 i 210.
+
+**Decyzja:** Według warstwy tekstowej wydania z 1677 roku zasadą jest waga: <q lang="la">Vectes nihil aliud esse quam Libram</q>, a nieruchome krążki <q lang="la">nihil sint aliud quam Libra brachiorum aequalium perpetua sive continua</q>. Plansza idzie tym samym porządkiem: fig. 1–14 ciężary na wadze, 17–19 trzy rodzaje dźwigni (podpora H, siła P, ciężar G), 24–26 koło na osi, 27–28 wielokrążki, 32–34 równia pochyła. Dopisujemy to w akapicie o „Analectach” (PL i EN). Figur 15–16, 20–23 i 29–31 nie nazywamy, bo nie odczytaliśmy tekstu, który je objaśnia.
+
+**Skutek:** Strona podaje treść zasady i jej związek z ryciną; cytaty łacińskie pochodzą z warstwy tekstowej skanu, nie z kolacji obrazu stron.
