@@ -1446,3 +1446,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przejrzeliśmy hasło „Kochanski” w bibliografii jezuickiej Sommervogla (t. IV, kol. 1139–1141) i jego uzupełnienie (t. IX, kol. 552). Hasło wymienia tylko druki, bez chronometrii i bez rękopisów prac. Uzupełnienie podaje listy u Renaldiniego (1682), w rękopisie BnF nouv. acq. lat. 1640, k. 61–76, w Obserwatorium Paryskim oraz artykuł w „Rocznikach Towarzystwa Naukowego Krakowskiego”, t. 30 (1862). Dopisujemy to jako ustalenie A23 i zmieniamy jej stan na „w toku”. Na stronach nic się nie zmienia.
 
 **Skutek:** A23 ma dwa nowe ślady do sprawdzenia: rękopis paryski i rocznik krakowski z 1862 roku.
+
+## 2026-12-18 — Cykl 215: wszystkie figury 1–34 planszy Analectów nazwane
+
+**Kontekst:** Akapit o „Analectach” na stronie Perpetuum nazywał tylko część figur planszy (1–14, 17–19, 25–28, 32–34), a figury 17–19 opisywał jako trzy rodzaje dźwigni. Cykl 214 zajmuje równolegle inny wątek.
+
+**Decyzja:** Odnalezione w liście odsyłacze przeczytaliśmy na obrazach wydania z 1677 roku (s. 637–646) i porównaliśmy z planszą Iconismus L z egzemplarza z 1699 roku. Figury 15–16 to trójkąt równoramienny przy sporze o środek ciężkości (s. 637). Figury 17–20 to cztery ułożenia dźwigni, a Kochański nie przyjmuje trzech klasycznych rodzajów: fig. 20 zalicza do 17, a 19 do 18, więc zostają dwa rodzaje, każdy użyteczny albo nieużyteczny; trzecim jest dźwignia kątowa z fig. 21, potrzebna do ruchu poprzecznego (s. 638–640). Fig. 22 to waga z ciężarami na giętkich linkach (s. 638; tekst odsyła tam raz omyłkowo do fig. 23), fig. 23 koło z dwiema średnicami do zestawienia sił (s. 640), fig. 24 bęben ze stycznymi jako dźwignie nieustanne (s. 640), fig. 29 dźwignia złożona A N C B w średnicy krążka (s. 643), fig. 30 dwa walce z liną zamiast krążków (s. 645), fig. 31 klin jako dźwignia drugiego rodzaju (s. 646).
+
+**Skutek:** Akapit PL/EN wymienia wszystkie figury 1–34 ze stronami listu, a zdanie o trzech rodzajach dźwigni zastąpiono podziałem Kochańskiego.
