@@ -1658,3 +1658,13 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Wynik zapisać jako ustalenie A14; pozycja przechodzi w stan „w toku”.
 
 **Skutek:** w żadnej z tych prac nie ma Kochańskiego ani kwadratów odejmowania. Strona „Kwadraty magiczne” bez zmian.
+
+## 2026-12-18 — Cykl 204: indeks „Acta” 1693 a autor uwagi z 7 października 1684 (A19)
+
+**Kontekst:** A19 pyta, kto napisał uwagę z 7 października 1684 roku dodaną przez wydawców „Acta Eruditorum” do broszury z Lukki. Indeks z 1693 roku ujawnił już autora innego anonimu (Titel), więc sprawdzono go pod tym kątem.
+
+**Decyzja:**
+- Przejrzeć w warstwie tekstowej indeks rzeczy, indeks autorów, spis anonimów z ujawnionymi autorami i spis anonimów matematycznych.
+- Wynik zapisać jako ustalenie A19 (PL i EN); pozycja przechodzi w stan „w toku”.
+
+**Skutek:** indeks z 1693 roku nikomu uwagi nie przypisuje. Strona „Dwie równie” bez zmian; zostaje korespondencja Leibniza i Menckego z 1684 roku.
