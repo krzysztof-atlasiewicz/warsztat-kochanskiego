@@ -1,5 +1,6 @@
 // Modele 3D na stronie Perpetuum: nasze rekonstrukcje maszyn opisanych przez
-// Worcestera i Wilkinsa, „Paradoxum Mechanicum” z „Technica curiosa” (1664)
+// Worcestera i Wilkinsa, „Paradoxum Mechanicum” z „Technica curiosa” (1664,
+// według ryciny Iconismus XIII)
 // i trzech maszyn z „Analectów” Kochańskiego. Każdy plik GLB ma dwa klipy: „zamysl” (obieg, jaki
 // przewidywał projekt, wymuszony dla objaśnienia) i „rzeczywistosc”
 // (zamieranie ruchu przy przyjętych założeniach). Faza 0–1 to ułamek klipu.
@@ -51,12 +52,12 @@ const MODELE = {
     plik: "/assets/modele/perpetuum_paradoxum.glb", teksty: "wycieczkaParadoxum",
     kamera: { near: 0.02, far: 100, minDistance: 0.3, maxDistance: 15 },
     trasa: [
-      { cel: [0, 1.0, 0], kamera: [3.1, 2.4, 4.0], faza: 0.0, wariant: "zamysl", ruch: true },
-      { cel: [0.78, 1.57, 0], kamera: [1.7, 2.15, 1.55], faza: 0.1, wariant: "zamysl", ruch: false },
-      { cel: [0, 1.1, 0], kamera: [2.6, 1.6, 2.2], faza: 0.25, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.48, 0.12], kamera: [1.25, 0.78, 1.0], ukryj: ["Dzwignia_IKL"], faza: 0.36, wariant: "zamysl", ruch: false },
-      { cel: [0, 0.75, 0.1], kamera: [1.5, 1.17, 2.1], faza: 0.5, wariant: "zamysl", ruch: false },
-      { cel: [0, 1, 0], kamera: [3.0, 2.3, 4.0], faza: 0, wariant: "rzeczywistosc", ruch: true }
+      { cel: [0, 0.95, 0], kamera: [1.5, 1.6, 3.9], faza: 0, wariant: "zamysl", ruch: true },
+      { cel: [1.03, 1.55, 0], kamera: [1.85, 1.95, 1.45], faza: 0.1, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.85, 0], kamera: [0.9, 1.35, 2.7], faza: 0.25, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.2, 0.05], kamera: [0.55, 0.6, 1.15], faza: 0.36, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.75, 0], kamera: [1.3, 1.15, 2.5], faza: 0.5, wariant: "zamysl", ruch: false },
+      { cel: [0, 0.95, 0], kamera: [1.5, 1.6, 3.9], faza: 0, wariant: "rzeczywistosc", ruch: true }
     ]
   },
   pragmatia1: {

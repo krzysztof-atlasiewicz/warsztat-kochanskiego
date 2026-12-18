@@ -10,325 +10,15 @@ permalink: /pl/decyzje/
 
 Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publiczny.
 
-Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 60; wcześniejsze, od 14 września do 11 października 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
+Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 80; wcześniejsze, od 14 września do 3 grudnia 2026 roku, są w [archiwum rejestru](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,128,129" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,128,129" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
 </div>
 
 ---
-## 2026-10-11 — Cykl 60: pulpit rejsu przestawiony na jedną listwę nastawników
-
-**Zgłoszenie dotyczyło estetyki, ale wada była układowa.** Każdy suwak wisiał pod swoim rysunkiem, a rysunki mają różne wysokości: kartka kalendarza 248 punktów, okręt 138. Suwak dnia i tempa zaczynały się więc 248 punktów od góry rzędu, a suwak stanu morza 146 — trzy sterowniki na dwóch poziomach, każdy wyglądający na przypadkowo doczepiony do sąsiedniego obrazka. Do tego nastawniki pod kartką były od niej szersze, więc kolumna miała dwie różne szerokości.
-
-**Próba poprawiania tego po kawałku nie wyszła i warto zapisać dlaczego.** Wyrównanie przez dosunięcie grup do dołu rzędu niczego nie dało: grupa okrętu zawiera oprócz suwaka jeszcze pole wyboru i zastrzeżenie, więc jest wyższa, i jej suwak zaczyna się wyżej mimo wspólnej dolnej krawędzi. **Trzech suwaków w kolumnach o różnej zawartości nie da się ustawić w jednej linii żadnym wyrównaniem** — trzeba zmienić układ, a nie dociskać go regułami.
-
-**Nowy układ: rysunki osobno, nastawniki osobno.** Rząd górny to kartka, koło sterowe, okręt i objaśnienie — same rysunki i tekst. Pod nimi, za cienką kreską, listwa z trzema nastawnikami w trzech równych kolumnach. Pole wyboru kompensacji i zastrzeżenie o zgubionym impulsie idą pod listwą na całą jej szerokość. Wszystkie trzy suwaki stoją teraz na jednej wysokości i mają po 287 punktów długości zamiast 78, 78 i 137.
-
-**W każdym nastawniku nazwa stoi po lewej, wartość po prawej, suwak pod nimi na całą szerokość kolumny.** To naprawia drugą wadę z poprzedniego cyklu: łamanie wiersza odsuwało wartość pod suwak, przez co liczba przestawała się czytać jako nastawa, a zaczynała jako osobny odczyt stojący nie wiadomo przy czym. Nad suwakiem i przy jego prawym końcu wartość jest tam, gdzie zatrzymuje się wzrok po przesunięciu guzika w prawo.
-
-**Trzy kolumny podane wprost, bo nastawniki są trzy.** Pierwsza wersja używała automatycznego dopasowania liczby kolumn i na szerokim ekranie mieściła czwartą, zostawiając puste miejsce obok ostatniego suwaka. Zwężanie opisuje osobna reguła przy wąskim oknie — trzy razy jedenaście firetów nie mieści się na telefonie i strona dostawała pasek przewijania w poziomie. Obie rzeczy wyszły z pomiaru po zmianie, nie z oględzin.
-
-**Trzy nowe testy** (251 zamiast 248): wszystkie trzy nastawniki w listwie i żadnego w rzędzie rysunków; nazwa, wartość i suwak na swoich miejscach w siatce; trzy kolumny przy szerokim oknie i płynne zwężenie przy wąskim. Ostatni test rozróżnia reguły zwykłe od tych z zapytań o szerokość po wcięciu w arkuszu — cięcie arkusza na pierwszym zapytaniu o 58 firetów trafiało nie tam, gdzie trzeba, bo takich zapytań jest w arkuszu kilka.
-
-## 2026-10-11 — Cykl 61: A4 rozstrzygnięta — cel warsztatowy stoi w druku, przeciwstawienie było nasze
-
-**Pytanie A4 brzmiało, czy Kochański uzasadniał konstrukcję cyklometryczną względami warsztatowymi.** Odpowiedź jest twierdząca i mocniejsza, niż zakładaliśmy: mówi o tym w czterech miejscach rozprawy, a w jednym nazywa narzędzie po imieniu. Kwerenda w skanie [„Acta Eruditorum”](https://archive.org/details/s1id13206510/page/394/mode/2up) z sierpnia 1685, strony 394–398.
-
-**Cytaty odczytane z obrazu strony, nie z warstwy tekstowej skanu.** Rozpoznanie pisma myli się tu systematycznie: nagłówek, od którego wszystko zależy, podaje jako „QKAUUIC/E RATIONES CYCLOMETRtCM?”. W druku stoi **GRAMMICÆ RATIONES CYCLOMETRICÆ**. Gdybyśmy poprzestali na warstwie tekstowej, albo przeoczylibyśmy znalezisko, albo wpisali na stronę słowo, którego w druku nie ma.
-
-**Co mówi źródło.** Tytuł rozprawy na stronie 394: *Observationes Cyclometricæ, ad facilitandam Praxin accommodatæ* — przystosowane do ułatwienia praktyki. Akapit otwierający: *ad investiganda compendia quaedam Cyclometrica, Praxibus mechanicis utilia, idque tam in Numeris, quam Lineis*. Nagłówek nad samą konstrukcją, strona 397: *GRAMMICÆ RATIONES CYCLOMETRICÆ, Ad Usus Mechanicos*. Dopisek na stronie 398: *adjungam alteram Praxin Linearem Mechanicorum Circino opportunissimam* — nader dogodną dla cyrkla mechaników.
-
-**Najmocniejsze zdanie jest ostatnie.** *Istam Praxin in Majoribus Circulis potissimum locum habere, in parvis aciem oculorum effugere, quoad particulam, postremo addendam* — ta praktyka ma miejsce głównie przy większych okręgach, przy małych ostatnia dokładana cząstka umyka ostrości oka. Kochański rozważa granicę dokładności w kategoriach tego, co warsztat jest w stanie wykreślić przy danej wielkości koła. To dokładnie pytanie, które zadaje suwak promienia w module — z tą różnicą, że moduł odpowiada w mikrometrach, a on w tym, co widać.
-
-**Rozbieżność, którą ta kwerenda wyprostowała.** Serwis mówił, że przybliżenie zaprojektowano „do wykonania cyrklem, **a nie do rachunku**”. Tego przeciwstawienia w rozprawie nie ma. Kochański podaje jedno i drugie — *tam in Numeris, quam Lineis* — trzy z pięciu stron zajmują stosunki arytmetyczne, z których 113 do 355 zaleca wprost *in Praxi*, a samą konstrukcję dowodzi rachunkiem: *Demonstratur calculo Trigonometrico*. Pierwsza połowa naszego zdania okazała się słuszna i źródłowa, druga — nasza i nietrafna. **Zdanie prostujące zostaje na stronie**, bo samo zniknięcie tezy wyglądałoby na ciche wycofanie się z niej; pilnuje tego osobny test.
-
-**A4 zamknięta decyzją kierownika projektu.** Oznaczenie „nasze: interpretacja celu” znika — cel nie jest już naszą interpretacją. Para oznaczeń zostaje, bo zostaje też nasze dopowiedzenie, tylko inne: **„nasze: rachunek błędu”**, czyli mikrometry przy tarczy zegara i setki metrów przy promieniu Ziemi. Kochański podaje odchyłkę w ułamkach średnicy; przeliczenie jej na dzisiejsze jednostki i na dowolny promień jest nasze.
-
-**Ligatury Æ i æ dopisane do repertuaru kroju**, z tego samego powodu co „½” w cyklu 52: tak stoi w druku, a cytatu nie wolno przepisać inaczej. **Greckie słowo musiało natomiast zniknąć** — poza literą π kroje serwisu nie mają greckich glifów, więc etymologia „grammicae” jest teraz podana słowami. Kontrola „kroje” wyłapała obie rzeczy, w tym grekę w ustaleniach rejestru, o której sam bym zapomniał.
-
-**Siedem nowych testów** (258 zamiast 251): oba języki niosą słowa autora z numerami stron 394, 397 i 398; oznaczenie nie twierdzi już tego, co druk prostuje — przy czym sama fraza wolno, żeby padła w zdaniu prostującym, i tylko tam pada; sprostowanie musi stać na stronie; para oznaczeń nie rozpadła się; ligatury są w repertuarze. Pierwsza wersja testu zakazywała frazy w całym dokumencie i upadała na własnym sprostowaniu — zakaz zawężono do oznaczenia, bo to tam fraza była twierdzeniem, a nie wzmianką.
-
-**Zostają otwarte A1 i A3**, w toku A5, A6, A8. To pierwsza pozycja agendy rozstrzygnięta nie przez stwierdzenie, że źródło milczy, lecz przez znalezienie w nim zdania wprost na temat.
-
-## 2026-10-11 — Cykl 62: zabytek osobno, model osobno — trzy wskazówki zamiast jednego pręta
-
-**Kwerenda zaczęła się od A1, a najważniejsze znalazła obok.** Szukając typu wskazówki zegara wilanowskiego, trafiliśmy na drugi tekst muzealny: Barbara Milewska-Waźbińska, *„Godzina za godziną niepojęcie chodzi”*, Pasaż Wiedzy, 2010. Opisuje on wszystkie trzy tarcze z osobna — i rozstrzyga dwie rzeczy, z których żadnej nie szukaliśmy.
-
-**Po pierwsze: podział na trzy rachuby zyskał źródło, którego nie miał.** Zdanie o trzech tarczach — godziny równe pośrodku, włoskie po lewej liczone od ostatniego zachodu, babilońskie po prawej liczone od wschodu — stało na stronie od początku **bez żadnego przypisu**, a dwa cytowane tam opracowania o tym nie mówią. Artykuł potwierdza je co do joty, z kierunkami liczenia włącznie. To był cichy dług: twierdzenie o zabytku bez podstawy, na stronie, której osią jest rozróżnienie między tym, co ze źródła, a tym, co nasze.
-
-**Po drugie: zegar nie ma pręta.** „W prawym kłos służący jednocześnie za wskazówkę środkowego zegara”; „Wskazówki dwóch bocznych zegarów trzymają putta”. Każda z trzech tarcz ma własną wskazówkę i każda jest elementem rzeźbiarskim. Tymczasem strona mówiła: „Jedno Słońce, **jeden pręt, jeden cień** — i trzy różne godziny, zależnie od tego, na którą siatkę ten cień padnie”. To opis naszego modelu, postawiony w akapicie opisującym zabytek, i w tej roli sprzeczny ze źródłem.
-
-**Rozstrzygnięcie kierownika projektu: granica między zabytkiem a modelem przebiega także między akapitami, nie tylko między oznaczeniami.** Akapit otwierający mówi teraz o zabytku i tylko o nim: trzy tarcze z odnośnikiem do opracowania, a po nich zdanie o wskazówkach będących częścią rzeźby. Zdanie o jednym pręcie i jednym cieniu przeniosło się do zastrzeżenia o modelu, które nazywa teraz **trzy uproszczenia naraz**: ścianę dokładnie południową, jeden pręt w miejsce trzech rzeźbionych wskazówek i rysunek bez stiuku. Oznaczenie „nasze: uproszczona geometria” wymienia te same trzy rzeczy, a oznaczenie „ze źródła” mówi wprost, że ze źródła pochodzi i sam zegar, i podział na rachuby.
-
-**A1 pozostaje otwarta, ale pytanie trzeba przeformułować.** „Pręt prostopadły czy biegunowy” nie ma dla tego obiektu sensu: wskazówki są trzy i żadna nie jest prętem. Pytanie brzmi teraz, czym geometrycznie jest każda z nich — punktem rzucającym cień czy krawędzią rzucającą linię — a dopiero potem jaka jest deklinacja ściany. Artykuł nie podaje ani jednego, ani drugiego i wpis w rejestrze źródeł mówi o tym wprost, bo wiedza o tym, czego źródło **nie** zawiera, oszczędza następnej kwerendzie drogi.
-
-**Przy okazji posunęły się A6 i A8.** Ten sam artykuł jest drugim, niezależnym od Widackiej świadectwem, że postać trzyma kłos, a nie kosę — i jedynym, które ją nazywa: to **Saturn**, nie Chronos. Artykuł Widackiej przypisuje z kolei zegar współpracy z Heweliuszem wprost, co lokalizuje przypisanie z A8 w konkretnym opracowaniu, choć samo opracowanie nie podaje tam przypisu. Obie rzeczy zapisano w ustaleniach, statusów nie ruszono.
-
-**Siedem nowych testów** (265 zamiast 258): opis zabytku wymienia kłos, Saturna i putta, a nie zawiera już zdania o jednym pręcie; zastrzeżenie nazywa trzy uproszczenia; akapit o trzech tarczach ma odnośnik do źródła; wpis w rejestrze istnieje, nie jest osadzany i mówi, czego źródło nie podaje. Testy dzielą dokument na część przed zastrzeżeniem i po nim, bo właśnie tamtędy przebiega granica, której pilnują.
-
-## 2026-10-11 — Cykl 63: serwis mówi, czyj jest
-
-**Rozstrzygnięcie: na razie to prywatny projekt badawczy, nie przedsięwzięcie instytucji.** Fundacja jest w planach, nie w rejestrze, i do czasu jej powstania serwis się nią nie zasłania. To ten sam zakaz, który obowiązuje przy twierdzeniach o przeszłości: nie powołujemy się na to, czego nie da się sprawdzić.
-
-**Dlaczego to w ogóle musi stać na stronie.** Rozróżnienie „ze źródła” i „nasze” jest osią całego serwisu, a drugi jego człon nie znaczy nic, dopóki czytelnik nie wie, kto jest tym „my”. Instytucja uwiarygodnia się szyldem i tego pytania nie dostaje. Projekt prywatny musi odpowiedzieć wprost — i powiedzieć, co ma zamiast recenzenta. Ma rejestry: każda decyzja merytoryczna z datą i uzasadnieniem, każde pytanie bez odpowiedzi pod własnym numerem w agendzie. Nowa sekcja „Kto za tym stoi” mówi dokładnie to, a nie buduje powagi, której nie ma.
-
-**Drugi akapit tej sekcji dotyczy cudzej pracy.** Serwis korzysta z opracowań Muzeum Pałacu Króla Jana III i innych instytucji — odsyła do nich i nie przejmuje materiałów, na które nie ma licencji. Zdanie stoi tam, bo czytelnik ma wiedzieć, na czyjej pracy to stoi, zanim zapyta o to ktoś inny. Kończy się zaproszeniem do sprostowań, bo rejestry są właśnie po to.
-
-**Stopka niesie jedno zdanie o autorze na każdej stronie**, nie tylko na głównej — ktokolwiek trafi w głąb serwisu z wyszukiwarki, zobaczy je bez cofania się.
-
-**Cztery nowe testy** (269 zamiast 265): obie wersje językowe nazywają charakter projektu i autora; informacja stoi także w stopce; i — osobno — **żadna ze stron nie powołuje się na fundację**. Ten ostatni test jest zakazem, nie wymogiem: ma upaść w dniu, w którym ktoś wpisze nieistniejący jeszcze podmiot, i zostanie zniesiony dopiero wtedy, gdy podmiot powstanie.
-
-**Co to zmienia w kolejności prac.** Nawiązanie współpracy z muzeum wymagało wcześniej rozstrzygnięcia, czyim głosem serwis przemawia — instytucja, która dostaje odnośnik, sprawdza najpierw, kto za tym stoi, a strona milczała na ten temat. Teraz nie milczy, więc pismo do muzeum przestaje być zablokowane.
-
-## 2026-10-11 — Cykl 64: zaproszenie dostaje adres
-
-**Rozstrzygnięcie kierownika projektu: `kontakt@adamandy.pl` w wersji polskiej, `office@adamandy.pl` w angielskiej.** Sekcja „Kto za tym stoi” kończyła się od wczoraj zaproszeniem do sprostowań i nie podawała, gdzie je wysłać. Serwis obiecuje ślad każdej poprawki, a zamykał do siebie drogę — zaproszenie bez adresu jest gestem, nie zaproszeniem.
-
-**Adres jest adresem w domenie, nie twierdzeniem o podmiocie.** `adamandy.pl` należy do kierownika projektu; skrzynka pocztowa w tej domenie nie powołuje się na fundację i nie mówi, że istnieje. Zakaz z poprzedniego cyklu obowiązuje nadal i test, który go pilnuje, przechodzi bez zmian — bo na stronie nie pojawiło się ani słowo o podmiocie, tylko ciąg znaków z kropką i małpą.
-
-**Oba adresy stoją w `src/_data/site.js`, nie w szablonach.** Regulamin i polityka prywatności (pozycja B-1) będą ich potrzebowały z mocy prawa, a dwa adresy wpisane ręcznie rozjeżdżają się po pierwszej zmianie — i to się nie rzuca w oczy, bo każda ze stron z osobna wygląda wtedy poprawnie. Zmiana w jednym miejscu, test pilnuje obu wersji i tego, że żaden szablon nie wpisuje adresu wprost.
-
-**Odnośnik jest zwykłym `mailto:`, bez zasłaniania adresu skryptem.** Zasłonięcie działa tylko przy włączonym skrypcie, a serwis ma bez skryptu zostawać czytelnym dokumentem — adres ukryty tą metodą zniknąłby dokładnie tym czytelnikom, którzy najczęściej czytają bez skryptu. Koszt jest znany i przyjęty: adres na stronie publicznej zbiera spam. Zysk jest ten, że zaproszenie do sprostowań prowadzi dokądś przy każdym sposobie czytania.
-
-**Pięć nowych testów** (274 zamiast 269): każda z dwóch stron podaje swój adres i ma go widocznego w treści, a nie tylko w atrybucie; adres stoi w danych serwisu i w żadnym szablonie; **żadna strona nie podaje adresu poza domeną `adamandy.pl`** i **żadna nie zaprasza do sprostowań bez podania adresu**. Dwa ostatnie to zakazy, nie wymogi, i oba sprawdzono na próbę: podstawienie obcego adresu — w odnośniku i osobno w samym akapicie, bez odnośnika — oraz usunięcie odnośnika przy zachowanym zaproszeniu psują je tak, jak mają psuć. Pierwszy z nich pilnuje rzeczy nieodwracalnej — adres prywatny wklejony tu przez pomyłkę zostaje w sieci i nie da się go odwołać wdrożeniem poprawki.
-
-**Czego ten cykl nie sprawdził i sprawdzić nie może.** Czy obie skrzynki odbierają pocztę. Środowisko robocze nie ma dostępu do sieci, więc jest to dokładnie ten sam rodzaj braku, co przy adresach encyklopedii w cyklu 57: wpisu, którego nikt nie sprawdził, nie wolno wdrażać. Sprawdzeniem jest wiadomość próbna wysłana przez człowieka pod oba adresy — przed wdrożeniem, nie po.
-
-## 2026-10-11 — Cykl 65: kontrola pyta, skąd to wiadomo
-
-**Sprostowanie do poprzedniego wpisu.** Cykl 64 zapowiadał wiadomość próbną pod oba adresy **przed** wdrożeniem. Dla `kontakt@adamandy.pl` tak było; dla `office@adamandy.pl` próba wypadła po wdrożeniu. Oba adresy odbierają, rzecz skończyła się dobrze, ale rejestr ma mówić, jak było, a nie jak było zaplanowane.
-
-**Powód tego cyklu: siedemnaście kontroli i żadna nie pytała o rzecz najprostszą.** Pilnowały oznaczeń, statusów, odsyłaczy, wagi stron, krojów pisma i polityki bezpieczeństwa. Żadna nie pytała, skąd wiadomo to, co strona mówi. W cyklu 62 okazało się, że zdanie o trzech rachubach zegara wilanowskiego stało na stronie od pierwszego dnia bez żadnej podstawy — i znaleziono je przypadkiem, szukając czegoś innego. Serwis, którego osią jest podział na to, co ze źródła, i to, co nasze, nie może zostawiać tej granicy przypadkowi.
-
-**Pierwszy pomysł odrzucono po zmierzeniu, nie po namyśle.** „Każdy akapit mówiący o zabytku ma mieć przypis" brzmi słusznie, dopóki się nie policzy: na dziesięciu stronach jest 76 akapitów, z czego 64 nie mają odnośnika do źródła, bo opierają się na przypisie z sąsiedniego zdania albo mówią o układzie strony, a nie o przeszłości. Kontrola zgłaszająca 64 usterki zostaje zignorowana po tygodniu i jest gorsza niż jej brak.
-
-**Kształt przyjęty: znamiona zamiast reguły.** Kontrola rozpoznaje ślady, które twierdzenie o przeszłości zwykle za sobą zostawia — datę roczną, numer strony w cudzej książce, cytat łaciński, nazwisko osoby z epoki lub badacza, odwołanie do rozprawy. Akapit z takim śladem, bez własnego przypisu i spoza bloku oznaczonego jako nasze dopowiedzenie, trafia na listę do przejrzenia. Zgłoszeń jest 27, nie 64.
-
-**Kluczem jest odcisk treści akapitu, nie jego numer.** Człowiek orzeka raz, na czym dany akapit stoi, i zapis trafia do `sprawdz/pokrycie-przejrzane.json`. Przeredagowany akapit traci akceptację i wraca do przejrzenia, bo przejrzano **tamto brzmienie**, a nie to miejsce w dokumencie. To jest ta część, która właściwie pracuje; reszta tylko liczy. Ten sam wzorzec co przy rejestrze sprawdzonych adresów, bo problem jest tej samej natury: maszyna nie rozstrzyga, człowiek rozstrzyga raz, wynik się zapisuje.
-
-**Osiemnasta kontrola jest ostrzeżeniem, nie błędem.** Rozpoznanie jest zgrubne z założenia, więc nie ma prawa zatrzymywać budowania — ma za to prawo nie dać o sobie zapomnieć, a wdrażać z nieprzejrzanym akapitem nie wolno. Rejestr jest dziś pusty, więc wdrożenie jest do czasu przeglądu zablokowane regułą tego projektu. Nic nie czeka na wdrożenie, więc nic to nie kosztuje.
-
-**Próg czułości sprawdzono na jedynym znanym przypadku, zamiast go założyć.** Akapit sprzed cyklu 62 odczytano z historii repozytorium: niósł rok „1684" i nie miał przypisu, więc zostałby zgłoszony. Gdyby się okazało, że nie niesie żadnego z rozpoznawanych śladów, trzeba by rozszerzyć kontrolę przed napisaniem jednej linijki. Jest to zapisane jako test, żeby czułość nie opadła później niepostrzeżenie.
-
-**Osiem nowych testów** (282 zamiast 274). Jeden z nich znalazł usterkę w samym liczeniu odcisku: zamiana znacznika na spację zostawiała odstęp przed kropką, więc pochylenie ostatniego słowa zdania unieważniałoby akceptację. Poprawiono normalizację, nie test. Dwa zachowania rejestru sprawdzono osobno na próbę: wpis ucisza akapit, a wpis o akapicie, którego już nie ma w tym brzmieniu, zostaje zgłoszony.
-
-## 2026-10-13 — Cykl 66: pozycja A9 — twarz, której nie znamy
-
-**Strona biografii nie pokazuje twarzy, bo żadnej nie znamy.** Zwykłe przeszukanie sieci nie znalazło portretu ani ryciny z podobizną Kochańskiego; hasła encyklopedyczne, biografie muzealne i dwa opracowania Bogdana Lisiaka obywają się bez wizerunku i żadne nie wspomina, by jakiś istniał. **To brak znaleziska, nie dowód nieistnienia** — i dopóki tego nie rozstrzygnięto, brak jest naszym brakiem, a nie faktem o przeszłości. Stąd nowa pozycja agendy **A9**, widoczna na stronie biografii.
-
-**Rozważano i odrzucono zastąpienie wizerunku anonimowym przedstawieniem zegarmistrza z epoki.** Oznaczenie „nasze” działa przy zdaniu, bo zdanie czyta się słowami i etykieta stoi obok. Przy twarzy nie działa: czytelnik nie zapamiętuje podpisu, zapamiętuje twarz, i po tygodniu cudza podobizna jest w jego głowie podobizną Kochańskiego. To ta sama cicha podmiana twierdzenia, przed którą broni się regulamin prac — tylko skuteczniejsza, bo obraz omija etykietę. Serwis, który prowadzi jawne rejestry niewiedzy, ma tu do dyspozycji obraz mocniejszy niż cudza twarz: brak, który nazywa sam siebie.
-
-**Reguła kwerendy: szukamy opublikowanej identyfikacji, nie podobieństwa.** Postać w stroju duchownego na scenie dworskiej z lat osiemdziesiątych XVII wieku pasuje do kilkunastu osób tego dworu naraz. Wskazanie jej jako Kochańskiego byłoby naszym domysłem postawionym w miejscu twierdzenia o przeszłości — i to w formie, której czytelnik nie sprawdza. Wynikiem kwerendy jest albo identyfikacja z podaniem, kto i na jakiej podstawie ją postawił, albo stwierdzenie, że nikt jej nie postawił.
-
-**Wynik przeczący jest wynikiem.** Jeżeli standardowe opracowanie o jezuitach w Polsce nie podaje wizerunku, a katalogi malarstwa wilanowskiego nie identyfikują żadnej postaci jako Kochańskiego, pozycja zamyka się jako nierozstrzygalna, z wykazem sprawdzonych miejsc — a pusta rama dostaje podpis stanowczy zamiast ostrożnego.
-
-**Przy okazji, rzecz osobna: twierdzenie o perpetuum mobile zyskało podstawę.** W przeglądzie z 11 października zapisano je jako akapit bez źródła i podejrzewano, że może być zlaniem alchemii z poszukiwaniem ruchu wiecznego. Drugie opracowanie tych samych autorów — Bogdan Lisiak, Monika Szabłowska-Zaremba, „Matematyk i konstruktor zegarów”, „Forum Akademickie” 2007 — mówi wprost, że w Cieplicach pracował nad perpetuum mobile. Twierdzenie jest do obronienia; brakuje mu przypisu, nie prawdziwości. Podejrzenie było przedwczesne i tak się je tutaj odnotowuje.
-
-**Druga nowa pozycja, A10: data śmierci.** Przy czytaniu tego samego artykułu wyszło, że oś czasu podaje 17 maja 1700, a artykuł 19 maja. Obie daty krążą po literaturze i żadna ze stron nie mówi, skąd ją bierze. Daty nie zmieniono — to twierdzenie o przeszłości i wymaga rozstrzygnięcia, nie poprawki redakcyjnej. Rozstrzyga zapis zgonu, nie opracowanie: nekrolog prowincji zakonnej albo metryka parafii w Cieplicach. Do tego czasu wiersz osi ma mówić o dwóch datach, tak jak wiersz o przybyciu na dwór.
-
-**Obie pozycje mają wspólną cechę, którą warto nazwać.** Ani jednej, ani drugiej nie znaleziono przez kontrolę ani przez plan — obie wyszły przy czytaniu opracowania szukanego w zupełnie innej sprawie. Kwerenda źródłowa zwraca najwięcej tam, gdzie się jej nie zamawiało, i to jest argument za czytaniem opracowań w całości, a nie wyłącznie pod zadane pytanie.
-
-## 2026-10-13 — Cykl 67: list z 1685 roku obala dwa nasze wnioski
-
-**Rozstrzygnięcie kierownika projektu: Amicus to Kochański, a zapis szyfrowy dotyczy magnetyzmu.** Oba wnioski stoją na jednym tekście, którego ta strona wcześniej nie czytała: liście Kochańskiego do redakcji „Acta Eruditorum” z 8 sierpnia 1685, ogłoszonym w części wrześniowej rocznika pod tytułem [*Novum genus Perpendiculi pro Horologiis Rotatis portatilibus*](https://archive.org/details/s1id13206510/page/428/mode/2up), strony 428–433. To ten sam skan rocznika, który serwis odsyłał dotąd na stronę 394 przy konstrukcji cyklometrycznej — tylko otwarty dalej.
-
-**Co strona twierdziła i dlaczego to było błędne.** Kwerenda w druku Schotta z 1664 roku ustaliła cztery rozbieżności z przekazem opracowań i wypisała je jako własne ustalenia. Dwie z nich upadły:
-
-- *„Nie dotyczy wahaczy magnetycznych"*. Tytuł Propositio XXXI kończy się słowami *vel aliter*, „albo inaczej", a anagram mówi, jak inaczej. Kochański podaje w liście klucz: rozmieścić dwadzieścia jeden punktów i wpisywać znaki co trzeci wolny, licząc od pierwszego. Zastosowany do liter wydrukowanych u Schotta daje **per magnetis tractionem** — przez przyciąganie magnesu. Rachunek powtórzono u siebie i zapisano jako test; kolejność miejsc wychodzi 3, 6, 9, 12, 15, 18, 21, 4, 8, 13, 17, 1, 7, 14, 20, 10, 19, 11, 5, 16, 2.
-- *„Utożsamienie Amicusa z Kochańskim pochodzi z opracowań, nie z druku"*. Pochodzi z druku: Kochański pisze o księdze IX *„qui totus a me in gratiam Auctoris id flagitantis conscriptus fuerat”* — że całą napisał on sam, dla autora, który go o to usilnie prosił. Jest to oświadczenie własne, nie świadectwo niezależne, i strona mówi o tym wprost. Ale to różnica między drukiem z epoki a późniejszym opracowaniem, czyli dokładnie ta, którą serwis stawiał odwrotnie.
-
-**Sekcja przestała być listą zarzutów wobec opracowań.** Nosi teraz tytuł mówiący, że dwa z czterech punktów rozstrzygnął sam autor — i że rozstrzygnął je przeciwko nam. Pomyłka została na stronie razem z naprawą, bo serwis, który prowadzi jawne rejestry, nie może wycierać własnych wniosków po cichu. Przekaz opracowań, który ta strona podważała, okazał się trafny.
-
-**A2 pozostaje zamknięta.** Pytanie pozycji dotyczyło tego, czy zapis szyfrowy jest w księdze IX i jaką ma postać — i na to odpowiedź się nie zmieniła. Zmieniły się dwa wnioski uboczne, zapisane w ustaleniach wraz z datą i podstawą.
-
-**Osiem nowych testów** (292 zamiast 284). Cztery odtwarzają klucz: długość ciągu, wynik `PER MAGNETIS TRACTIONEM`, kolejność dwudziestu jeden miejsc i obecność słowa `MAGNETIS` w odczycie. To testy wartości historycznej — gdy zaczną nie przechodzić, znaczy to, że zmienił się odczyt druku albo rozumienie klucza, a nie że popsuł się kod. Cztery kolejne są zaporami: obie wersje językowe mają powoływać się na list z 1685 i nie mogą wrócić do żadnego z dwóch obalonych zdań. Jeden test istniejący przestawiono na nowe brzmienie nagłówka, zamiast go obchodzić.
-
-**Nowy wpis w rejestrze źródeł.** *Novum genus Perpendiculi*, strony 428–433, z odczytem warstwy tekstowej skanu i bez kolacji obrazów — i tak to zapisano. Wpis odnotowuje też, że ten sam tekst datuje pomysł regulatora magnetycznego na 1659 rok, a sprężynę osobno na około 1672. To jest podstawa do poprawki wiersza osi czasu w biografii i do zamknięcia A3, które czeka na osobne rozstrzygnięcie.
-
-## 2026-10-13 — Cykl 68: rok 1659 wraca na swoje miejsce
-
-**Rozstrzygnięcie kierownika projektu: wiersz „1659" na osi czasu i zdanie o pierwszeństwie na stronie rejsu były błędne i zostały zastąpione.** Podstawą jest relacja samego Kochańskiego, przeczytana u nas: *Novum genus Perpendiculi pro Horologiis Rotatis portatilibus*, „Acta Eruditorum" 1685, s. 428–433, z listu do redakcji datowanego 8 sierpnia 1685.
-
-**Rok 1659 dotyczy wahadła magnetycznego, nie sprężyny.** W druku stoi: *„NOvum appello Perpendiculum istud Magneticum… tametsi illud a me fuerit excogitatum Moguntiae anno Sal. 1659"* — nowym nazywam to wahadło magnetyczne, choć obmyśliłem je w Moguncji w roku 1659. Sprężyna jest w tym samym tekście datowana osobno: *„Consimilis quoque casus me circa annum 1672 deduxerat ad utilitatem elateris"*. Wiersz „ok. 1672" był więc trafny od początku; błędny był wyłącznie wiersz „1659".
-
-**Twierdzenia o pierwszeństwie nie da się utrzymać, bo autor sam się go wyrzeka.** Strona rejsu głosiła, że propozycja padła „szesnaście lat przed balansem ze spiralą Huygensa". Tymczasem w tym samym akapicie, w którym opisuje obie obserwacje, Kochański pisze: *„Quae non idcirco percenseo, ut horum inventorum laudem in me transferre velim"* — przytaczam to nie po to, bym chwałę tych wynalazków przeniósł na siebie. Zdanie o szesnastu latach usunięto i zastąpiono tym cytatem. Serwis przypisywał postaci zasługę, której ona sama się zrzekła, i to jest najgorszy rodzaj ubrązowienia: taki, który obraca się przeciw samemu opisywanemu.
-
-**Dwie poprawki drobniejsze w tym samym wierszu osi.** Wykonanie autor datuje na 1667 rok we Florencji i pisze *„spectandum exhibui"* — wystawił do oglądania, a nie ofiarował. Odbiorcą jest Ferdynand II, wielki książę Toskanii, a nie „Ferdynand Medyceusz" bez liczby.
-
-**Czego świadomie nie wzięto.** Ten sam list zawiera zdanie, że autor dostrzegł przydatność zwykłego wahadła *„antequam quidquam inaudivissem, illud a Cl. Hugenio ad idem applicatum fuisse"* — zanim cokolwiek usłyszał o zastosowaniu go przez Huygensa. Jest to twierdzenie o kolejności dowiedzenia się, nie o pierwszeństwie wynalazku, i dotyczy wahadła, nie sprężyny. Pominięto je świadomie: akapit, który w jednym miejscu wykreśla jedno pierwszeństwo i podaje drugie, zostawia czytelnika z mętlikiem.
-
-**Osiem nowych testów** (300 zamiast 292), z czego sześć to zapory. Wiersz „1659" musi mówić o wahadle magnetycznym i nie może wymieniać sprężyny; obie strony rejsu mają przytaczać wyrzeczenie się zasługi; żadna z czterech stron nie może wrócić do „szesnastu lat przed". Dwie zapory sprawdzono na próbę — podstawienie sprężyny do wiersza 1659 i wstawienie zdania o pierwszeństwie psują je tak, jak mają psuć.
-
-**A3 pozostaje otwarta do decyzji kierownika projektu.** Odpowiedź na pytanie pozycji — czego dotyczyła propozycja z 1659 roku — jest w ustaleniach wraz z cytatami i granicą odczytu: przeczytano warstwę tekstową skanu, bez kolacji obrazów stron. Dla zdania ciągłego to wystarcza, ale status zamyka kierownik projektu, nie kontrola.
-
-**Granica, która zostaje.** Pozycja GA2 bramki — „żadne twierdzenie o pierwszeństwie bez zastrzeżenia" — była naruszona od pierwszego dnia i nie zauważyła tego żadna kontrola. Znalazł to dopiero przegląd pokrycia źródłami z cyklu 65, i to nie wprost: kontrola zgłosiła akapit bez przypisu, a dopiero czytanie źródła pokazało, że rzecz jest gorsza niż brak przypisu.
-
-## 2026-10-13 — Cykl 69: siedemnaście akapitów przejrzanych, osiem zostaje
-
-**Rozstrzygnięcie kierownika projektu: siedemnaście z dwudziestu pięciu zgłoszeń kontroli pokrycia źródłami zamknięto wpisem do rejestru.** Dzielą się na dwie grupy i żadna z nich nie wymagała kwerendy — wymagała tylko tego, żeby ktoś popatrzył i orzekł.
-
-**Grupa pierwsza, siedem zgłoszeń: zdania o serwisie, nie o przeszłości.** „Biografia jest tu warstwą poboczną", „Nie są to ilustracje do tekstu", „Tarcza poniżej jest narzędziem, nie pokazem". Złapały się na nazwisku albo na roczniku stojącym w zdaniu o układzie strony lub o obsłudze przyrządu. Kontrola jest zgrubna z założenia i takie trafienia są wliczone w jej cenę.
-
-**Grupa druga, dziesięć zgłoszeń: opierają się na źródle wskazanym wyżej na tej samej stronie.** Trzy akapity cyrkla i trzy kompasu cytujące strony 394 i 397 — na „acta-1685". „Richer podaje liczbę" w obu wersjach — na „richer-1729". Akapit o drugim zapisie szyfrowym z księgi VIII — na „technica-curiosa".
-
-**Przy tym ostatnim maszyna podpowiedziała źle i warto to zapisać.** Automat wskazywał jako najbliższy przypis powyżej „acta-1685-perpendiculum", bo wpis ten dołożono dzień wcześniej. Podstawą akapitu jest jednak druk Schotta, nie list Kochańskiego. Sąsiedztwo nie jest podstawą i rejestr mówi o tym wprost przy obu wersjach językowych.
-
-**Nowy test broni rejestru przed uciszeniem.** Każdy wpis musi podawać, na czym akapit stoi, i kto to orzekł — a powód krótszy niż dwadzieścia znaków test odrzuca. Bez tego rejestr dałoby się wyciszyć samym wklejeniem odcisków, co byłoby obejściem kontroli zamiast jej spełnienia. Sprawdzono na próbę: powód „bo tak" psuje test.
-
-**Zostaje osiem zgłoszeń, czyli cztery twierdzenia w dwóch wersjach językowych.** Każde wymaga osobnej decyzji, bo każde jest innego rodzaju:
-
-1. Akapit o ostatnich latach łączy trzy twierdzenia: poszukiwania perpetuum mobile, ślepą uliczkę zegarka z wahaczem magnetycznym i to, że zegar morski nigdy nie powstał. Pierwsze ma wskazaną podstawę. Drugie prawdopodobnie też, w druku z 1687 roku, którego nie mamy w rejestrze. Trzecie jest twierdzeniem przeczącym.
-2. „Przez czterdzieści lat wracał do jednego pytania" — teza serwisu podana jako fakt; rzecz do oznaczenia, nie do uźródłowienia.
-3. „Na kompensację trzeba było czekać do Harrisona" — żadne z naszych źródeł o Harrisonie nie mówi.
-4. „Szyfr miał zabezpieczyć pierwszeństwo do chwili, w której autor zechce je ujawnić" — przypisanie intencji, znowu w sprawie pierwszeństwa.
-
-**Przy liczeniu tej grupy popełniono pomyłkę wartą odnotowania.** Wieczorem zapisano, że w grupie zostają dwa twierdzenia. Zostały cztery: akapit o celu szyfru przeoczono, a akapit o ostatnich latach policzono jako jedno twierdzenie, choć niesie trzy. Pomyłka wzięła się z liczenia z pamięci zamiast z odczytania akapitów w całości — ta sama przyczyna, dla której w ogóle powstała ta kontrola.
-
-## 2026-10-13 — Cykl 70: teza przestaje udawać fakt, domysł ustępuje czynności
-
-**Rozstrzygnięcie kierownika projektu: dwa z czterech pozostałych twierdzeń zamknięto, każde inaczej.** Oba były bez podstawy, ale z różnych powodów i leczy się je różnie.
-
-**Teza serwisu nazwana jako nasza.** Strona główna otwierała się zdaniem „Adam Adamandy Kochański przez czterdzieści lat wracał do jednego pytania…". Arytmetyka się broni — od Moguncji po Cieplice jest czterdzieści kilka lat — ale „wracał do jednego pytania" to nasze odczytanie jego pracy, nie jego słowa ani cudze ustalenie. Zdanie brzmi teraz: **„Ten serwis czyta pracę Adama Adamandego Kochańskiego jako czterdzieści lat wracania do jednego pytania"**. Nie traci siły, a przestaje udawać cudzą własność. To ta sama operacja, którą serwis wykonuje przy każdym przyrządzie oznaczeniem „nasze" — tyle że wpisana w zdanie, bo akapit wprowadzający nie ma miejsca na znacznik.
-
-**Domysł o intencji zastąpiony czynnością z datą.** Strona szyfru twierdziła: „Dla Kochańskiego i jego korespondentów szyfr miał nie ukryć wynalazku na zawsze, tylko zabezpieczyć pierwszeństwo do chwili, w której autor zechce je ujawnić". Przypisywaliśmy mu intencję, której nikt nie poświadcza. Tymczasem wiadomo coś lepszego i od wczoraj mamy na to źródło: **klucz do własnego zapisu ujawnił sam, dwadzieścia jeden lat po druku Schotta, w liście z 1685 roku**. Zdanie podaje teraz tę czynność z przypisem, a wniosek o tym, jak długo taki sposób zabezpieczania mógł wystarczać, czytelnik wyciąga sam.
-
-**Różnica między tymi dwiema naprawami jest warta zapamiętania.** Pierwszego twierdzenia nie dało się uźródłowić, bo jest nasze — i wtedy jedyną uczciwą drogą jest powiedzieć, że jest nasze. Drugie dało się zastąpić faktem, i wtedy oznaczanie domysłu byłoby gorsze niż jego usunięcie: po co pisać „sądzimy, że", skoro można napisać, co się wydarzyło i kiedy.
-
-**Akapity szyfru wypadły z listy kontroli całkiem**, bo dostały własny przypis. Akapity wprowadzające zostały w niej, z nowym odciskiem i wpisem mówiącym, że teza jest nazwana w samym zdaniu. Rejestr przejrzanych ma dziewiętnaście wpisów, zgłoszeń zostaje **cztery**: Harrison i akapit o ostatnich latach, w dwóch wersjach językowych.
-
-**Cztery nowe testy** (305 zamiast 301), wszystkie zapory. Akapit wprowadzający musi mówić „ten serwis czyta"; strona szyfru nie może wrócić do domysłu o intencji i musi podawać fakt, który go zastąpił.
-
-## 2026-10-13 — Cykl 71: ostatnie dwa twierdzenia, bramka otwarta
-
-**Rozstrzygnięcie kierownika projektu: oba pozostałe twierdzenia zamknięte, kontrola pokrycia źródłami schodzi do zera.**
-
-**Zamiast oceny — to, co autor napisał sam.** Akapit „Czego ta oś nie mówi" twierdził, że zegarek z wahaczem magnetycznym był ślepą uliczką. To była nasza ocena bez podstawy. Tymczasem Kochański **wylicza wady swojego wahadła magnetycznego sam, w tym samym artykule, w którym je ogłasza** — na stronie 431 rocznika 1685. Blaszka stalowa zakrywająca magnes przyspiesza albo opóźnia chód. Byle większy kawałek żelaza przy zegarku — *„lamina, gladius, claves"* — odciąga siłę magnesu i zegar zwalnia; autor nazywa to wprost *alterum incommodum*. I nie wątpi, że samo położenie magnesu względem biegunów ma znaczenie, bo *„telluris, tanquam grandis magnetis"* — Ziemia jest wielkim magnesem. Akapit podaje teraz to, z przypisem, zamiast wyroku.
-
-**Twierdzenie przeczące przeniesione do stanu naszej wiedzy.** „Zegar morski nigdy nie powstał" brzmi teraz: *zegara morskiego jego konstrukcji nie znamy*. Mówi czytelnikowi to samo, a nie udaje, że przeszukaliśmy świat.
-
-**Perpetuum mobile dostało przypis.** Nowy wpis w rejestrze źródeł: Bogdan Lisiak i Monika Szabłowska-Zaremba, „Matematyk i konstruktor zegarów", „Forum Akademickie" 2007. Opracowanie, nie źródło pierwotne, i tak jest opisane — podaje wprost, że po wyjeździe do Cieplic w 1695 roku Kochański pracował nad perpetuum mobile.
-
-**Harrison wycięty.** Zdanie „Na kompensację trzeba było czekać do Harrisona, dziewięćdziesiąt lat po propozycji Kochańskiego" niosło liczbę, której żadne nasze źródło nie podpiera, i dotyczyło osoby, której serwis poza tym nie opisuje. Dziewięćdziesiąt lat od czego — od pomysłu z 1659 czy od spostrzeżenia z 1672? Przy tej nieokreśloności liczba nic nie ważyła. Pierwsza część zdania została, bo jest prawdziwa i **pokazuje ją sam przyrząd**.
-
-**Przy okazji znaleziono lukę w kontroli i to jest ważniejsze od samej poprawki.** Harrison przetrwał wycięcie — w dymku przy przełączniku kompensacji, w obu wersjach językowych. Kontrola `pokrycieZrodlami` czyta akapity w szablonach stron i **nie ogląda napisów interfejsu**: dymków, etykiet, równoważników tekstowych. Twierdzenie o przeszłości schowane w `title` przechodzi przez nią bez śladu. Napis poprawiono — mówi teraz, że kompensacja jest naszym dopowiedzeniem do modelu, bo zegar z epoki takiego układu nie miał — ale **sama luka zostaje otwarta i warto ją zamknąć osobnym cyklem**.
-
-**Potwierdziło się zastrzeżenie o paginacji.** Wpis rejestru źródeł dla relacji z 1685 ostrzega, że egzemplarz ma błąd paginacji i otwarcie odnośnika trzeba sprawdzać wzrokowo. Nagłówek strony 431 odczytuje się w warstwie tekstowej jako „451". Zastrzeżenie nie było formalnością.
-
-**Sześć nowych testów** (311 zamiast 305), wszystkie zapory: oba życiorysy mają cytować wyliczenie wad za autorem i nie mogą wrócić do oceny ani do twierdzenia przeczącego, a na stronach rejsu nazwisko Harrisona nie może pojawić się nigdzie — łącznie z napisami interfejsu, bo właśnie tam przetrwało.
-
-**Kontrola pokrycia źródłami zgłasza zero akapitów. Wdrożenie jest odblokowane po raz pierwszy od cyklu 64.**
-
-## 2026-10-13 — Cykl 72: kontrola zagląda tam, gdzie przeżył Harrison
-
-**Kontrola pokrycia źródłami czyta teraz także napisy interfejsu** — dymki i tytuły w szablonach, równoważniki tekstowe oraz napisy wspólne z pliku danych. Powód jest konkretny: w cyklu 71 wycięto ze strony rejsu zdanie o Harrisonie, a ono przeżyło wycięcie w atrybucie `title` przy przełączniku kompensacji, w obu wersjach językowych. Twierdzenie o przeszłości nie staje się mniej twierdzeniem przez to, że siedzi w dymku.
-
-**Przy pisaniu testu wyszło, że luka była głębsza, niż ją wczoraj opisano.** Wpis cyklu 71 mówi, że kontrola nie oglądała napisów. To prawda, ale nie cała prawda: **tego dymka nie złapałaby nawet patrząc**. Zdanie „na kompensację trzeba było czekać do Harrisona, dziewięćdziesiąt lat później" nie zawiera ani roku zapisanego cyfrą, ani żadnego nazwiska z naszej listy — bo lista nazwisk jest zamknięta i obejmuje osoby, o których już wiemy. **Twierdzenie o kimś nowym przechodziło przez tę kontrolę bez śladu.**
-
-**Stąd nowe znamię: odstęp czasu zapisany słownie.** „Dziewięćdziesiąt lat", „szesnaście lat", „ninety years" — twierdzenie o odstępie między zdarzeniami jest twierdzeniem o przeszłości niezależnie od tego, czy liczba stoi cyfrą, czy słowem. Znamię nie dołożyło ani jednego zgłoszenia do bieżącej treści, bo zdania, dla którego powstało, już nie ma. Jest zaporą na przyszłość, nie zaległością.
-
-**Czego to nie naprawia i trzeba powiedzieć wprost.** Zamknięta lista nazwisk nadal jest zamknięta. Jeżeli ktoś wpisze do serwisu twierdzenie o osobie spoza niej i nie poda przy tym ani roku, ani odstępu, ani cytatu łacińskiego — kontrola to przepuści. Rozpoznawanie dowolnych nazwisk dałoby się zrobić, ale kosztem fałszywych trafień przy każdej nazwie miejscowości i każdym tytule. Granica zostaje opisana, nie zamaskowana.
-
-**Wydobywanie napisów wydzielono do osobnych funkcji**, żeby dało się je sprawdzić testem na przykładzie, a nie tylko na bieżącej treści serwisu. Trzy nowe testy (314 zamiast 311): dymek z twierdzeniem ma być wydobyty i zgłoszony; napis wspólny ma być wydobyty razem ze swoją nazwą, bo bez niej zgłoszenie jest nieczytelne; zwykła instrukcja obsługi ma nie być zgłaszana. Pierwszy z nich odtwarza dokładnie ten dymek, który przeżył wycięcie.
-
-**Jedenaście zgłoszeń czeka na przegląd** — sześć różnych napisów w dwóch wersjach językowych, wszystkie w pliku danych. Dopóki nie zostaną przejrzane, wdrożenie jest zablokowane. Nic nie czeka w kolejce, bo cykle 65–71 wdrożono przed chwilą.
-
-## 2026-10-13 — Cykl 73: jedenaście napisów przejrzanych, kontrola znów na zerze
-
-**Rozstrzygnięcie kierownika projektu: dziewięć napisów zamknięto wpisem do rejestru, jeden poprawiono.** Były to zgłoszenia kontroli rozszerzonej w poprzednim cyklu na napisy interfejsu — sześć różnych tekstów w dwóch wersjach językowych.
-
-**Opisy rejsu Richera** opierają się na „richer-1729", przypisanym na stronie, na której stoją. **Etykieta przycisku „Wczytaj zapis z 1664"** wskazuje druk, do którego moduł się odnosi; sam zapis na tarczy jest rekonstrukcją oznaczoną jako nasza. **Zdanie o zegarze urzędowym** samo mówi, że jest naszym punktem odniesienia, więc nie udaje twierdzenia o przeszłości. **Opis serwisu** w wersji angielskiej odsyła do czterech przyrządów, z których każdy ma własne oznaczenia i źródła.
-
-**Jeden z tych napisów wart jest osobnej wzmianki.** Dymek przy przycisku mówi: „Wstawia zapis odtwarzający ten, który Kochański ukrył w księdze IX z 1664 roku". To prawdziwe twierdzenie — ale **do wczoraj stało bez żadnej podstawy**, przez rok, w miejscu, którego żadna kontrola nie oglądała. Podstawę ma od cyklu 67: Kochański pisze w liście z 1685 roku, że całą księgę IX napisał sam, a wahadło magnetyczne było tam *indicatum sub facili steganographia*. Rejestr odsyła teraz do obu źródeł.
-
-**Jedno zdanie ucięto zamiast wpisywać.** Opis rozbieżności czasu kończył się słowami: „godzina czasu letniego — wynalazek XX-wieczny, którego Kochański nie znał". Reszta napisu to rachunek, który moduł wykonuje: równanie czasu, długość geograficzna Wilanowa, przesunięcie strefowe. Ten człon był twierdzeniem o przeszłości bez źródła i **wpisanie go do rejestru z powodem „wiadomo powszechnie" otworzyłoby furtkę, przez którą przeszłoby wszystko**. Był ozdobnikiem; moduł działa bez niego, a czytelnik i tak wie swoje, skoro zdanie wyżej mówi, że zegar urzędowy jest naszym punktem odniesienia. Zapora w testach pilnuje, żeby nie wrócił.
-
-**Osiemnaście kontroli bez zastrzeżeń, 315 testów, rejestr przejrzanych ma 28 wpisów.** Wdrożenie odblokowane.
-
-## 2026-10-13 — Cykl 74: regulamin i polityka prywatności
-
-**Pozycja B-1 wykonana.** Cztery nowe strony — `/pl/regulamin/`, `/pl/prywatnosc/`, `/en/terms/`, `/en/privacy/` — wpięte w stopkę w obu wersjach językowych. Przy okazji stopka angielska dostała odnośniki do źródeł i rejestru zmian, których dotąd nie miała; miała je tylko polska.
-
-**Polityka prywatności mogła powiedzieć rzecz, której mało kto może powiedzieć uczciwie, i sprawdzono to przed napisaniem.** Serwis nie ustawia ciasteczek i nie zapisuje niczego w pamięci przeglądarki — przeszukanie kodu nie znalazło ani jednego odwołania do `localStorage`, `sessionStorage` ani `document.cookie`. Nie ma analityki, kont ani formularzy.
-
-**Ważniejsze: wczytanie strony nie powoduje żadnego połączenia z serwerem trzecim.** Sprawdzono to w zbudowanych stronach: nie ma w nich ani jednej ramki wstawionej na stałe. Ramka ze skanem powstaje dopiero w obsłudze kliknięcia i znika przy zamknięciu okna. Dopóki czytelnik nie kliknie w skan, archiwum nie wie o jego obecności. Polityka bezpieczeństwa treści wymusza to po stronie przeglądarki, bo dopuszcza ramki wyłącznie z jednego adresu. Gdyby tego nie sprawdzić, naturalne byłoby napisanie „serwis nie zbiera danych" i przemilczenie osadzeń — a osadzenie jest połączeniem i czytelnik ma prawo wiedzieć, kiedy ono następuje.
-
-**Rozstrzygnięcie kierownika projektu dotyczące korespondencji: nadawca poprawki nie trafia do rejestru z nazwiska, chyba że sam o to poprosi.** Rejestry tego serwisu są jawne, więc rzeczowe zgłoszenie trafia do rejestru decyzji albo do agendy — ale zapisuje się w nich ustalenie i jego podstawę, nie nadawcę. Kto pisze do nieznajomego z uwagą, nie spodziewa się trafić pod nazwiskiem do publicznego dokumentu. Serwis, który prowadzi jawne rejestry, nie może robić tego cudzym kosztem — i byłoby to tym bardziej rażące, że ta sama strona chwali się polityką prywatności akapit wyżej. Podziękowanie z nazwiska zawsze można dodać później, za zgodą; odwrotnie się nie da.
-
-**Regulamin mówi, czego serwis o sobie nie obiecuje, i mówi to mocniej niż zwykła klauzula.** Nie obiecuje, że jest wolny od błędów — przeciwnie, zakłada, że błędy w nim są, i wskazuje rejestry jako dowód, że się je naprawia. Przywołuje wprost przypadek, w którym twierdzenie stało na stronie miesiącami, zanim ktoś sięgnął do druku i okazało się nietrafne, bo to jest prawda o tym serwisie, a nie hipoteza.
-
-**Skany należą do instytucji, nie do serwisu**, i regulamin kieruje do nich po zgodę. Osadzanie przyrządów na cudzych stronach jest dozwolone pod jednym warunkiem: osadzenie nie może usuwać oznaczeń „ze źródła" i „nasze". Bez nich przyrząd twierdzi więcej, niż wolno mu twierdzić.
-
-**Dwa akapity trafiły do rejestru przejrzanych** — zdanie opisujące, czym serwis jest, w obu wersjach. Nazwisko Kochańskiego pada w nim jako temat strony, nie jako twierdzenie o przeszłości.
-
-**Osiem nowych testów** (323 zamiast 315). Polityka ma wymieniać ciasteczka, pamięć przeglądarki i połączenie z archiwum; ma zawierać obietnicę nieujawniania nadawcy — ta akurat jest zaporą wokół decyzji, a nie wokół sformułowania. Regulamin ma mówić, czyje są skany i że serwis nie obiecuje bezbłędności. Obie strony mają być wpięte w stopkę.
-
-**Zastrzeżenie, które należy się czytelnikowi tego rejestru:** teksty obu stron opisują stan faktyczny serwisu i zostały napisane po sprawdzeniu go w kodzie, a nie na podstawie wzorca. Nie są opinią prawną i nie zastępują jej tam, gdzie byłaby potrzebna.
-
-## 2026-10-13 — Cykl 75: A3 zamknięta, licznik zrównany z rejestrem
-
-**Rozstrzygnięcie kierownika projektu: pozycja A3 zamknięta.** Pytanie brzmiało, czy propozycja z 1659 roku dotyczyła sprężyny spiralnej regulującej balans, czy innego rozwiązania. Odpowiedź dała relacja samego autora — *Novum genus Perpendiculi*, „Acta Eruditorum" 1685, s. 428–433, z listu do redakcji z 8 sierpnia 1685. Rok 1659 dotyczy pomysłu wahadła magnetycznego obmyślonego w Moguncji; sprężyna jest w tym samym tekście datowana osobno, na około 1672; twierdzenia o pierwszeństwie wobec Huygensa nie da się utrzymać, bo autor sam się go wyrzeka. Strony poprawiono w cyklu 68, status zamknięto dziś.
-
-**Granica odczytu zapisana razem z rozstrzygnięciem:** przeczytano warstwę tekstową skanu rocznika, bez kolacji obrazów stron. Dla zdania ciągłego to wystarcza; gdyby chodziło o tabelę albo rysunek, nie wystarczyłoby.
-
-**Licznik cykli zrównany z rejestrem i dołożona kontrola, która tego pilnuje.** Plik `pdca/stan.json` stał na 53, a rejestr decyzji opisywał cykle do 74. Rozjazd trwał **dwadzieścia jeden cykli** i nie zauważyła go żadna z osiemnastu kontroli, bo żadna nie porównywała tych dwóch liczb. Wyszedł przy okazji czytania pliku stanu w zupełnie innej sprawie — tak samo jak większość znalezisk tego dnia.
-
-Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatnim numerem cyklu w rejestrze i zgłasza **błąd**, nie ostrzeżenie: to liczba deterministyczna, bez miejsca na ludzki osąd. Numer cyklu pada w komunikatach commitów i w publicznym rejestrze, więc rozjechanie się tych dwóch zapisów nie jest drobiazgiem porządkowym — znaczy, że ślad pracy i jej opis mówią co innego.
-
-**Czego świadomie nie zrobiono: nie dopisano raportów wstecz.** Raport cyklu zawiera wynik kontroli i bramki z chwili uruchomienia. Napisany po fakcie byłby rekonstrukcją podaną jako zapis — dokładnie tym zabiegiem, przed którym broni się reszta tego projektu. Zamiast tego w `pdca/cykle/` stoi notatka mówiąca wprost, że cykli 54–74 nie raportowano, dlaczego liczby się rozeszły i gdzie szukać ich opisu. **Brak jest brakiem i tak został opisany.**
-
-**Przy okazji odnotowano, że pozycja G-2 ma odpowiedź.** Gospodarzem pobytu Kochańskiego w Cieplicach był hrabia Clary-Aldringen, a założenie, że opiekowała się nim osobna hrabina, zostało wycofane. Serwis nigdzie o hrabinie nie mówi, więc nie ma czego poprawiać — była to pozycja kwerendy, nie twierdzenie na stronie.
-
-**Dwa nowe testy** (325 zamiast 323): kontrola numeracji ma wykrywać rozjazd i ma przepuszczać zgodność.
-
-## 2026-12-03 — Cykl 76: wdrożenie z repozytorium
-
-**Serwis wdraża się z repozytorium, nie z komputera.** Dotąd każdą wersję publikowano poleceniem wydanym ręcznie na jednej maszynie, po przeklejeniu wyników kontroli. Od tego cyklu wdrożenie prowadzi automat w GitHub Actions: startuje po zielonym przebiegu kontroli na gałęzi `main` i publikuje **dokładnie ten commit, który je przeszedł** — nie stan czyjegoś katalogu roboczego.
-
-**Wdrożenie kończy się sprawdzeniem, które potrafi zawieść.** Paczka wdrożeniowa dostaje plik `/wersja.txt` z identyfikatorem commita, a automat po publikacji pyta domenę, co serwuje. Inny identyfikator albo jego brak to błąd, nie sukces. Sama odpowiedź 200 niczego nie dowodzi: serwis odpowiadał 200 także wtedy, gdy stała na nim poprzednia wersja.
-
-**Sekret Cloudflare zna tylko krok wdrożenia.** Przebieg kontroli, uruchamiany przy każdym wypchnięciu, nie dostaje go wcale.
-
-**Przy okazji naprawiono audyt dostępności, który kończył się błędem nie z winy stron.** Przeglądarka używana przez `pa11y-ci` nie uruchamiała się na maszynie GitHuba (piaskownica jądra), więc przebieg `build` był czerwony we wszystkich 71 przebiegach od 8 października 2026, choć strony przechodziły audyt. Nikt tego nie zauważył, bo wdrożenie nie zależało od tego przebiegu. Konfiguracja audytu przeniesiona do `.pa11yci.json`; pięć stron, zero błędów. Bez tej naprawy automat nie wdrożyłby niczego — i słusznie, bo czerwony przebieg ma blokować.
-
-**Ręczne `npm run deploy` zostaje jako droga awaryjna**, opisana w README.
-
-## 2026-12-03 — Cykl 77: strona „Metoda” i filtr rejestru
-
-**Rozstrzygnięcie kierownika projektu z 3 grudnia 2026: rejestr decyzji dzieli się na dwie warstwy, a żaden wpis nie znika.** Pierwsza to nowa strona [Metoda](/pl/metoda/): pięć reguł, według których serwis rozstrzyga twierdzenia, i pięć przypadków, w których te reguły zadziałały — pierwszeństwo wobec Huygensa, wnioski strony szyfru, cel warsztatowy konstrukcji cyklometrycznej, liczba w dymku i ocena wahadła magnetycznego. Każdy przypadek stoi na tym samym przypisie, na którym stoi poprawka w przyrządzie. Druga warstwa to ten rejestr, w całości.
-
-**Powód: dowód metody tonął w kronice warsztatu.** Rejestr urósł do ponad dwudziestu czterech tysięcy słów i był najdłuższym tekstem serwisu, dłuższym niż wszystkie przyrządy razem. Większość wpisów opisuje wygląd i kod — kroje, miganie, bębenki — a czytelnik szukający, jak serwis obchodzi się z twierdzeniami, musiał przez nie przejść.
-
-**Filtr „tylko merytoryczne”.** Nad rejestrem stoi przełącznik, który zostawia wpisy zmieniające twierdzenie, źródło albo regułę redakcyjną — 33 z 79, licząc ten. Lista tych wpisów stoi w treści strony, nie w kodzie, żeby klasyfikacja była jawna. Bez skryptu przełącznik się nie pokazuje i strona wyświetla całość.
-
-**Dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych.** Kontrola pokrycia źródłami zgłasza je, bo niosą nazwisko, odstęp czasu i odwołanie do tekstu. Oba opisują historię serwisu, nie przeszłość, ale to orzeka kierownik projektu, nie automat.
-
-**Siedem nowych testów** (332 zamiast 325): Metoda prowadzi do rejestru, jej przykłady mają przypisy, przy wzmiance o pierwszeństwie stoi wyrzeczenie się go przez autora, stopka prowadzi do Metody, a lista filtru wskazuje wyłącznie cykle obecne w rejestrze.
-
-## 2026-12-03 — Cykl 78: ścieżka „W dziesięć minut”
-
-**Rozstrzygnięcie kierownika projektu z 3 grudnia 2026: serwis ma trzy wejścia — dla czytelnika, który jest tu pierwszy raz, dla nauczyciela i dla badacza.** Ten cykl buduje pierwsze z nich. Strona [W dziesięć minut](/pl/w-10-minut/) prowadzi przez cztery przyrządy, po jednym zadaniu w każdym, a strona główna kieruje do niej zaraz pod pierwszym akapitem.
-
-**Powód: nowy czytelnik dostawał cztery pulpity bez opowieści, która je łączy.** Biografia jest celowo poboczna, a przyrządy są osobnymi narzędziami. Ścieżka niczego nie zastępuje: mówi, od czego zacząć i co zrobić w każdym przyrządzie.
-
-**Każde zadanie kończy się zdaniem, co w przyrządzie jest nasze.** Rachunek błędu w metrach, uproszczona trasa rejsu, szyfr przesuwający zamiast anagramu, ściana dokładnie południowa. Twierdzenia o przeszłości stoją na tych samych przypisach co w przyrządach; ścieżka nie wnosi żadnego nowego.
-
-**Trzy nowe testy** (335 zamiast 332): ścieżka prowadzi do czterech przyrządów, każde zadanie nazywa to, co nasze, a strona główna prowadzi do ścieżki. Drugi test zadziałał od razu: zadanie przy szyfrze w pierwszym brzmieniu nie mówiło, że tarcza jest naszą rekonstrukcją.
-
-## 2026-12-03 — Cykl 79: karty „Na lekcję”
-
-**Drugie z trzech wejść: dla nauczyciela.** Strona [Na lekcję](/pl/na-lekcje/) ma cztery karty, po jednej do każdego przyrządu. Każda podaje cel, trzy zadania z odpowiedziami i kod osadzenia. Ścieżka „W dziesięć minut” i strona główna prowadzą do kart.
-
-**Odpowiedzi liczbowe policzono tym samym modelem, który liczy w przyrządach,** a nie osobno, żeby uczeń zobaczył na ekranie te same wartości co w kluczu. Jedna z odpowiedzi pokazuje słabość samego modelu: słowo KOT zaszyfrowane z przesunięciem 7 łamie się błędnie, bo trzy litery to za mało dla analizy częstości. To zostaje w karcie jako zadanie, nie jako usterka.
-
-**Karty nie wnoszą twierdzeń o przeszłości poza tymi, które stoją w przyrządach,** i przy każdej odpowiedzi opartej na naszym modelu mówią, że model jest nasz: dzisiejszy wzór na grawitację, porównanie z grubością kreski, ściana dokładnie południowa.
-
-**Sprostowanie do cyklu 77.** Wpis mówił, że dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych. Nie czekają: oba przeredagowano tak, że nie niosą już znamion twierdzenia o przeszłości (zamiast przytoczonej liczby lat jest opis, co strona podawała, a zamiast „opracowania” stoi „literatura”). Treść przypadków się nie zmieniła. Rejestr przejrzanych nie dostał nowych wpisów.
-
-**Od tego cyklu kierownik projektu zatwierdził scalanie i wdrażanie kolejnych etapów koncepcji po zielonych kontrolach,** bez osobnej zgody na każdą stronę. Warunki ludzkie bramki GA i korespondencja z instytucjami zostają przy nim.
-
 ## 2026-12-03 — Cykl 80: „Metoda” po angielsku
 
 **Strona [Method](/en/method/) jest przekładem strony Metoda,** z tymi samymi pięcioma regułami, pięcioma przypadkami i tymi samymi przypisami. Angielska stopka prowadzi do niej, a obie wersje są teraz parą językową, więc przełącznik języka działa w obie strony.
@@ -551,7 +241,7 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 
 ## 2026-12-04 — Cykl 105: siódmy przyrząd — kwadraty magiczne
 
-**Podstawa:** list Kochańskiego „Considerationes quaedam circa Quadrata & Cubos Magicos” w „Acta Eruditorum” z sierpnia 1686 roku, s. 391–395 (nowe źródło „acta-1686-kwadraty”, skan archive.org). Kierownik projektu przesłał zrzuty s. 394–395 i spisu treści tomu.
+**Podstawa:** list Kochańskiego „Considerationes quaedam circa Quadrata & Cubos Magicos” w „Acta Eruditorum” z sierpnia 1686 roku, s. 391–395 (nowe źródło „acta-1686-kwadraty”, [skan archive.org](https://archive.org/details/s1id13206520/page/391/mode/2up)). Kierownik projektu przesłał zrzuty s. 394–395 i spisu treści tomu.
 
 **Rozstrzygnięcie:** nowy przyrząd „Kwadraty magiczne” (/pl/kwadraty/, /en/magic-squares/). Liczy sumy wierszy, kolumn i przekątnych oraz resztę według reguły odejmowania Kochańskiego (liczby w linii porządkuje się rosnąco i odejmuje na przemian). Pokazuje cztery kwadraty odejmowania 4×4 ze s. 394, sprawdzone liczbowo, i zadanie z kwadratem 6×6. Rozwiązanie 6×6 z resztą 18 jest nasze, znalezione komputerowo w 2026 roku, i tak jest oznaczone na stronie. Kwadraty z liczbą roku 1686 ze s. 395 nie weszły, bo zrzut jest za mało wyraźny, żeby odczytać wszystkie liczby.
 
@@ -1669,3 +1359,16 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 - Etykieta „nasze: modele 3D” i akapit o „Analectach” mówią, że te modele są dydaktyczne i zbudowane według opisu, nie według rycin.
 
 **Skutek:** wszystkie projekty ruchu wiecznego omawiane na stronie da się obejrzeć w trzech wymiarach. Kontrola z rycinami (Iconismus XIII, plansza N) pozostaje do zrobienia.
+
+## 2026-12-18 — Cykl 205: „Paradoxum Mechanicum” według ryciny i podpis A·A·K·S·I
+
+**Kontekst:** Model „Paradoxum Mechanicum” z cyklu 204 (pakiet 0.1) powstał według opisu i nie zgadzał się z ryciną Iconismus XIII: miał poziome belki i wiadra zamiast ukośnych dźwigni IKL i MNO z naczyniami C i D. Przy przebudowie modelu według ryciny (wersja 0.2) odczytano w kartuszu u stóp środkowej kolumny podpis „A·A·K·S·I· Inven: & Delineavit”.
+
+**Decyzja:**
+- Zakładka „Modele 3D”: model „Paradoxum” zastąpiony wersją 0.2, odtworzoną według układu i proporcji ryciny; nowe położenia kamery w wycieczce; teksty przystanków mówią o naczyniach na ukośnych dźwigniach i o podpisie.
+- Strona perpetuum (PL i EN): przypisanie projektu Kochańskiemu opiera się teraz na podpisie na rycinie. Rozwinięcie inicjałów, Adamus Adamandus Kochański Societatis Iesu, oznaczone jako nasze; trzy wcześniejsze przesłanki zostają jako potwierdzenie.
+- Źródło schott-1664-amicus i pozycja A13 agendy: dopisany podpis i nowe ustalenie.
+
+- Rejestr decyzji: cykle 60–79 przeniesione do archiwum, bo strona rejestru przekroczyła budżet wagi.
+
+**Skutek:** przypisanie „Paradoxum Mechanicum” Kochańskiemu przestaje być samym wnioskowaniem; ma bezpośrednie oparcie w druku z 1664 roku.
