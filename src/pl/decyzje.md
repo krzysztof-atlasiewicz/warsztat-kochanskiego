@@ -1438,3 +1438,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeczytaliśmy na obrazach wydania z 1677 roku strony 623 i 651–657. Wszystkie liczby z wycieczek się zgadzają: 20 kul w jednej rurze, 19 w drugiej i dwudziesta na końcu poprzeczki NQ (s. 653), cztery albo sześć rur (s. 654), igła w puszce i lampa (s. 654, fig. 39), napęd kołami zębatymi albo krążkami z linami (s. 655), ćwiartka obwodu bębna równa jednej dziesiątej promienia (s. 655), jedenasta kula w C, Riccioli i rozstrzygające doświadczenie (s. 655–656). List kończy się datą i podpisem na s. 657, nie 655. Rok próby z kółkiem magnetycznym stoi na s. 623: „Anno hujus saeculi 57”, czyli 1657. Na s. 652, przy pierwszej maszynie, Kochański odróżnia swoje zastosowania wahadła od zegara wahadłowego Huygensa; dopisaliśmy to jednym zdaniem. Strony 652 brakuje w obu skanach archive.org, odczytaliśmy ją z egzemplarza MDZ bsb11057850.
 
 **Skutek:** Akapit PL/EN ma numery stron przy każdym twierdzeniu z listu i zakres s. 623–657, wycieczki Pragmatii I–III mają strony przy liczbach, rejestr źródeł podaje rok 1657 i opis kolacji. Model się nie zmienia.
+
+## 2026-12-18 — Cykl 214: rękopis chronometrii u Sommervogla
+
+**Kontekst:** Pytanie A23 pyta, czy zachował się rękopis „nowej chronometrii mechanicznej”, którą według Schotta zaczął pisać Kochański. Dotychczasowe ustalenia kończyły się na literaturze o losach rękopisów (Dickstein, Taton). Kierownik projektu wybrał kwerendę w bibliografiach i katalogach.
+
+**Decyzja:** Przejrzeliśmy hasło „Kochanski” w bibliografii jezuickiej Sommervogla (t. IV, kol. 1139–1141) i jego uzupełnienie (t. IX, kol. 552). Hasło wymienia tylko druki, bez chronometrii i bez rękopisów prac. Uzupełnienie podaje listy u Renaldiniego (1682), w rękopisie BnF nouv. acq. lat. 1640, k. 61–76, w Obserwatorium Paryskim oraz artykuł w „Rocznikach Towarzystwa Naukowego Krakowskiego”, t. 30 (1862). Dopisujemy to jako ustalenie A23 i zmieniamy jej stan na „w toku”. Na stronach nic się nie zmienia.
+
+**Skutek:** A23 ma dwa nowe ślady do sprawdzenia: rękopis paryski i rocznik krakowski z 1862 roku.
