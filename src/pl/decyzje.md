@@ -1486,3 +1486,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Kula każdej rury leży w najniższym miejscu swojego zwoju (wyznaczonym dla każdej klatki animacji), więc wszystkie kule tworzą jeden rząd u dołu walca i wędrują w górę razem z obrotem kierunku pochylenia. Dolna część AC jest dłuższa (0,80 m wobec 0,68 m; proporcja przyjęta, bo tekst jej nie podaje), dolny tor ma większy promień, całość podniesiona o 0,07 m. Wycieczka PL/EN: przystanki 1–4 uzupełnione o AC, osadzenie pierścienia (s. 654, fig. 43), rząd kul i kąt (45° wobec około 14°). Napęd (s. 655) bez zmian.
 
 **Skutek:** Model Pragmatii II zgadza się z s. 654 i z fig. 43 w ułożeniu kul i w proporcji walca; przyjęte pozostają wymiary, liczba zwojów i kąt 45°.
+
+## 2026-12-18 — Cykl 220: Pragmatia III — punkt równowagi P i przeciwwaga ramienia IC
+
+**Kontekst:** Porównanie modelu Pragmatii III z opisem na s. 655–656 wydania z 1677 roku (obrazy stron) i z planszą (fig. 44, egzemplarz z 1699 roku). Tekst: obwód bębna EFGH równa się czterem dziesiątym promienia ID; z tej proporcji Kochański wyznacza odległość IR = TP i punkt P na ćwiartce (łuk DP około 39° 31′), w którym moment kuli równa się momentowi dziesięciu kul na bębnie (s. 655; P, R i T są na fig. 44). Łańcuch jest „continua sive in se redeunte” (s. 655–656). Na s. 656: kula C po minięciu D ma trafić do łańcucha w K, kula L wyniesiona ponad AC wraca pochylnią do C, rozpęd z dłuższego łuku CP ma pokonać opór na krótszym PD, co rozstrzygnie tylko dokładne doświadczenie; uwaga 1 radzi zostawić z koła samo ramię IC z przeciwwagą („antisacoma”) nieco cięższą, która wraca ramię do C. W modelu nie było punktu P ani przeciwwagi, a wycieczka nie mówiła o równowadze w P.
+
+**Decyzja:** Model dostaje punkt P z liniami RP i TP oraz przeciwwagę na krótkim ramieniu po drugiej stronie osi I (kształt i wymiary przyjęte). Wycieczka PL/EN: przystanki 2–5 uzupełnione o punkt P, przewagę kuli od C do P i łańcucha od P do D, łańcuch „w siebie powracający”, drogę kul do C i do K oraz przeciwwagę (s. 655–656).
+
+**Skutek:** Model i opis Pragmatii III pokazują rachunek, na którym Kochański opiera tę maszynę; ruch, łańcuch i pochylnia bez zmian.
