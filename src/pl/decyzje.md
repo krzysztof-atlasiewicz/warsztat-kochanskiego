@@ -1494,3 +1494,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Model dostaje punkt P z liniami RP i TP oraz przeciwwagę na krótkim ramieniu po drugiej stronie osi I (kształt i wymiary przyjęte). Wycieczka PL/EN: przystanki 2–5 uzupełnione o punkt P, przewagę kuli od C do P i łańcucha od P do D, łańcuch „w siebie powracający”, drogę kul do C i do K oraz przeciwwagę (s. 655–656).
 
 **Skutek:** Model i opis Pragmatii III pokazują rachunek, na którym Kochański opiera tę maszynę; ruch, łańcuch i pochylnia bez zmian.
+
+## 2026-12-19 — Cykl 221: plansza do „Analectów” w wydaniu z 1677 roku to jedna plansza N, „M” to błąd druku
+
+**Kontekst:** Marginesy wydania z 1677 roku odsyłają do figur „Analectów” raz jako „Iconism. N”, raz jako „Iconis. M”. W egzemplarzu Internet Archive bub_gb_UDk1xrrkLVEC złożona plansza występuje na kartach 859 i 869, co mogło sugerować dwie plansze M i N.
+
+**Decyzja:** Obejrzeliśmy obie karty i otaczające je strony (obrazy z serwisu IIIF Internet Archive) oraz przejrzeliśmy marginesy s. 623–657 w tekście rozpoznanym z tych obrazów, sprawdzając wątpliwe miejsca na obrazie strony. Karty 859 i 869 pokazują tę samą planszę z figurami 1–40 (część zakryta złożeniem, napis niewidoczny), a przed każdą z nich jest s. 628: kilka stron i plansza zostały zeskanowane dwa razy. Plansza jest wszyta naprzeciw s. 628–629, jak w 1699 roku („ponatur è regione fol. 629”). Marginesy mają „Iconism. N” na s. 630, 634, 637, 642 (dwukrotnie, m.in. fig. 26), 646 i 654 (fig. 43) oraz przy fig. 41 i 44, a „Iconis. M” tylko przy fig. 39 na s. 654; tam, gdzie rozpoznany tekst dawał „IconiCM” (s. 642, fig. 26), obraz pokazuje „N”. Uwaga przy źródle „schott-1699-plansza-analecta” mówi teraz, że to jedna plansza, a „M” uznajemy za błąd druku.
+
+**Skutek:** Zmienia się tylko uwaga w spisie źródeł; teksty stron i modele bez zmian.
