@@ -1510,3 +1510,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Model bez zmian. Wycieczka PL/EN: nazwa „Paradoxum Mechanicum” nadana przez autora (s. 821), napis z ryciny „Sic tandem mota perennant?” i hasło praskiej pompy „Quid si sic?” (s. 822), drogi cieczy ETV do B i FRS do A (s. 822), misa na szyjce naczynia (s. 823), zawory w dnach cylindrów i w rurach w punktach R i T (s. 823), stosunek ramion „plusquam quintupla” (s. 827) i rachunek autora (s. 826–827), z odsyłaczami do stron.
 
 **Skutek:** Zmieniają się tylko teksty przystanków 1–5 wycieczki po modelu Paradoxum.
+
+## 2026-12-19 — Cykl 223: koło Worcestera, pochylnia i młyn sprawdzone ze źródłami
+
+**Kontekst:** Trzy pierwsze modele zakładki „Modele 3D” na stronie Perpetuum porównaliśmy ze źródłami: koło z „A Century of Inventions” Worcestera (1663, wynalazek nr 56, transkrypcja TCP A67033), pochylnię i śrubę wodną z „Mathematicall Magick” Wilkinsa (1648, egzemplarz Wellcome b30323915, obrazy s. 259–262 i 286–288 przez serwis IIIF Internet Archive). Koło ma w modelu promień 7 stóp (2,1336 m), 40 ciężarów i ramię o stopę (0,3048 m) dłuższe po stronie opadającej, zgodnie z tekstem („they hung a foot further from the Centre”). Rycina pochylni stoi na s. 259: kamień magnesowy A leży na szczycie słupa, pochylnia E F, otwór E przy górnym końcu i rynna powrotna pod spodem; klapka na końcu rynny jest opisana na s. 260, zarzuty na s. 260–262, cytat z s. 262 zgadza się z obrazem. Rycina śruby z kołami H, I, K i naczyniami E, F, G stoi na s. 286, opis na s. 287, wynik próby na s. 288. Wycieczka podawała oprawę kamienia i słupek jak element źródła i nie miała odsyłaczy do stron.
+
+**Decyzja:** Modele bez zmian. Wycieczki PL/EN: przystanek o kamieniu mówi, że u Wilkinsa (rycina s. 259) kamień leży na szczycie słupa, a oprawa z nabiegunnikami i słupek są nasze; dodane odsyłacze do s. 258–260, 260, 260–262, 265–269, 286–287 i 288 oraz do wynalazku nr 56 Worcestera, z uwagą, że model koła ma te same wymiary.
+
+**Skutek:** Zmieniają się tylko teksty wycieczek po kole, pochylni i młynie; wszystkie modele zakładki Perpetuum są sprawdzone ze źródłami.
