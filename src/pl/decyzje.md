@@ -1502,3 +1502,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Obejrzeliśmy obie karty i otaczające je strony (obrazy z serwisu IIIF Internet Archive) oraz przejrzeliśmy marginesy s. 623–657 w tekście rozpoznanym z tych obrazów, sprawdzając wątpliwe miejsca na obrazie strony. Karty 859 i 869 pokazują tę samą planszę z figurami 1–40 (część zakryta złożeniem, napis niewidoczny), a przed każdą z nich jest s. 628: kilka stron i plansza zostały zeskanowane dwa razy. Plansza jest wszyta naprzeciw s. 628–629, jak w 1699 roku („ponatur è regione fol. 629”). Marginesy mają „Iconism. N” na s. 630, 634, 637, 642 (dwukrotnie, m.in. fig. 26), 646 i 654 (fig. 43) oraz przy fig. 41 i 44, a „Iconis. M” tylko przy fig. 39 na s. 654; tam, gdzie rozpoznany tekst dawał „IconiCM” (s. 642, fig. 26), obraz pokazuje „N”. Uwaga przy źródle „schott-1699-plansza-analecta” mówi teraz, że to jedna plansza, a „M” uznajemy za błąd druku.
 
 **Skutek:** Zmienia się tylko uwaga w spisie źródeł; teksty stron i modele bez zmian.
+
+## 2026-12-19 — Cykl 222: Paradoxum Mechanicum sprawdzone z obrazami s. 820–828 i ryciny Iconismus XIII
+
+**Kontekst:** Model „Paradoxum Mechanicum” i jego wycieczkę porównaliśmy z obrazami stron 820–828 i ryciny Iconismus XIII („Paginae 823”) w egzemplarzu Getty (Internet Archive gri_pgasparissch00scho, karty 964–974, rycina na karcie 968). Model zgadza się z ryciną: dźwignie IKL i MNO na kolumnie, równoległobok z prętami IM i LO, wychylenie około 28° jak w położeniu na rycinie, tłoki P i Q na dźwigni MNO w jednej piątej ramienia, krzyżowe rury ETV i FRS, worki skórzane i zawory. Wycieczka mówiła o „dodatkowym naczyniu”, choć tekst opisuje misę (catinus) na szyjce naczynia, i nie podawała stron.
+
+**Decyzja:** Model bez zmian. Wycieczka PL/EN: nazwa „Paradoxum Mechanicum” nadana przez autora (s. 821), napis z ryciny „Sic tandem mota perennant?” i hasło praskiej pompy „Quid si sic?” (s. 822), drogi cieczy ETV do B i FRS do A (s. 822), misa na szyjce naczynia (s. 823), zawory w dnach cylindrów i w rurach w punktach R i T (s. 823), stosunek ramion „plusquam quintupla” (s. 827) i rachunek autora (s. 826–827), z odsyłaczami do stron.
+
+**Skutek:** Zmieniają się tylko teksty przystanków 1–5 wycieczki po modelu Paradoxum.
