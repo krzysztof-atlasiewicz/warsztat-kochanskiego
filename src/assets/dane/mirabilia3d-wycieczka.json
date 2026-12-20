@@ -17,11 +17,11 @@
     "animacja": false,
     "pl": {
       "t": "Południe na elipsie",
-      "o": "Spójrz na czubek niebieskiej lilii. Teraz wskazuje XII. Uruchom zegar i obserwuj, jak lilia zbliża się do środka tarczy w drodze do III. Pełny obieg odpowiada dwunastu godzinom."
+      "o": "Spójrz na czubek niebieskiej lilii. Teraz wskazuje XII. Uruchom zegar i obserwuj, jak lilia zbliża się do środka tarczy w drodze do III. Pełny obieg odpowiada dwunastu godzinom. Dwanaście godzin na elipsie: s. 657."
     },
     "en": {
       "t": "Noon on an ellipse",
-      "o": "The tip of the blue lily points to XII. Start the clock and watch the lily move closer to the centre of the dial on its way to III. One full circuit represents twelve hours."
+      "o": "The tip of the blue lily points to XII. Start the clock and watch the lily move closer to the centre of the dial on its way to III. One full circuit represents twelve hours. Twelve hours on the ellipse: p. 657."
     }
   },
   {
@@ -43,11 +43,11 @@
     "slad": true,
     "pl": {
       "t": "Równe godziny, różne drogi",
-      "o": "Porównaj drogę od XII do I z drogą od II do III. Obie zajmują godzinę. Lilia pokonuje najdłuższe odcinki obok III i IX, a najkrótsze obok XII i VI."
+      "o": "Porównaj drogę od XII do I z drogą od II do III. Obie zajmują godzinę. Lilia pokonuje najdłuższe odcinki obok III i IX, a najkrótsze obok XII i VI. Druk: godziny w nierównych odstępach, przebywane w równym czasie (s. 657)."
     },
     "en": {
       "t": "Equal hours, unequal distances",
-      "o": "Compare the path from XII to I with the one from II to III. Each takes an hour. The lily travels farthest near III and IX and covers the least ground near XII and VI."
+      "o": "Compare the path from XII to I with the one from II to III. Each takes an hour. The lily travels farthest near III and IX and covers the least ground near XII and VI. The print: hours at unequal intervals, covered in equal times (p. 657)."
     }
   },
   {
@@ -70,11 +70,11 @@
     "animacja": false,
     "pl": {
       "t": "Trzy płyty",
-      "o": "Obróć widok. Między dwoma krążkami stoi nieruchoma płyta. Ma okrągły otwór i cztery wycięcia. W złożonym zegarze przedni krążek zasłania te wycięcia."
+      "o": "Obróć widok. Między dwoma krążkami stoi nieruchoma płyta. Ma okrągły otwór i cztery wycięcia. W złożonym zegarze przedni krążek zasłania te wycięcia. Według s. 656 przedni krążek zasłania otwory płyty, a ukryty krążek leży cały za nią."
     },
     "en": {
       "t": "Three plates",
-      "o": "Turn the view. Between two discs stands a fixed plate with a round opening and four slots. When the clock is assembled, the front disc covers the slots."
+      "o": "Turn the view. Between two discs stands a fixed plate with a round opening and four slots. When the clock is assembled, the front disc covers the slots. According to p. 656 the front disc covers the openings of the plate and the hidden disc lies entirely behind it."
     }
   },
   {
@@ -99,11 +99,11 @@
     "animacja": true,
     "pl": {
       "t": "Co napędza krążek?",
-      "o": "Kołek na kole godzinowym wchodzi w otwór R. Koło obraca tylny krążek równym ruchem. Patrząc od przodu, widzisz obrót w lewo. Kształt koła i osi to rekonstrukcja."
+      "o": "Kołek na kole godzinowym wchodzi w otwór R. Koło obraca tylny krążek równym ruchem. Patrząc od przodu, widzisz obrót w lewo. Kształt koła i osi to rekonstrukcja. Według s. 656 koło dobowe obraca się raz na 12 albo 24 godziny; ukryty krążek idzie od R ku M (s. 657)."
     },
     "en": {
       "t": "What turns the disc?",
-      "o": "A pin on the hour wheel fits into hole R. The wheel turns the rear disc at a steady rate. Viewed from the front it turns anticlockwise. The shape of the wheel and shaft is a reconstruction."
+      "o": "A pin on the hour wheel fits into hole R. The wheel turns the rear disc at a steady rate. Viewed from the front it turns anticlockwise. The shape of the wheel and shaft is a reconstruction. According to p. 656 the day wheel turns once in 12 or 24 hours; the hidden disc moves from R towards M (p. 657)."
     }
   },
   {
@@ -128,11 +128,11 @@
     "przekroj": true,
     "pl": {
       "t": "Dwa kołki prowadzą lilię",
-      "o": "Widzisz teraz wnętrze zegara. Jeden kołek porusza się w pionie, drugi w poziomie. Środek przedniego krążka obiega brzeg otworu. Lilia idzie w prawo, przeciwnie do obrotu tylnego krążka."
+      "o": "Widzisz teraz wnętrze zegara. Jeden kołek porusza się w pionie, drugi w poziomie. Środek przedniego krążka obiega brzeg otworu. Lilia idzie w prawo, przeciwnie do obrotu tylnego krążka. Kołki I i N są odległe o średnicę otworu (s. 656), a przez przerwę F–H przechodzą z wycięcia do wycięcia (s. 657)."
     },
     "en": {
       "t": "Two pins guide the lily",
-      "o": "Look inside the clock. One pin moves up and down, the other from side to side. The centre of the front disc circles the edge of the opening. The lily travels clockwise, opposite to the rear disc."
+      "o": "Look inside the clock. One pin moves up and down, the other from side to side. The centre of the front disc circles the edge of the opening. The lily travels clockwise, opposite to the rear disc. Pins I and N are one diameter of the opening apart (p. 656) and pass through the gap F–H from slot to slot (p. 657)."
     }
   },
   {
@@ -156,11 +156,11 @@
     "slad": true,
     "pl": {
       "t": "Skąd bierze się elipsa?",
-      "o": "Promień otworu to r. Odległość od środka krążka do czubka lilii to d. W poziomie odejmij r od d, w pionie dodaj r do d. Otrzymasz obie półosie. Zmień d i porównaj kształty."
+      "o": "Promień otworu to r. Odległość od środka krążka do czubka lilii to d. W poziomie odejmij r od d, w pionie dodaj r do d. Otrzymasz obie półosie. Zmień d i porównaj kształty. Przyrząd do kreślenia elips: Guidobaldo (s. 655) i Bettini (s. 657)."
     },
     "en": {
       "t": "Why an ellipse?",
-      "o": "The opening has radius r. The distance from the disc centre to the tip is d. Subtract r from d for the horizontal half-axis and add r to d for the vertical one. Change d and compare the shapes."
+      "o": "The opening has radius r. The distance from the disc centre to the tip is d. Subtract r from d for the horizontal half-axis and add r to d for the vertical one. Change d and compare the shapes. The ellipse-drawing instrument: Guidobaldo (p. 655) and Bettini (p. 657)."
     }
   },
   {
@@ -182,11 +182,11 @@
     "ozdoba": "zodiak",
     "pl": {
       "t": "Zagadka podwójnego ruchu",
-      "o": "Przełącz zodiak na siedem planet. Znaki są ozdobą. Śledź jeden z nich, a potem sam środek krążka. Krążek obraca się wokół własnego środka, a jego środek jednocześnie zatacza koło."
+      "o": "Przełącz zodiak na siedem planet. Znaki są ozdobą. Śledź jeden z nich, a potem sam środek krążka. Krążek obraca się wokół własnego środka, a jego środek jednocześnie zatacza koło. Ozdoby i podwójny ruch: s. 657."
     },
     "en": {
       "t": "The puzzle of double motion",
-      "o": "Switch from the zodiac to the seven planets. The signs are decoration. Watch one of them, then watch the centre. The disc spins about its own centre while that centre moves in a circle."
+      "o": "Switch from the zodiac to the seven planets. The signs are decoration. Watch one of them, then watch the centre. The disc spins about its own centre while that centre moves in a circle. Decoration and the double motion: p. 657."
     }
   }
 ]

@@ -1518,3 +1518,16 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Modele bez zmian. Wycieczki PL/EN: przystanek o kamieniu mówi, że u Wilkinsa (rycina s. 259) kamień leży na szczycie słupa, a oprawa z nabiegunnikami i słupek są nasze; dodane odsyłacze do s. 258–260, 260, 260–262, 265–269, 286–287 i 288 oraz do wynalazku nr 56 Worcestera, z uwagą, że model koła ma te same wymiary.
 
 **Skutek:** Zmieniają się tylko teksty wycieczek po kole, pochylni i młynie; wszystkie modele zakładki Perpetuum są sprawdzone ze źródłami.
+
+## 2026-12-20 — Cykl 224: strona 656 zegara Mirabilia odczytana z obrazu
+
+**Kontekst:** walidacja z cyklu 174 porównała z obrazami s. 655 i 657 propozycji XVII („Technica curiosa”) oraz rycinę; s. 656, na której jest cała budowa przyrządu, czytano dotąd tylko w warstwie tekstowej skanu. Odczytaliśmy ją z obrazu strony egzemplarza Getty (karta 788).
+
+**Decyzja:**
+- Obraz s. 656 potwierdza wszystko, co model bierze ze źródła: wycięcia IE, KF, LG, MH długości promienia otworu, ukryty krążek IKLM o środku N w środku otworu, dwa segmenty nad i pod N grube jak płyta, środek widocznego krążka na obwodzie segmentu HE, kołki I i N odległe o średnicę otworu, otwór R i koło dobowe obracające się raz na 12 albo 24 godziny. Modelu nie zmieniamy.
+- Do opisu propozycji (PL i EN) dopisujemy z s. 656–657: kołki grube na szerokość wycięć i nieco krótsze niż grubość płyty środkowej, przerwę F–H między segmentami oraz odesłanie do Guidobalda i do „Aerarium” Bettiniego (Euklides VI, 28).
+- Przystanki wycieczki po modelu (PL i EN) dostają odsyłacze do stron 655–657.
+- Notka o źródłach mówi teraz, że z obrazami porównano s. 624–625 i 655–657.
+
+**Skutek:** cały opis zegara ze wskazówką eliptyczną jest sprawdzony z obrazami stron; model zostaje bez zmian.
+
