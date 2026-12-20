@@ -12,7 +12,9 @@ import * as THREE from "../../vendor/three/three.module.js";
 // między 0 a 9, wielkie koło z rękojeścią prawie pośrodku wózka, przesuwanie
 // wózka o jedno miejsce w lewo przy każdej następnej cyfrze mnożnika, podniesione
 // wieko i uchwyt z boku skrzyni. Nasze są: wymiary, drewno, mosiądz i kolory, kształt
-// okienek, przełożenie koła na krąg K i kolejność cyfr w trzecim kręgu.
+// okienek i przełożenie koła na krąg K. Kierunek cyfr na tarczach, otworki
+// małych tarcz i kolejność cyfr w trzecim kręgu wzięto z ryciny (obraz
+// tablicy VIII, karta 235 skanu).
 
 export const MIEJSCA = 12; // okienka części nieruchomej
 export const NASTAWY = 8; // tarcze wózka
@@ -45,10 +47,12 @@ export function dopuszczalne(a, b) {
   return Number.isInteger(a) && Number.isInteger(b) && a >= 0 && a < 10 ** NASTAWY && b >= 1 && b < 10 ** (PRZESUNIECIA + 1) && a * b < MAKS;
 }
 
-// Kąt kołka na tarczy: cyfra d stoi o (d + ½) działki od czopu, zgodnie
-// z ruchem wskazówek zegara; czop jest u góry. Kołek w otworze k dochodzi do
-// czopu po obrocie kręgu K o k działek w przeciwną stronę.
-export const katCyfry = (d) => Math.PI / 2 - (d + 0.5) * KAT;
+// Kąt kołka na tarczy: jak na rycinie cyfra d zewnętrznego kręgu stoi
+// o (d + ½) działki od czopu, przeciwnie do ruchu wskazówek zegara (0 tuż
+// z lewej czopu, 9 tuż z prawej); czop jest u góry. Koło L kręci się
+// „rechter Hand” (s. 36), zgodnie z ruchem wskazówek zegara, i kołek
+// w otworze k dochodzi do czopu po obrocie kręgu K o k działek.
+export const katCyfry = (d) => Math.PI / 2 + (d + 0.5) * KAT;
 
 // ——— rysunki na płótnie ———
 
@@ -69,10 +73,10 @@ function tekstura(c, powtarzaj = false) {
 }
 
 // Pasek cyfr bębna w okienku: 0 u góry, 9 u dołu.
-function pasekCyfr() {
+function pasekCyfr(tlo = "#f1ead6", tusz = ATRAMENT) {
   const c = plotno(64, 800), x = c.getContext("2d");
-  x.fillStyle = "#f1ead6"; x.fillRect(0, 0, 64, 800);
-  x.fillStyle = ATRAMENT; x.font = FONT(56); x.textAlign = "center"; x.textBaseline = "middle";
+  x.fillStyle = tlo; x.fillRect(0, 0, 64, 800);
+  x.fillStyle = tusz; x.font = FONT(56); x.textAlign = "center"; x.textBaseline = "middle";
   for (let d = 0; d < 10; d++) x.fillText(String(d), 32, d * 80 + 44);
   return c;
 }
@@ -95,16 +99,20 @@ function deskaArt(szer, gleb, okna) {
   return c;
 }
 
-// Mała tarcza nastawcza: cyfry 0–9 wokoło, 0 u góry (nasze).
+// Mała tarcza nastawcza jak na rycinie: u góry otworek, w którym widać
+// nastawioną cyfrę (s. 36), cyfry 0–9 zgodnie z ruchem wskazówek zegara,
+// 9 z lewej otworka, 0 z prawej.
 function tarczaMalaArt() {
   const c = plotno(256, 256), x = c.getContext("2d");
   x.fillStyle = "#efe8d4"; x.beginPath(); x.arc(128, 128, 126, 0, 2 * Math.PI); x.fill();
   x.strokeStyle = ATRAMENT; x.lineWidth = 3; x.beginPath(); x.arc(128, 128, 120, 0, 2 * Math.PI); x.stroke();
   x.fillStyle = ATRAMENT; x.font = FONT(40); x.textAlign = "center"; x.textBaseline = "middle";
   for (let d = 0; d < 10; d++) {
-    const k = -Math.PI / 2 + d * KAT;
+    const k = -Math.PI / 2 + (d + 0.5) * KAT;
     x.fillText(String(d), 128 + 94 * Math.cos(k), 128 + 94 * Math.sin(k));
+    x.beginPath(); x.arc(128 + 66 * Math.cos(k), 128 + 66 * Math.sin(k), 5, 0, 2 * Math.PI); x.fill();
   }
+  x.fillStyle = "#1d120a"; x.beginPath(); x.ellipse(128, 34, 24, 17, 0, 0, 2 * Math.PI); x.fill();
   return c;
 }
 
@@ -118,8 +126,9 @@ function tarczaZZArt() {
   for (let d = 0; d < 10; d++) {
     const k = -katCyfry(d); // płótno ma oś y w dół
     x.font = FONT(44); x.fillText(String(d), o + 228 * Math.cos(k), o + 228 * Math.sin(k));
-    // Trzeci krąg (do dzielenia): cyfry w odwrotnej kolejności — nasze.
-    x.font = FONT(32); x.fillText(String((10 - d) % 10), o + 123 * Math.cos(k), o + 123 * Math.sin(k));
+    // Trzeci krąg (do dzielenia): jak na rycinie cyfry idą w drugą stronę,
+    // 0 tuż z prawej czopu, więc naprzeciw cyfry d stoi 9 − d.
+    x.font = FONT(32); x.fillText(String(9 - d), o + 123 * Math.cos(k), o + 123 * Math.sin(k));
   }
   return c;
 }
@@ -211,6 +220,7 @@ export function createModel() {
 
   // Osiem tarcz nastawczych na przedniej ścianie wózka.
   const malaTex = tekstura(tarczaMalaArt());
+  const pasekCiemny = pasekCyfr("#2a1a0e", "#f1e3bf");
   const tarczeGeo = new THREE.CircleGeometry(0.0145, 40);
   const wskGeo = new THREE.BoxGeometry(0.0018, 0.012, 0.0012); wskGeo.translate(0, 0.006, 0);
   const nastawy = Array.from({ length: NASTAWY }, (_, j) => {
@@ -219,7 +229,10 @@ export function createModel() {
     dodaj(wozek, new THREE.TorusGeometry(0.0148, 0.0012, 6, 40), mosiadz("wozek"), `Obwodka${j + 1}`, [x, 0.095, 0.0402]);
     const w = dodaj(wozek, wskGeo, stal("wozek"), `Wskazowka${j + 1}`, [x, 0.095, 0.0418]);
     dodaj(wozek, new THREE.CylinderGeometry(0.0016, 0.0016, 0.003, 12).rotateX(Math.PI / 2), mosiadz("wozek"), `Os${j + 1}`, [x, 0.095, 0.0418]);
-    return { t, w, cel: 0, teraz: 0 };
+    // Otworek u góry tarczy: nastawiona cyfra, w rzędzie z innymi (s. 36).
+    const ot = tekstura(pasekCiemny, true); ot.needsUpdate = true;
+    dodaj(wozek, new THREE.PlaneGeometry(0.0044, 0.0034), mat("wozek", 0xffffff, { map: ot, roughness: 0.5 }), `Otworek${j + 1}`, [x, 0.095 + 0.0108, 0.0405]);
+    return { t, w, ot, cel: 0, teraz: 0 };
   });
 
   // Tarcza mnożnika (cztery kręgi) na prawym końcu wózka.
@@ -239,14 +252,14 @@ export function createModel() {
   dodaj(wozek, new THREE.CylinderGeometry(0.0014, 0.0014, 0.008, 12).rotateX(Math.PI / 2), stal("tarcza"), "Czop", [ZX, ZY + 0.0181, 0.046]);
   dodaj(wozek, new THREE.CylinderGeometry(0.004, 0.004, 0.003, 24).rotateX(Math.PI / 2), mosiadz("tarcza"), "TarczaSrodek", [ZX, ZY, 0.0412]);
 
-  // Wielkie koło z rękojeścią n, prawie pośrodku wózka, przed nim.
+  // Wielkie koło L z rękojeścią m (s. 36), prawie pośrodku wózka, przed nim.
   const kolo = new THREE.Group(); kolo.name = "Kolo"; kolo.position.set(0.1, 0.052, 0.055);
   wozek.add(kolo);
   dodaj(kolo, new THREE.CylinderGeometry(0.038, 0.038, 0.004, 72).rotateX(Math.PI / 2), mat("kolo", 0xeee6d0, { roughness: 0.4 }), "KoloTarcza");
   dodaj(kolo, new THREE.TorusGeometry(0.038, 0.0022, 8, 72), mosiadz("kolo"), "KoloObrecz");
   dodaj(kolo, new THREE.BoxGeometry(0.002, 0.074, 0.0016), mat("kolo", 0x2a1a0e), "KoloKreska", [0, 0, 0.0025]);
   dodaj(kolo, new THREE.CylinderGeometry(0.004, 0.006, 0.012, 16).rotateX(Math.PI / 2), mosiadz("kolo"), "KoloPiasta", [0, 0, 0.007]);
-  const raczka = new THREE.Group(); raczka.name = "RekojescN"; raczka.position.set(0, -0.031, 0.002); kolo.add(raczka);
+  const raczka = new THREE.Group(); raczka.name = "RekojescM"; raczka.position.set(0, -0.031, 0.002); kolo.add(raczka);
   dodaj(raczka, new THREE.CylinderGeometry(0.0015, 0.0015, 0.012, 10).rotateX(Math.PI / 2), stal("kolo"), "RekojescTrzpien", [0, 0, 0.006]);
   dodaj(raczka, new THREE.SphereGeometry(0.0055, 16, 12).scale(1, 1, 1.5), mat("kolo", 0x3a2414, { roughness: 0.4 }), "RekojescGalka", [0, 0, 0.015]);
 
@@ -292,7 +305,7 @@ export function obroc(g, k, natychmiast = false) {
   const koniec = (st.wynik + st.a * k * 10 ** s) % MAKS;
   if (natychmiast) {
     st.wynik = koniec;
-    st.krag.rotation.z = k * KAT; st.kolo.rotation.z = k * KAT;
+    st.krag.rotation.z = -k * KAT; st.kolo.rotation.z = -k * KAT;
     const cw = String(koniec).padStart(MIEJSCA, "0").split("").map(Number).reverse();
     st.bebny.forEach((b, i) => { b.cel = b.teraz = cw[i]; });
     odswiez(st);
@@ -315,7 +328,7 @@ function pokazBeben(b) {
 
 function odswiez(st) {
   st.bebny.forEach(pokazBeben);
-  st.nastawy.forEach((n) => { n.w.rotation.z = -n.teraz * KAT; });
+  st.nastawy.forEach((n) => { n.w.rotation.z = -(n.teraz + 0.5) * KAT; n.ot.offset.y = (((9 - Math.round(n.teraz)) % 10) + 10) % 10 / 10; });
   st.wozek.position.x = -st.przes.teraz * KROK;
 }
 
@@ -340,7 +353,7 @@ export function animuj(g, dt, spokojnie = false) {
     if (o.czekaj > 0) o.czekaj -= dt;
     else {
       o.kat = Math.min(o.k * KAT, o.kat + dt * 1.6);
-      st.krag.rotation.z = o.kat; st.kolo.rotation.z = o.kat;
+      st.krag.rotation.z = -o.kat; st.kolo.rotation.z = -o.kat;
       const d = Math.min(o.k, Math.floor(o.kat / KAT + 1e-9));
       if (d > o.dzialka) {
         o.dzialka = d;

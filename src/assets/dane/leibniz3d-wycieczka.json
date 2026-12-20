@@ -75,11 +75,11 @@
     ],
     "pl": {
       "t": "Wózek i osiem tarcz",
-      "o": "Ruchoma część E–F–G niesie osiem małych tarcz z cyframi i obracaną wskazówką. Wskazówkami nastawia się mnożną albo dzielnik, najwyżej osiem cyfr. Tu na czterech tarczach od prawej stoi 1709, na pozostałych zero. Uchwytem E z lewej przesuwa się cały wózek."
+      "o": "Ruchoma część E–F–G niesie osiem małych tarcz z cyframi i obracaną wskazówką. Na rycinie u góry każdej tarczy jest otworek; według s. 36 nastawione cyfry pokazują się w nich w jednym rzędzie. Wskazówkami nastawia się mnożną albo dzielnik, najwyżej osiem cyfr. Tu na czterech tarczach od prawej stoi 1709, na pozostałych zero. Uchwytem E z lewej przesuwa się cały wózek."
     },
     "en": {
       "t": "The carriage and its eight dials",
-      "o": "The movable part E–F–G carries eight small dials with digits and a turning pointer. The pointers set the multiplicand or the divisor, at most eight digits. Here the four dials from the right show 1709 and the rest show zero. The grip E on the left moves the whole carriage."
+      "o": "The movable part E–F–G carries eight small dials with digits and a turning pointer. On the engraving each dial has a small opening at the top; according to p. 36 the set digits appear in them in one row. The pointers set the multiplicand or the divisor, at most eight digits. Here the four dials from the right show 1709 and the rest show zero. The grip E on the left moves the whole carriage."
     },
     "zrobione": 2
   },
@@ -103,11 +103,11 @@
     ],
     "pl": {
       "t": "Tarcza o czterech kręgach",
-      "o": "Na wózku jest też większa tarcza o czterech kręgach. W zewnętrznym i w trzecim stoją cyfry od 0 do 9. Drugi krąg, K, obraca się i ma otwory naprzeciw cyfr. W otwór przy cyfrze mnożnika wkłada się niezbyt długi kołek, tu przy 3. Między 0 a 9 sterczy czop, o który kołek się zatrzymuje. Kolejność cyfr w trzecim kręgu jest nasza."
+      "o": "Na wózku jest też większa tarcza o czterech kręgach. W zewnętrznym i w trzecim stoją cyfry od 0 do 9. Drugi krąg, K, obraca się i ma otwory naprzeciw cyfr. W otwór przy cyfrze mnożnika wkłada się niezbyt długi kołek, tu przy 3. Między 0 a 9 sterczy czop, o który kołek się zatrzymuje. Na rycinie cyfry zewnętrznego kręgu idą od czopu w lewo, przeciwnie do ruchu wskazówek zegara, a trzeciego w prawo, więc naprzeciw cyfry d stoi 9 − d. Opis: s. 35."
     },
     "en": {
       "t": "The dial with four circles",
-      "o": "The carriage also has a larger dial with four circles. The outer one and the third one carry the digits 0 to 9. The second circle, K, turns and has holes opposite the digits. A not too long peg goes into the hole at the digit of the multiplier, here at 3. Between 0 and 9 stands a pin that stops the peg. The order of the digits in the third circle is ours."
+      "o": "The carriage also has a larger dial with four circles. The outer one and the third one carry the digits 0 to 9. The second circle, K, turns and has holes opposite the digits. A not too long peg goes into the hole at the digit of the multiplier, here at 3. Between 0 and 9 stands a pin that stops the peg. On the engraving the outer digits run from the pin to the left, anticlockwise, and those of the third circle to the right, so 9 − d stands opposite d. Description: p. 35."
     },
     "zrobione": 2
   },
@@ -131,11 +131,11 @@
     ],
     "pl": {
       "t": "Wielkie koło z rękojeścią",
-      "o": "Prawie pośrodku wózka stoi wielkie koło z rękojeścią. Kręci się nim, a razem z nim obraca się krąg K, aż kołek oprze się o czop. Ani rycina, ani opis nie pokazują, jak koło łączy się z krągiem i z okienkami. W modelu koło i krąg obracają się o ten sam kąt; to nasze uproszczenie."
+      "o": "Prawie pośrodku wózka stoi wielkie koło z rękojeścią. Według s. 36 kręci się nim „rechter Hand”, w prawo, rękojeścią m, a razem z nim obraca się krąg K, aż kołek oprze się o czop. Ani rycina, ani opis nie pokazują, jak koło łączy się z krągiem i z okienkami. W modelu koło i krąg obracają się o ten sam kąt; to nasze uproszczenie."
     },
     "en": {
       "t": "The great wheel with its handle",
-      "o": "Almost in the middle of the carriage stands a great wheel with a handle. It is turned, and the circle K turns with it until the peg comes up against the pin. Neither the engraving nor the description shows how the wheel is linked to the circle and to the windows. In the model the wheel and the circle turn through the same angle; that simplification is ours."
+      "o": "Almost in the middle of the carriage stands a great wheel with a handle. According to p. 36 it is turned “rechter Hand”, to the right, by the handle m, and the circle K turns with it until the peg comes up against the pin. Neither the engraving nor the description shows how the wheel is linked to the circle and to the windows. In the model the wheel and the circle turn through the same angle; that simplification is ours."
     },
     "zrobione": 2
   },
@@ -240,11 +240,11 @@
     ],
     "pl": {
       "t": "Dzielenie, dodawanie, odejmowanie",
-      "o": "Przy dzieleniu dzielną pokazują okienka, dzielnik nastawia się na tarczach wózka, a wózek przesuwa się w prawo. Cyfrę ilorazu czyta się w trzecim kręgu, naprzeciw kołka po obrocie; reszta zostaje w okienkach. Dodaje się tak, jakby mnożyć przez 1, a odejmuje tak, jakby iloraz wynosił 1. Leupold dodaje, że da się też dodawać i odejmować bez przesuwania wózka, ale nie pisze jak. Tego w modelu nie pokazujemy."
+      "o": "Według s. 36–37 przy dzieleniu dzielną pokazują okienka, dzielnik nastawia się na tarczach wózka, a wózek przesuwa się w prawo. Cyfrę ilorazu czyta się w trzecim kręgu, naprzeciw kołka po obrocie; reszta zostaje w okienkach. Dodaje się tak, jakby mnożyć przez 1, a odejmuje tak, jakby iloraz wynosił 1. Leupold dodaje, że da się też dodawać i odejmować bez przesuwania wózka, ale nie pisze jak. Tego w modelu nie pokazujemy."
     },
     "en": {
       "t": "Division, addition, subtraction",
-      "o": "In division the windows show the dividend, the divisor is set on the carriage dials and the carriage moves to the right. Each digit of the quotient is read in the third circle, opposite the peg after the turn; the remainder stays in the windows. Addition goes as multiplication by 1, subtraction as if the quotient were 1. Leupold adds that one can also add and subtract without moving the carriage, but does not say how. The model does not show this."
+      "o": "According to pp. 36–37, in division the windows show the dividend, the divisor is set on the carriage dials and the carriage moves to the right. Each digit of the quotient is read in the third circle, opposite the peg after the turn; the remainder stays in the windows. Addition goes as multiplication by 1, subtraction as if the quotient were 1. Leupold adds that one can also add and subtract without moving the carriage, but does not say how. The model does not show this."
     },
     "zrobione": 3
   },
@@ -268,11 +268,11 @@
     ],
     "pl": {
       "t": "Ta sama maszyna co w listach?",
-      "o": "Leibniz pisał do Kochańskiego 26 lipca 1695 roku, że w jego maszynie iloczyn albo dzielna może mieć dwanaście cyfr, mnożna albo dzielnik osiem, a na całe mnożenie wystarcza tyle obrotów pewnego koła, ile cyfr ma mnożnik. Rycina ma dokładnie dwanaście okienek i osiem tarcz. Że chodzi o tę samą maszynę, wnioskujemy z tej zgodności; żadne źródło nie mówi tego wprost. Według Leupolda Leibniz wymyślił maszynę w młodości, w 1673 roku pokazał ją Towarzystwu Królewskiemu w Londynie, a ulepszoną potem Akademii w Paryżu."
+      "o": "Leibniz pisał do Kochańskiego 26 lipca 1695 roku, że w jego maszynie iloczyn albo dzielna może mieć dwanaście cyfr, mnożna albo dzielnik osiem, a na całe mnożenie wystarcza tyle obrotów pewnego koła, ile cyfr ma mnożnik. Rycina ma dokładnie dwanaście okienek i osiem tarcz. Że chodzi o tę samą maszynę, wnioskujemy z tej zgodności; żadne źródło nie mówi tego wprost. Według Leupolda (s. 37) Leibniz wymyślił maszynę w młodości, w 1673 roku pokazał ją Towarzystwu Królewskiemu w Londynie, a ulepszoną potem Akademii w Paryżu."
     },
     "en": {
       "t": "The same machine as in the letters?",
-      "o": "On 26 July 1695 Leibniz wrote to Kochański that in his machine the product or the dividend can have twelve digits and the multiplicand or the divisor eight, and that a whole multiplication needs as many turns of a certain wheel as the multiplier has digits. The engraving has exactly twelve windows and eight dials. That this is the same machine is our inference from that agreement; no source says so directly. According to Leupold, Leibniz invented the machine in his youth, showed it to the Royal Society in London in 1673 and, improved, later to the Academy in Paris."
+      "o": "On 26 July 1695 Leibniz wrote to Kochański that in his machine the product or the dividend can have twelve digits and the multiplicand or the divisor eight, and that a whole multiplication needs as many turns of a certain wheel as the multiplier has digits. The engraving has exactly twelve windows and eight dials. That this is the same machine is our inference from that agreement; no source says so directly. According to Leupold (p. 37), Leibniz invented the machine in his youth, showed it to the Royal Society in London in 1673 and, improved, later to the Academy in Paris."
     },
     "zrobione": 3
   }
