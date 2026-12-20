@@ -51,7 +51,7 @@ describe("model 3D maszyny Leibniza według Leupolda (1727)", () => {
     expect(M.odczyt(g)).toMatchObject({ wynik: 623785, okienka: "000000623785", nastawy: "00001709", s: 2, kolek: 3, kreci: false });
     const krag = g.getObjectByName("KragK");
     const kat = M.katCyfry(3) + krag.rotation.z;
-    expect(kat).toBeCloseTo(Math.PI / 2 - Math.PI / 10, 10); // pół działki obok czopu u góry
+    expect(kat).toBeCloseTo(Math.PI / 2 + Math.PI / 10, 10); // pół działki obok czopu u góry
     // Bez animacji (ograniczony ruch) wynik ten sam.
     M.ustaw(g, { a: 1709, s: 0, wynik: 0 }, true);
     M.obroc(g, 5); M.animuj(g, 0.016, true);

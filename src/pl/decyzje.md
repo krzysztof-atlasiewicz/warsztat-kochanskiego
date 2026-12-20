@@ -1531,3 +1531,16 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** cały opis zegara ze wskazówką eliptyczną jest sprawdzony z obrazami stron; model zostaje bez zmian.
 
+## 2026-12-20 — Cykl 225: tarcze maszyny Leibniza według ryciny Leupolda
+
+**Kontekst:** model maszyny Leibniza z cyklu 180 powstał z tekstu Leupolda czytanego w warstwie tekstowej skanu i z ryciny oglądanej w małej skali. Porównaliśmy go z obrazami stron 35–38 („Theatrum arithmetico-geometricum”, rozdział X, § 41–43) i z tablicą VIII w pełnej rozdzielczości.
+
+**Decyzja:**
+- Tekst z obrazów zgadza się z wycieczką: dwanaście okienek z 000000111085, nastawa 00001709, przykład 1709 razy 365, dzielenie i wzmianka o pokazie w Londynie w 1673 roku (s. 35–37).
+- Tarcza mnożnika H była w modelu lustrzanym odbiciem ryciny. Na rycinie cyfry zewnętrznego kręgu idą od czopu przeciwnie do ruchu wskazówek zegara (0 tuż z lewej czopu, 9 tuż z prawej), a w trzecim kręgu w drugą stronę, więc naprzeciw cyfry d stoi 9 − d, a nie 10 − d. Model idzie teraz za ryciną, a koło L i krąg K obracają się w prawo, jak mówi s. 36 („rechter Hand”). Rękojeść ma literę m z tekstu.
+- Małe tarcze wózka mają jak na rycinie otworek u góry, w którym widać nastawioną cyfrę (s. 36), i cyfry zgodnie z ruchem wskazówek zegara, z 9 i 0 po bokach otworka.
+- Notka pod modelem i wycieczka (PL i EN) mówią, że kierunek cyfr i kolejność w trzecim kręgu pochodzą z ryciny, i mają odsyłacze do stron 35–37. Opis źródła odnotowuje, że fig. II na tablicy VIII to inny przyrząd Leibniza (walec z paskami, § 43), a fig. III to maszyna Leupolda.
+- Zmianę modelu zatwierdził kierownik projektu 20 grudnia 2026 roku.
+
+**Skutek:** wygląd tarcz maszyny Leibniza jest zgodny z jedynym jej rysunkiem z epoki, a model liczy tak samo jak dotąd.
+
