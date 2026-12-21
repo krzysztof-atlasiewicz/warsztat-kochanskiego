@@ -1643,3 +1643,14 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Kierownik projektu zamknął A14. Ostatnie ustalenie stwierdza, że odpowiedzi z epoki nie znamy, i wymienia przeszukane źródła. Strona Kwadratów mówi to już teraz, więc jej tekst się nie zmienia.
 
 **Skutek:** A14 ma stan „zamknięta”; pytanie wróci, jeśli znajdzie się nowe źródło.
+
+## 2026-12-21 — Cykl 236: cyrkiel porównany z obrazami stron „Acta Eruditorum” 1685
+
+**Kontekst:** strona cyrkla cytuje „Observationes cyclometricae” z „Acta Eruditorum” 1685 (s. 394–398). Recenzja matematyczna z 8 grudnia opierała się przy s. 397–398 na odczycie recenzenta, bo obrazy z Getyngi były dla nas niedostępne; opis źródła nie mówił, że porównano obrazy.
+
+**Decyzja:**
+- Porównaliśmy s. 395–398 z obrazami stron skanu Wellcome (obrazy 0419–0422). Tablica stosunków, genitory, „Examen Rationum Cyclometricarum”, konstrukcja przez dwie styczne z wynikiem IL i dopisek o praktyce 1024 do 3217 zgadzają się ze stroną (PL i EN).
+- Strona dostaje zdanie z s. 398, którego brakowało: Kochański sam liczy niedobór konstrukcji (59 314 884 700 części na 10 do potęgi 15, jedna na 16 859) i podaje sposób zapamiętania go przez dziesięciokrotność lat 1685 i 1686. Zgadza się to z błędem 59,3 milionowych promienia, który liczy przyrząd.
+- Opis źródła odnotowuje porównanie z obrazami stron.
+
+**Skutek:** odczyt s. 397–398 nie zależy już od recenzji, a strona pokazuje rachunek błędu w słowach samego Kochańskiego.
