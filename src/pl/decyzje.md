@@ -1576,3 +1576,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Przystanki oparte na liście mają odsyłacze do stron 323–326. Notka o czytaniu tekstu i opis źródła mówią, że s. 323–326 przeczytano z obrazów.
 
 **Skutek:** modele i opisy na stronie „Obrót Ziemi” są porównane z obrazami stron listu, a nie tylko z warstwą tekstową skanu.
+
+## 2026-12-21 — Cykl 229: Żebrawski 1862 a rękopis chronometrii
+
+**Kontekst:** Cykl 214 zostawił przy pytaniu A23 dwa ślady z uzupełnienia Sommervogla: rękopis BnF nouv. acq. lat. 1640 i artykuł o pracach Kochańskiego w roczniku Towarzystwa Naukowego Krakowskiego z 1862 roku. Kierownik projektu wybrał sprawdzenie rocznika.
+
+**Decyzja:** Artykuł to Teofil Żebrawski, „Wiadomość o Adamie Kochańskim i pismach jego matematycznych”, Rocznik TNK t. XXX (1862), s. 1–9; przeczytaliśmy go na skanie z Biblioteki Cyfrowej Uniwersytetu Łódzkiego (domena publiczna). Żebrawski wylicza tylko druki: „Analecta”, „Mirabilia chronometrica” jako księgę IX „Technica curiosa” (z datą 1687 zamiast 1664) i rozprawy w „Acta Eruditorum”. Rękopisów nie zna, a śmierć Kochańskiego umieszcza między 1690 a 1696 rokiem. Dopisujemy to jako ustalenie A23; pytanie zostaje „w toku”. Na stronach nic się nie zmienia.
+
+**Skutek:** Z dwóch śladów z cyklu 214 został rękopis paryski BnF nouv. acq. lat. 1640.
