@@ -11,6 +11,9 @@ const OBS = new A.Observer(WILANOW.fi, WILANOW.lambda, 110);
 // ten sam pręt, więc przesunięcie cienia jest dla nich identyczne — różni je
 // tylko siatka linii, na którą ten sam cień pada.
 const G = 34;
+// Ściana odchylona o 3°28′ na wschód od południa (ekspertyza Przypkowskiego z 1957 roku),
+// jako azymut normalnej od południa, dodatni ku zachodowi.
+export const SCIANA = -(3 + 28 / 60);
 // Babilońska po lewej, włoska po prawej: tak biegną linie na ścianie
 // (nachylenie linii na fotografiach z 2011 roku i dawnej fotografii muzealnej).
 const TARCZE = {
@@ -92,7 +95,7 @@ export function stanNieba(rok, miesiac, dzien, godzinaZegarowa) {
 
 // Przesunięcie cienia końca pręta dla bieżącego stanu nieba.
 const przesuniecieCienia = (stan) =>
-  cienNodusa({ wysokosc: stan.wysokosc, azymut: stan.azymutOdPoludnia }, G);
+  cienNodusa({ wysokosc: stan.wysokosc, azymut: stan.azymutOdPoludnia }, G, SCIANA);
 
 // Przycięcie łamanej do prostokąta tarczy (Liang–Barsky na każdym odcinku).
 function przytnij(pkt, r) {
@@ -433,16 +436,16 @@ export default function init(root) {
     .filter((l) => l.punkty.length > 1);
 
   rysujTarcze(tarcze, TARCZE.wloskie, "wloskie",
-    zbierz([...Array(24).keys()].map((i) => i + 1), (k) => liniaGodzinWloskich(fi, G, k), String), N.tarcze, N.dymki);
+    zbierz([...Array(24).keys()].map((i) => i + 1), (k) => liniaGodzinWloskich(fi, G, k, SCIANA), String), N.tarcze, N.dymki);
   rysujTarcze(tarcze, TARCZE.rowne, "rowne",
-    zbierz([...Array(15).keys()].map((i) => i + 5), (k) => liniaGodzinRownych(fi, G, k), (k) => RZYMSKIE[k % 12]), N.tarcze, N.dymki);
+    zbierz([...Array(15).keys()].map((i) => i + 5), (k) => liniaGodzinRownych(fi, G, k, SCIANA), (k) => RZYMSKIE[k % 12]), N.tarcze, N.dymki);
   rysujTarcze(tarcze, TARCZE.babilonskie, "babilonskie",
-    zbierz([...Array(17).keys()], (k) => liniaGodzinBabilonskich(fi, G, k), String), N.tarcze, N.dymki);
+    zbierz([...Array(17).keys()], (k) => liniaGodzinBabilonskich(fi, G, k, SCIANA), String), N.tarcze, N.dymki);
 
   // krzywe deklinacyjne rysujemy tylko na tarczy środkowej, żeby nie zamazać reszty
   const r = TARCZE.rowne;
   for (const dekl of [23.44, 0, -23.44]) {
-    const kawalki = przytnij(naPkt(r, krzywaDeklinacji(fi, G, dekl)), r);
+    const kawalki = przytnij(naPkt(r, krzywaDeklinacji(fi, G, dekl, 0.1, SCIANA)), r);
     for (const k of kawalki)
       tarcze.append(zrob("polyline", { points: zapis(k), class: `krzywa krzywa-${dekl > 0 ? "lato" : dekl < 0 ? "zima" : "rownonoc"}` }));
   }
@@ -466,7 +469,7 @@ export default function init(root) {
     const x = ((e.clientX - pr.left) / pr.width) * 820;
     const y = ((e.clientY - pr.top) / pr.height) * 390;
     const kat = (Math.atan2(x - r.nx, r.ny - y) * 180) / Math.PI;
-    const sloneczna = godzinaZKierunku(fi, G, ciagnieteSlonce.dekl, kat);
+    const sloneczna = godzinaZKierunku(fi, G, ciagnieteSlonce.dekl, kat, 0.02, SCIANA);
     if (sloneczna == null) return;
     const t = ogranicz(sloneczna - ciagnieteSlonce.przesuniecie, 4, 21);
     if (Math.abs(t - godzina) < 0.0005) return;
