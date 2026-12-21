@@ -1654,3 +1654,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Opis źródła odnotowuje porównanie z obrazami stron.
 
 **Skutek:** odczyt s. 397–398 nie zależy już od recenzji, a strona pokazuje rachunek błędu w słowach samego Kochańskiego.
+
+## 2026-12-21 — Cykl 237: przypisanie zegara Heweliuszowi już w 1862 roku
+
+**Kontekst:** Pytanie A8 pyta, skąd pochodzi przypisanie wilanowskiego zegara słonecznego Heweliuszowi. Najstarszym znanym świadectwem był album Skimborowicza i Gersona z 1877 roku. Kierownik projektu wybrał dalsze szukanie starszych opisów.
+
+**Decyzja:** W „Encyklopedyi powszechnej” Orgelbranda, t. 11 (1862), s. 774, hasło „Hewelijusz” podpisane „H. Sk.” mówi, że kompas w płaskorzeźbie na południowej ścianie pałacu „miał podobno urządzać Hewelijusz”. Odczytaliśmy to z obrazu strony. Kompas to w tej encyklopedii zegar słoneczny. Przypisanie jest więc o piętnaście lat starsze, ale pochodzi od tego samego autora i od początku jest podawane jako „podobno”. Poprawiamy zdanie o najstarszym przypisaniu na stronie zegara (PL i EN), dodajemy źródło i ustalenie A8. A8 zostaje „w toku”: nie czytaliśmy jeszcze „Żywota i prac Jana Heweliusza” Skimborowicza z 1860 roku.
+
+**Skutek:** Strona zegara podaje najstarsze znane przypisanie Heweliuszowi (1862) z cytatem i zastrzeżeniem „podobno”.

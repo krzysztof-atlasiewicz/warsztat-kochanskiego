@@ -860,6 +860,19 @@
     "frazy": [],
     "uwaga": "Na s. 14–15 przypisuje Kochańskiemu skomponowanie trzech tarcz zegara słonecznego na alkierzu i omawia figurę Saturna. Ten sam artykuł przeczytała w całości kwerenda z 4 XII 2026 (A9). Według kwerendy zewnętrznej z 10 XII 2026; strony podane w niej, redakcja nie odczytała ich sama, bo serwis źródła nie był dostępny."
   },
+  "orgelbrand-1862-hewelijusz": {
+    "autor": "Hipolit Skimborowicz (podpis „H. Sk.”)",
+    "tytul": "Hewelijusz",
+    "w": "Encyklopedyja powszechna S. Orgelbranda, t. 11",
+    "rok": 1862,
+    "tom": "11",
+    "strony": "773–778 (zegar: 774)",
+    "instytucja": "Biblioteka Jagiellońska (Jagiellońska Biblioteka Cyfrowa), kopia w Internet Archive",
+    "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK010375_1862_T11/page/n783",
+    "licencja": "druk z 1862 roku w domenie publicznej; serwis odsyła do skanu",
+    "frazy": [],
+    "uwaga": "Odczytane 21 XII 2026 z obrazu strony 774 (skan nr 783): „Będący na ścianie południowej w pałacu willanowskim kompas w płaskorzeźbie, miał podobno urządzać Hewelijusz”. Hasło podpisane „H. Sk.” i kończy się odesłaniem do „Żywota i prac Jana Heweliusza” Skimborowicza (Warszawa 1860), którego nie czytaliśmy. „Kompas” w znaczeniu zegara słonecznego: hasło „Kompas” w t. 15 tej encyklopedii (1864)."
+  },
   "skimborowicz-1877": {
     "autor": "Hipolit Skimborowicz, Wojciech Gerson",
     "tytul": "Willanów. Album",
@@ -871,7 +884,7 @@
     "url": "https://bcpw.bg.pw.edu.pl/Content/811/PDF/wilanow_wawp.pdf",
     "licencja": "druk z 1877 roku w domenie publicznej; serwis odsyła do skanu",
     "frazy": [],
-    "uwaga": "Najstarsze odnalezione przypisanie zegara Heweliuszowi: podpis ryciny na s. 1, w tekście na s. 87 jako domysł. Nie ustalono, czy autorzy albumu byli pierwsi. Według kwerendy zewnętrznej z 10 XII 2026; strony podane w niej, redakcja nie odczytała ich sama, bo serwis źródła nie był dostępny."
+    "uwaga": "Przypisanie zegara Heweliuszowi: podpis ryciny na s. 1, w tekście na s. 87 jako domysł. Ten sam Skimborowicz pisał o tym już w 1862 roku (orgelbrand-1862-hewelijusz). Według kwerendy zewnętrznej z 10 XII 2026; strony podane w niej, redakcja nie odczytała ich sama, bo serwis źródła nie był dostępny."
   },
   "przypkowski-1948": {
     "autor": "Tadeusz Przypkowski",
