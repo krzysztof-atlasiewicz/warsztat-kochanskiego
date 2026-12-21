@@ -1689,3 +1689,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeczytaliśmy obraz s. 66 wydania z 1679 roku (e-rara). Rozdział X, artykuł I ma ten sam tekst co wydanie z 1729 roku, łącznie z paryską długością „3. pieds 8. lignes 3/5”. Richer podaje długość wahadła sekundowego i różnicę jednej linii i ćwierci, a o zegarze pisze tylko tyle, że wahnięcia prostego wahadła, wyraźne do 52 minut, porównywano z bardzo dobrym zegarem sekundowym. Że zegar wyregulowany w Paryżu chodziłby w Kajennie wolniej, jest wnioskiem z pomiaru, nie zapisem Richera. Poprawiamy zdanie na stronie Rejs (PL i EN) i na stronie „W 10 minut”, dodajemy przypis do wydania z 1679 roku i uzupełniamy opis źródła. Przyrząd i model się nie zmieniają.
 
 **Skutek:** strona nie przypisuje już Richerowi zdania, którego w jego relacji nie ma.
+
+## 2026-12-21 — Cykl 241: opisy przyrządów i modeli przejrzane po zmianach
+
+**Kontekst:** Kontrola pokrycia źródłami zgłaszała przy każdym cyklu dziesięć ostrzeżeń. Dotyczyły ośmiu tekstów (PL i EN): opisu przyrządu Dwie równie, który stracił akceptację z 12 grudnia po dopisaniu rachunku Vanniego w cyklu 190, podpisu tego rachunku oraz opisów modeli Paradoxum i Pragmatia I na stronie Perpetuum. Dwa ostrzeżenia mówiły o wpisach w rejestrze pod dawne brzmienie opisu Dwóch równi.
+
+**Decyzja:** Kierownik projektu zatwierdził 21 grudnia 2026 wszystkie osiem tekstów jako opisy, które streszczają źródła przypisane na tych samych stronach (Acta Eruditorum 1684–1686 i Vanni 1693 na stronie Dwie równie, Schott 1664 i „Analecta” na stronie Perpetuum). Wpisujemy je do rejestru przejrzanych i usuwamy dwa nieaktualne wpisy. Teksty stron się nie zmieniają.
+
+**Skutek:** kontrola pokrycia źródłami nie zgłasza ostrzeżeń, więc nowe ostrzeżenie będzie od razu widoczne.
