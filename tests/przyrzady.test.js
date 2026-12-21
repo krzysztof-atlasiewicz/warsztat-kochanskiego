@@ -748,7 +748,7 @@ describe.skipIf(!zbudowane)("kwerendy źródłowe", () => {
       const h = readFileSync(plik, "utf8");
       expect(h, "brak wartości skrócenia").toContain(fraza);
       expect(h, "brak oryginalnego brzmienia").toContain("d’une ligne &amp; un quart");
-      expect(h, "brak paryskiej długości odniesienia").toMatch(/3 (stóp|feet) 8½ (linii|lines)/);
+      expect(h, "brak paryskiej długości odniesienia").toMatch(/3 (stóp|feet) 8 (i )?3\/5 (linii|lines)/);
       expect(h, "odnośnik nie otwiera się na stronie 320 skanu")
         .toContain("archive.org/details/richer-mmoiresdelacad-07pari/page/n89");
     });
