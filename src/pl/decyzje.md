@@ -1605,3 +1605,13 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Zmianę przyrządu zatwierdził kierownik projektu 21 grudnia 2026 roku.
 
 **Skutek:** przyrząd 2D i model 3D liczą tę samą ścianę.
+
+## 2026-12-21 — Cykl 232: zapisy szyfrowe porównane z obrazami stron
+
+**Kontekst:** przyrząd szyfru przestawia krok po kroku dwa zapisy z „Technica curiosa” (s. 692 i 827), a strona cytuje trzeci zapis (s. 587–588) i klucz z listu w „Acta Eruditorum” 1685 (s. 428–429). Opisy dwóch z tych źródeł mówiły, że obrazów stron nie kolacjonowano.
+
+**Decyzja:**
+- Porównaliśmy z obrazami stron egzemplarza Getty s. 587–588, 692 i 827 oraz s. 428–429 „Acta Eruditorum”. Ciągi liter w przyrządzie, reguły odczytu i cytaty na stronie szyfru, w biografii i na stronie rejsu zgadzają się z drukiem; przyrządu i tekstów stron nie zmieniamy.
+- Opisy źródeł odnotowują porównanie i jedną niekonsekwencję samego druku: na s. 588 Schott wypisuje sylabę „ci”, choć z zapisu „rcepegnik” zostaje „ce”; podany przez niego wynik „dignitas perperam accepta” zgadza się z zapisem.
+
+**Skutek:** wszystkie zapisy szyfrowe w serwisie są sprawdzone z obrazami stron druku.
