@@ -1673,3 +1673,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** W „Encyklopedyi powszechnej” Orgelbranda, t. 11 (1862), s. 774, hasło „Hewelijusz” podpisane „H. Sk.” mówi, że kompas w płaskorzeźbie na południowej ścianie pałacu „miał podobno urządzać Hewelijusz”. Odczytaliśmy to z obrazu strony. Kompas to w tej encyklopedii zegar słoneczny. Przypisanie jest więc o piętnaście lat starsze, ale pochodzi od tego samego autora i od początku jest podawane jako „podobno”. Poprawiamy zdanie o najstarszym przypisaniu na stronie zegara (PL i EN), dodajemy źródło i ustalenie A8. A8 zostaje „w toku”: nie czytaliśmy jeszcze „Żywota i prac Jana Heweliusza” Skimborowicza z 1860 roku.
 
 **Skutek:** Strona zegara podaje najstarsze znane przypisanie Heweliuszowi (1862) z cytatem i zastrzeżeniem „podobno”.
+
+## 2026-12-21 — Cykl 239: oba źródła o Solskim porównane z obrazami stron
+
+**Kontekst:** Na stronie Perpetuum dwa źródła o maszynie Stanisława Solskiego, rozdział Schotta w „Technica curiosa” (1664) i recenzja w lipskich „Actorum Eruditorum Supplementa” (1692), były czytane tylko z warstwy tekstowej skanów. Kierownik projektu wybrał porównanie ich z obrazami stron.
+
+**Decyzja:** Przeczytaliśmy obrazy stron Schotta 773–775, 779, 804–805 i 818–820 oraz recenzji 553–555. Wszystko, co strona podaje, zgadza się z drukiem: data maszyny 22 października 1660, pokaz w Warszawie w 1661 i przed Janem Kazimierzem, rura na 34 piędzi, wiadro, tłok i przeciwwaga, zdanie „nihilque non legitimum deprehendi” i warunkowa ocena Schotta, a także zdanie recenzenta „Verum impossibilem Hypothesin ponit Author” na s. 555. Dopisujemy na stronie (PL i EN) datę listu Solskiego z Niepołomic, 24 lipca 1662 (s. 773). W opisach obu źródeł zastępujemy uwagę o niekolacjonowanych obrazach wynikiem porównania z numerami plików skanu.
+
+**Skutek:** oba źródła o maszynie Solskiego są sprawdzone z obrazami stron, a strona podaje datę jego listu.
