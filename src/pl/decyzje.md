@@ -1584,3 +1584,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Artykuł to Teofil Żebrawski, „Wiadomość o Adamie Kochańskim i pismach jego matematycznych”, Rocznik TNK t. XXX (1862), s. 1–9; przeczytaliśmy go na skanie z Biblioteki Cyfrowej Uniwersytetu Łódzkiego (domena publiczna). Żebrawski wylicza tylko druki: „Analecta”, „Mirabilia chronometrica” jako księgę IX „Technica curiosa” (z datą 1687 zamiast 1664) i rozprawy w „Acta Eruditorum”. Rękopisów nie zna, a śmierć Kochańskiego umieszcza między 1690 a 1696 rokiem. Dopisujemy to jako ustalenie A23; pytanie zostaje „w toku”. Na stronach nic się nie zmienia.
 
 **Skutek:** Z dwóch śladów z cyklu 214 został rękopis paryski BnF nouv. acq. lat. 1640.
+
+## 2026-12-21 — Cykl 230: rękopis BnF nouv. acq. lat. 1640
+
+**Kontekst:** Po cyklu 229 jedynym otwartym śladem do pytania A23 z uzupełnienia Sommervogla był rękopis Bibliothèque nationale de France nouv. acq. lat. 1640, k. 61–76. Kierownik projektu polecił go sprawdzić.
+
+**Decyzja:** Według katalogu fondu Libriego (Delisle 1888, s. 175–176) i katalogu BnF sygnatury NAL 1639–1642 to cztery tomy listów do Heweliusza, wywiezione przez Libriego i odkupione w 1888 roku. Tom II (NAL 1640) wymienia Kochańskiego wśród korespondentów, więc wskazane karty to jego listy do Heweliusza, nie rękopis prac. Dopisujemy to jako ustalenie A23; pytanie zostaje „w toku”, bo los rękopisu chronometrii pozostaje nieznany. Na stronach nic się nie zmienia.
+
+**Skutek:** Oba ślady z uzupełnienia Sommervogla są sprawdzone i żaden nie prowadzi do chronometrii.
