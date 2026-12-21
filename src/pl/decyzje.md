@@ -1623,3 +1623,15 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Opisy źródeł odnotowują porównanie i jedną niekonsekwencję samego druku: na s. 588 Schott wypisuje sylabę „ci”, choć z zapisu „rcepegnik” zostaje „ce”; podany przez niego wynik „dignitas perperam accepta” zgadza się z zapisem.
 
 **Skutek:** wszystkie zapisy szyfrowe w serwisie są sprawdzone z obrazami stron druku.
+
+## 2026-12-21 — Cykl 234: Dwie równie i kwadraty magiczne porównane z obrazami stron
+
+**Kontekst:** strona „Dwie równie” opiera spór o momenty na trzech drukach z „Acta Eruditorum”: broszurze J. F. V. z 1684 roku z uwagą z 7 października, rozwiązaniu Bernoulliego z 1686 roku i recenzji książki Vanniego z 1694 roku. Opisy tych źródeł mówiły, że czytano tylko warstwę tekstową skanu. Kwadraty magiczne były już przepisane z obrazów stron 392–395 i sprawdzone rachunkiem.
+
+**Decyzja:**
+- Porównaliśmy z obrazami stron s. 511–514 rocznika 1684, s. 96–98 rocznika 1686 i s. 112–113 rocznika 1694. Streszczenie na stronie (PL i EN) zgadza się z drukiem: dwie równie równej długości pod kątem prostym, uwaga z przykładem ściany pionowej, ciężar pomylony z momentem i klin u Bernoulliego, odpowiedź na zarzuty Kochańskiego na s. 94 książki Vanniego.
+- Recenzja z 1694 roku kończy się na s. 113, a s. 114 zaczyna omówienie innej książki, więc odsyłacz „s. 113–114” poprawiono na „s. 113”, a zakres źródła na s. 112–113.
+- Opisy trzech źródeł odnotowują porównanie z obrazami; opis broszury z 1684 roku dodaje, że jej autor wymienia też Marchettiego, a opis recenzji, komu Vanni odpowiada na których stronach.
+- Przyrządu kwadratów magicznych nie zmieniamy: opis źródła już mówi, że tabele odczytano z obrazów stron.
+
+**Skutek:** źródła strony „Dwie równie” są sprawdzone na obrazach stron, a jeden odsyłacz wskazuje teraz właściwą stronę.

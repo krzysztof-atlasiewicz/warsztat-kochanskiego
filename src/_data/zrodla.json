@@ -135,7 +135,7 @@
     "url": "https://archive.org/details/s1id13206500/page/511/mode/2up",
     "licencja": "domena publiczna (druk z 1684 roku)",
     "frazy": [],
-    "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; obrazów stron nie kolacjonowano. Inicjały rozwiązuje Sommervogel (t. VIII, kol. 453): „Specimen libri de momentis gravium J. F. V. Lucensis” to druk Giovanniego Francesca Vanniego.",
+    "uwaga": "Przedruk broszury wydanej w Rzymie w 1684 roku, w formie listu do Antonia Magliabechiego. S. 511 to obraz 0545. Na s. 514 wydawcy dodają uwagę uczonego, którego nie nazywają, z listu do Lipska z 7 października; kopię broszury dostali od Papebrocha. Czytano warstwę tekstową skanu 12 XII 2026; 21 XII 2026 s. 511–514 (obrazy 0545–0548) porównano z obrazami stron. Obok Galileusza, Torricellego i Wallisa autor wymienia jako zwolennika zwalczanego twierdzenia także Alessandra Marchettiego. Inicjały rozwiązuje Sommervogel (t. VIII, kol. 453): „Specimen libri de momentis gravium J. F. V. Lucensis” to druk Giovanniego Francesca Vanniego.",
     "osadzenie": "https://archive.org/embed/s1id13206500/page/511/mode/2up"
   },
   "acta-1685-leibniz": {
@@ -161,7 +161,7 @@
     "url": "https://archive.org/details/s1id13206520/page/96/mode/2up",
     "licencja": "domena publiczna (druk z 1686 roku)",
     "frazy": [],
-    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; obrazów stron nie kolacjonowano. Bernoulli omawia uwagę anonimowego uczonego z 1684 roku, ale jej autora nie nazywa.",
+    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; 21 XII 2026 s. 96–98 (obrazy 0108–0110) porównano z obrazami stron. Bernoulli omawia uwagę anonimowego uczonego z 1684 roku, ale jej autora nie nazywa.",
     "osadzenie": "https://archive.org/embed/s1id13206520/page/96/mode/2up"
   },
   "vanni-1685-exegeses": {
@@ -180,12 +180,12 @@
     "tytul": "Investigatio momentorum, quibus gravia tendunt deorsum, autore Jo. Franc. Vannio e Soc. Jesu (Rzym 1693)",
     "w": "Acta Eruditorum, marzec 1694",
     "rok": 1694,
-    "strony": "112–114",
+    "strony": "112–113",
     "instytucja": "Internet Archive",
     "url": "https://archive.org/details/s1id13206610/page/112/mode/2up",
     "licencja": "domena publiczna (druk z 1694 roku)",
     "frazy": [],
-    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; obrazów stron nie kolacjonowano. Recenzja podaje, że Vanni na s. 94 swojej książki odpowiada na zarzuty Kochańskiego z „Acta”.",
+    "uwaga": "Czytano warstwę tekstową skanu 16 XII 2026; 21 XII 2026 s. 113 (obraz 0121) porównano z obrazem strony: recenzja kończy się na s. 113, a s. 114 zaczyna omówienie innej książki (Grocjusz), więc odsyłacz do s. 113–114 poprawiono na s. 113. Na tej stronie recenzja podaje też, że Vanni odpowiada Jordanowi i Marchettiemu w wielu miejscach, Spolecie na s. 91, a Kochańskiemu na s. 94. Recenzja podaje, że Vanni na s. 94 swojej książki odpowiada na zarzuty Kochańskiego z „Acta”.",
     "osadzenie": "https://archive.org/embed/s1id13206610/page/112/mode/2up"
   },
   "vanni-1693-investigatio": {
