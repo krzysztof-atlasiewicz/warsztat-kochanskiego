@@ -1592,3 +1592,16 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Według katalogu fondu Libriego (Delisle 1888, s. 175–176) i katalogu BnF sygnatury NAL 1639–1642 to cztery tomy listów do Heweliusza, wywiezione przez Libriego i odkupione w 1888 roku. Tom II (NAL 1640) wymienia Kochańskiego wśród korespondentów, więc wskazane karty to jego listy do Heweliusza, nie rękopis prac. Dopisujemy to jako ustalenie A23; pytanie zostaje „w toku”, bo los rękopisu chronometrii pozostaje nieznany. Na stronach nic się nie zmienia.
 
 **Skutek:** Oba ślady z uzupełnienia Sommervogla są sprawdzone i żaden nie prowadzi do chronometrii.
+
+## 2026-12-21 — Cykl 231: przyrząd gnomonu liczy ścianę odchyloną o 3°28′
+
+**Kontekst:** od cyklu 144 model 3D zegara wilanowskiego przyjmuje z maszynopisu Tadeusza Przypkowskiego z 1957 roku odchylenie ściany o 3°28′ na wschód od południa. Przyrząd 2D w zakładce gnomonu dalej liczył ścianę dokładnie południową, choć pozycja A1 sama ustala próg ±1°, powyżej którego siatki trzeba przeliczyć. Opis przyrządu mówił też jeszcze, że odchylenie ściany sprawdzamy, a odsunięcia kulek w modelu 3D są naszym dopasowaniem.
+
+**Decyzja:**
+- Przyrząd 2D liczy cień, trzy siatki godzin, krzywe deklinacyjne i odczyt godziny z położenia Słońca dla ściany odchylonej o 3°28′ na wschód. Funkcje rachunkowe przyjmują odchylenie jako parametr, z domyślną ścianą południową, więc dotychczasowe testy geometrii pozostają ważne.
+- Opis przyrządu, oznaczenie „nasze: uproszczona geometria”, legenda rysunku, zadania w „W 10 minut” i „Na lekcję” (PL i EN, gdzie są) mówią o ścianie odchylonej według Przypkowskiego; uproszczeniami pozostają jeden pręt i brak dekoracji. Notka mówi, że odsunięcia kulek w modelu 3D podaje Przypkowski, a ich wysokości dopasowaliśmy do fotografii.
+- Test objaśnień sprawdza teraz zdanie o dwóch uproszczeniach zamiast trzech.
+- Pozycja A1 dostaje ustalenie; otwarte zostaje nachylenie osi zegara o 2°55′ i rysunki Przypkowskiego.
+- Zmianę przyrządu zatwierdził kierownik projektu 21 grudnia 2026 roku.
+
+**Skutek:** przyrząd 2D i model 3D liczą tę samą ścianę.

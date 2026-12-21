@@ -192,9 +192,11 @@ export function polozenieSlonca(fi, dekl, kat) {
 
 // Przesunięcie cienia końca pręta względem jego osadzenia w ścianie.
 // Zwraca null, gdy Słońce jest pod horyzontem albo nie oświetla już ściany.
-export function cienNodusa({ wysokosc, azymut }, wysiegPreta) {
+// Ściana odchylona: azymut jej normalnej od południa, dodatni ku zachodowi
+// (ściana w Wilanowie według Przypkowskiego 1957: 3°28′ na wschód, czyli −3,47°).
+export function cienNodusa({ wysokosc, azymut }, wysiegPreta, sciana = 0) {
   if (wysokosc <= 0) return null;
-  const a = azymut * STOP;
+  const a = (azymut - sciana) * STOP;
   if (Math.cos(a) <= 0.09) return null;
   return { dx: wysiegPreta * Math.tan(a), dy: (wysiegPreta * Math.tan(wysokosc * STOP)) / Math.cos(a) };
 }
@@ -217,43 +219,43 @@ export const wschodSloneczny = (fi, dekl) => 12 - katZachodu(fi, dekl) / 15;
 // wyznaczanej dla każdej deklinacji osobno. Tak powstają zarówno linie godzin
 // równych (godzina stała), jak i włoskich i babilońskich (godzina liczona od
 // zachodu albo od wschodu).
-export function liniaNaScianie(fi, wysiegPreta, godzina, krokow = 34) {
+export function liniaNaScianie(fi, wysiegPreta, godzina, krokow = 34, sciana = 0) {
   const pkt = [];
   for (let i = 0; i <= krokow; i++) {
     const d = -NACHYLENIE_OSI + (2 * NACHYLENIE_OSI * i) / krokow;
     const t = godzina(d);
     if (t == null || !Number.isFinite(t)) continue;
-    const c = cienNodusa(polozenieSlonca(fi, d, (t - 12) * 15), wysiegPreta);
+    const c = cienNodusa(polozenieSlonca(fi, d, (t - 12) * 15), wysiegPreta, sciana);
     if (c) pkt.push({ dekl: d, ...c });
   }
   return pkt;
 }
 
 // Krzywa deklinacyjna: ślad cienia w ciągu jednej doby przy stałej deklinacji.
-export function krzywaDeklinacji(fi, wysiegPreta, dekl, krok = 0.1) {
+export function krzywaDeklinacji(fi, wysiegPreta, dekl, krok = 0.1, sciana = 0) {
   const pkt = [];
   for (let t = 3; t <= 21 + 1e-9; t += krok) {
-    const c = cienNodusa(polozenieSlonca(fi, dekl, (t - 12) * 15), wysiegPreta);
+    const c = cienNodusa(polozenieSlonca(fi, dekl, (t - 12) * 15), wysiegPreta, sciana);
     if (c) pkt.push({ godzina: t, ...c });
   }
   return pkt;
 }
 
-export const liniaGodzinRownych = (fi, w, t) => liniaNaScianie(fi, w, () => t);
-export const liniaGodzinWloskich = (fi, w, k) =>
-  liniaNaScianie(fi, w, (d) => k + zachodSloneczny(fi, d) - 24);
-export const liniaGodzinBabilonskich = (fi, w, k) =>
-  liniaNaScianie(fi, w, (d) => wschodSloneczny(fi, d) + k);
+export const liniaGodzinRownych = (fi, w, t, sciana = 0) => liniaNaScianie(fi, w, () => t, 34, sciana);
+export const liniaGodzinWloskich = (fi, w, k, sciana = 0) =>
+  liniaNaScianie(fi, w, (d) => k + zachodSloneczny(fi, d) - 24, 34, sciana);
+export const liniaGodzinBabilonskich = (fi, w, k, sciana = 0) =>
+  liniaNaScianie(fi, w, (d) => wschodSloneczny(fi, d) + k, 34, sciana);
 
 // Odwrócenie geometrii cienia: z kierunku, w którym widać Słońce nad ścianą,
 // odczytujemy prawdziwy czas słoneczny. Kąt liczony od pionu w górę, dodatni
 // w prawo — dokładnie tak, jak rysowane jest Słońce nad tarczą.
 export const kierunekSlonca = (cien) => (Math.atan2(-cien.dx, cien.dy) * 180) / Math.PI;
 
-export function godzinaZKierunku(fi, wysiegPreta, dekl, kat, krok = 0.02) {
+export function godzinaZKierunku(fi, wysiegPreta, dekl, kat, krok = 0.02, sciana = 0) {
   let naj = null;
   for (let t = 3; t <= 21 + 1e-9; t += krok) {
-    const c = cienNodusa(polozenieSlonca(fi, dekl, (t - 12) * 15), wysiegPreta);
+    const c = cienNodusa(polozenieSlonca(fi, dekl, (t - 12) * 15), wysiegPreta, sciana);
     if (!c) continue;
     const r = Math.abs(kierunekSlonca(c) - kat);
     if (!naj || r < naj.r) naj = { t, r };

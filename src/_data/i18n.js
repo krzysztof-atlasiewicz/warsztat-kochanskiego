@@ -885,7 +885,7 @@ export default {
 
       scianaTytul: "Ściana, pręt i cień",
       scianaOpis: "Słońce nad ścianą jest uchwytem: złap je i przesuń, a godzina pójdzie za nim. Z każdej tarczy wystaje prostopadle krótki pręt. Patrzymy na niego od czoła, więc widać go jako krążek. Słońce rzuca cień końca pręta na siatkę linii — i dopiero siatka decyduje, co ten sam cień oznacza. Czyta się tak jak na prawdziwej tarczy: szuka się linii, na której stoi koniec cienia, i wodzi po niej wzrokiem aż do cyfry na jej końcu.",
-      scianaLegenda: "Linie wykreślono dla ściany dokładnie południowej i pręta prostopadłego do niej. Słońce na rysunku pokazuje tylko kierunek światła. Nie rysujemy go w skali: dla tego modelu przyjmujemy, że jego promienie są równoległe.",
+      scianaLegenda: "Linie wykreślono dla ściany odchylonej o 3°28′ na wschód od południa (Przypkowski 1957) i pręta prostopadłego do niej. Słońce na rysunku pokazuje tylko kierunek światła. Nie rysujemy go w skali: dla tego modelu przyjmujemy, że jego promienie są równoległe.",
 
       poCoTrzy: "Trzy rachuby na jednej ścianie to nie ozdoba. Zegar postawiono w chwili, gdy godziny równe wypierały rachuby liczone od wschodu i zachodu — tarcza pokazuje oba porządki naraz i pozwala przełożyć jeden na drugi bez rachunku.",
 
@@ -1806,7 +1806,7 @@ export default {
 
       scianaTytul: "The wall, the rod and the shadow",
       scianaOpis: "The sun above the wall is a handle: take hold of it and move it, and the hour follows. A short rod stands out of each dial at a right angle. We see it end-on, so it reads as a disc. The sun throws the shadow of its tip onto a grid of lines — and only the grid decides what that one shadow means. You read it as on a real dial: find the line the shadow tip stands on, then follow it out to the numeral at its end.",
-      scianaLegenda: "The lines are drawn for a wall facing due south and a rod perpendicular to it. The Sun’s position in the drawing shows the direction of the light, not its distance. The model treats its rays as parallel.",
+      scianaLegenda: "The lines are drawn for a wall turned 3°28′ east of due south (Przypkowski 1957) and a rod perpendicular to it. The Sun’s position in the drawing shows the direction of the light, not its distance. The model treats its rays as parallel.",
 
       poCoTrzy: "The three dials let you compare three ways of telling the time. The dial was put up just as equal hours were displacing the counts kept from sunrise and sunset — it shows both orders at once and lets one be read off against the other without any calculation.",
 
