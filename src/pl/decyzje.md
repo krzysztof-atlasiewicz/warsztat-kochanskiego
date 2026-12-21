@@ -1544,3 +1544,13 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** wygląd tarcz maszyny Leibniza jest zgodny z jedynym jej rysunkiem z epoki, a model liczy tak samo jak dotąd.
 
+## 2026-12-21 — Cykl 226: pałeczki Napiera w pudełku, z cyframi na czubkach
+
+**Kontekst:** model pałeczek z cyklu 179 powstał z warstwy tekstowej skanu „Rabdologiae”. Porównaliśmy go z obrazami stron księgi I, rozdziału I (s. 1–10). Budowa pałeczek, przekątne, kolejność ścian, przydział cyfr i granice kompletu zgadzają się z drukiem. Napier pisze jednak na s. 9, że cyfrę z pierwszego pola wycina się też na czubku pałeczki, a pałeczki stoją pionowo w otwartym pudełku, żeby od razu widzieć, które wyjąć. W modelu leżały płasko w naszym korytku.
+
+**Decyzja:**
+- Na wybór kierownika projektu komplet stoi teraz w otwartym pudełku, pałeczki pionowo, głowami do góry, a na obu końcach każdej pałeczki są cyfry pierwszych pól jej ścian (na końcu z głową ścian 1 i 2, na drugim ścian 3 i 4). Kształt i wymiary pudełka oraz ułożenie w nim pałeczek są nasze.
+- Wycieczka (PL i EN) dostaje odsyłacze do s. 2–10 i zdanie, że przykład 347 jest nasz, a Napier układa liczbę 1615 (s. 10). Notka pod modelem i opis źródła mówią, że strony porównano z obrazami.
+
+**Skutek:** model pokazuje komplet tak, jak opisał go Napier, a nie tylko pojedyncze pałeczki.
+

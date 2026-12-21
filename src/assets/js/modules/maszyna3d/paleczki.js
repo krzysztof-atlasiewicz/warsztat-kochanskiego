@@ -10,8 +10,10 @@ import * as THREE from "../../vendor/three/three.module.js";
 // i u dołu, przekątne od lewego dolnego do prawego górnego rogu, cyfry w polach,
 // kolejność ścian (pierwsza na wprost oczu, druga w prawo, trzecia ku ziemi,
 // czwarta w lewo), ściany przeciwległe dające razem dziewięć i zapisane
-// odwrotnie oraz przydział cyfr do pałeczek. Nasze są: przeliczenie trzech
-// palców na 60 mm, stół, korytko, kolory, karta i jej układ.
+// odwrotnie, przydział cyfr do pałeczek (s. 2–8) oraz cyfra z pierwszego pola
+// wycięta także na czubku pałeczki i pałeczki stojące w otwartym pudełku
+// (s. 9). Nasze są: przeliczenie trzech palców na 60 mm, stół, kształt
+// i wymiary pudełka, ułożenie w nim pałeczek, kolory, karta i jej układ.
 
 export const L = 0.06; // długość pałeczki w metrach (nasze przeliczenie)
 export const W = L / 10; // szerokość = wysokość = jedna dziesiąta długości
@@ -124,6 +126,22 @@ function tekstura(c) {
 
 const BUKSZPAN = "#e8cf98", ATRAMENT = "#24130a";
 
+// Czubek pałeczki (s. 9): cyfra z pierwszego pola każdej ściany wycięta też
+// na końcu pałeczki, przy krawędzi tej ściany. Na końcu z głową ścian 1 i 2
+// stoją ich cyfry, na drugim końcu cyfry ścian 3 i 4, które są zapisane odwrotnie.
+// Płótno: góra = lokalne +y; dla końca −z płaszczyzna jest obrócona, więc
+// lokalne +x wypada po lewej stronie płótna, dla końca +z po prawej.
+function czubekArt(gora, bok, bokZLewej) {
+  const c = plotno(128, 128), b = c.getContext("2d");
+  b.fillStyle = BUKSZPAN; b.fillRect(0, 0, 128, 128);
+  b.strokeStyle = "rgba(60,35,10,.5)"; b.lineWidth = 3; b.strokeRect(2, 2, 124, 124);
+  b.fillStyle = ATRAMENT; b.textAlign = "center"; b.textBaseline = "middle";
+  b.font = "italic 600 46px Georgia, 'EB Garamond', serif";
+  if (gora != null) b.fillText(String(gora.d), 64, gora.y);
+  b.fillText(String(bok), bokZLewej ? 30 : 98, 66);
+  return tekstura(c);
+}
+
 // Ściana pałeczki: 96 × 960 pikseli, margines pół pola u góry i u dołu.
 function scianaArt(d) {
   const c = plotno(96, 960), b = c.getContext("2d");
@@ -191,14 +209,16 @@ export function createModel() {
   const blat = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.012, 0.2), mat(0x5b3a22, 0.62));
   blat.name = "Stol"; blat.position.y = -0.006; g.add(blat);
 
-  // Korytko na komplet: nasze, wzorowane ogólnie na zachowanych pudełkach z XVII wieku.
-  const korytko = new THREE.Group(); korytko.name = "Korytko";
+  // Otwarte pudełko (s. 9: „aperta pixide, & virgulis erectis”): pałeczki stoją
+  // w nim pionowo, głowami do góry. Kształt i wymiary pudełka są nasze.
+  const pudelko = new THREE.Group(); pudelko.name = "Pudelko";
   const drewno = mat(0x8a5a30, 0.55);
-  const dno = new THREE.Mesh(new THREE.BoxGeometry(0.098, 0.002, 0.07), drewno); dno.position.y = 0.001; korytko.add(dno);
-  for (const [sx, sz, px, pz] of [[0.098, 0.003, 0, -0.0335], [0.098, 0.003, 0, 0.0335], [0.003, 0.07, -0.0475, 0], [0.003, 0.07, 0.0475, 0]]) {
-    const s = new THREE.Mesh(new THREE.BoxGeometry(sx, 0.008, sz), drewno); s.position.set(px, 0.004, pz); korytko.add(s);
+  const [BX, BZ, BH, T] = [0.056, 0.026, 0.036, 0.0025];
+  const dno = new THREE.Mesh(new THREE.BoxGeometry(BX, 0.003, BZ), drewno); dno.position.y = 0.0015; pudelko.add(dno);
+  for (const [sx, sz, px, pz] of [[BX, T, 0, -(BZ - T) / 2], [BX, T, 0, (BZ - T) / 2], [T, BZ, -(BX - T) / 2, 0], [T, BZ, (BX - T) / 2, 0]]) {
+    const s = new THREE.Mesh(new THREE.BoxGeometry(sx, BH, sz), drewno); s.position.set(px, BH / 2, pz); pudelko.add(s);
   }
-  korytko.position.set(-0.095, 0, 0.005); g.add(korytko);
+  pudelko.position.set(-0.095, 0, 0.005); g.add(pudelko);
 
   const rdzen = new THREE.BoxGeometry(W * 0.998, W * 0.998, L * 0.998);
   const plaszczyzna = new THREE.PlaneGeometry(W, L);
@@ -214,6 +234,11 @@ export function createModel() {
       m.position.copy(n).multiplyScalar(W / 2 + 0.00002);
       p.add(m);
     });
+    const [s1, s2, s3, s4] = sciany(i);
+    const glowa = new THREE.Mesh(new THREE.PlaneGeometry(W, W).rotateY(Math.PI), mat(0xffffff, 0.55, czubekArt({ d: s1, y: 30 }, s2, true)));
+    glowa.name = `${nazwa}Czubek`; glowa.position.z = -L / 2 - 0.00002; p.add(glowa);
+    const stopa = new THREE.Mesh(new THREE.PlaneGeometry(W, W), mat(0xffffff, 0.55, czubekArt({ d: s3, y: 100 }, s4, true)));
+    stopa.name = `${nazwa}Stopa`; stopa.position.z = L / 2 + 0.00002; p.add(stopa);
     g.add(p);
     return p;
   });
@@ -231,10 +256,12 @@ export function createModel() {
   return g;
 }
 
-// Pozycja w korytku: pałeczki leżą pierwszą ścianą do góry, głową od patrzącego.
-const wKorytku = (i) => new THREE.Vector3(-0.095 - 0.0405 + i * 0.009, W / 2 + 0.002, 0.005);
+// Pozycja w pudełku: dwa rzędy po pięć, pałeczki stoją głową do góry,
+// pierwszą ścianą do patrzącego, tak że na czubkach widać cyfry ścian 1 i 2.
+const wPudelku = (i) => new THREE.Vector3(-0.095 + ((i % 5) - 2) * 0.0098, 0.003 + L / 2, 0.005 + (i < 5 ? -0.0045 : 0.0045));
+const STOI = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(1, 0, 0), Math.PI / 2);
 
-// Ustawia przybory: tryb "komplet" (wszystkie w korytku), "ulozone" (pałeczki
+// Ustawia przybory: tryb "komplet" (wszystkie w pudełku), "ulozone" (pałeczki
 // mnożnej obok siebie na stole), "obrot" (jedna pałeczka obraca się nad stołem).
 // krok = ile cyfr mnożnika (od jedności) już przeczytano; 0 = żadnej.
 export function ustaw(g, { a, b, krok = 0, tryb = "ulozone", paleczka = 5 }, natychmiast = false) {
@@ -254,8 +281,8 @@ export function ustaw(g, { a, b, krok = 0, tryb = "ulozone", paleczka = 5 }, nat
       poz = new THREE.Vector3(-0.004, 0.022, 0);
       q = orientacja(0);
     } else {
-      poz = wKorytku(i);
-      q = orientacja(0);
+      poz = wPudelku(i);
+      q = STOI.clone();
     }
     st.cele[i] = { poz, q };
     if (natychmiast) { p.position.copy(poz); p.quaternion.copy(q); }
