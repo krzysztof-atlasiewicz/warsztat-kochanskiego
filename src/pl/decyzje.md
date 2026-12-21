@@ -1681,3 +1681,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeczytaliśmy obrazy stron Schotta 773–775, 779, 804–805 i 818–820 oraz recenzji 553–555. Wszystko, co strona podaje, zgadza się z drukiem: data maszyny 22 października 1660, pokaz w Warszawie w 1661 i przed Janem Kazimierzem, rura na 34 piędzi, wiadro, tłok i przeciwwaga, zdanie „nihilque non legitimum deprehendi” i warunkowa ocena Schotta, a także zdanie recenzenta „Verum impossibilem Hypothesin ponit Author” na s. 555. Dopisujemy na stronie (PL i EN) datę listu Solskiego z Niepołomic, 24 lipca 1662 (s. 773). W opisach obu źródeł zastępujemy uwagę o niekolacjonowanych obrazach wynikiem porównania z numerami plików skanu.
 
 **Skutek:** oba źródła o maszynie Solskiego są sprawdzone z obrazami stron, a strona podaje datę jego listu.
+
+## 2026-12-21 — Cykl 240: Richer nie pisze, że zegar chodził wolniej
+
+**Kontekst:** Strona Rejs (PL i EN, „Skąd to wiemy”) i strona „W 10 minut” mówiły, że w Kajennie zegar wahadłowy chodził wolniej, i podpierały to relacją Richera. Na s. 320 wydania z 1729 roku tego zdania nie znaleźliśmy. Kierownik projektu wybrał sprawdzenie pierwszego wydania z 1679 roku.
+
+**Decyzja:** Przeczytaliśmy obraz s. 66 wydania z 1679 roku (e-rara). Rozdział X, artykuł I ma ten sam tekst co wydanie z 1729 roku, łącznie z paryską długością „3. pieds 8. lignes 3/5”. Richer podaje długość wahadła sekundowego i różnicę jednej linii i ćwierci, a o zegarze pisze tylko tyle, że wahnięcia prostego wahadła, wyraźne do 52 minut, porównywano z bardzo dobrym zegarem sekundowym. Że zegar wyregulowany w Paryżu chodziłby w Kajennie wolniej, jest wnioskiem z pomiaru, nie zapisem Richera. Poprawiamy zdanie na stronie Rejs (PL i EN) i na stronie „W 10 minut”, dodajemy przypis do wydania z 1679 roku i uzupełniamy opis źródła. Przyrząd i model się nie zmieniają.
+
+**Skutek:** strona nie przypisuje już Richerowi zdania, którego w jego relacji nie ma.
