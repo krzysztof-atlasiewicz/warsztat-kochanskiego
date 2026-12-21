@@ -1554,3 +1554,14 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** model pokazuje komplet tak, jak opisał go Napier, a nie tylko pojedyncze pałeczki.
 
+## 2026-12-21 — Cykl 227: wnętrze maszyny Leibniza sprawdzone z tekstem i planszami Steina
+
+**Kontekst:** model wnętrza z cyklu 181 porównaliśmy z tekstem Erwina Steina z 16 lutego 2016 roku (s. 1–4) i z jego planszami 35, 37 i 43. Walec schodkowy (dziewięć zębów co 22,5°, razem 180°, ząb cyfry 1 najdłuższy), nastawianie, dwa udane przeniesienia po sobie, tarcza pięciokątna skręcona o 18°, dokończenie obrotami na pusto i poprawka Lehmanna zgadzają się ze źródłem. Plansza 43 pokazuje jednak, że przeniesienie idzie w dwóch krokach: pojedynczy ząb skręca tylko koło z wgłębieniem o 18° i przeniesienie zostaje zapamiętane, a dokańcza je dwuróg obracany razem z walcem, przez pięciorożec. Przystanek 4 przypisywał całe przeniesienie pojedynczemu zębowi i sam sobie przeczył w sprawie koła z wgłębieniem.
+
+**Decyzja:**
+- Na wybór kierownika projektu model zostaje bez zmian, poprawiamy teksty.
+- Przystanek 4 (PL i EN) opisuje dwa kroki przeniesienia według planszy 43 i mówi, że koła z wgłębieniem, koła zapadkowego i dwurogów nie rysujemy.
+- Przystanek 0 dodaje, że maszyna w Hanowerze ma osiem miejsc nastawy, szesnaście wyniku i licznik obrotów, a starsza, zaczęta w Paryżu w 1673 roku, zaginęła; przystanek 7 podaje usterkę odtworzeń Lehmanna między czwartym a piątym miejscem. Przystanki i notka pod modelem mają odsyłacze do stron tekstu i numerów plansz.
+
+**Skutek:** wszystkie trzy modele maszyny rachunkowej są sprawdzone ze swoimi źródłami.
+
