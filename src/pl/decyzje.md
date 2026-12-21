@@ -1565,3 +1565,14 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** wszystkie trzy modele maszyny rachunkowej są sprawdzone ze swoimi źródłami.
 
+
+## 2026-12-21 — Cykl 228: modele Obrotu Ziemi sprawdzone z obrazami stron listu
+
+**Kontekst:** trzy modele 3D na stronie „Obrót Ziemi” (eksperyment na górze, glob, rzeka z rybą i perłą) i ich wycieczka powstały z warstwy tekstowej skanu „Acta Eruditorum” z lipca 1685 roku. Z obrazami stron porównano wcześniej tylko daty z s. 318–319 i liczby z s. 324. Teraz przeczytaliśmy z obrazów całe s. 323–326, czyli punkty 13–22 listu.
+
+**Decyzja:**
+- Modele zgadzają się ze źródłem: góra z rozległą równiną na zachodzie, linia od szczytu ku zachodowi, żołnierze na tej linii daleko od góry, podziałka dwunastu stóp, rzeka płynąca z zachodu na wschód, ryba 10 łokci pod wodą, rzuty perły na 9 i 20 łokci i przykład 2 łokci na zachód. Modeli nie zmieniamy.
+- Tekst strony i wycieczka (PL i EN) dostają z obrazów to, czego brakowało: armata ma mieć 12 stóp, ani mniej, ani więcej, bo przy tej długości kule lecą najdalej; linia biegnie ku zachodowi równonocnemu; żołnierzy stawia się raczej daleko niż blisko (s. 325). Wycieczka rzeki dodaje rybę, która z głową nad wodą czułaby wiatr ze wschodu (s. 323), i przeciwne prądy górnej i dolnej wody w morzu (s. 324).
+- Przystanki oparte na liście mają odsyłacze do stron 323–326. Notka o czytaniu tekstu i opis źródła mówią, że s. 323–326 przeczytano z obrazów.
+
+**Skutek:** modele i opisy na stronie „Obrót Ziemi” są porównane z obrazami stron listu, a nie tylko z warstwą tekstową skanu.
