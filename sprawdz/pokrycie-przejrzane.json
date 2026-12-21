@@ -823,18 +823,6 @@
       "opiera": "napis przyrządu; opiera się na źródłach przypisanych w zakładce „Skąd to wiemy” tej samej strony",
       "przejrzal": "kierownik projektu, 12 grudnia 2026"
     },
-    "568d01f2b233": {
-      "akapit": "Przyrząd pokazuje kulę o ciężarze 12 uncji, leżącą między dw",
-      "plik": "src/pl/rownie.njk",
-      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
-    "97df2c3b506a": {
-      "akapit": "The instrument shows a ball weighing 12 ounces lying between",
-      "plik": "src/en/two-planes.njk",
-      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie albo na stronach przyrządów, do których prowadzi",
-      "przejrzal": "kierownik projektu, 12 grudnia 2026"
-    },
     "56121b925f2d": {
       "akapit": "G. G. L. (Leibniz), 1685",
       "plik": "src/_data/i18n.js",
@@ -899,6 +887,54 @@
       "akapit": "A 3D model of Napier’s rods after “Rabdologiae” (1617) and o",
       "plik": "src/_data/i18n.js (opis)",
       "opiera": "opis modelu 3D; opiera się na „Rabdologiae” Napiera (napier-1617) i liście Kochańskiego z 14 marca 1696 (aa-i-12), przypisanych w notce zakładki „Modele 3D” na tej samej stronie",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "65ec90b45a6a": {
+      "akapit": "Przyrząd pokazuje kulę o ciężarze 12 uncji, leżącą między dw",
+      "plik": "src/pl/rownie.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie (Acta Eruditorum 1684–1686, Vanni 1693), także po dopisaniu rachunku Vanniego w cyklu 190",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "06ccbe9fb67b": {
+      "akapit": "The instrument shows a ball weighing 12 ounces lying between",
+      "plik": "src/en/two-planes.njk",
+      "opiera": "opis lub streszczenie; opiera się na źródłach przypisanych na tej samej stronie (Acta Eruditorum 1684–1686, Vanni 1693), także po dopisaniu rachunku Vanniego w cyklu 190",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "1e4f385be685": {
+      "akapit": "Vanni (autor z Lukki), 1693",
+      "plik": "src/_data/i18n.js (vanni)",
+      "opiera": "podpis rachunku w przyrządzie; opiera się na „vanni-1693-investigatio”, przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "90af5cef8935": {
+      "akapit": "Vanni (the author from Lucca), 1693",
+      "plik": "src/_data/i18n.js (vanni)",
+      "opiera": "podpis rachunku w przyrządzie; opiera się na „vanni-1693-investigatio”, przypisanym na tej samej stronie",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "2526d7df0a49": {
+      "akapit": "„Paradoxum Mechanicum” z „Technica curiosa” Schotta (1664): ",
+      "plik": "src/_data/i18n.js (opis_paradoxum)",
+      "opiera": "opis modelu; opiera się na „schott-1664-amicus” (Iconismus XIII, s. 820–828), przypisanym na stronie Perpetuum",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "339073f4d008": {
+      "akapit": "The “Paradoxum Mechanicum” from Schott's “Technica curiosa” ",
+      "plik": "src/_data/i18n.js (opis_paradoxum)",
+      "opiera": "opis modelu; opiera się na „schott-1664-amicus” (Iconismus XIII, s. 820–828), przypisanym na stronie Perpetuum",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "68a7e6a636a9": {
+      "akapit": "Pierwsza z trzech maszyn z „Analectów” Kochańskiego: dwie ru",
+      "plik": "src/_data/i18n.js (opis_pragmatia1)",
+      "opiera": "opis modelu; opiera się na „schott-analecta” (Cursus mathematicus 1677, s. 652–656), przypisanym na stronie Perpetuum",
+      "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "2477ff51349a": {
+      "akapit": "The first of three machines in Kochański's “Analecta”: two t",
+      "plik": "src/_data/i18n.js (opis_pragmatia1)",
+      "opiera": "opis modelu; opiera się na „schott-analecta” (Cursus mathematicus 1677, s. 652–656), przypisanym na stronie Perpetuum",
       "przejrzal": "kierownik projektu, 21 grudnia 2026"
     }
   }
