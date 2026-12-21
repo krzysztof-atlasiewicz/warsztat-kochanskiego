@@ -1606,7 +1606,15 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** przyrząd 2D i model 3D liczą tę samą ścianę.
 
-## 2026-12-21 — Cykl 232: zapisy szyfrowe porównane z obrazami stron
+## 2026-12-21 — Cykl 232: Poignard 1704 i kwadraty odejmowania
+
+**Kontekst:** Przy pytaniu A14 (czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach magicznych z 1686 roku) zostały niesprawdzone traktat Poignarda (Bruksela 1704) i literatura niemiecka. Kierownik projektu wybrał Poignarda.
+
+**Decyzja:** Książki Poignarda nie znaleźliśmy w dostępnych zbiorach cyfrowych. Opis Wilhelma Ahrensa, który z niej korzystał („Mathematische Unterhaltungen und Spiele”, t. II, 1918), pokazuje, że dotyczy zwykłych kwadratów sum budowanych z kwadratów łacińskich. Ahrens wymienia artykuł Kochańskiego osobno i w wydaniu z 1901 roku podaje go jako jedyny przykład kwadratów opartych na odejmowaniu. Fukś (2020) pisze, że nikt nie podjął tego zadania przez 330 lat. Dopisujemy to jako ustalenie A14; pytanie zostaje „w toku”. Na stronach nic się nie zmienia.
+
+**Skutek:** Nie znamy odpowiedzi z epoki; Poignard najpewniej jej nie zawiera, choć jego książki nie czytaliśmy bezpośrednio.
+
+## 2026-12-21 — Cykl 233: zapisy szyfrowe porównane z obrazami stron
 
 **Kontekst:** przyrząd szyfru przestawia krok po kroku dwa zapisy z „Technica curiosa” (s. 692 i 827), a strona cytuje trzeci zapis (s. 587–588) i klucz z listu w „Acta Eruditorum” 1685 (s. 428–429). Opisy dwóch z tych źródeł mówiły, że obrazów stron nie kolacjonowano.
 
