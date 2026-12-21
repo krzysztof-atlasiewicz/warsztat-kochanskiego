@@ -6,21 +6,21 @@
     "krok": 0,
     "kamera": [
       -0.095,
-      0.13,
-      0.12
+      0.14,
+      0.13
     ],
     "cel": [
       -0.095,
-      0,
+      0.03,
       0.005
     ],
     "pl": {
       "t": "Komplet dziesięciu pałeczek",
-      "o": "Napier każe zrobić dziesięć pałeczek o przekroju kwadratowym ze srebra, kości słoniowej, bukszpanu albo innego twardego materiału, długich mniej więcej na trzy palce i szerokich na jedną dziesiątą długości. Taki komplet wystarcza dla liczb mniejszych od 11111. Korytko i stół są nasze."
+      "o": "Napier każe zrobić dziesięć pałeczek o przekroju kwadratowym ze srebra, kości słoniowej, bukszpanu albo innego twardego materiału, długich mniej więcej na trzy palce i szerokich na jedną dziesiątą długości. Taki komplet wystarcza dla liczb mniejszych od 11111 (s. 2). Pałeczki stoją w otwartym pudełku, a cyfra z pierwszego pola każdej ściany jest wycięta też na czubku, żeby od razu widzieć, którą wyjąć (s. 9). Kształt pudełka i stół są nasze."
     },
     "en": {
       "t": "A set of ten rods",
-      "o": "Napier has ten rods of square section made of silver, ivory, boxwood or some other hard material, about three fingers long and one tenth of that wide. Such a set serves for numbers below 11111. The tray and the desk are ours."
+      "o": "Napier has ten rods of square section made of silver, ivory, boxwood or some other hard material, about three fingers long and one tenth of that wide. Such a set serves for numbers below 11111 (p. 2). The rods stand in an open box, and the digit of the first field of each face is cut also on the top, so that one sees at once which rod to take out (p. 9). The shape of the box and the desk are ours."
     }
   },
   {
@@ -40,11 +40,11 @@
     ],
     "pl": {
       "t": "Cztery ściany jednej pałeczki",
-      "o": "Każda ściana ma dziewięć pól. W polu stoi wielokrotność cyfry z głowy pałeczki: dziesiątki nad przekątną, jedności pod nią. Ściana przeciwległa niesie dopełnienie do dziewięciu i jest zapisana odwrotnie. Szósta pałeczka ma na ścianach 1, 3, 8 i 6; przy obrocie 8 i 6 pokazują się do góry nogami."
+      "o": "Każda ściana ma dziewięć pól, a w pierwszym stoi sama cyfra pałeczki (s. 2–3). W polu stoi wielokrotność cyfry z głowy pałeczki: dziesiątki nad przekątną, jedności pod nią. Ściana przeciwległa niesie dopełnienie do dziewięciu i jest zapisana odwrotnie. Szósta pałeczka ma na ścianach 1, 3, 8 i 6; przy obrocie 8 i 6 pokazują się do góry nogami. Przydział cyfr: s. 4–5, rozpisane ściany: s. 6–8."
     },
     "en": {
       "t": "The four faces of one rod",
-      "o": "Each face has nine squares. A square holds a multiple of the digit at the head of the rod: the tens above the diagonal, the units below it. The opposite face carries the complement to nine and is written the other way up. The sixth rod has 1, 3, 8 and 6 on its faces; as it turns, 8 and 6 appear upside down."
+      "o": "Each face has nine squares, and the first holds the digit of the rod itself (pp. 2–3). A square holds a multiple of the digit at the head of the rod: the tens above the diagonal, the units below it. The opposite face carries the complement to nine and is written the other way up. The sixth rod has 1, 3, 8 and 6 on its faces; as it turns, 8 and 6 appear upside down. Allotment of digits: pp. 4–5, the faces laid out: pp. 6–8."
     }
   },
   {
@@ -64,11 +64,11 @@
     ],
     "pl": {
       "t": "Mnożna 347 z trzech pałeczek",
-      "o": "Do mnożenia 347 wybiera się pałeczki z 3, 4 i 7 w głowie i kładzie je obok siebie, tak że wyglądają jak jedna tabliczka. Siódemka nie ma własnej pałeczki: to odwrócona ściana czwarta drugiej pałeczki, naprzeciw dwójki."
+      "o": "Przykład 347 jest nasz; Napier układa liczbę 1615 (s. 10). Do mnożenia 347 wybiera się pałeczki z 3, 4 i 7 w głowie i kładzie je obok siebie, tak że wyglądają jak jedna tabliczka. Siódemka nie ma własnej pałeczki: to odwrócona ściana czwarta drugiej pałeczki, naprzeciw dwójki."
     },
     "en": {
       "t": "The multiplicand 347 from three rods",
-      "o": "To multiply 347 one takes the rods with 3, 4 and 7 at the head and lays them side by side, so that they look like a single tablet. The 7 has no rod of its own: it is the inverted fourth face of the second rod, opposite the 2."
+      "o": "The example 347 is ours; Napier lays out the number 1615 (p. 10). To multiply 347 one takes the rods with 3, 4 and 7 at the head and lays them side by side, so that they look like a single tablet. The 7 has no rod of its own: it is the inverted fourth face of the second rod, opposite the 2."
     }
   },
   {
@@ -160,11 +160,11 @@
     ],
     "pl": {
       "t": "Granica kompletu",
-      "o": "Liczby 11111 dziesięć pałeczek nie ułoży, bo jedynka i jej dopełnienie, ósemka, są tylko na czterech pałeczkach. Napier radzi wtedy dwadzieścia pałeczek dla liczb mniejszych od 111111111 albo trzydzieści dla mniejszych od 1111111111111. Tablica Kochańskiego takiej granicy nie ma, ale trzeba ją zbudować dla każdej mnożnej osobno."
+      "o": "Liczby 11111 dziesięć pałeczek nie ułoży, bo jedynka i jej dopełnienie, ósemka, są tylko na czterech pałeczkach. Napier radzi wtedy (s. 8–9) dwadzieścia pałeczek dla liczb mniejszych od 111111111 albo trzydzieści dla mniejszych od 1111111111111. Tablica Kochańskiego takiej granicy nie ma, ale trzeba ją zbudować dla każdej mnożnej osobno."
     },
     "en": {
       "t": "The limit of the set",
-      "o": "Ten rods cannot lay out 11111, because the 1 and its complement, the 8, are on only four rods. Napier then advises twenty rods for numbers below 111111111, or thirty for numbers below 1111111111111. Kochański’s table has no such limit, but it must be built anew for every multiplicand."
+      "o": "Ten rods cannot lay out 11111, because the 1 and its complement, the 8, are on only four rods. Napier then advises (pp. 8–9) twenty rods for numbers below 111111111, or thirty for numbers below 1111111111111. Kochański’s table has no such limit, but it must be built anew for every multiplicand."
     }
   }
 ]
