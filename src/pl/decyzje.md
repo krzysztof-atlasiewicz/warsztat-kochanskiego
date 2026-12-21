@@ -1655,7 +1655,18 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** odczyt s. 397–398 nie zależy już od recenzji, a strona pokazuje rachunek błędu w słowach samego Kochańskiego.
 
-## 2026-12-21 — Cykl 237: przypisanie zegara Heweliuszowi już w 1862 roku
+## 2026-12-21 — Cykl 237: długość paryskiego wahadła według obrazu s. 320 Richera
+
+**Kontekst:** strona rejsu (PL i EN) cytuje obserwację wahadła sekundowego z relacji Richera w pamiętnikach Akademii (t. VII, rozdział X, artykuł I, s. 320). Opis źródła nie mówił, że porównano obraz strony.
+
+**Decyzja:**
+- Porównaliśmy s. 320 z obrazem strony (obraz 0089 skanu). Skrócenie o „une ligne & un quart”, pręt żelazny, dziesięć pełnych miesięcy powtórzeń zgadzają się ze stroną.
+- Paryska długość wahadła sekundowego to w druku „3. pieds 8. lignes 3/5”, a strona podawała 8½ linii, także w cytacie. Poprawiamy na 8 i 3/5 linii w tekście i w cytacie (PL i EN); przybliżenie „niespełna metra” zostaje prawdziwe (około 994 mm). Przyrząd tej liczby nie używa.
+- Opis źródła odnotowuje porównanie i poprawkę. Test kwerend źródłowych, który pilnował wartości 8½, sprawdza teraz 8 i 3/5 linii.
+
+**Skutek:** cytat z Richera zgadza się z drukiem co do cyfry.
+
+## 2026-12-21 — Cykl 238: przypisanie zegara Heweliuszowi już w 1862 roku
 
 **Kontekst:** Pytanie A8 pyta, skąd pochodzi przypisanie wilanowskiego zegara słonecznego Heweliuszowi. Najstarszym znanym świadectwem był album Skimborowicza i Gersona z 1877 roku. Kierownik projektu wybrał dalsze szukanie starszych opisów.
 
