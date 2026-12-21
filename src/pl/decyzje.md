@@ -1635,3 +1635,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 - Przyrządu kwadratów magicznych nie zmieniamy: opis źródła już mówi, że tabele odczytano z obrazów stron.
 
 **Skutek:** źródła strony „Dwie równie” są sprawdzone na obrazach stron, a jeden odsyłacz wskazuje teraz właściwą stronę.
+
+## 2026-12-21 — Cykl 235: zamknięcie pytania A14
+
+**Kontekst:** Pytanie A14 (czy ktoś w epoce odpowiedział na zadania Kochańskiego o kwadratach i sześcianach magicznych z 1686 roku) ma cztery ustalenia: rachunek kwadratów 4×4, kwerendę „Acta Eruditorum” 1686–1699, kwerendę francuskich prac z lat 1693–1710 i opis traktatu Poignarda u Ahrensa (cykl 232). Żadne nie znalazło odpowiedzi.
+
+**Decyzja:** Kierownik projektu zamknął A14. Ostatnie ustalenie stwierdza, że odpowiedzi z epoki nie znamy, i wymienia przeszukane źródła. Strona Kwadratów mówi to już teraz, więc jej tekst się nie zmienia.
+
+**Skutek:** A14 ma stan „zamknięta”; pytanie wróci, jeśli znajdzie się nowe źródło.
