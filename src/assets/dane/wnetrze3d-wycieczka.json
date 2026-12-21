@@ -18,11 +18,11 @@
     "zawieszone": [],
     "pl": {
       "t": "Wnętrze na pięć miejsc",
-      "o": "Leupold nie opisuje, co jest w środku. Wnętrze pokazujemy według zachowanej maszyny Leibniza w Hanowerze, budowanej w latach 1692–1698, tak jak opisał ją Erwin Stein. To schemat bez skrzyni: walce, koła i przeniesienia dla pięciu miejsc zamiast ośmiu. Czy starsza maszyna z listów miała w środku to samo, nie wiadomo. Liczba miejsc, wymiary, kolory i napęd od korby są nasze."
+      "o": "Leupold nie opisuje, co jest w środku. Wnętrze pokazujemy według zachowanej maszyny Leibniza w Hanowerze, budowanej w latach 1692–1698, tak jak opisał ją Erwin Stein. Ma ona osiem miejsc nastawy, szesnaście miejsc wyniku i licznik obrotów (plansza 35); starsza maszyna, zaczęta w Paryżu w 1673 roku, zaginęła (s. 2). To schemat bez skrzyni: walce, koła i przeniesienia dla pięciu miejsc zamiast ośmiu. Czy starsza maszyna z listów miała w środku to samo, nie wiadomo. Liczba miejsc, wymiary, kolory i napęd od korby są nasze."
     },
     "en": {
       "t": "The inside, five places",
-      "o": "Leupold does not describe what is inside. We show the inside after Leibniz’s surviving machine in Hanover, built in 1692–1698, as described by Erwin Stein. It is a diagram without the case: drums, wheels and carries for five places instead of eight. Whether the older machine of the letters had the same inside is not known. The number of places, the dimensions, the colours and the drive from the crank are ours."
+      "o": "Leupold does not describe what is inside. We show the inside after Leibniz’s surviving machine in Hanover, built in 1692–1698, as described by Erwin Stein. It has eight setting places, sixteen result places and a turn counter (slide 35); the older machine, begun in Paris in 1673, was lost (p. 2). It is a diagram without the case: drums, wheels and carries for five places instead of eight. Whether the older machine of the letters had the same inside is not known. The number of places, the dimensions, the colours and the drive from the crank are ours."
     }
   },
   {
@@ -44,11 +44,11 @@
     "zawieszone": [],
     "pl": {
       "t": "Walec schodkowy",
-      "o": "Na połowie obwodu walca stoi dziewięć zębów, co 22,5 stopnia, razem 180 stopni. Zęby mają różną długość: pierwszy biegnie przez cały walec, dziewiąty jest najkrótszy. Nad walcem jest koło odbierające o dziesięciu zębach."
+      "o": "Na połowie obwodu walca stoi dziewięć zębów, co 22,5 stopnia, razem 180 stopni (plansza 37). Zęby mają różną długość: pierwszy biegnie przez cały walec, dziewiąty jest najkrótszy. Nad walcem jest koło odbierające o dziesięciu zębach."
     },
     "en": {
       "t": "The stepped drum",
-      "o": "Nine teeth stand on half the circumference of the drum, 22.5 degrees apart, 180 degrees in all. The teeth differ in length: the first runs the whole length of the drum, the ninth is the shortest. Above the drum sits a receiving wheel with ten teeth."
+      "o": "Nine teeth stand on half the circumference of the drum, 22.5 degrees apart, 180 degrees in all (slide 37). The teeth differ in length: the first runs the whole length of the drum, the ninth is the shortest. Above the drum sits a receiving wheel with ten teeth."
     }
   },
   {
@@ -122,11 +122,11 @@
     "zawieszone": [],
     "pl": {
       "t": "Przeniesienie dziesiątek",
-      "o": "Gdy koło wyniku przechodzi z 9 na 0, jego pojedynczy ząb popycha oś przeniesienia następnego miejsca. Koło z wgłębieniem obraca się o 18 stopni, pięciorożec niesie ruch dalej i koło następnego miejsca przesuwa się o jedną cyfrę. Na tej osi siedzi tarcza pięciokątna. Tu 345 plus 67 daje 412 z dwoma przeniesieniami. Koło z wgłębieniem i koło zapadkowe pomijamy; kąt na osi pięciorożca jest nasz."
+      "o": "Gdy koło wyniku przechodzi z 9 na 0, jego pojedynczy ząb skręca koło z wgłębieniem na osi przeniesienia następnego miejsca o 18 stopni. Przeniesienie jest wtedy tylko zapamiętane, a tarcza pięciokątna na tej osi stoi skośnie. Dokańcza je dwuróg obracany razem z walcem: popycha pięciorożec, a ten przesuwa koło następnego miejsca o jedną cyfrę (plansza 43). Tu 345 plus 67 daje 412 z dwoma przeniesieniami. Koła z wgłębieniem, koła zapadkowego i dwurogów nie rysujemy: w modelu oś przeniesienia obraca się sama, a kąt na niej jest nasz."
     },
     "en": {
       "t": "Carrying the tens",
-      "o": "When a result wheel passes from 9 to 0, its single tooth pushes the carry axle of the next place. A notched wheel turns by 18 degrees, the five-horned wheel passes the motion on, and the wheel of the next place moves on by one digit. A pentagonal disc sits on that axle. Here 345 plus 67 gives 412 with two carries. We leave out the notched wheel and the detent wheel; the angle on the axle of the five-horned wheel is ours."
+      "o": "When a result wheel passes from 9 to 0, its single tooth turns the notched wheel on the carry axle of the next place by 18 degrees. The carry is then only stored, and the pentagonal disc on that axle stands askew. A two-horned wheel turning with the drum completes it: it pushes the five-horned wheel, which moves the wheel of the next place on by one digit (slide 43). Here 345 plus 67 gives 412 with two carries. We do not draw the notched wheel, the detent wheel or the two-horned wheels: in the model the carry axle turns by itself, and its angle is ours."
     }
   },
   {
@@ -148,11 +148,11 @@
     "zawieszone": [],
     "pl": {
       "t": "Dwa przeniesienia i koniec",
-      "o": "Wszystkie cyfry wchodzą naraz, więc między przeniesieniami nie ma przerw jak w maszynie Pascala. Według Steina przy jednym obrocie udają się tylko dwa przeniesienia po sobie. 9999 plus 1: jedności i dziesiątki przenoszą, setki się zerują, ale przeniesienie do tysięcy staje w pół drogi. Tarcza pięciokątna stoi skręcona o 18 stopni, a koła pokazują 9000. To, że model urywa łańcuch dokładnie po dwóch przeniesieniach, jest naszym uproszczeniem."
+      "o": "Wszystkie cyfry wchodzą naraz, więc między przeniesieniami nie ma przerw jak w maszynie Pascala. Według Steina (s. 1–2) przy jednym obrocie udają się tylko dwa przeniesienia po sobie. 9999 plus 1: jedności i dziesiątki przenoszą, setki się zerują, ale przeniesienie do tysięcy staje w pół drogi. Tarcza pięciokątna stoi skręcona o 18 stopni, a koła pokazują 9000. To, że model urywa łańcuch dokładnie po dwóch przeniesieniach, jest naszym uproszczeniem."
     },
     "en": {
       "t": "Two carries and no more",
-      "o": "All digits go in at once, so there are no pauses between carries as in Pascal’s machine. According to Stein, only two carries in a row succeed in one turn. 9999 plus 1: the units and the tens carry, the hundreds go to zero, but the carry into the thousands stops halfway. The pentagonal disc stands turned by 18 degrees and the wheels show 9000. That the model breaks the chain after exactly two carries is our simplification."
+      "o": "All digits go in at once, so there are no pauses between carries as in Pascal’s machine. According to Stein (pp. 1–2), only two carries in a row succeed in one turn. 9999 plus 1: the units and the tens carry, the hundreds go to zero, but the carry into the thousands stops halfway. The pentagonal disc stands turned by 18 degrees and the wheels show 9000. That the model breaks the chain after exactly two carries is our simplification."
     }
   },
   {
@@ -176,11 +176,11 @@
     ],
     "pl": {
       "t": "Obrót na pusto",
-      "o": "Klaus Badur znalazł w 2004 roku sposób: na końcu ustawić zero na wszystkich walcach i kręcić korbą na pusto, aż wszystkie tarcze pięciokątne wrócą na miejsce. Według Steina przy pracy nad książką z 2014 roku wykazano, że znał to już sam Leibniz. Tu wystarcza jeden obrót: wychodzi 10000."
+      "o": "Klaus Badur znalazł w 2004 roku sposób: na końcu ustawić zero na wszystkich walcach i kręcić korbą na pusto, aż wszystkie tarcze pięciokątne wrócą na miejsce. Według Steina (s. 2) przy pracy nad książką z 2014 roku wykazano, że znał to już sam Leibniz. Tu wystarcza jeden obrót: wychodzi 10000."
     },
     "en": {
       "t": "An idle turn",
-      "o": "In 2004 Klaus Badur found the remedy: at the end set zero on all the drums and turn the crank idle until all the pentagonal discs are back in place. According to Stein, work on the 2014 book showed that Leibniz himself already knew this. Here one turn is enough: the result is 10000."
+      "o": "In 2004 Klaus Badur found the remedy: at the end set zero on all the drums and turn the crank idle until all the pentagonal discs are back in place. According to Stein (p. 2), work on the 2014 book showed that Leibniz himself already knew this. Here one turn is enough: the result is 10000."
     }
   },
   {
@@ -202,11 +202,11 @@
     "zawieszone": [],
     "pl": {
       "t": "Poprawka Lehmanna",
-      "o": "Nikolaus Joachim Lehmann z Drezna zbudował w latach osiemdziesiątych odtworzenia, w których koła z dwoma rogami między walcami mają coraz mniejsze rozwarcie. Przeniesienia idą wtedy po kolei, jak u Pascala, i kończą się w jednym obrocie: 9999 plus 1 daje od razu 10000. Przełącznik pod sceną zmienia tryb. Stein dodaje, że i te odtworzenia miały usterki."
+      "o": "Nikolaus Joachim Lehmann z Drezna zbudował w latach osiemdziesiątych odtworzenia, w których koła z dwoma rogami między walcami mają coraz mniejsze rozwarcie. Przeniesienia idą wtedy po kolei, jak u Pascala, i kończą się w jednym obrocie: 9999 plus 1 daje od razu 10000. Przełącznik pod sceną zmienia tryb. Stein dodaje, że i te odtworzenia miały usterki, zwłaszcza za małe rozwarcie między czwartym a piątym miejscem (s. 2–3)."
     },
     "en": {
       "t": "Lehmann’s correction",
-      "o": "In the 1980s Nikolaus Joachim Lehmann of Dresden built reconstructions in which the two-horned wheels between the drums open less and less from place to place. The carries then go one after another, as in Pascal’s machine, and finish within one turn: 9999 plus 1 gives 10000 at once. The switch under the scene changes the mode. Stein adds that these reconstructions had faults too."
+      "o": "In the 1980s Nikolaus Joachim Lehmann of Dresden built reconstructions in which the two-horned wheels between the drums open less and less from place to place. The carries then go one after another, as in Pascal’s machine, and finish within one turn: 9999 plus 1 gives 10000 at once. The switch under the scene changes the mode. Stein adds that these reconstructions had faults too, above all too small an opening between the fourth and fifth places (pp. 2–3)."
     }
   },
   {
