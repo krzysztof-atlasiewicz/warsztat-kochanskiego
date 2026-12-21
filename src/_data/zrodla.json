@@ -871,7 +871,7 @@
     "url": "https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK010375_1862_T11/page/n783",
     "licencja": "druk z 1862 roku w domenie publicznej; serwis odsyła do skanu",
     "frazy": [],
-    "uwaga": "Odczytane 21 XII 2026 z obrazu strony 774 (skan nr 783): „Będący na ścianie południowej w pałacu willanowskim kompas w płaskorzeźbie, miał podobno urządzać Hewelijusz”. Hasło podpisane „H. Sk.” i kończy się odesłaniem do „Żywota i prac Jana Heweliusza” Skimborowicza (Warszawa 1860), którego nie czytaliśmy. „Kompas” w znaczeniu zegara słonecznego: hasło „Kompas” w t. 15 tej encyklopedii (1864)."
+    "uwaga": "Odczytane 21 XII 2026 z obrazu strony 774 (skan nr 783): „Będący na ścianie południowej w pałacu willanowskim kompas w płaskorzeźbie, miał podobno urządzać Hewelijusz”. Hasło podpisane „H. Sk.” i kończy się odesłaniem do „Żywota i prac Jana Heweliusza” Skimborowicza (Warszawa 1860); tam, na s. 20, to samo przypisanie stoi już dwa lata wcześniej, bez słowa „podobno” (odczyt z obrazu strony 21 XII 2026). „Kompas” w znaczeniu zegara słonecznego: hasło „Kompas” w t. 15 tej encyklopedii (1864)."
   },
   "skimborowicz-1877": {
     "autor": "Hipolit Skimborowicz, Wojciech Gerson",
@@ -1470,7 +1470,20 @@
     "url": "https://rcin.org.pl/Content/61209/PDF/WA248_80294_III-4042_nowy-korbut-9_o.pdf#page=147",
     "licencja": "opracowanie chronione prawem autorskim — serwis tylko odsyła",
     "frazy": [],
-    "uwaga": "Odczytane 21 XII 2026 z wersji cyfrowej w RCIN: „Jan Heweliusz, astronom żyjący za panowań: Władysława IV, Jana Kazimierza i Jana III. J. Jaworskiego Kalendarz astronomiczno-gospodarczy. W-wa 1860; wyd. osob. pt. Żywot i prace Jana Heweliusza Gdańszczanina, żyjącego pod panowaniem czterech królów polskich. W-wa 1860”. Samej książki nie czytaliśmy; według kwerendy zewnętrznej egzemplarze ma Biblioteka Kórnicka PAN, a rocznik kalendarza Muzeum Narodowe w Krakowie."
+    "uwaga": "Odczytane 21 XII 2026 z wersji cyfrowej w RCIN: „Jan Heweliusz, astronom żyjący za panowań: Władysława IV, Jana Kazimierza i Jana III. J. Jaworskiego Kalendarz astronomiczno-gospodarczy. W-wa 1860; wyd. osob. pt. Żywot i prace Jana Heweliusza Gdańszczanina, żyjącego pod panowaniem czterech królów polskich. W-wa 1860”. Odbitkę osobną czytaliśmy z cyfrowej kopii Biblioteki Narodowej w Polonie (źródło „skimborowicz-1860-heweliusz”); rocznika kalendarza nie oglądaliśmy."
+  },
+  "skimborowicz-1860-heweliusz": {
+    "autor": "Hipolit Skimborowicz",
+    "tytul": "Żywot i prace Jana Heweliusza gdańszczanina żyjącego pod panowaniem czterech królów polskich",
+    "w": null,
+    "rok": 1860,
+    "tom": null,
+    "strony": "20 s.; zegar wilanowski s. 20",
+    "instytucja": "Biblioteka Narodowa, sygn. 487.135 (Polona)",
+    "url": "https://polona.pl/item-view/64976487-7ad2-4c5a-866d-0438e89a9d29",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Warszawa 1860, druk J. Jaworskiego; odbitka życiorysu z „Kalendarza astronomiczno-gospodarczego” Jaworskiego na 1860 rok (Nowy Korbut, t. 9, s. 144). Odczytane 21 XII 2026 z obrazu strony 20 (plik skanu BN_487135_0024): „Na ścianie południowej pałacu Willanowskiego znajduje się w płaskorzeźbie kompas, który Heweliusz miał urządzać”. Zdanie nie ma przypisu; jako swoje źródła o Heweliuszu autor wymienia na tej samej stronie tylko żywot J. H. Westphala, monografię C. B. Lengnicha (Gdańsk 1780) i wzmiankę Bentkowskiego. Na tę stronę powołuje się według kwerendy zewnętrznej Maurycy Dzieduszycki (1874); tego przypisu nie odczytaliśmy z obrazu."
   },
   "przypkowski-f-1948-urania": {
     "autor": "Feliks Przypkowski (fot. Tadeusz Przypkowski)",

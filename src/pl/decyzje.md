@@ -1705,3 +1705,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Pierwodruk w kalendarzu Jaworskiego na 1860 rok i osobne wydanie potwierdziliśmy w Nowym Korbucie (t. 9, s. 144). Podpis fotografii i zdanie o zegarach Heweliusza odczytaliśmy z obrazu stron 133–134 „Uranii” 1948. Przypisu Dzieduszyckiego nie odczytaliśmy, bo serwer biblioteki był dla nas niedostępny, więc podajemy go tylko w ustaleniu A8, z zastrzeżeniem. Na stronie zegara (PL i EN) dopisujemy wydanie z 1860 roku i „Uranię” 1948, z dwoma nowymi źródłami.
 
 **Skutek:** A8 zostaje „w toku”. Rozstrzygnąć może dopiero s. 20 „Żywota” z 1860 roku, dostępna w Bibliotece Kórnickiej PAN i w Muzeum Narodowym w Krakowie.
+
+## 2026-12-21 — Cykl 243: przypisanie zegara Heweliuszowi już w 1860 roku
+
+**Kontekst:** Pytanie A8 pyta, skąd pochodzi przypisanie wilanowskiego zegara słonecznego Heweliuszowi. Najstarszym przeczytanym świadectwem było hasło Skimborowicza w encyklopedii Orgelbranda z 1862 roku, które odsyła do jego „Żywota i prac Jana Heweliusza” z 1860 roku. Tej książeczki nie czytaliśmy, bo kwerenda nie znalazła wersji cyfrowej. Kierownik projektu wybrał jej szukanie.
+
+**Decyzja:** Książeczka jest w Polonie, w egzemplarzu Biblioteki Narodowej (sygn. 487.135, domena publiczna). Z obrazu strony 20 odczytaliśmy: „Na ścianie południowej pałacu Willanowskiego znajduje się w płaskorzeźbie kompas, który Heweliusz miał urządzać”. Zdanie nie ma przypisu, a jako źródła o Heweliuszu autor podaje tylko Westphala, Lengnicha i Bentkowskiego. Poprawiamy na stronie zegara (PL i EN) zdanie o najstarszym przypisaniu, dodajemy źródło, uzupełniamy opisy hasła z 1862 roku i Nowego Korbuta oraz dopisujemy ustalenie A8. Odesłanie do Nowego Korbuta zastępujemy na stronie odesłaniem do samej książeczki; strona zegara jest na granicy budżetu wagi. A8 zostaje „w toku”, bo dokumentu z epoki nadal nie ma.
+
+**Skutek:** strona zegara podaje najstarsze znane przypisanie Heweliuszowi (1860) z cytatem z obrazu strony.
