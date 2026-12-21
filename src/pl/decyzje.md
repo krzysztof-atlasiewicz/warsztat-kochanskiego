@@ -1697,3 +1697,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Kierownik projektu zatwierdził 21 grudnia 2026 wszystkie osiem tekstów jako opisy, które streszczają źródła przypisane na tych samych stronach (Acta Eruditorum 1684–1686 i Vanni 1693 na stronie Dwie równie, Schott 1664 i „Analecta” na stronie Perpetuum). Wpisujemy je do rejestru przejrzanych i usuwamy dwa nieaktualne wpisy. Teksty stron się nie zmieniają.
 
 **Skutek:** kontrola pokrycia źródłami nie zgłasza ostrzeżeń, więc nowe ostrzeżenie będzie od razu widoczne.
+
+## 2026-12-21 — Cykl 242: A8, życiorys Heweliusza z 1860 roku i „Urania” 1948
+
+**Kontekst:** Kwerenda zewnętrzna w sprawie A8 wskazała pierwodruk „Żywota i prac Jana Heweliusza” Skimborowicza, przypis Dzieduszyckiego z 1874 roku i podpis fotografii w „Uranii” z 1948 roku. Każde z tych wskazań trzeba było sprawdzić na skanie.
+
+**Decyzja:** Pierwodruk w kalendarzu Jaworskiego na 1860 rok i osobne wydanie potwierdziliśmy w Nowym Korbucie (t. 9, s. 144). Podpis fotografii i zdanie o zegarach Heweliusza odczytaliśmy z obrazu stron 133–134 „Uranii” 1948. Przypisu Dzieduszyckiego nie odczytaliśmy, bo serwer biblioteki był dla nas niedostępny, więc podajemy go tylko w ustaleniu A8, z zastrzeżeniem. Na stronie zegara (PL i EN) dopisujemy wydanie z 1860 roku i „Uranię” 1948, z dwoma nowymi źródłami.
+
+**Skutek:** A8 zostaje „w toku”. Rozstrzygnąć może dopiero s. 20 „Żywota” z 1860 roku, dostępna w Bibliotece Kórnickiej PAN i w Muzeum Narodowym w Krakowie.
