@@ -1802,7 +1802,14 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** A20 i A23 zostają „w toku”. Strony serwisu się nie zmieniają.
 
-## 2026-12-22 — Cykl 255: ruchomy most zegara pierścieniowego
+## 2026-12-22 — Cykl 255: pierwodruk Skimborowicza w kalendarzu na 1860 rok
+
+**Kontekst:** Biblioteka Muzeum Narodowego w Krakowie przysłała na naszą prośbę skany artykułu Hipolita Skimborowicza „Jan Heweliusz Astronom” z „Kalendarza astronomiczno-gospodarskiego” Jaworskiego na 1860 rok (sygn. II 1568/23). Dotąd znaliśmy tylko odbitkę z 1860 roku.
+
+**Decyzja:** zdanie o „kompasie” na pałacu wilanowskim stoi w kalendarzu na s. 120, w tym samym brzmieniu i bez źródła, a rocznik ma pozwolenie cenzury z 29 sierpnia (10 września) 1859 roku. Dodajemy źródło „jaworski-kalendarz-1860-skimborowicz”, na stronie gnomonu (PL i EN) wskazujemy kalendarz jako pierwodruk, a w A8 zapisujemy ustalenie. Skanów nie publikujemy.
+
+**Skutek:** najstarszy znany druk przypisania Heweliuszowi pochodzi z jesieni 1859 roku. A8 zostaje „w toku”.
+## 2026-12-22 — Cykl 256: ruchomy most zegara pierścieniowego
 
 **Kontekst:** model zegara pierścieniowego na stronie Merkurego (cykl 253) pokazywał jedną chwilę: 10 listopada 1690 roku, 8:45. Kierownik projektu wybrał rozbudowę o ruchomy most.
 
