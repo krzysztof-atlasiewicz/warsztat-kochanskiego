@@ -1023,3 +1023,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** wpisy cykli 90–159 przenosimy bez zmian na nową stronę [Rejestr decyzji: cykle 90–159](/pl/decyzje/archiwum-2/), z własnym filtrem i odsyłaczami do obu pozostałych części. Pierwsza część archiwum zostaje bez zmian. Lista wpisów merytorycznych w głównym rejestrze kończyła się na cyklu 129; uzupełniamy ją o cykle 160–263, wszystkie poza cyklem 171, który dotyczył tylko układu paska przyrządów. Testy filtru i zakazu wzmianek o narzędziach obejmują teraz także drugą część archiwum. Po przeniesieniu główny rejestr stracił jedyny odnośnik do skanu „Acta Eruditorum”, a kontrola źródeł wymaga go na każdej stronie, która wymienia czasopismo; dodajemy go tutaj ([rocznik 1685](https://archive.org/details/s1id13206510)).
 
 **Skutek:** rejestr ma znowu zapas wagi na kolejne cykle; kolejność i treść wpisów się nie zmieniają.
+
+## 2026-12-22 — Cykl 265: zawieszenie wahadła na sprężynkach (Miary, 1687)
+
+**Kontekst:** Feliks Kucharzewski (1911) uznał Kochańskiego za „pierwszego inicyatora zawieszenia sprężynowego” wahadła na podstawie części IV „Mensurae universales” („Acta Eruditorum” 1687). Strona Miary streszczała tę część jednym zdaniem.
+
+**Decyzja:** s. 264–265 przeczytane z obrazów stron. Na stronie Miary (PL i EN) nowy akapit: opis sprężynek słowami Kochańskiego i jego zachęta dla żeglarzy, sąd Kucharzewskiego podany jako jego wniosek, a obok dzisiejsze przypisanie zawieszenia sprężynowego Williamowi Clementowi (hasło Fondation de la Haute Horlogerie, zegar Clementa z około 1685 roku w Victoria and Albert Museum). Pierwszeństwa nie rozstrzygamy. Nowe źródła „fhs-clement” i „vam-clement-zegar”.
+
+**Skutek:** strona mówi, co Kochański opisał w 1687 roku, i nie powtarza nieuzasadnionego pierwszeństwa.
