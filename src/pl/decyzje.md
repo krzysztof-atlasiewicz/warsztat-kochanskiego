@@ -1713,3 +1713,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Książeczka jest w Polonie, w egzemplarzu Biblioteki Narodowej (sygn. 487.135, domena publiczna). Z obrazu strony 20 odczytaliśmy: „Na ścianie południowej pałacu Willanowskiego znajduje się w płaskorzeźbie kompas, który Heweliusz miał urządzać”. Zdanie nie ma przypisu, a jako źródła o Heweliuszu autor podaje tylko Westphala, Lengnicha i Bentkowskiego. Poprawiamy na stronie zegara (PL i EN) zdanie o najstarszym przypisaniu, dodajemy źródło, uzupełniamy opisy hasła z 1862 roku i Nowego Korbuta oraz dopisujemy ustalenie A8. Odesłanie do Nowego Korbuta zastępujemy na stronie odesłaniem do samej książeczki; strona zegara jest na granicy budżetu wagi. A8 zostaje „w toku”, bo dokumentu z epoki nadal nie ma.
 
 **Skutek:** strona zegara podaje najstarsze znane przypisanie Heweliuszowi (1860) z cytatem z obrazu strony.
+
+## 2026-12-22 — Cykl 244: biografie Heweliusza z 1780 i 1820 roku nie znają zegara wilanowskiego
+
+**Kontekst:** Najstarsze znane przypisanie wilanowskiego zegara słonecznego Heweliuszowi stoi bez źródła w „Żywocie i pracach Jana Heweliusza” Skimborowicza z 1860 roku. Jako swoje źródła o Heweliuszu Skimborowicz wymienia biografie Lengnicha (1780) i Westphala (1820). Kierownik projektu wybrał sprawdzenie, czy przypisanie pochodzi z nich.
+
+**Decyzja:** Przeszukaliśmy warstwę tekstową po dwóch skanach każdej z tych książek w Internet Archive. Nie ma w nich Wilanowa, Warszawy ani zegara słonecznego. Jan III występuje tylko przy pensji, wizycie w Gdańsku w 1677 roku, dedykacjach i Tarczy Sobieskiego. Dopisujemy to jako ustalenie A8. Strona zegara się nie zmienia, bo mówi już, że Skimborowicz nie podaje źródła. A8 zostaje „w toku”.
+
+**Skutek:** wiemy, że przypisanie nie pochodzi z dwóch głównych biografii Heweliusza sprzed 1860 roku.
