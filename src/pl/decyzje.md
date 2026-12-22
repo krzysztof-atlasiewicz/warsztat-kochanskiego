@@ -1729,3 +1729,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Indeksu nie ma także w zbiorach cyfrowych Bawarskiej Biblioteki Państwowej, ale są tam roczniki 1686–1690 wydania amsterdamskiego z rozpoznanym tekstem. Przeszukaliśmy je w całości. Nazwisko Kochańskiego nie występuje w żadnej pisowni. Zapisujemy to jako ustalenie A16 (PL i EN) i uzupełniamy wynik. W ustaleniu A8 z cyklu 242 odnotowujemy, że listy do Biblioteki Kórnickiej i do Muzeum Narodowego w Krakowie zostały wysłane.
 
 **Skutek:** A16 zostaje „w toku”, bo indeksu nadal nie sprawdziliśmy. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 246: Bentkowski 1814 też nie zna zegara wilanowskiego
+
+**Kontekst:** Skimborowicz w 1860 roku jako źródła o Heweliuszu wymienia Westphala, Lengnicha i „Historyę literatury polskiey” Bentkowskiego. Dwa pierwsze sprawdziliśmy w cyklu 244. Kierownik projektu wybrał sprawdzenie trzeciego.
+
+**Decyzja:** Przeszukaliśmy warstwę tekstową dwóch skanów tomu 2 (1814) w Internet Archive. Hasło o Heweliuszu nie wspomina Wilanowa ani zegara słonecznego. Dopisujemy ustalenie A8. Strona zegara się nie zmienia. A8 zostaje „w toku”.
+
+**Skutek:** żadne ze źródeł, które podaje Skimborowicz, nie zawiera przypisania zegara Heweliuszowi.
