@@ -1737,3 +1737,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeszukaliśmy warstwę tekstową dwóch skanów tomu 2 (1814) w Internet Archive. Hasło o Heweliuszu nie wspomina Wilanowa ani zegara słonecznego. Dopisujemy ustalenie A8. Strona zegara się nie zmienia. A8 zostaje „w toku”.
 
 **Skutek:** żadne ze źródeł, które podaje Skimborowicz, nie zawiera przypisania zegara Heweliuszowi.
+
+## 2026-12-22 — Cykl 247: A20, „Journal des Sçavans” 1686–1690
+
+**Kontekst:** Pozycja A20 pyta, czy ktoś odpowiedział na list Kochańskiego z 1685 roku o obrocie Ziemi. Roczniki „Journal des Sçavans” z lat 1686–1690 pozostawały niesprawdzone, bo nie było ich w dostępnych bibliotekach cyfrowych.
+
+**Decyzja:** W zbiorach cyfrowych Bawarskiej Biblioteki Państwowej przeszukaliśmy pełny tekst tych roczników w wydaniu amsterdamskim. Nie ma w nim odpowiedzi na list ani wzmianki o Kochańskim. Jedynym tekstem bliskim tematowi jest wyciąg z listu George'a Gardena o pasatach (15 VII 1686, s. 301–304). Garden zakłada, że atmosfera niewyczuwalnie towarzyszy Ziemi w ruchu dobowym. Zdanie z s. 303 odczytaliśmy z obrazu strony. Zapisujemy to jako ustalenie A20, jako tło, a nie odpowiedź.
+
+**Skutek:** A20 zostaje „w toku”, bo nie sprawdziliśmy korespondencji. Strony serwisu się nie zmieniają.
