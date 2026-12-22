@@ -1746,7 +1746,15 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** przy gnomonie zamiast „przyrząd nie liczy” stoi porównanie 2°41′ z 2°55′.
 
-## 2026-12-22 — Cykl 248: A20, „Journal des Sçavans” 1686–1690
+## 2026-12-22 — Cykl 248: zamknięcie pytania A1
+
+**Kontekst:** po cyklu 247 w pytaniu A1 zostały tylko rysunki Przypkowskiego w Wilanowie i pomiar ściany z danych geodezyjnych. Żadne z nich nie zmieni modelu powyżej progu ±1°.
+
+**Decyzja:** kierownik projektu zamknął A1 22 grudnia 2026. Odchylenie ściany i typ wskazówek są rozstrzygnięte przez maszynopis Przypkowskiego z 1957 roku i odpowiedź muzeum z 16 grudnia 2026 roku.
+
+**Skutek:** A1 ma status „zamknięta”. Strona gnomonu i model się nie zmieniają.
+
+## 2026-12-22 — Cykl 249: A20, „Journal des Sçavans” 1686–1690
 
 **Kontekst:** Pozycja A20 pyta, czy ktoś odpowiedział na list Kochańskiego z 1685 roku o obrocie Ziemi. Roczniki „Journal des Sçavans” z lat 1686–1690 pozostawały niesprawdzone, bo nie było ich w dostępnych bibliotekach cyfrowych.
 
