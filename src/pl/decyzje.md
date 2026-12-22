@@ -1766,3 +1766,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** przeczytaliśmy cały tekst z warstwy tekstowej, a s. 420, 422 i 436 porównaliśmy z obrazami stron. Kucharzewski opiera się tylko na drukach (księga IX „Technica curiosa”, „Acta Eruditorum” 1685 i 1687) i nie zna rękopisu chronometrii; z prac niewydanych wymienia tylko „Cogitata et inventa polymathematica” za samym Kochańskim. Uważa, że rozdziały I–II księgi IX Schott streszcza, a od rozdziału III przepisuje tekst Przyjaciela dosłownie. Nowe źródło „kucharzewski-1911-zegarmistrzostwo”, ustalenie w A23 (PL i EN), jedno zdanie na stronie Mirabilia (PL i EN) jako jego wniosek, nie fakt. Rejestr przekroczył budżet wagi strony, więc cykle 80–89 przeniesiono bez zmian do [archiwum](/pl/decyzje/archiwum/). Razem z nimi odszedł pierwszy wpis z odnośnikiem do skanu „Technica curiosa”, więc odnośnik stoi teraz tutaj: [skan „Technica curiosa” w Internet Archive](https://archive.org/details/gri_pgasparissch00scho/page/n826/mode/2up).
 
 **Skutek:** A23 zostaje „w toku”: najobszerniejsze dawne omówienie nie prowadzi do rękopisu, ale daje literaturze podział księgi na część streszczoną i przepisaną.
+
+## 2026-12-22 — Cykl 262: rękopis BN Rps 3428 I (A23)
+
+**Kontekst:** Biblioteka Narodowa przypisuje Kochańskiemu jako „autorowi domniemanemu i właścicielowi” rękopis „Liber de geometria practica in tres tractatus divisus” (Rps 3428 I, z Biblioteki Załuskich, skan w Polonie). Mógł to być ślad rękopisów, o których pisał Dickstein.
+
+**Decyzja:** obejrzeliśmy wszystkie karty. To geometria praktyczna z wplecionym drukiem Andreasa Schotta; dopisek „Kochansky” na wyklejce jest według BN ręką Załuskiego, a autorstwo Kochańskiego BN dopuszcza tylko dla kart 130–180. Zegarów ani chronometrii nie ma. Nowe źródło „bn-rps-3428”, ustalenie w A23 (PL i EN), bez zmian na stronach przyrządów.
+
+**Skutek:** A23 zostaje „w toku”. Wiemy, że przynajmniej jeden rękopis związany z Kochańskim ze zbiorów Załuskich przetrwał wojnę, ale chronometrii wśród nich dotąd nie znamy.
