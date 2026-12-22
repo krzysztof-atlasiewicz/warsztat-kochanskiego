@@ -1470,7 +1470,7 @@
     "url": "https://rcin.org.pl/Content/61209/PDF/WA248_80294_III-4042_nowy-korbut-9_o.pdf#page=147",
     "licencja": "opracowanie chronione prawem autorskim — serwis tylko odsyła",
     "frazy": [],
-    "uwaga": "Odczytane 21 XII 2026 z wersji cyfrowej w RCIN: „Jan Heweliusz, astronom żyjący za panowań: Władysława IV, Jana Kazimierza i Jana III. J. Jaworskiego Kalendarz astronomiczno-gospodarczy. W-wa 1860; wyd. osob. pt. Żywot i prace Jana Heweliusza Gdańszczanina, żyjącego pod panowaniem czterech królów polskich. W-wa 1860”. Odbitkę osobną czytaliśmy z cyfrowej kopii Biblioteki Narodowej w Polonie (źródło „skimborowicz-1860-heweliusz”); rocznika kalendarza nie oglądaliśmy."
+    "uwaga": "Odczytane 21 XII 2026 z wersji cyfrowej w RCIN: „Jan Heweliusz, astronom żyjący za panowań: Władysława IV, Jana Kazimierza i Jana III. J. Jaworskiego Kalendarz astronomiczno-gospodarczy. W-wa 1860; wyd. osob. pt. Żywot i prace Jana Heweliusza Gdańszczanina, żyjącego pod panowaniem czterech królów polskich. W-wa 1860”. Odbitkę osobną czytaliśmy z cyfrowej kopii Biblioteki Narodowej w Polonie (źródło „skimborowicz-1860-heweliusz”); rocznik kalendarza czytaliśmy ze skanów Biblioteki Muzeum Narodowego w Krakowie (źródło „jaworski-kalendarz-1860-skimborowicz”)."
   },
   "skimborowicz-1860-heweliusz": {
     "autor": "Hipolit Skimborowicz",
@@ -1484,6 +1484,19 @@
     "licencja": "domena publiczna (Polona)",
     "frazy": [],
     "uwaga": "Warszawa 1860, druk J. Jaworskiego; odbitka życiorysu z „Kalendarza astronomiczno-gospodarczego” Jaworskiego na 1860 rok (Nowy Korbut, t. 9, s. 144). Odczytane 21 XII 2026 z obrazu strony 20 (plik skanu BN_487135_0024): „Na ścianie południowej pałacu Willanowskiego znajduje się w płaskorzeźbie kompas, który Heweliusz miał urządzać”. Zdanie nie ma przypisu; jako swoje źródła o Heweliuszu autor wymienia na tej samej stronie tylko żywot J. H. Westphala, monografię C. B. Lengnicha (Gdańsk 1780) i wzmiankę Bentkowskiego. Na tę stronę powołuje się według kwerendy zewnętrznej Maurycy Dzieduszycki (1874); tego przypisu nie odczytaliśmy z obrazu."
+  },
+  "jaworski-kalendarz-1860-skimborowicz": {
+    "autor": "Hipolit Skimborowicz",
+    "tytul": "Jan Heweliusz Astronom",
+    "w": "Jana Jaworskiego Kalendarz astronomiczno-gospodarski na rok przestępny 1860",
+    "rok": 1860,
+    "tom": null,
+    "strony": "105–120; zegar wilanowski s. 120",
+    "instytucja": "Biblioteka Muzeum Narodowego w Krakowie, sygn. II 1568/23",
+    "url": null,
+    "licencja": "domena publiczna; skany udostępnione przez Bibliotekę MNK do kwerendy, serwis ich nie publikuje",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 ze skanów przesłanych przez Bibliotekę Muzeum Narodowego w Krakowie. Na s. 120 to samo zdanie co w odbitce, bez przypisu: „Na ścianie południowej pałacu Willanowskiego znajduje się w płaskorzeźbie kompas, który Heweliusz miał urządzać”. Pod artykułem podpis „H. Skimborowicz”. Na odwrocie spisu treści pozwolenie cenzury: „Warszawa, dnia 29 Sierpnia (10 Września) 1859 r.”, więc rocznik wyszedł najwcześniej jesienią 1859 roku. Za skany dziękujemy Bibliotece Muzeum Narodowego w Krakowie."
   },
   "przypkowski-f-1948-urania": {
     "autor": "Feliks Przypkowski (fot. Tadeusz Przypkowski)",

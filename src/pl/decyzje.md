@@ -1801,3 +1801,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list Riccioliego (k. 1–2) dotyczy sporu o spadające ciała i ruch Ziemi z 1669 roku, a nie listu z 1685 roku; zapisujemy to jako ustalenie A20 razem ze zdaniem Heweliusza z 9 października 1677 roku (k. 13v). Do A23 dochodzi ustalenie (PL i EN): w rękopisie nie ma pism Kochańskiego o chronometrii, a zegary pojawiają się tylko w listach korespondentów (Hancke 1682, Akademia Zamojska 1682, Weihel o „Machina coeli” Trefflera). Odczyty nazwisk części nadawców są niepewne, więc na stronach ich nie podajemy.
 
 **Skutek:** A20 i A23 zostają „w toku”. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 255: pierwodruk Skimborowicza w kalendarzu na 1860 rok
+
+**Kontekst:** Biblioteka Muzeum Narodowego w Krakowie przysłała na naszą prośbę skany artykułu Hipolita Skimborowicza „Jan Heweliusz Astronom” z „Kalendarza astronomiczno-gospodarskiego” Jaworskiego na 1860 rok (sygn. II 1568/23). Dotąd znaliśmy tylko odbitkę z 1860 roku.
+
+**Decyzja:** zdanie o „kompasie” na pałacu wilanowskim stoi w kalendarzu na s. 120, w tym samym brzmieniu i bez źródła, a rocznik ma pozwolenie cenzury z 29 sierpnia (10 września) 1859 roku. Dodajemy źródło „jaworski-kalendarz-1860-skimborowicz”, na stronie gnomonu (PL i EN) wskazujemy kalendarz jako pierwodruk, a w A8 zapisujemy ustalenie. Skanów nie publikujemy.
+
+**Skutek:** najstarszy znany druk przypisania Heweliuszowi pochodzi z jesieni 1859 roku. A8 zostaje „w toku”.
