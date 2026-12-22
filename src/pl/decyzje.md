@@ -1809,3 +1809,10 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** zdanie o „kompasie” na pałacu wilanowskim stoi w kalendarzu na s. 120, w tym samym brzmieniu i bez źródła, a rocznik ma pozwolenie cenzury z 29 sierpnia (10 września) 1859 roku. Dodajemy źródło „jaworski-kalendarz-1860-skimborowicz”, na stronie gnomonu (PL i EN) wskazujemy kalendarz jako pierwodruk, a w A8 zapisujemy ustalenie. Skanów nie publikujemy.
 
 **Skutek:** najstarszy znany druk przypisania Heweliuszowi pochodzi z jesieni 1859 roku. A8 zostaje „w toku”.
+## 2026-12-22 — Cykl 256: ruchomy most zegara pierścieniowego
+
+**Kontekst:** model zegara pierścieniowego na stronie Merkurego (cykl 253) pokazywał jedną chwilę: 10 listopada 1690 roku, 8:45. Kierownik projektu wybrał rozbudowę o ruchomy most.
+
+**Decyzja:** pod modelem są suwaki godziny (4:00–20:00 czasu prawdziwego) i dnia roku oraz przycisk powrotu do chwili obserwacji. Most z podziałką obraca się wokół osi świata za Słońcem, suwak z otworkiem przesuwa się do deklinacji, a plamka i promień idą za nimi. Deklinację dla dnia roku liczymy wzorem przybliżonym (do około 1°), co mówi opis pod modelem; chwila obserwacji zachowuje deklinację z efemerydy. Gdy Słońce jest pod horyzontem Warszawy, plamka znika. Test sprawdza, że przy każdej deklinacji i godzinie promień przez otworek trafia w środek pierścienia równika.
+
+**Skutek:** model pokazuje, jak zegar działa przez cały dzień i rok. Plik modelu się nie zmienia.

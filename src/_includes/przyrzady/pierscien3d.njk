@@ -1,11 +1,14 @@
 {% set m = i18n[jezyk].pz3 %}
 <h3>{{ m.tytul }}</h3>
-<div class="m3d" data-modul="pierscien3d" data-teksty='{{ { wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis } | dump }}'>
+<div class="m3d" data-modul="pierscien3d" data-teksty='{{ { wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis, miesiace: m.miesiace, odczyt: m.odczyt, podHoryzontem: m.podHoryzontem, przecinek: m.przecinek } | dump }}'>
 <p class="dim">{{ m.opis }}</p>
 <p class="row"><button type="button" data-pz-start>{{ m.start }}</button> <span data-pz-stan class="dim" aria-live="polite"></span></p>
 <div data-pz-panel hidden>
 <div data-pz-scena class="m3d-scena"></div>
 <p class="row" role="group" aria-label="{{ m.widoki }}"><button type="button" data-pz-widok="calosc" aria-pressed="true">{{ m.calosc }}</button> <button type="button" data-pz-widok="plamka" aria-pressed="false">{{ m.plamka }}</button> <label><input type="checkbox" data-pz-promien> {{ m.promien }}</label></p>
+<p class="row"><label for="pzGodzina" class="dim małe">{{ m.godzina }}</label> <input type="range" id="pzGodzina" data-pz-godzina min="4" max="20" step="0.0166667" value="8.75"> <output for="pzGodzina" data-pz-godzina-o>8:45</output></p>
+<p class="row"><label for="pzDzien" class="dim małe">{{ m.dzien }}</label> <input type="range" id="pzDzien" data-pz-dzien min="1" max="365" step="1" value="314"> <output for="pzDzien" data-pz-dzien-o></output> <button type="button" data-pz-chwila>{{ m.chwila }}</button></p>
+<p class="dim małe" data-pz-odczyt aria-live="polite"></p>
 <p class="dim małe">{{ m.obsluga }}</p>
 </div>
 </div>
