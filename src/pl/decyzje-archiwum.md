@@ -6,11 +6,11 @@ para: decyzje-archiwum
 tylkoJeden: true
 permalink: /pl/decyzje/archiwum/
 ---
-# Rejestr decyzji: cykle do 79
+# Rejestr decyzji: cykle do 89
 
-Wcześniejsza część [rejestru decyzji](/pl/decyzje/), od pierwszego dnia do cyklu 79. Wpisy są przeniesione bez zmian; rejestr podzielono, gdy w jednym kawałku przekroczył budżet wagi strony, a cykle 60–79 przeniesiono tu 18 grudnia 2026 roku z tego samego powodu.
+Wcześniejsza część [rejestru decyzji](/pl/decyzje/), od pierwszego dnia do cyklu 89. Wpisy są przeniesione bez zmian; rejestr podzielono, gdy w jednym kawałku przekroczył budżet wagi strony, cykle 60–79 przeniesiono tu 18 grudnia 2026 roku, a cykle 80–89 22 grudnia 2026 roku, z tego samego powodu.
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="7,15,17,20,23,39,49,51,52,53,54,57,58,59,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,77,78,79,81,82,83,84,85,86,87,88,89" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1156,3 +1156,93 @@ Nowa, **dziewiętnasta kontrola `numeracja`** porównuje numer w stanie z ostatn
 **Sprostowanie do cyklu 77.** Wpis mówił, że dwa akapity strony Metoda czekają na wpis do rejestru przejrzanych. Nie czekają: oba przeredagowano tak, że nie niosą już znamion twierdzenia o przeszłości (zamiast przytoczonej liczby lat jest opis, co strona podawała, a zamiast „opracowania” stoi „literatura”). Treść przypadków się nie zmieniła. Rejestr przejrzanych nie dostał nowych wpisów.
 
 **Od tego cyklu kierownik projektu zatwierdził scalanie i wdrażanie kolejnych etapów koncepcji po zielonych kontrolach,** bez osobnej zgody na każdą stronę. Warunki ludzkie bramki GA i korespondencja z instytucjami zostają przy nim.
+
+## 2026-12-03 — Cykl 80: „Metoda” po angielsku
+
+**Strona [Method](/en/method/) jest przekładem strony Metoda,** z tymi samymi pięcioma regułami, pięcioma przypadkami i tymi samymi przypisami. Angielska stopka prowadzi do niej, a obie wersje są teraz parą językową, więc przełącznik języka działa w obie strony.
+
+**Rejestr decyzji zostaje po polsku.** Strona angielska mówi to wprost przy pierwszym odsyłaczu do rejestru. Przekład dwudziestu czterech tysięcy słów kroniki nie byłby wart kosztu, a dowód metody stoi w pięciu przypadkach, które przełożono w całości.
+
+**Przekład nie wnosi twierdzeń,** których nie ma po polsku. Dwa nowe testy (341): angielska strona ma pięć przypadków z przypisami i cytat, w którym autor wyrzeka się pierwszeństwa, a stopka prowadzi do niej.
+
+## 2026-12-03 — Cykl 81: pierwszeństwo, którego nikt nie sprawdził
+
+**Ze strony szyfru wypadło zdanie, że księga IX dzieła Schotta to „pierwszy systematyczny wykład zegarmistrzostwa w Europie”.** To twierdzenie o pierwszeństwie, a bramka GA2 dopuszcza takie tylko z zastrzeżeniem. Zdanie stało przy przypisie do samej [*Technica curiosa*](https://archive.org/details/gri_pgasparissch00scho/page/n826/mode/2up), a książka nie może poświadczyć, że jest pierwsza: do tego trzeba przeglądu tego, co było przed nią. Takiego przeglądu serwis nie ma. Zostało to, co widać w druku: księga IX jest wykładem zegarmistrzostwa. Tak samo w wersji angielskiej.
+
+**Znalezione przy przeglądzie pod GA2,** czyli przy szukaniu w tekstach stron słów „pierwszy”, „przed”, „wynalazek” i ich angielskich odpowiedników. Kontrola pokrycia źródłami tego zdania nie zgłaszała, bo miało przypis. Przypis był jednak do czegoś innego niż samo pierwszeństwo. To ta sama luka, którą opisuje strona Metoda: kontrola sprawdza, czy podstawa jest, a nie, czy podpiera akurat to zdanie.
+
+**Pełna lista miejsc do przejrzenia pod GA2** trafia do kierownika projektu jako materiał do autorecenzji. Pozostałe trafienia to wzmianki o dawnym twierdzeniu o Huygensie, opisane jako usunięte, oraz słowa „pierwszy” w znaczeniu niezwiązanym z pierwszeństwem.
+
+## 2026-12-03 — Cykl 82: korespondencja z Leibnizem kończy się w 1698 roku
+
+**Biografia mówiła „1691–1700” o wznowionej korespondencji z Leibnizem. Rok 1700 nie miał podstawy.** Kwerenda w akademickim wydaniu pism i listów Leibniza, przygotowana pod przyrząd „Listy”, pokazała, że ostatni znany list Kochańskiego do Leibniza nosi datę 11 czerwca 1698 roku (t. I,15, nr 410), a ostatni list Leibniza do niego 19 (29) maja 1698 roku. Spisy treści tomów z roku 1700 Kochańskiego nie wymieniają. Teraz stoi 1691–1698, z przypisem do tomu I,15, który jest w otwartym repozytorium na licencji CC BY-NC 4.0.
+
+**Około dwudziestoletnia przerwa się zgadza:** pierwsza seria to cztery listy Kochańskiego z Pragi z lat 1670–1671, a pierwszy list po przerwie napisał on sam, 9 listopada 1691. Tego zdania nie zmieniono. Przegląd nie objął jeszcze tomu I,16 (od października 1698), więc późniejszy list nie jest wykluczony; to zostaje zapisane przy źródle.
+
+**Inwentarz listów** (37 pozycji, 32 sprawdzone w spisach treści wydania, 5 tylko z literatury) jest materiałem roboczym przyrządu „Listy” i trafi do serwisu razem z nim.
+
+## 2026-12-03 — Cykl 83: przyrząd „Listy”
+
+**Piąty przyrząd z zamkniętej listy sześciu, zgodnie z rozstrzygnięciem kierownika projektu z 3 grudnia 2026: najpierw korespondencja z Leibnizem.** Strona [Listy](/pl/listy/) pokazuje na osi lat trzydzieści siedem listów: u góry pisane przez Kochańskiego, u dołu przez Leibniza, z pasem przerwy między serią praską a serią z lat dziewięćdziesiątych. Kliknięcie punktu albo przyciski pokazują, kto pisał, kiedy, skąd, o czym i gdzie list stoi w wydaniu. Wersja angielska pod [/en/letters/](/en/letters/).
+
+**Dane siedzą w jednym pliku** (`src/_data/listy.json`) i z niego powstają zarówno punkty na osi, jak i tabela w zakładce „Skąd to wiemy”, czytelna bez skryptu. Daty stoją w dwóch postaciach: tak, jak je wydrukowano w wydaniu (ze starym i nowym stylem, np. „8./18. Januar 1692”, i z niepewnością oznaczoną przez wydawców), oraz po polsku, według nowego stylu.
+
+**Trzydzieści dwa listy stoją w spisach treści wydania akademickiego, pięć zna tylko przegląd Dicksteina z 1896 roku.** Te pięć to punkty puste. Tom, w którym powinny stać (I,14), nie dał się otworzyć. Sprawa stoi w agendzie jako A11, razem z tym, że edycja z 2019 roku liczy 39 listów, a przyrząd 37.
+
+**Tematy są naszym skrótem,** oznaczonym jako nasze. Ułożono je ze wstępów wydawców i z literatury, nie z lektury listów. Przy dziewiętnastu listach temat zostaje nieustalony i przyrząd mówi to wprost, zamiast zgadywać.
+
+**Miejsca pisania z lat dziewięćdziesiątych** (Warszawa do sierpnia 1695, Teplice od grudnia 1695) podaje Dickstein; w wydaniu ich nie sprawdzano.
+
+**Przy okazji zmieniło się zdanie na stronie głównej:** „cztery przyrządy powyżej” na „pięć przyrządów”. Ten akapit stał w rejestrze przejrzanych i po zmianie brzmienia wraca do przejrzenia przez kierownika projektu. Do tego czasu kontrola pokrycia źródłami zgłasza go jako ostrzeżenie.
+
+**Dziewięć nowych testów i dwa poprawione** (350): dane idą w kolejności dat, każdy list z wydania ma tom, numer, stronę i odnośnik, list spoza wydania nie ma numeru, ostatni list w wydaniu to list z 11 czerwca 1698, między 1672 a 1691 nie ma żadnego listu, każdy list jest punktem i wierszem tabeli. Test paska przyrządów liczy teraz pięć przyrządów i biografię.
+
+## 2026-12-03 — Cykl 84: przyrząd „Perpetuum mobile”; rejestr decyzji podzielony na dwie części
+
+**Decyzja:** dochodzi szósty przyrząd, „Perpetuum mobile”, z trzema projektami ruchu wiecznego: koło z ciężarami na przegubach, pochylnia z magnesem i młyn ze śrubą Archimedesa. Koło liczy się na liczbach z opisu markiza Worcester z 1663 roku (wynalazek nr 56: czterdzieści ciężarów po pięćdziesiąt funtów, koło o średnicy czternastu stóp), cytowanego z transkrypcji Text Creation Partnership. Pochylnię i młyn omawia Wilkins w 1648 roku; serwis go streszcza, a nie cytuje, bo tekst odczytano z zaszumionej warstwy tekstowej skanu.
+
+**Uzasadnienie:** koncepcja przewidziała perpetuum mobile jako przyrząd etapu drugiego. O maszynie samego Kochańskiego z lat teplickich żadne ze źródeł serwisu nic nie mówi poza samym faktem, który podaje opracowanie Lisiaka; dlatego przyrząd pokazuje projekty, które w jego czasach krążyły w druku, i mówi to wprost w zakładce „Skąd to wiemy”. Modele są oznaczone jako nasze: liczą dzisiejszą mechaniką to, co autorzy opisali słowami. Każdy przegrywa z powodu, który podawali już autorzy z epoki: w kole momenty obu stron różnią się o mniej niż dwa procent i na obrocie dają pracę zerową; magnes dość silny, by wciągnąć kulę, trzyma ją przy otworze; śruba nie podnosi więcej wody, niż spadło na koło. Testy pilnują tych trzech wyników, a nie liczb wpisanych na sztywno.
+
+**Skutek:** nowe wpisy w wykazie źródeł (Worcester 1663, Wilkins 1648), pozycja A12 w agendzie (kolacja Wilkinsa z obrazem stron, maszyna Solskiego u Schotta, list Kochańskiego z 18 kwietnia 1696 roku), zdanie wstępu strony głównej mówi o sześciu przyrządach. Rejestr decyzji w jednym kawałku przekroczył budżet wagi strony, więc wpisy do cyklu 59 przeniesiono bez zmian na osobną stronę archiwum; obie części prowadzą do siebie, a każda ma własny filtr wpisów merytorycznych. Przy trzech wzmiankach o drukach, których pierwsze odesłanie do skanu zostało w archiwum, dodano odnośnik w obecnej części.
+
+## 2026-12-03 — Cykl 85: karty „Na lekcję” dla Listów i Perpetuum mobile
+
+**Decyzja:** strona „Na lekcję” ma sześć kart zamiast czterech. Karta do Listów jest lekcją historii o krytyce źródła: liczenie listów, najdłuższa przerwa w zachowanej korespondencji i różnica między listem wydanym a znanym z literatury. Karta do Perpetuum mobile jest lekcją fizyki o pracy, momencie siły i zasadzie zachowania energii.
+
+**Uzasadnienie:** koncepcja przewidziała karty dla wszystkich przyrządów. W karcie do Listów odpowiedź na pytanie o przerwę mówi wprost, że luka w zachowanym zbiorze nie dowodzi milczenia; tego oś nie rozstrzyga. W karcie do Perpetuum mobile próg siły magnesu podano na umownej skali przyrządu i tak go nazwano.
+
+**Skutek:** wszystkie liczby w odpowiedziach sprawdza test na danych i modelu przyrządów: 37 listów (24 i 13), pięć listów tylko z literatury, przerwa około dwudziestu lat, praca około 950 J, 42 i 32 procent wody, próg magnesu 32.
+
+## 2026-12-03 — Cykl 86: przegląd korespondencji z 1896 roku już nie „pierwszy”
+
+**Decyzja:** w zakładce „Skąd to wiemy” przyrządu „Listy” przegląd korespondencji Kochańskiego z Leibnizem z 1896 roku nie jest już nazywany pierwszym, tylko ogłoszonym w 1896 roku. Tak samo w wersji angielskiej.
+
+**Uzasadnienie:** przegląd stron pod kątem twierdzeń o pierwszeństwie (bramka GA2) znalazł to słowo jako ostatnie bez pokrycia. Żeby nazwać przegląd pierwszym, trzeba wiedzieć, co ogłoszono przed nim, a takiego zestawienia serwis nie ma. Sam przypis poświadcza tylko, że przegląd istnieje i co podaje.
+
+**Skutek:** na stronach serwisu nie zostało twierdzenie o pierwszeństwie bez zastrzeżenia. Jedyne, które stoi, dotyczy wahadła i stoi razem z wyrzeczeniem się pierwszeństwa przez samego autora.
+
+## 2026-12-03 — Cykl 87: warunek GA2 spełniony; wstęp strony głównej przejrzany
+
+**Rozstrzygnięcie kierownika projektu: warunek GA2 bramki wydania jest spełniony.** Warunek brzmi: żadne twierdzenie o pierwszeństwie bez zastrzeżenia. Podstawą jest przegląd stron polskich i angielskich pod kątem słów o pierwszeństwie; trzy takie twierdzenia poprawiono wcześniej (cykle 68, 81 i 86), a jedyne, które zostało, stoi na stronie wahadła razem z wyrzeczeniem się pierwszeństwa przez samego autora.
+
+**Rozstrzygnięcie kierownika projektu: wstęp strony głównej stoi bez przypisu.** Akapit zmienił się tylko w liczbie przyrządów, z pięciu na sześć, i tak jak w poprzednim brzmieniu jest naszym odczytaniem pracy Kochańskiego, nazwanym w samym zdaniu. Orzeczenie wpisano dla wersji polskiej i angielskiej, a wpisy dla poprzedniego brzmienia usunięto.
+
+**Skutek:** z warunków ludzkich bramki otwarty zostaje tylko GA1, akceptacja całości tekstu przez redaktora merytorycznego, zamykana jawną autorecenzją. Oznaczenie wersji demonstracyjnej zostaje na stronach do zamknięcia GA1.
+
+## 2026-12-03 — Cykl 88: wersja 1.0
+
+**Rozstrzygnięcie kierownika projektu: warunek GA1 bramki wydania jest spełniony.** Warunek brzmi: redaktor merytoryczny zaakceptował całość tekstu. Projekt nie ma zewnętrznego redaktora, więc kierownik projektu postanowił zamknąć go jawną autorecenzją. Przygotowano do niej listę czternastu stron z tym, na co zwrócić uwagę przy każdej, oraz wykaz znanych słabych miejsc. Kierownik projektu potwierdził GA1 i GA2 3 grudnia 2026 roku słowami: „Potwierdzam GA1 i GA2”.
+
+**Decyzja:** serwis wychodzi z wersji demonstracyjnej 0.9 jako wersja 1.0. Linia statusu na każdej stronie zostaje, bo wymaga jej warunek GA5, ale mówi teraz o wersji 1.0 i o tym, że części oznaczone jako nasze są rekonstrukcją i mogą się zmienić. Tak samo zmieniono zdanie na stronie głównej i w regulaminie. Rejestr zmian dostał wpis o wersji 1.0.
+
+**Uzasadnienie:** kierownik projektu postanowił wcześniej, że oznaczenie wersji demonstracyjnej schodzi dopiero po zamknięciu GA1. Wszystkie piętnaście warunków bramki jest teraz spełnionych. Pytania otwarte z agendy nie blokują wydania, bo każde stoi przy stronie, której dotyczy.
+
+**Skutek:** wersja 1.0 na wszystkich stronach. Następne w koncepcji: etap 4 (Wilanów, fundacja, biogram dla Patrona) oraz pytania otwarte A10, A11 i A12, do których potrzebny jest dostęp do skanów.
+
+## 2026-12-03 — Cykl 89: Wilkins cytowany z obrazu stron
+
+**Decyzja:** w zakładce „Skąd to wiemy” przyrządu „Perpetuum mobile” trzy streszczenia z Wilkinsa zastąpiono cytatami ze stronami: zarzut wobec pochylni z magnesem (s. 262), uznanie koła z ciężarami za złudne i rachunek, z którego wychodzi równowaga obu stron (s. 271–272), oraz wynik próby młyna ze śrubą (s. 288). Tak samo w wersji angielskiej.
+
+**Uzasadnienie:** dotąd tekst znany był tylko z zaszumionej warstwy tekstowej skanu, więc serwis streszczał zamiast cytować. Teraz porównano go z obrazem stron 258–262, 268–273 i 288 egzemplarza Wellcome Collection. Streszczenia zgadzały się z drukiem co do sensu. Doprecyzowano jedno: przy pochylni Wilkins pisze, że silny magnes przyciągnie kulę do siebie i nie pozwoli jej wpaść w otwór, a nie, że zatrzyma ją przy otworze.
+
+**Skutek:** wpis Wilkinsa w wykazie źródeł podaje, które strony porównano. Pozycja A12 agendy przechodzi w stan „w toku”: zostają maszyna Solskiego u Schotta i list Kochańskiego z 18 kwietnia 1696 roku.
