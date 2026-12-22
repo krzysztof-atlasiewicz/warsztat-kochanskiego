@@ -1770,10 +1770,18 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** A19 i A20 mają status „zamknięta”. Strony „Dwie równie” i „Obrót Ziemi” już mówią, że autora uwagi i odpowiedzi listownej nie znamy, więc się nie zmieniają.
 
-## 2026-12-22 — Cykl 251: A23, edycja listów z 2005 roku i artykuł Lisiaka
+## 2026-12-22 — Cykl 251: pytanie A20 otwarte ponownie
+
+**Kontekst:** po zamknięciu A20 w cyklu 250 inny wątek pracy znalazł w wydaniu korespondencji Kochańskiego (2005) list Riccioliego do Kochańskiego z 27 lipca 1669 roku, nr 12. Zamknięcie zapadło bez wiedzy o tym tropie.
+
+**Decyzja:** kierownik projektu polecił otworzyć A20 ponownie. Status wraca do „w toku”, a nowe ustalenie opisuje trop jako niesprawdzony.
+
+**Skutek:** A20 jest znowu otwarte. Strona „Obrót Ziemi” się nie zmienia.
+
+## 2026-12-22 — Cykl 252: A23, edycja listów z 2005 roku i artykuł Lisiaka
 
 **Kontekst:** Pozycja A23 pyta o rękopis „nowej chronometrii mechanicznej”. Ostatnim tropem były listy Kochańskiego do Heweliusza, które powinny być w edycji Lisiaka i Grzebienia z 2005 roku.
 
-**Decyzja:** Edycji nie ma w otwartych bibliotekach cyfrowych. Przeczytaliśmy artykuł Lisiaka z „Analectów” (2005), który streszcza całą wymianę z Heweliuszem według numerów edycji. O chronometrii i o rękopisach prac Kochańskiego nie ma w nim mowy. Zapisujemy to jako ustalenie A23 (PL i EN). Edycja zawiera też list Riccioliego z 27 lipca 1669 roku (nr 12), trop do pozycji A20, której ponowne otwarcie należy do osobnego cyklu.
+**Decyzja:** Edycji nie ma w otwartych bibliotekach cyfrowych. Przeczytaliśmy artykuł Lisiaka z „Analectów” (2005), który streszcza całą wymianę z Heweliuszem według numerów edycji. O chronometrii i o rękopisach prac Kochańskiego nie ma w nim mowy. Zapisujemy to jako ustalenie A23 (PL i EN). Edycja zawiera też list Riccioliego z 27 lipca 1669 roku (nr 12), trop do pozycji A20, otwartej ponownie w cyklu 251.
 
 **Skutek:** A23 zostaje „w toku”. Strony serwisu się nie zmieniają.
