@@ -1745,3 +1745,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przypkowski wyprowadza tę liczbę z azymutu ściany („odpowiada to skrzywieniu osi zegara”). Model 3D i przyrząd 2D liczą tę oś same z odchylenia 3°28′ i szerokości Wilanowa, co daje 2°41′. Różnica 14′ jest poniżej progu ±1°, więc model zostaje bez zmian. Poprawiamy oznaczenie przy przyrządzie, które mówiło, że przyrząd tej osi nie liczy, i dopisujemy ustalenie A1. A1 zostaje „w toku”: brakuje rysunków Przypkowskiego i pomiaru ściany z danych geodezyjnych.
 
 **Skutek:** przy gnomonie zamiast „przyrząd nie liczy” stoi porównanie 2°41′ z 2°55′.
+
+## 2026-12-22 — Cykl 248: zamknięcie pytania A1
+
+**Kontekst:** po cyklu 247 w pytaniu A1 zostały tylko rysunki Przypkowskiego w Wilanowie i pomiar ściany z danych geodezyjnych. Żadne z nich nie zmieni modelu powyżej progu ±1°.
+
+**Decyzja:** kierownik projektu zamknął A1 22 grudnia 2026. Odchylenie ściany i typ wskazówek są rozstrzygnięte przez maszynopis Przypkowskiego z 1957 roku i odpowiedź muzeum z 16 grudnia 2026 roku.
+
+**Skutek:** A1 ma status „zamknięta”. Strona gnomonu i model się nie zmieniają.
