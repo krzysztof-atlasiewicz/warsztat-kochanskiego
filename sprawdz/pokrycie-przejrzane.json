@@ -936,6 +936,18 @@
       "plik": "src/_data/i18n.js (opis_pragmatia1)",
       "opiera": "opis modelu; opiera się na „schott-analecta” (Cursus mathematicus 1677, s. 652–656), przypisanym na stronie Perpetuum",
       "przejrzal": "kierownik projektu, 21 grudnia 2026"
+    },
+    "77da2865daa1": {
+      "akapit": "Tak mógł wyglądać zegar, na którym Kochański odczytał czas: ",
+      "plik": "src/_data/i18n.js (pz3.opis)",
+      "opiera": "opis modelu zegara pierścieniowego; opiera się na „acta-1696-merkury” (s. 277), przypisanym na stronie Merkurego; wymiary oznaczone jako nasze",
+      "przejrzal": "kierownik projektu, 22 grudnia 2026"
+    },
+    "35d02a49f5d2": {
+      "akapit": "This is how the dial on which Kochański read the time may ha",
+      "plik": "src/_data/i18n.js (pz3.opis)",
+      "opiera": "opis modelu zegara pierścieniowego; opiera się na „acta-1696-merkury” (s. 277), przypisanym na stronie Merkurego; wymiary oznaczone jako nasze",
+      "przejrzal": "kierownik projektu, 22 grudnia 2026"
     }
   }
 }
