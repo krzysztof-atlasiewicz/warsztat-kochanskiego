@@ -1832,3 +1832,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart 13r–14r. Heweliusz proponuje dowód z paralaksy rocznej: pomiar odległości gwiazd stałych długimi lunetami z mikrometrem w różnych porach roku. Przywołuje pracę Hooke’a z 1674 roku i zachęca Kochańskiego, by się tym zajął. Na stronie Obrót Ziemi (PL i EN) w zakładce „Skąd to wiemy” dochodzi akapit przed zdaniem o braku odpowiedzi w „Acta Eruditorum”. Zdanie, że Kochański poruszył temat w swoim liście, oznaczamy jako wynikające z odpowiedzi, bo jego listu nie znamy. Nowe źródło „bn-rps-3280-heweliusz-1677”.
 
 **Skutek:** strona pokazuje, że Kochański myślał o dowodzie obrotu Ziemi już w 1677 roku i że Heweliusz wskazywał mu inną drogę niż ta, którą obrał w 1685 roku.
+
+## 2026-12-22 — Cykl 259: list z Würzburga o machinie Kirchera na stronie Perpetuum
+
+**Kontekst:** spis rękopisu Biblioteki Narodowej Rps III 3280 (cykl 254) wskazał list z Würzburga z pytaniem o „Machinamentum Athanasianum”. Kierownik projektu wybrał jego sprawdzenie.
+
+**Decyzja:** list odczytaliśmy z obrazów kart 31r–31v. Podpis „MW. SJ” odczytujemy jako Michaela Weihela, jak w innym liście tego rękopisu. Data w nagłówku jest urwana, rok około 1682 przyjmujemy według miejsca listu w rękopisie. Na stronie Perpetuum (PL i EN) dochodzi akapit po brulionie Leibniza z 1680 roku. Mówi, że według nadawcy Kochański nie uważał machiny Kirchera za ruch wieczny, chyba że w potocznym rozumieniu. Nadawca pyta też, czego trzeba, by maszynie przyznać to miano, i prosi o dokładny opis. Nowe źródło „bn-rps-3280-weihel”.
+
+**Skutek:** strona pokazuje, że około 1682 roku Kochański oceniał cudze maszyny krytycznie, dekadę przed konkursem z lat 1692–1693.
