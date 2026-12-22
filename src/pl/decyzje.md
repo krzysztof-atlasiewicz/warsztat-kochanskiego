@@ -1816,3 +1816,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** pod modelem są suwaki godziny (4:00–20:00 czasu prawdziwego) i dnia roku oraz przycisk powrotu do chwili obserwacji. Most z podziałką obraca się wokół osi świata za Słońcem, suwak z otworkiem przesuwa się do deklinacji, a plamka i promień idą za nimi. Deklinację dla dnia roku liczymy wzorem przybliżonym (do około 1°), co mówi opis pod modelem; chwila obserwacji zachowuje deklinację z efemerydy. Gdy Słońce jest pod horyzontem Warszawy, plamka znika. Test sprawdza, że przy każdej deklinacji i godzinie promień przez otworek trafia w środek pierścienia równika.
 
 **Skutek:** model pokazuje, jak zegar działa przez cały dzień i rok. Plik modelu się nie zmienia.
+
+## 2026-12-22 — Cykl 257: list Hradsky’ego z 1671 roku na stronie Perpetuum
+
+**Kontekst:** w rękopisie Biblioteki Narodowej Rps III 3280 (listy do Kochańskiego, Polona) spis z cyklu 254 wskazał list z 21 listopada 1671 roku o „Paradoxum de Motu diuturno” z pytaniem o ruch samego Kochańskiego. Kierownik projektu wybrał jego sprawdzenie.
+
+**Decyzja:** list odczytaliśmy z obrazów kart 6r–6v. Podpis odczytujemy jako Joannes Henricus Hradsky; adres: Kochański w Pradze, przy św. Klemensie. Na stronie Perpetuum (PL i EN) dochodzi akapit przed brulionem Leibniza z 1680 roku: zagadnienie nadawcy, poparcie dla spiralnej rury Bettiniego, nazwa „ruch długotrwały” zamiast „wieczny” i pytanie o ruch Kochańskiego. Wniosek, że Kochański miał wtedy własny ruch, jest oznaczony jako wynikający z pytania. Nowe źródło „bn-rps-3280-hradsky”. Następny akapit zaczyna się teraz od „Dziewięć lat później”.
+
+**Skutek:** strona pokazuje, że Kochański zajmował się ruchem wiecznym także w Pradze w 1671 roku, między „Analectami” (1660) a korespondencją z Leibnizem.
