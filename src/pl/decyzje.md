@@ -1738,7 +1738,15 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** żadne ze źródeł, które podaje Skimborowicz, nie zawiera przypisania zegara Heweliuszowi.
 
-## 2026-12-22 — Cykl 247: A20, „Journal des Sçavans” 1686–1690
+## 2026-12-22 — Cykl 247: pochylenie osi zegara wynika z odchylenia ściany
+
+**Kontekst:** w pytaniu A1 zostało nachylenie osi zegara o 2°55′ na zachód od pionu z maszynopisu Przypkowskiego (1957). Kierownik projektu wybrał jego sprawdzenie.
+
+**Decyzja:** Przypkowski wyprowadza tę liczbę z azymutu ściany („odpowiada to skrzywieniu osi zegara”). Model 3D i przyrząd 2D liczą tę oś same z odchylenia 3°28′ i szerokości Wilanowa, co daje 2°41′. Różnica 14′ jest poniżej progu ±1°, więc model zostaje bez zmian. Poprawiamy oznaczenie przy przyrządzie, które mówiło, że przyrząd tej osi nie liczy, i dopisujemy ustalenie A1. A1 zostaje „w toku”: brakuje rysunków Przypkowskiego i pomiaru ściany z danych geodezyjnych.
+
+**Skutek:** przy gnomonie zamiast „przyrząd nie liczy” stoi porównanie 2°41′ z 2°55′.
+
+## 2026-12-22 — Cykl 248: A20, „Journal des Sçavans” 1686–1690
 
 **Kontekst:** Pozycja A20 pyta, czy ktoś odpowiedział na list Kochańskiego z 1685 roku o obrocie Ziemi. Roczniki „Journal des Sçavans” z lat 1686–1690 pozostawały niesprawdzone, bo nie było ich w dostępnych bibliotekach cyfrowych.
 
