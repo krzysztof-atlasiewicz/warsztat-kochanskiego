@@ -1761,3 +1761,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** W zbiorach cyfrowych Bawarskiej Biblioteki Państwowej przeszukaliśmy pełny tekst tych roczników w wydaniu amsterdamskim. Nie ma w nim odpowiedzi na list ani wzmianki o Kochańskim. Jedynym tekstem bliskim tematowi jest wyciąg z listu George'a Gardena o pasatach (15 VII 1686, s. 301–304). Garden zakłada, że atmosfera niewyczuwalnie towarzyszy Ziemi w ruchu dobowym. Zdanie z s. 303 odczytaliśmy z obrazu strony. Zapisujemy to jako ustalenie A20, jako tło, a nie odpowiedź.
 
 **Skutek:** A20 zostaje „w toku”, bo nie sprawdziliśmy korespondencji. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 250: zamknięcie pytań A19 i A20
+
+**Kontekst:** przegląd otwartych pytań A19–A23 pokazał, że w A19 (autor uwagi z 7 października 1684 roku) i A20 (odzew na list o obrocie Ziemi z 1685 roku) przeszukaliśmy wszystkie dostępne czasopisma i indeksy i nie mamy nowego tropu.
+
+**Decyzja:** kierownik projektu zamknął oba pytania 22 grudnia 2026. W obu ostatnie ustalenie mówi, czego szukaliśmy i że odpowiedzi nie znamy.
+
+**Skutek:** A19 i A20 mają status „zamknięta”. Strony „Dwie równie” i „Obrót Ziemi” już mówią, że autora uwagi i odpowiedzi listownej nie znamy, więc się nie zmieniają.
