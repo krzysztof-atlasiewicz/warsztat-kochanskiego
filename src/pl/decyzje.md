@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1055,3 +1055,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** s. 639–642 „Technica curiosa” odczytaliśmy z obrazów stron egzemplarza Getty Research Institute. Na stronie Mirabilia (PL i EN) doszedł akapit: dziesięć własności sprężyn, krążek w kształcie serca w starszych zegarach, stożek ze ślimakową bruzdą, próba słuchem i dwie próby autora (statyczna i krótkim wahadłem), uwaga o van Helmoncie. Streszczenie Kucharzewskiego zgadza się z drukiem. W tabeli rozdziałów przy rozdziale IV dopisaliśmy sprężynę.
 
 **Skutek:** strona pokazuje pierwszą propozycję rozdziału IV; przyrząd i model bez zmian.
+
+## 2026-12-22 — Cykl 270: list z Astrachania z 1689 roku na stronie Pytania o Chiny
+
+**Kontekst:** przy czytaniu dalszych listów rękopisu Biblioteki Narodowej Rps III 3280 odczytaliśmy z obrazów kart list Konrada Terpiłowskiego SJ z Astrachania z 20 grudnia 1689 roku (k. 45r–46v), odpowiedź na list Kochańskiego z Gdańska z 27 maja. Strona o Chinach zaczynała się dotąd od prośby Leibniza z jesieni 1697 roku.
+
+**Decyzja:** w zakładce „Skąd to wiemy” (PL i EN) dochodzi akapit przed opisem prośby Leibniza, a w tabeli drogi listów wiersz oznaczony jako wcześniejszy ślad. Akapit podaje tylko to, co stoi w liście: oczekiwanie na przejazd przez Syberię, zamkniętą drogę przez Bucharę, powrót Grimaldiego przez Goa do Rzymu i listy cesarza chińskiego do carów w Astrachaniu. Listu Kochańskiego nie znamy. Nowe źródło „bn-rps-3280-terpilowski-1689”.
+
+**Skutek:** strona pokazuje, że Kochański śledził jezuicką drogę do Chin osiem lat przed pytaniami dla Bouveta.
