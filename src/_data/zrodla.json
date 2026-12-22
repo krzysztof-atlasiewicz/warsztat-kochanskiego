@@ -1665,5 +1665,17 @@
     "licencja": "publikacja otwarta w repozytorium; korzystamy tylko z danych bibliograficznych",
     "frazy": [],
     "uwaga": "Odczytane 22 XII 2026 z pliku PDF (wersja z grudnia 2024). Dwa wpisy: Christoph Treffler, „Machina coelestis, coeli ubique harmonica. Hoc est, automaton sphaericum, exhibens globum coelestem seipsum moventem…”, Augsburg: Jakob Koppmeyer, 1679, 8°, 1 k., 78 s., VD17 7:689637R, SUB Göttingen 8 Bibl. Uff. 181 (1); oraz „Ein neu=erfunden künstlich Uhr=Werck / Vermög dessen Die Himmels=Kugel mit allen Sternen und Planeten / ordentlich herum getrieben wird”, Augsburg: Jakob Koppmayer, 1683, 8°, 1 k., 88 s., VD17 7:689616V, SUB Göttingen 8 Bibl. Uff. 209. Trop podał kierownik projektu."
+  },
+  "huygens-1658": {
+    "autor": "Christiaan Huygens",
+    "tytul": "Horologium (Haga 1658), tekst łaciński z przekładem francuskim (Oeuvres complètes, t. XVII)",
+    "w": "Oeuvres complètes de Christiaan Huygens, t. XVII, 1932, w bibliotece cyfrowej DBNL",
+    "rok": 1658,
+    "strony": "64–65, 73 (przyp. 1), 39 (przyp. 1)",
+    "instytucja": "DBNL",
+    "url": "https://www.dbnl.org/tekst/huyg003oeuv17_01/huyg003oeuv17_01_0007.php",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Sprawdzone 22 XII 2026. Druk ukończony 6 IX 1658 (wydawcy, s. 39). Sznur bez końca z ciężarem głównym i mniejszym, „novo artificio”, „funis continuus atque in se rediens” (s. 64–65, fig. 8). Wydawcy: Huygens w liście z 28 III 1658 pisze „j'ay inventè cette maniere”; zegarmistrzowie Lisle i van der Thoorn z Rotterdamu oświadczyli, że ten sposób był już znany i stosowany (s. 39 przyp. 1, s. 73 przyp. 1)."
   }
 }
