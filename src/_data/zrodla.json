@@ -1510,6 +1510,19 @@
     "frazy": [],
     "uwaga": "Odczytane 21 XII 2026 z obrazu strony 133 (plik PDF, s. 15): podpis fotografii „Zegar słoneczny wykonany w 1686 r. przez Jana Heweliusza na pałacu Jana Sobieskiego w Wilanowie”; na s. 134: Heweliusz „buduje zegary słoneczne w Gdańsku i Wilanowie. Ten ostatni, wykonany ok. 1686 r., zachował się z niewielkimi tylko uszkodzeniami”. Źródła przypisania autor nie podaje."
   },
+  "bn-rps-3280-heweliusz-1677": {
+    "autor": "Johannes Hevelius",
+    "tytul": "List do Adama Adamandego Kochańskiego, Gdańsk, 9 października 1677",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "rok": 1677,
+    "tom": null,
+    "strony": "k. 13r–14r (skany 0051–0053); w rękopisie nr 9",
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Odpowiedź na list Kochańskiego: najpierw spór o szlifowanie soczewek hiperbolicznych i stożkowych (stały albo zmienny kąt), list Cassiniego, zjawisko obserwowane w Würzburgu 31 V, prośba geografa. Na k. 13v–14r: „pro motu Terrae posse tandem argumentum aliquod infallibile inveniri, in ea semper fui sententia”; obserwatorzy z bardzo długimi lunetami i mikrometrem mieliby sprawdzać, czy odległości gwiazd stałych zmieniają się w ciągu roku; jeśli tak, „certum erit indicium, ratione illius Parallaxeos Orbis, Terram moveri”. Przywołuje Roberta Hooke’a, „An attempt to prove the motion of the earth from observations” (Londyn 1674), i zachęca Kochańskiego, by sam się tym zajął. Na końcu o Saturnie: nie ma gwiazd „trójcielesnych”, Saturn jest kulą w pierścieniu. Podpis „J. Hevelius”."
+  },
   "bn-rps-3280-hradsky": {
     "autor": "Joannes Henricus Hradsky (odczyt podpisu)",
     "tytul": "List do Adama Adamandego Kochańskiego, 21 listopada 1671",

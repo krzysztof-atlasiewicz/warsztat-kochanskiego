@@ -1824,3 +1824,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart 6r–6v. Podpis odczytujemy jako Joannes Henricus Hradsky; adres: Kochański w Pradze, przy św. Klemensie. Na stronie Perpetuum (PL i EN) dochodzi akapit przed brulionem Leibniza z 1680 roku: zagadnienie nadawcy, poparcie dla spiralnej rury Bettiniego, nazwa „ruch długotrwały” zamiast „wieczny” i pytanie o ruch Kochańskiego. Wniosek, że Kochański miał wtedy własny ruch, jest oznaczony jako wynikający z pytania. Nowe źródło „bn-rps-3280-hradsky”. Następny akapit zaczyna się teraz od „Dziewięć lat później”.
 
 **Skutek:** strona pokazuje, że Kochański zajmował się ruchem wiecznym także w Pradze w 1671 roku, między „Analectami” (1660) a korespondencją z Leibnizem.
+
+## 2026-12-22 — Cykl 258: list Heweliusza z 1677 roku na stronie Obrót Ziemi
+
+**Kontekst:** spis rękopisu Biblioteki Narodowej Rps III 3280 (cykl 254) wskazał list Jana Heweliusza do Kochańskiego z 9 października 1677 roku ze zdaniem o niezawodnym dowodzie ruchu Ziemi. Kierownik projektu wybrał jego sprawdzenie.
+
+**Decyzja:** list odczytaliśmy z obrazów kart 13r–14r. Heweliusz proponuje dowód z paralaksy rocznej: pomiar odległości gwiazd stałych długimi lunetami z mikrometrem w różnych porach roku. Przywołuje pracę Hooke’a z 1674 roku i zachęca Kochańskiego, by się tym zajął. Na stronie Obrót Ziemi (PL i EN) w zakładce „Skąd to wiemy” dochodzi akapit przed zdaniem o braku odpowiedzi w „Acta Eruditorum”. Zdanie, że Kochański poruszył temat w swoim liście, oznaczamy jako wynikające z odpowiedzi, bo jego listu nie znamy. Nowe źródło „bn-rps-3280-heweliusz-1677”.
+
+**Skutek:** strona pokazuje, że Kochański myślał o dowodzie obrotu Ziemi już w 1677 roku i że Heweliusz wskazywał mu inną drogę niż ta, którą obrał w 1685 roku.
