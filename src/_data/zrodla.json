@@ -1600,5 +1600,31 @@
     "licencja": "domena publiczna (Polona)",
     "frazy": [],
     "uwaga": "Klocek rękopiśmienny z wplecionym drukiem „Geometrica et gromatica vetusti scriptoris” Andreasa Schotta (1552–1629). Obejrzany 22 XII 2026 na obrazach wszystkich kart. Na wyklejce przedniej dopisek „Kochansky”, według opisu Biblioteki Narodowej ręką J. A. Załuskiego. Opis BN: tom był prawdopodobnie własnością Kochańskiego, a przypuszczenie, że jest autorem, dotyczy tylko kart 130–180, pisanych w XVII wieku. Treść to geometria praktyczna (mierzenie odległości i wysokości, kwadrat geometryczny, instrument z kołem podzielonym na 360 stopni, igłą magnetyczną i dioptrą); zegarów ani chronometrii nie znaleźliśmy."
+  },
+  "fhs-clement": {
+    "autor": "Fondation de la Haute Horlogerie",
+    "tytul": "Clement, William (hasło encyklopedii zegarmistrzostwa)",
+    "w": null,
+    "rok": null,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Fondation de la Haute Horlogerie",
+    "url": "https://www.fhs.swiss/eng/clement_william.html",
+    "licencja": "strona instytucji; korzystamy tylko z podanej informacji, bez cytatu",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026. Hasło podaje, że londyński zegarmistrz William Clement jako pierwszy przyjął wychwyt kotwicowy Hooke’a i zawieszenie wahadła na sprężynie; daty pierwszego zawieszenia nie podaje."
+  },
+  "vam-clement-zegar": {
+    "autor": "Victoria and Albert Museum",
+    "tytul": "Longcase clock, William Clement, London (karta obiektu)",
+    "w": null,
+    "rok": null,
+    "tom": null,
+    "strony": null,
+    "instytucja": "Victoria and Albert Museum, Londyn",
+    "url": "https://collections.vam.ac.uk/item/O167453/longcase-clock-clement-william/",
+    "licencja": "karta obiektu muzeum; korzystamy tylko z podanej informacji, bez zdjęć",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026. Zegar szafkowy Clementa datowany na około 1685 roku (w dawnym raporcie muzeum około 1689); w opisie mechanizmu wahadło przechodzi przez szczęki tylnego mostka na sprężynie zawieszenia."
   }
 }

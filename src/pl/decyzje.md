@@ -1782,3 +1782,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart 22r–22v. Jest datowany w Moguncji 7 maja 1680 roku i podpisany „MWeihel SJ”. O machinie Trefflera mówi tylko jedno pytanie: „An libellus de Machina coeli Trefleriana impressus?”. Reszta listu to wiadomości z Moguncji i Alzacji. Druku o tej machinie nie znaleźliśmy. Uzupełniamy ustalenie A23 (PL i EN) o datę, miejsce i dosłowne pytanie; strony serwisu się nie zmieniają.
 
 **Skutek:** A23 zostaje w toku; trop Trefflera nie prowadzi do rękopisu Kochańskiego o chronometrii.
+
+## 2026-12-22 — Cykl 264: zawieszenie wahadła na sprężynkach (Miary, 1687)
+
+**Kontekst:** Feliks Kucharzewski (1911) uznał Kochańskiego za „pierwszego inicyatora zawieszenia sprężynowego” wahadła na podstawie części IV „Mensurae universales” („Acta Eruditorum” 1687). Strona Miary streszczała tę część jednym zdaniem.
+
+**Decyzja:** s. 264–265 przeczytane z obrazów stron. Na stronie Miary (PL i EN) nowy akapit: opis sprężynek słowami Kochańskiego i jego zachęta dla żeglarzy, sąd Kucharzewskiego podany jako jego wniosek, a obok dzisiejsze przypisanie zawieszenia sprężynowego Williamowi Clementowi (hasło Fondation de la Haute Horlogerie, zegar Clementa z około 1685 roku w Victoria and Albert Museum). Pierwszeństwa nie rozstrzygamy. Nowe źródła „fhs-clement” i „vam-clement-zegar”.
+
+**Skutek:** strona mówi, co Kochański opisał w 1687 roku, i nie powtarza nieuzasadnionego pierwszeństwa.
