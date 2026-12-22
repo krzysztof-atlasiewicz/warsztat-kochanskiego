@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1095,3 +1095,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** s. 646–650 „Technica curiosa” (propozycje XIII i XIV, ryciny 21–24) odczytaliśmy z obrazów stron. Na stronie Mirabilia (PL i EN) doszedł akapit o drabinie niosącej kule, koszyczku z przeciwwagą i podnoszeniu kul, z zaznaczeniem, że autor traktuje je jako lematy do zegara poruszanego siłą z natury (rozdział XI). Jako wcześniejszy przykład kuli w zegarze podajemy zegar Christopha Margrafa z 1596 roku (Kunsthistorisches Museum, opis muzeum), w którym kula nie jest ciężarem napędowym. Starszego druku z takim napędem nie znaleźliśmy i piszemy, że nie szukaliśmy wszędzie. Nowe źródło: khm-margraf-1596.
 
 **Skutek:** strona omawia cały rozdział IV; przyrząd i model bez zmian.
+
+## 2026-12-23 — Cykl 275: list z Wiednia z 1670 roku o kwadraturze koła na stronie Cyrkiel
+
+**Kontekst:** w rękopisie Biblioteki Narodowej Rps III 3280 list nr 2 (k. 3r) z Wiednia z 2 sierpnia 1670 roku, do Kochańskiego w Pradze, odpowiada na jego pytanie o książkę i wymienia Léotauda, który pisał przeciw Grzegorzowi od św. Wincentego, oraz Xaveriusa Ainscoma. Odczytaliśmy go z obrazów kart.
+
+**Decyzja:** w zakładce „Skąd to wiemy” strony Cyrkiel (PL i EN) dochodzi akapit przed uwagą o tym, czego w rozprawie nie ma. Akapit cytuje tylko to, co stoi w liście, a wniosek, że chodzi o spór o kwadraturę koła Grzegorza od św. Wincentego, oznacza jako nasz, bo list nie podaje tytułu. Podpis odczytujemy jako „Marcellinus Bautschner” z zastrzeżeniem. Nowe źródło „bn-rps-3280-wieden-1670”.
+
+**Skutek:** strona pokazuje, że Kochański szukał literatury o kwadraturze koła już w 1670 roku, piętnaście lat przed rozprawą w „Acta Eruditorum”.
