@@ -348,6 +348,19 @@ export default {
       drukBlad: "W druku (s. 395) przy tym poziomie stoją mnożniki 5448 i 5449, ale wydrukowane obok stosunki powstają z 5548 i 5549. To błąd druku w samych mnożnikach; poprawkę podaje Henryk Fukś w wydaniu tekstu z przekładem.",
       przecinek: true
     },
+    pz3: {
+      tytul: "Zegar pierścieniowy",
+      opis: "Tak mógł wyglądać zegar, na którym Kochański odczytał czas: dwa złocone pierścienie, południk i równik, i ruchoma oś z otworkiem. Kochański podaje tylko budowę zegara; średnica około 15 cm, podziałki i zawieszenie są nasze. Model ustawiliśmy na szerokość Warszawy 52°15′ i chwilę obserwacji: Słońce stoi około 9° nad horyzontem, a promień przez otworek pada na pierścień równika przy 8:45.",
+      start: "Uruchom model zegara",
+      wczytywanie: "Wczytuję model (około 0,6 MB)…",
+      blad: "Nie udało się wczytać modelu. Spróbuj ponownie.",
+      scenaOpis: "Model 3D wiszącego zegara pierścieniowego z plamką światła na pierścieniu równika. Przeciągnij, żeby obrócić.",
+      widoki: "Widok zegara",
+      calosc: "Cały zegar",
+      plamka: "Plamka przy 8:45",
+      promien: "Pokaż promień Słońca",
+      obsluga: "Przeciągnij, żeby obrócić; kółko albo dwa palce przybliżają; prawy przycisk przesuwa."
+    },
     m3: {
       locale: "pl-PL",
       opis: "Model pokazuje tę samą poranną chwilę na trzy sposoby: położenie Słońca, Merkurego i Ziemi w przestrzeni, glob z granicą dnia nad Warszawą i tarczę Słońca widzianą z Warszawy. Dane ważą około 30 kB po kompresji, więc wczytujemy je dopiero na życzenie.",
@@ -1138,7 +1151,7 @@ export default {
       przod: "Front",
       tyl: "Back",
       kadr: "Reset view",
-      obsluga: "Drag to rotate; scroll or pinch to zoom; right button pans.",
+      obsluga: "Drag to rotate; the wheel or two fingers zoom; the right button pans.",
       przystanek: "Stop {n} of {z}",
       wstecz: "← Back",
       dalej: "Next →",
@@ -1269,6 +1282,19 @@ export default {
       drukZwykly: "In print (p. 395) the multipliers {a} and {b} give the ratios {c} and {e}.",
       drukBlad: "In print (p. 395) this level shows the multipliers 5448 and 5449, but the ratios printed beside them come from 5548 and 5549. It is a misprint in the multipliers themselves; Henryk Fukś gives the correction in his edition of the text with a translation.",
       przecinek: false
+    },
+    pz3: {
+      tytul: "The ring dial",
+      opis: "This is how the dial on which Kochański read the time may have looked: two gilded rings, meridian and equator, and a movable axis with a pinhole. Kochański gives only the construction; the diameter of about 15 cm, the scales and the suspension are ours. The model is set to the latitude of Warsaw, 52°15′, and to the moment of the observation: the Sun stands about 9° above the horizon, and the ray through the pinhole falls on the equator ring at 8:45.",
+      start: "Start the dial model",
+      wczytywanie: "Loading the model (about 0.6 MB)…",
+      blad: "The model could not be loaded. Please try again.",
+      scenaOpis: "3D model of a hanging ring dial with a spot of light on the equator ring. Drag to rotate.",
+      widoki: "Dial view",
+      calosc: "Whole dial",
+      plamka: "Spot at 8:45",
+      promien: "Show the sunbeam",
+      obsluga: "Drag to rotate; the wheel or two fingers zoom; the right button pans."
     },
     m3: {
       locale: "en-GB",

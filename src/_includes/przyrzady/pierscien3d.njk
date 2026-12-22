@@ -1,0 +1,11 @@
+{% set m = i18n[jezyk].pz3 %}
+<h3>{{ m.tytul }}</h3>
+<div class="m3d" data-modul="pierscien3d" data-teksty='{{ { wczytywanie: m.wczytywanie, blad: m.blad, scenaOpis: m.scenaOpis } | dump }}'>
+<p class="dim">{{ m.opis }}</p>
+<p class="row"><button type="button" data-pz-start>{{ m.start }}</button> <span data-pz-stan class="dim" aria-live="polite"></span></p>
+<div data-pz-panel hidden>
+<div data-pz-scena class="m3d-scena"></div>
+<p class="row" role="group" aria-label="{{ m.widoki }}"><button type="button" data-pz-widok="calosc" aria-pressed="true">{{ m.calosc }}</button> <button type="button" data-pz-widok="plamka" aria-pressed="false">{{ m.plamka }}</button> <label><input type="checkbox" data-pz-promien> {{ m.promien }}</label></p>
+<p class="dim małe">{{ m.obsluga }}</p>
+</div>
+</div>

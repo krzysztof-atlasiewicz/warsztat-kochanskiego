@@ -23,6 +23,7 @@ const rejestr = {
   wnetrze3d: () => import("./modules/wnetrze3d.js"),
   modele3d: () => import("./modules/modele3d.js"),
   perpetuum3d: () => import("./modules/perpetuum3d.js"),
+  pierscien3d: () => import("./modules/pierscien3d.js"),
   zegar3d: () => import("./modules/zegar3d.js")
 };
 
