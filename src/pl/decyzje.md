@@ -1737,3 +1737,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeszukaliśmy warstwę tekstową dwóch skanów tomu 2 (1814) w Internet Archive. Hasło o Heweliuszu nie wspomina Wilanowa ani zegara słonecznego. Dopisujemy ustalenie A8. Strona zegara się nie zmienia. A8 zostaje „w toku”.
 
 **Skutek:** żadne ze źródeł, które podaje Skimborowicz, nie zawiera przypisania zegara Heweliuszowi.
+
+## 2026-12-22 — Cykl 247: pochylenie osi zegara wynika z odchylenia ściany
+
+**Kontekst:** w pytaniu A1 zostało nachylenie osi zegara o 2°55′ na zachód od pionu z maszynopisu Przypkowskiego (1957). Kierownik projektu wybrał jego sprawdzenie.
+
+**Decyzja:** Przypkowski wyprowadza tę liczbę z azymutu ściany („odpowiada to skrzywieniu osi zegara”). Model 3D i przyrząd 2D liczą tę oś same z odchylenia 3°28′ i szerokości Wilanowa, co daje 2°41′. Różnica 14′ jest poniżej progu ±1°, więc model zostaje bez zmian. Poprawiamy oznaczenie przy przyrządzie, które mówiło, że przyrząd tej osi nie liczy, i dopisujemy ustalenie A1. A1 zostaje „w toku”: brakuje rysunków Przypkowskiego i pomiaru ściany z danych geodezyjnych.
+
+**Skutek:** przy gnomonie zamiast „przyrząd nie liczy” stoi porównanie 2°41′ z 2°55′.
