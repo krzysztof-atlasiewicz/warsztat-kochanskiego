@@ -359,6 +359,13 @@ export default {
       calosc: "Cały zegar",
       plamka: "Plamka przy 8:45",
       promien: "Pokaż promień Słońca",
+      godzina: "Godzina (czas słoneczny prawdziwy)",
+      dzien: "Dzień roku",
+      chwila: "Chwila obserwacji",
+      miesiace: ["stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"],
+      odczyt: "Słońce {h}° nad horyzontem, deklinacja {d}°. Most obraca się za Słońcem, suwak z otworkiem stoi na deklinacji, a plamka pada na godzinę na pierścieniu równika. Deklinację dla dnia roku liczymy w przybliżeniu (do około 1°); chwila obserwacji ma deklinację z efemerydy.",
+      podHoryzontem: "Słońce jest pod horyzontem Warszawy: zegar nie ma czego pokazać.",
+      przecinek: true,
       obsluga: "Przeciągnij, żeby obrócić; kółko albo dwa palce przybliżają; prawy przycisk przesuwa."
     },
     m3: {
@@ -1294,6 +1301,13 @@ export default {
       calosc: "Whole dial",
       plamka: "Spot at 8:45",
       promien: "Show the sunbeam",
+      godzina: "Time (apparent solar time)",
+      dzien: "Day of the year",
+      chwila: "Moment of the observation",
+      miesiace: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+      odczyt: "The Sun is {h}° above the horizon, declination {d}°. The bridge turns towards the Sun, the slider with the pinhole sits at the declination, and the spot falls on the hour on the equator ring. The declination for a day of the year is approximate (to about 1°); the moment of the observation uses the ephemeris value.",
+      podHoryzontem: "The Sun is below the horizon of Warsaw: the dial has nothing to show.",
+      przecinek: false,
       obsluga: "Drag to rotate; the wheel or two fingers zoom; the right button pans."
     },
     m3: {

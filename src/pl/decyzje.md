@@ -1801,3 +1801,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list Riccioliego (k. 1–2) dotyczy sporu o spadające ciała i ruch Ziemi z 1669 roku, a nie listu z 1685 roku; zapisujemy to jako ustalenie A20 razem ze zdaniem Heweliusza z 9 października 1677 roku (k. 13v). Do A23 dochodzi ustalenie (PL i EN): w rękopisie nie ma pism Kochańskiego o chronometrii, a zegary pojawiają się tylko w listach korespondentów (Hancke 1682, Akademia Zamojska 1682, Weihel o „Machina coeli” Trefflera). Odczyty nazwisk części nadawców są niepewne, więc na stronach ich nie podajemy.
 
 **Skutek:** A20 i A23 zostają „w toku”. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 255: ruchomy most zegara pierścieniowego
+
+**Kontekst:** model zegara pierścieniowego na stronie Merkurego (cykl 253) pokazywał jedną chwilę: 10 listopada 1690 roku, 8:45. Kierownik projektu wybrał rozbudowę o ruchomy most.
+
+**Decyzja:** pod modelem są suwaki godziny (4:00–20:00 czasu prawdziwego) i dnia roku oraz przycisk powrotu do chwili obserwacji. Most z podziałką obraca się wokół osi świata za Słońcem, suwak z otworkiem przesuwa się do deklinacji, a plamka i promień idą za nimi. Deklinację dla dnia roku liczymy wzorem przybliżonym (do około 1°), co mówi opis pod modelem; chwila obserwacji zachowuje deklinację z efemerydy. Gdy Słońce jest pod horyzontem Warszawy, plamka znika. Test sprawdza, że przy każdej deklinacji i godzinie promień przez otworek trafia w środek pierścienia równika.
+
+**Skutek:** model pokazuje, jak zegar działa przez cały dzień i rok. Plik modelu się nie zmienia.
