@@ -1536,6 +1536,32 @@
     "frazy": [],
     "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Nagłówek „Herbipoli ad …” z datą urwany; list stoi w rękopisie między listami z 10 i 18 III 1682, rok 1682 przyjmujemy według tej kolejności. Podpis „MW. SJ”, jak w innym liście tego rękopisu podpisanym „MWeihel SJ”. Adres na k. 31v: Kochański we Wrocławiu. Treść: zjawisko na Słońcu w Mundelheim, „Cometographia” Heweliusza, zwierciadło wklęsłe w Norymberdze, książki; na k. 31r: „Colligo ex descriptione illius Machinamenti Athanasiani, illud à R.V. non reputari inter machinas perpetuo motu animatas, nisi ex vulgi sensu”, pytanie, czego trzeba, by maszynę uczcić mianem takiego ruchu, „si istiusmodi helices non assequantur tot tentamentis quaesitum Motum”, i prośba o dokładniejszy opis automatu z proporcjami części; na k. 31v: magnesy, burza w Würzburgu."
   },
+  "bn-rps-3280-hancke-1682": {
+    "autor": "Joannes Hancke SJ",
+    "tytul": "List do Adama Adamandego Kochańskiego, Ołomuniec, 9 marca 1682",
+    "rok": 1682,
+    "strony": "k. 29r (skan 0099); w rękopisie nr 17",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "tom": null,
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 z obrazu karty. Zaćmienie Księżyca 21 II 1682 (dopisek na marginesie): luneta z czterema soczewkami i „horologium rotatile minuta prima exhibens, quod secundum meridianum Solem utcunque accurate direxeram”, kwadrant dwustopowy. Początek: zegar 10 h 40 min, wysokość Procjona 42° daje 10 h 37 min, zegar księżycowy „fere 3/4 ad 11”. Całkowite od 11 h 35 min, wyjście od 1 h 13 min. Koniec: zegar 2 h 9 min, wysokość Kłosa Panny 30°30′ daje 14 h 8 min po południu, duży zegar księżycowy godz. 2."
+  },
+  "bn-rps-3280-niewieski-1682": {
+    "autor": "M. Stanisław Niewieski",
+    "tytul": "List do Adama Adamandego Kochańskiego, Zamość, 17 stycznia 1682",
+    "rok": 1682,
+    "strony": "k. 27r–28v (skany 0093–0096); w rękopisie nr 16",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "tom": null,
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Podpis: „M. Stanislaus Niewieski, Phil. Doctor, Physices et Astronomiae Professor, ac interea Decanus Academiae Zamoscensis”. Pisze, że król chwalił Kochańskiego; prosi o kalendarz Gottfrieda Kircha; liczy z tablic Rudolfińskich; zapowiada obserwację lutowego zaćmienia Księżyca sekstansem o promieniu 4 łokci i „horologio vibratorio, quo, tanquam certissimo, et antea uti solebam” (k. 27v); dalej o kometach 1680 i 1681."
+  },
   "bn-rps-3280-hradsky": {
     "autor": "Joannes Henricus Hradsky (odczyt podpisu)",
     "tytul": "List do Adama Adamandego Kochańskiego, 21 listopada 1671",

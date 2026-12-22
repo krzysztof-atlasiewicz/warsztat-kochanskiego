@@ -1751,11 +1751,19 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** strona pokazuje, że około 1682 roku Kochański oceniał cudze maszyny krytycznie, dekadę przed konkursem z lat 1692–1693.
 
-## 2026-12-22 — Cykl 260: Kucharzewski 1911 o zegarmistrzostwie Kochańskiego (A23)
+## 2026-12-22 — Cykl 260: zegary w listach z 1682 roku na stronie Merkury
+
+**Kontekst:** spis rękopisu Biblioteki Narodowej Rps III 3280 (cykl 254) wskazał dwa listy z 1682 roku, w których korespondenci Kochańskiego piszą o zegarach przy obserwacji zaćmienia Księżyca. Kierownik projektu wybrał ich sprawdzenie.
+
+**Decyzja:** listy odczytaliśmy z obrazów kart 27r–28v i 29r. Podpis listu z Zamościa to M. Stanisław Niewieski (w spisie z cyklu 254 błędnie „Kiewieski?”). Na stronie Merkury (PL i EN), w zakładce „Skąd to wiemy”, dochodzi akapit przed dysertacją Honolda z 1721 roku. Zestawia on zegar wahadłowy Niewieskiego z zegarem kołowym Hanckego sprawdzanym wysokościami gwiazd i z pierścieniowym zegarem słonecznym Kochańskiego z 1690 roku. Nowe źródła „bn-rps-3280-niewieski-1682” i „bn-rps-3280-hancke-1682”.
+
+**Skutek:** strona pokazuje, jakimi zegarami posługiwali się astronomowie z kręgu Kochańskiego dekadę przed jego obserwacją Merkurego.
+
+## 2026-12-22 — Cykl 261: Kucharzewski 1911 o zegarmistrzostwie Kochańskiego (A23)
 
 **Kontekst:** w Polonie znalazł się artykuł Feliksa Kucharzewskiego „Zegarmistrzostwo Kochańskiego” (Sprawozdania Towarzystwa Naukowego Warszawskiego, 1911, s. 413–441), domena publiczna. Serwis go nie cytował.
 
-**Decyzja:** przeczytaliśmy cały tekst z warstwy tekstowej, a s. 420, 422 i 436 porównaliśmy z obrazami stron. Kucharzewski opiera się tylko na drukach (księga IX „Technica curiosa”, „Acta Eruditorum” 1685 i 1687) i nie zna rękopisu chronometrii; z prac niewydanych wymienia tylko „Cogitata et inventa polymathematica” za samym Kochańskim. Uważa, że rozdziały I–II księgi IX Schott streszcza, a od rozdziału III przepisuje tekst Przyjaciela dosłownie. Nowe źródło „kucharzewski-1911-zegarmistrzostwo”, ustalenie w A23 (PL i EN), jedno zdanie na stronie Mirabilia (PL i EN) jako jego wniosek, nie fakt.
+**Decyzja:** przeczytaliśmy cały tekst z warstwy tekstowej, a s. 420, 422 i 436 porównaliśmy z obrazami stron. Kucharzewski opiera się tylko na drukach (księga IX „Technica curiosa”, „Acta Eruditorum” 1685 i 1687) i nie zna rękopisu chronometrii; z prac niewydanych wymienia tylko „Cogitata et inventa polymathematica” za samym Kochańskim. Uważa, że rozdziały I–II księgi IX Schott streszcza, a od rozdziału III przepisuje tekst Przyjaciela dosłownie. Nowe źródło „kucharzewski-1911-zegarmistrzostwo”, ustalenie w A23 (PL i EN), jedno zdanie na stronie Mirabilia (PL i EN) jako jego wniosek, nie fakt. Rejestr przekroczył budżet wagi strony, więc cykle 80–89 przeniesiono bez zmian do [archiwum](/pl/decyzje/archiwum/). Razem z nimi odszedł pierwszy wpis z odnośnikiem do skanu „Technica curiosa”, więc odnośnik stoi teraz tutaj: [skan „Technica curiosa” w Internet Archive](https://archive.org/details/gri_pgasparissch00scho/page/n826/mode/2up).
 
 **Skutek:** A23 zostaje „w toku”: najobszerniejsze dawne omówienie nie prowadzi do rękopisu, ale daje literaturze podział księgi na część streszczoną i przepisaną.
 
