@@ -1840,3 +1840,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart 31r–31v. Podpis „MW. SJ” odczytujemy jako Michaela Weihela, jak w innym liście tego rękopisu. Data w nagłówku jest urwana, rok około 1682 przyjmujemy według miejsca listu w rękopisie. Na stronie Perpetuum (PL i EN) dochodzi akapit po brulionie Leibniza z 1680 roku. Mówi, że według nadawcy Kochański nie uważał machiny Kirchera za ruch wieczny, chyba że w potocznym rozumieniu. Nadawca pyta też, czego trzeba, by maszynie przyznać to miano, i prosi o dokładny opis. Nowe źródło „bn-rps-3280-weihel”.
 
 **Skutek:** strona pokazuje, że około 1682 roku Kochański oceniał cudze maszyny krytycznie, dekadę przed konkursem z lat 1692–1693.
+
+## 2026-12-22 — Cykl 260: Kucharzewski 1911 o zegarmistrzostwie Kochańskiego (A23)
+
+**Kontekst:** w Polonie znalazł się artykuł Feliksa Kucharzewskiego „Zegarmistrzostwo Kochańskiego” (Sprawozdania Towarzystwa Naukowego Warszawskiego, 1911, s. 413–441), domena publiczna. Serwis go nie cytował.
+
+**Decyzja:** przeczytaliśmy cały tekst z warstwy tekstowej, a s. 420, 422 i 436 porównaliśmy z obrazami stron. Kucharzewski opiera się tylko na drukach (księga IX „Technica curiosa”, „Acta Eruditorum” 1685 i 1687) i nie zna rękopisu chronometrii; z prac niewydanych wymienia tylko „Cogitata et inventa polymathematica” za samym Kochańskim. Uważa, że rozdziały I–II księgi IX Schott streszcza, a od rozdziału III przepisuje tekst Przyjaciela dosłownie. Nowe źródło „kucharzewski-1911-zegarmistrzostwo”, ustalenie w A23 (PL i EN), jedno zdanie na stronie Mirabilia (PL i EN) jako jego wniosek, nie fakt.
+
+**Skutek:** A23 zostaje „w toku”: najobszerniejsze dawne omówienie nie prowadzi do rękopisu, ale daje literaturze podział księgi na część streszczoną i przepisaną.
