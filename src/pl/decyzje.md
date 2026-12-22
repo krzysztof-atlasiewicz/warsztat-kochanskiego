@@ -1766,3 +1766,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** przeczytaliśmy cały tekst z warstwy tekstowej, a s. 420, 422 i 436 porównaliśmy z obrazami stron. Kucharzewski opiera się tylko na drukach (księga IX „Technica curiosa”, „Acta Eruditorum” 1685 i 1687) i nie zna rękopisu chronometrii; z prac niewydanych wymienia tylko „Cogitata et inventa polymathematica” za samym Kochańskim. Uważa, że rozdziały I–II księgi IX Schott streszcza, a od rozdziału III przepisuje tekst Przyjaciela dosłownie. Nowe źródło „kucharzewski-1911-zegarmistrzostwo”, ustalenie w A23 (PL i EN), jedno zdanie na stronie Mirabilia (PL i EN) jako jego wniosek, nie fakt. Rejestr przekroczył budżet wagi strony, więc cykle 80–89 przeniesiono bez zmian do [archiwum](/pl/decyzje/archiwum/). Razem z nimi odszedł pierwszy wpis z odnośnikiem do skanu „Technica curiosa”, więc odnośnik stoi teraz tutaj: [skan „Technica curiosa” w Internet Archive](https://archive.org/details/gri_pgasparissch00scho/page/n826/mode/2up).
 
 **Skutek:** A23 zostaje „w toku”: najobszerniejsze dawne omówienie nie prowadzi do rękopisu, ale daje literaturze podział księgi na część streszczoną i przepisaną.
+
+## 2026-12-22 — Cykl 262: pytanie o „Machina coeli” Trefflera (A23)
+
+**Kontekst:** w ustaleniu A23 z cyklu 254 zapisaliśmy ze spisu rękopisu Biblioteki Narodowej Rps III 3280, że Michael Weihel pyta o druk o „Machina coeli” Trefflera. Kierownik projektu wybrał sprawdzenie tego listu.
+
+**Decyzja:** list odczytaliśmy z obrazów kart 22r–22v. Jest datowany w Moguncji 7 maja 1680 roku i podpisany „MWeihel SJ”. O machinie Trefflera mówi tylko jedno pytanie: „An libellus de Machina coeli Trefleriana impressus?”. Reszta listu to wiadomości z Moguncji i Alzacji. Druku o tej machinie nie znaleźliśmy. Uzupełniamy ustalenie A23 (PL i EN) o datę, miejsce i dosłowne pytanie; strony serwisu się nie zmieniają.
+
+**Skutek:** A23 zostaje w toku; trop Trefflera nie prowadzi do rękopisu Kochańskiego o chronometrii.
