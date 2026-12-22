@@ -1840,3 +1840,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart 31r–31v. Podpis „MW. SJ” odczytujemy jako Michaela Weihela, jak w innym liście tego rękopisu. Data w nagłówku jest urwana, rok około 1682 przyjmujemy według miejsca listu w rękopisie. Na stronie Perpetuum (PL i EN) dochodzi akapit po brulionie Leibniza z 1680 roku. Mówi, że według nadawcy Kochański nie uważał machiny Kirchera za ruch wieczny, chyba że w potocznym rozumieniu. Nadawca pyta też, czego trzeba, by maszynie przyznać to miano, i prosi o dokładny opis. Nowe źródło „bn-rps-3280-weihel”.
 
 **Skutek:** strona pokazuje, że około 1682 roku Kochański oceniał cudze maszyny krytycznie, dekadę przed konkursem z lat 1692–1693.
+
+## 2026-12-22 — Cykl 260: zegary w listach z 1682 roku na stronie Merkury
+
+**Kontekst:** spis rękopisu Biblioteki Narodowej Rps III 3280 (cykl 254) wskazał dwa listy z 1682 roku, w których korespondenci Kochańskiego piszą o zegarach przy obserwacji zaćmienia Księżyca. Kierownik projektu wybrał ich sprawdzenie.
+
+**Decyzja:** listy odczytaliśmy z obrazów kart 27r–28v i 29r. Podpis listu z Zamościa to M. Stanisław Niewieski (w spisie z cyklu 254 błędnie „Kiewieski?”). Na stronie Merkury (PL i EN), w zakładce „Skąd to wiemy”, dochodzi akapit przed dysertacją Honolda z 1721 roku. Zestawia on zegar wahadłowy Niewieskiego z zegarem kołowym Hanckego sprawdzanym wysokościami gwiazd i z pierścieniowym zegarem słonecznym Kochańskiego z 1690 roku. Nowe źródła „bn-rps-3280-niewieski-1682” i „bn-rps-3280-hancke-1682”.
+
+**Skutek:** strona pokazuje, jakimi zegarami posługiwali się astronomowie z kręgu Kochańskiego dekadę przed jego obserwacją Merkurego.
