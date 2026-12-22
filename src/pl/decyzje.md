@@ -1793,3 +1793,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** w zakładce „Modele 3D” strony Merkurego (PL i EN) dochodzi drugi model, wczytywany na życzenie. Plik jest nieruchomy, ustawiony na 52°15′, deklinację Słońca −17,15° i 8:45 czasu prawdziwego; plamkę światła i promień przez otworek liczy przeglądarka z tych samych liczb, a test sprawdza, że promień biegnie od Słońca przez otworek na pierścień równika. Kochański podaje tylko budowę zegara: średnica około 15 cm, podziałki i zawieszenie są nasze, co mówi opis przy modelu.
 
 **Skutek:** strona Merkurego ma model zegara z widokiem całości i zbliżeniem plamki przy 8:45. Przyrząd i tekst strony się nie zmieniają.
+
+## 2026-12-22 — Cykl 254: listy do Kochańskiego w rękopisie BN III.3280
+
+**Kontekst:** trop z cyklu 251 prowadził do listu Riccioliego z 27 lipca 1669 roku (nr 12 w edycji Lisiaka i Grzebienia, której nie ma w sieci). Ten sam list jest w oryginale w Bibliotece Narodowej: Rps III.3280, 47 kart, listy do Kochańskiego z lat 1669–1690, zeskanowane w Polonie jako domena publiczna. Przejrzeliśmy wszystkie karty: nadawców, daty, miejsca i adresy.
+
+**Decyzja:** list Riccioliego (k. 1–2) dotyczy sporu o spadające ciała i ruch Ziemi z 1669 roku, a nie listu z 1685 roku; zapisujemy to jako ustalenie A20 razem ze zdaniem Heweliusza z 9 października 1677 roku (k. 13v). Do A23 dochodzi ustalenie (PL i EN): w rękopisie nie ma pism Kochańskiego o chronometrii, a zegary pojawiają się tylko w listach korespondentów (Hancke 1682, Akademia Zamojska 1682, Weihel o „Machina coeli” Trefflera). Odczyty nazwisk części nadawców są niepewne, więc na stronach ich nie podajemy.
+
+**Skutek:** A20 i A23 zostają „w toku”. Strony serwisu się nie zmieniają.
