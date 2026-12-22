@@ -1774,3 +1774,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** obejrzeliśmy wszystkie karty. To geometria praktyczna z wplecionym drukiem Andreasa Schotta; dopisek „Kochansky” na wyklejce jest według BN ręką Załuskiego, a autorstwo Kochańskiego BN dopuszcza tylko dla kart 130–180. Zegarów ani chronometrii nie ma. Nowe źródło „bn-rps-3428”, ustalenie w A23 (PL i EN), bez zmian na stronach przyrządów.
 
 **Skutek:** A23 zostaje „w toku”. Wiemy, że przynajmniej jeden rękopis związany z Kochańskim ze zbiorów Załuskich przetrwał wojnę, ale chronometrii wśród nich dotąd nie znamy.
+
+## 2026-12-22 — Cykl 263: pytanie o „Machina coeli” Trefflera (A23)
+
+**Kontekst:** w ustaleniu A23 z cyklu 254 zapisaliśmy ze spisu rękopisu Biblioteki Narodowej Rps III 3280, że Michael Weihel pyta o druk o „Machina coeli” Trefflera. Kierownik projektu wybrał sprawdzenie tego listu.
+
+**Decyzja:** list odczytaliśmy z obrazów kart 22r–22v. Jest datowany w Moguncji 7 maja 1680 roku i podpisany „MWeihel SJ”. O machinie Trefflera mówi tylko jedno pytanie: „An libellus de Machina coeli Trefleriana impressus?”. Reszta listu to wiadomości z Moguncji i Alzacji. Druku o tej machinie nie znaleźliśmy. Uzupełniamy ustalenie A23 (PL i EN) o datę, miejsce i dosłowne pytanie; strony serwisu się nie zmieniają.
+
+**Skutek:** A23 zostaje w toku; trop Trefflera nie prowadzi do rękopisu Kochańskiego o chronometrii.
