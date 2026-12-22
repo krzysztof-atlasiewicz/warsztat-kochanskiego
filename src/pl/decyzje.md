@@ -1761,3 +1761,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** W zbiorach cyfrowych Bawarskiej Biblioteki Państwowej przeszukaliśmy pełny tekst tych roczników w wydaniu amsterdamskim. Nie ma w nim odpowiedzi na list ani wzmianki o Kochańskim. Jedynym tekstem bliskim tematowi jest wyciąg z listu George'a Gardena o pasatach (15 VII 1686, s. 301–304). Garden zakłada, że atmosfera niewyczuwalnie towarzyszy Ziemi w ruchu dobowym. Zdanie z s. 303 odczytaliśmy z obrazu strony. Zapisujemy to jako ustalenie A20, jako tło, a nie odpowiedź.
 
 **Skutek:** A20 zostaje „w toku”, bo nie sprawdziliśmy korespondencji. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 250: A23, edycja listów z 2005 roku i artykuł Lisiaka
+
+**Kontekst:** Pozycja A23 pyta o rękopis „nowej chronometrii mechanicznej”. Ostatnim tropem były listy Kochańskiego do Heweliusza, które powinny być w edycji Lisiaka i Grzebienia z 2005 roku.
+
+**Decyzja:** Edycji nie ma w otwartych bibliotekach cyfrowych. Przeczytaliśmy artykuł Lisiaka z „Analectów” (2005), który streszcza całą wymianę z Heweliuszem według numerów edycji. O chronometrii i o rękopisach prac Kochańskiego nie ma w nim mowy. Zapisujemy to jako ustalenie A23 (PL i EN). Do A20 dopisujemy trop: list Riccioliego z 27 lipca 1669 roku (nr 12 edycji) może być odpowiedzią, o której Kochański wspomina w 1685 roku.
+
+**Skutek:** A23 i A20 zostają „w toku”. Strony serwisu się nie zmieniają.
