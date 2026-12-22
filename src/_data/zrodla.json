@@ -1509,5 +1509,18 @@
     "licencja": "skan czasopisma w archiwum wydawcy — serwis tylko odsyła",
     "frazy": [],
     "uwaga": "Odczytane 21 XII 2026 z obrazu strony 133 (plik PDF, s. 15): podpis fotografii „Zegar słoneczny wykonany w 1686 r. przez Jana Heweliusza na pałacu Jana Sobieskiego w Wilanowie”; na s. 134: Heweliusz „buduje zegary słoneczne w Gdańsku i Wilanowie. Ten ostatni, wykonany ok. 1686 r., zachował się z niewielkimi tylko uszkodzeniami”. Źródła przypisania autor nie podaje."
+  },
+  "bn-rps-3280-hradsky": {
+    "autor": "Joannes Henricus Hradsky (odczyt podpisu)",
+    "tytul": "List do Adama Adamandego Kochańskiego, 21 listopada 1671",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "rok": 1671,
+    "tom": null,
+    "strony": "k. 6r–6v (skany 0029–0030); w rękopisie nr 5",
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Adres na k. 6v: Kochański w Pradze, przy św. Klemensie. Nadawca odpowiada na pytanie o swoje „Paradoxum de Motu diuturno”: postawił zagadnienie „quodnam sit optimum principium physicum motus artificialis diuturni, et quae Machina”, wymienia jako zasady ciężar, magnes, ciecze, ucieczkę próżni, rozrzedzenie i zagęszczenie, popiera spiralną rurę Mario Bettiniego i wyjaśnia, że nazwał ruch „diuturnus”, choć chodzi o ruch wieczny, by nie narazić się na zarzut szaleństwa. Pyta: „Sed quid R.V. de suo motu?”. Dalej o hebanie i tokarni. Nazwisko nadawcy odczytane z podpisu, nieustalone w literaturze."
   }
 }
