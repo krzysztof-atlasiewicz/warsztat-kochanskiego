@@ -1721,3 +1721,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Przeszukaliśmy warstwę tekstową po dwóch skanach każdej z tych książek w Internet Archive. Nie ma w nich Wilanowa, Warszawy ani zegara słonecznego. Jan III występuje tylko przy pensji, wizycie w Gdańsku w 1677 roku, dedykacjach i Tarczy Sobieskiego. Dopisujemy to jako ustalenie A8. Strona zegara się nie zmienia, bo mówi już, że Skimborowicz nie podaje źródła. A8 zostaje „w toku”.
 
 **Skutek:** wiemy, że przypisanie nie pochodzi z dwóch głównych biografii Heweliusza sprzed 1860 roku.
+
+## 2026-12-22 — Cykl 245: A16, pełny tekst „Journal des Sçavans” 1686–1690
+
+**Kontekst:** Pozycja A16 pyta, czy obserwacje wysłane przez Kochańskiego do Paryża w grudniu 1686 roku ukazały się w „Journal des Sçavans”. Zostawał do sprawdzenia indeks zbiorczy „Table générale”, niedostępny w bibliotekach cyfrowych, do których mieliśmy dostęp.
+
+**Decyzja:** Indeksu nie ma także w zbiorach cyfrowych Bawarskiej Biblioteki Państwowej, ale są tam roczniki 1686–1690 wydania amsterdamskiego z rozpoznanym tekstem. Przeszukaliśmy je w całości. Nazwisko Kochańskiego nie występuje w żadnej pisowni. Zapisujemy to jako ustalenie A16 (PL i EN) i uzupełniamy wynik. W ustaleniu A8 z cyklu 242 odnotowujemy, że listy do Biblioteki Kórnickiej i do Muzeum Narodowego w Krakowie zostały wysłane.
+
+**Skutek:** A16 zostaje „w toku”, bo indeksu nadal nie sprawdziliśmy. Strony serwisu się nie zmieniają.
