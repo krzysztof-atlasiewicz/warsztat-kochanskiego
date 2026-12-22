@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1087,3 +1087,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** tekst „Horologium” z 1658 roku przeczytaliśmy w „Oeuvres complètes” t. XVII (DBNL). Sznur bez końca już tam jest, jako „novo artificio”, a druk ukończono we wrześniu 1658 roku. Zdanie o starszeństwie Schotta było więc błędne. Akapit na stronie Mirabilia (PL i EN) mówi teraz, że Huygens ogłosił ten układ sześć lat przed Schottem, przytacza jego list z marca 1658 roku i oświadczenie zegarmistrzów z Rotterdamu, że sposób był znany wcześniej. Nowe źródło: huygens-1658.
 
 **Skutek:** strona nie przypisuje już Schottowi pierwszeństwa w druku; kto wymyślił sznur bez końca, zostaje nierozstrzygnięte.
+
+## 2026-12-23 — Cykl 274: kule jako ciężar napędowy
+
+**Kontekst:** po cyklach 269–273 strona Mirabilia opisywała rozdział IV do propozycji XII. Zostały dwie ostatnie propozycje rozdziału, o kulach toczących się zamiast ciężaru. Po błędzie z cyklu 272 przyjęliśmy, że wcześniejsze przykłady sprawdzamy przed napisaniem tekstu.
+
+**Decyzja:** s. 646–650 „Technica curiosa” (propozycje XIII i XIV, ryciny 21–24) odczytaliśmy z obrazów stron. Na stronie Mirabilia (PL i EN) doszedł akapit o drabinie niosącej kule, koszyczku z przeciwwagą i podnoszeniu kul, z zaznaczeniem, że autor traktuje je jako lematy do zegara poruszanego siłą z natury (rozdział XI). Jako wcześniejszy przykład kuli w zegarze podajemy zegar Christopha Margrafa z 1596 roku (Kunsthistorisches Museum, opis muzeum), w którym kula nie jest ciężarem napędowym. Starszego druku z takim napędem nie znaleźliśmy i piszemy, że nie szukaliśmy wszędzie. Nowe źródło: khm-margraf-1596.
+
+**Skutek:** strona omawia cały rozdział IV; przyrząd i model bez zmian.
