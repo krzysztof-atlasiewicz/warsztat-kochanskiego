@@ -1785,3 +1785,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** Edycji nie ma w otwartych bibliotekach cyfrowych. Przeczytaliśmy artykuł Lisiaka z „Analectów” (2005), który streszcza całą wymianę z Heweliuszem według numerów edycji. O chronometrii i o rękopisach prac Kochańskiego nie ma w nim mowy. Zapisujemy to jako ustalenie A23 (PL i EN). Edycja zawiera też list Riccioliego z 27 lipca 1669 roku (nr 12), trop do pozycji A20, otwartej ponownie w cyklu 251.
 
 **Skutek:** A23 zostaje „w toku”. Strony serwisu się nie zmieniają.
+
+## 2026-12-22 — Cykl 253: model 3D zegara pierścieniowego na stronie Merkurego
+
+**Kontekst:** do odcinka filmowego o Merkurym powstał model wiszącego zegara pierścieniowego, na którym Kochański odczytał czas 10 listopada 1690 roku („Acta Eruditorum”, Supplementa t. II, 1696, s. 277: dwa złocone pierścienie, południk i równik, oś z otworkiem, robota angielska). Kierownik projektu polecił wykorzystać go w Warsztacie.
+
+**Decyzja:** w zakładce „Modele 3D” strony Merkurego (PL i EN) dochodzi drugi model, wczytywany na życzenie. Plik jest nieruchomy, ustawiony na 52°15′, deklinację Słońca −17,15° i 8:45 czasu prawdziwego; plamkę światła i promień przez otworek liczy przeglądarka z tych samych liczb, a test sprawdza, że promień biegnie od Słońca przez otworek na pierścień równika. Kochański podaje tylko budowę zegara: średnica około 15 cm, podziałki i zawieszenie są nasze, co mówi opis przy modelu.
+
+**Skutek:** strona Merkurego ma model zegara z widokiem całości i zbliżeniem plamki przy 8:45. Przyrząd i tekst strony się nie zmieniają.

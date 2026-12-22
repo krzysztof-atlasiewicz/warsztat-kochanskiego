@@ -34,6 +34,7 @@ rownowaznik: "<p>The instrument has three parts. In the first, a copy of figure 
 {% karta "modele", i18n[jezyk].zakladki.modele %}
 {% include "przyrzady/merkury3d.njk" %}
 <p class="note uwaga">The model is ours, made in 2026. The positions come from a separate calculation: the JPL DE406 ephemeris and the ERFA routines following IAU 2006/2000A, for a nominal point in Warsaw (52.25° N, 21.00° E, 100 m) {% zrodlo "jpl-de406", "JPL DE406" %}. The point and the library differ from the instrument’s, so the contact times differ from those in “How we know” by at most a minute: here Mercury leaves the disc at 9:07–9:10 apparent time. The contacts computed for the centre of the Earth agree with Espenak’s catalogue {% zrodlo "espenak-merkury", "NASA catalogue, 1690 Nov 10" %}. Distances between the centres of the bodies are to scale and the spheres are enlarged unless you switch on the common scale. The globe shows the lighting in a simplified way, without twilight, clouds or refraction; the outlines of the land follow Natural Earth {% zrodlo "natural-earth", "Natural Earth" %}. The disc has north at the top and east to the left. We read figure 1 with the zenith at the top; after that rotation the computed position falls in the upper left part of the disc, like the sign in the engraving. The texture of the Sun and the background stars are illustrative.</p>
+{% include "przyrzady/pierscien3d.njk" %}
 {% endkarta %}
 
 {% karta "pytania", i18n[jezyk].zakladki.pytania %}
