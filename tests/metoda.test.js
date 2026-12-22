@@ -9,6 +9,7 @@ import { existsSync, readFileSync } from "node:fs";
 const zbudowane = existsSync("_site/pl/metoda/index.html");
 const rejestr = readFileSync("src/pl/decyzje.md", "utf8");
 const archiwum = readFileSync("src/pl/decyzje-archiwum.md", "utf8");
+const archiwum2 = readFileSync("src/pl/decyzje-archiwum-2.md", "utf8");
 
 describe.skipIf(!zbudowane)("strona Metoda", () => {
   const html = zbudowane ? readFileSync("_site/pl/metoda/index.html", "utf8") : "";
@@ -43,6 +44,17 @@ describe("filtr rejestru decyzji", () => {
     expect(ma).not.toBeNull();
     const wArchiwum = new Set([...archiwum.matchAll(/^## .*Cykl (\d+)/gm)].map((x) => Number(x[1])));
     for (const n of ma[1].split(",").map(Number)) expect(wArchiwum.has(n), `cykl ${n}`).toBe(true);
+  });
+  it("druga część archiwum ma własną listę i wskazuje tylko swoje cykle", () => {
+    const ma = archiwum2.match(/data-merytoryczne="([^"]+)"/);
+    expect(ma).not.toBeNull();
+    const wArchiwum = new Set([...archiwum2.matchAll(/^## .*Cykl (\d+)/gm)].map((x) => Number(x[1])));
+    for (const n of ma[1].split(",").map(Number)) expect(wArchiwum.has(n), `cykl ${n}`).toBe(true);
+  });
+  it("rejestr i druga część archiwum prowadzą do siebie nawzajem", () => {
+    expect(rejestr).toContain("(/pl/decyzje/archiwum-2/)");
+    expect(archiwum2).toContain("(/pl/decyzje/)");
+    expect(archiwum2).toContain("(/pl/decyzje/archiwum/)");
   });
   it("obie części rejestru prowadzą do siebie nawzajem", () => {
     expect(rejestr).toContain("(/pl/decyzje/archiwum/)");
