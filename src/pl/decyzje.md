@@ -1063,3 +1063,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** w zakładce „Skąd to wiemy” (PL i EN) dochodzi akapit przed opisem prośby Leibniza, a w tabeli drogi listów wiersz oznaczony jako wcześniejszy ślad. Akapit podaje tylko to, co stoi w liście: oczekiwanie na przejazd przez Syberię, zamkniętą drogę przez Bucharę, powrót Grimaldiego przez Goa do Rzymu i listy cesarza chińskiego do carów w Astrachaniu. Listu Kochańskiego nie znamy. Nowe źródło „bn-rps-3280-terpilowski-1689”.
 
 **Skutek:** strona pokazuje, że Kochański śledził jezuicką drogę do Chin osiem lat przed pytaniami dla Bouveta.
+
+## 2026-12-22 — Cykl 271: tarcze zegara wilanowskiego na stronie „Kochański w dziesięć minut”
+
+**Kontekst:** kierownik projektu zauważył, że punkt 4 strony „Kochański w dziesięć minut” wciąż podawał lewą tarczę zegara wilanowskiego jako włoską, a prawą jako babilońską, choć strona Gnomon od cykli 134 i 135 ustala na podstawie przebiegu linii odwrotnie, a cyfry na zabytku są dziś zamienione.
+
+**Decyzja:** zdanie w punkcie 4 zastępujemy tekstem kierownika projektu: środkowa tarcza pokazuje godziny równe, według przebiegu linii lewa jest babilońska, a prawa włoska, a cyfry tych dwóch rachub są dziś na zabytku zamienione. Model i przyrząd bez zmian. Strona ma tylko wersję polską.
+
+**Skutek:** strona skrócona mówi o tarczach to samo co strona Gnomon.
