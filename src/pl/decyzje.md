@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,268" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1039,3 +1039,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** wpisy Hamela odczytaliśmy z pliku PDF: Christoph Treffler, „Machina coelestis…”, Augsburg 1679, i wydanie niemieckie z 1683 roku, oba w SUB Göttingen. Ustalenie w A23 (PL i EN) nazywa ten druk najpewniejszym kandydatem i zaznacza, czego nie wiemy: języka wydań bez kart tytułowych, związku Christopha z Johannem Philippem Trefflerem i tego, czy Kochański druk znał. Nowe źródło „hamel-2024-bad1700”. Strony się nie zmieniają. O skany kart tytułowych prosimy Getyngę osobno.
 
 **Skutek:** pytanie Weihela ma prawdopodobną odpowiedź; A23 zostaje w toku.
+
+## 2026-12-22 — Cykl 268: list z Wiednia z 1690 roku o miarach na stronie Miary
+
+**Kontekst:** przy czytaniu pozostałych listów rękopisu Biblioteki Narodowej Rps III 3280 okazało się, że ostatni z nich (k. 47r–47v) nie pochodzi z Krakowa, jak zapisano w spisie z cyklu 254. Jest to list z Wiednia z 14 grudnia 1690 roku, podpisany „Ernestus Vols”, z odpowiedzią na pytanie Kochańskiego o miary.
+
+**Decyzja:** list odczytaliśmy z obrazów kart. Na stronie Miary uniwersalne (PL i EN), w zakładce „Skąd to wiemy”, dochodzi akapit przed francuskim przekładem z 1761 roku. Akapit opisuje trzy stopy wiedeńskie, wzorzec z ratusza, żelazne łokcie przy katedrze św. Szczepana, tabelę stóp według Grienbergera (bez stopy krakowskiej i polskiej) i porównanie przez wahadło według Dechalesa. Liczb z tabeli nie przepisujemy. Nowe źródło „bn-rps-3280-vols-1690”.
+
+**Skutek:** strona pokazuje, że Kochański zbierał wzorce miar jeszcze trzy lata po rozprawie z 1687 roku.
