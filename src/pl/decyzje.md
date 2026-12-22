@@ -1769,3 +1769,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** kierownik projektu zamknął oba pytania 22 grudnia 2026. W obu ostatnie ustalenie mówi, czego szukaliśmy i że odpowiedzi nie znamy.
 
 **Skutek:** A19 i A20 mają status „zamknięta”. Strony „Dwie równie” i „Obrót Ziemi” już mówią, że autora uwagi i odpowiedzi listownej nie znamy, więc się nie zmieniają.
+
+## 2026-12-22 — Cykl 251: pytanie A20 otwarte ponownie
+
+**Kontekst:** po zamknięciu A20 w cyklu 250 inny wątek pracy znalazł w wydaniu korespondencji Kochańskiego (2005) list Riccioliego do Kochańskiego z 27 lipca 1669 roku, nr 12. Zamknięcie zapadło bez wiedzy o tym tropie.
+
+**Decyzja:** kierownik projektu polecił otworzyć A20 ponownie. Status wraca do „w toku”, a nowe ustalenie opisuje trop jako niesprawdzony.
+
+**Skutek:** A20 jest znowu otwarte. Strona „Obrót Ziemi” się nie zmienia.
