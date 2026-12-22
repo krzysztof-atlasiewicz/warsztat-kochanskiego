@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,268" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1047,3 +1047,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** list odczytaliśmy z obrazów kart. Na stronie Miary uniwersalne (PL i EN), w zakładce „Skąd to wiemy”, dochodzi akapit przed francuskim przekładem z 1761 roku. Akapit opisuje trzy stopy wiedeńskie, wzorzec z ratusza, żelazne łokcie przy katedrze św. Szczepana, tabelę stóp według Grienbergera (bez stopy krakowskiej i polskiej) i porównanie przez wahadło według Dechalesa. Liczb z tabeli nie przepisujemy. Nowe źródło „bn-rps-3280-vols-1690”.
 
 **Skutek:** strona pokazuje, że Kochański zbierał wzorce miar jeszcze trzy lata po rozprawie z 1687 roku.
+
+## 2026-12-22 — Cykl 269: sprężyna, krążek w kształcie serca i ślimak
+
+**Kontekst:** strona Mirabilia opisywała dotąd wstęp księgi IX, dwie poszlaki autorstwa i wskazówkę eliptyczną. Kucharzewski (1911, s. 427–428) streszcza z rozdziału IV propozycję o sprężynie i dwóch sposobach wyrównania jej siły; tych stron nie czytaliśmy.
+
+**Decyzja:** s. 639–642 „Technica curiosa” odczytaliśmy z obrazów stron egzemplarza Getty Research Institute. Na stronie Mirabilia (PL i EN) doszedł akapit: dziesięć własności sprężyn, krążek w kształcie serca w starszych zegarach, stożek ze ślimakową bruzdą, próba słuchem i dwie próby autora (statyczna i krótkim wahadłem), uwaga o van Helmoncie. Streszczenie Kucharzewskiego zgadza się z drukiem. W tabeli rozdziałów przy rozdziale IV dopisaliśmy sprężynę.
+
+**Skutek:** strona pokazuje pierwszą propozycję rozdziału IV; przyrząd i model bez zmian.
