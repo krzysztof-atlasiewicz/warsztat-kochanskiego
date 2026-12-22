@@ -1031,3 +1031,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** s. 264–265 przeczytane z obrazów stron. Na stronie Miary (PL i EN) nowy akapit: opis sprężynek słowami Kochańskiego i jego zachęta dla żeglarzy, sąd Kucharzewskiego podany jako jego wniosek, a obok dzisiejsze przypisanie zawieszenia sprężynowego Williamowi Clementowi (hasło Fondation de la Haute Horlogerie, zegar Clementa z około 1685 roku w Victoria and Albert Museum). Pierwszeństwa nie rozstrzygamy. Nowe źródła „fhs-clement” i „vam-clement-zegar”.
 
 **Skutek:** strona mówi, co Kochański opisał w 1687 roku, i nie powtarza nieuzasadnionego pierwszeństwa.
+
+## 2026-12-22 — Cykl 266: druk Trefflera z 1679 roku (A23)
+
+**Kontekst:** w cyklu 263 zapisaliśmy pytanie Weihela z 7 maja 1680 roku: „An libellus de Machina coeli Trefleriana impressus?”, ale druku nie znaleźliśmy. Kierownik projektu wskazał wpis w bibliografii Jürgena Hamela.
+
+**Decyzja:** wpisy Hamela odczytaliśmy z pliku PDF: Christoph Treffler, „Machina coelestis…”, Augsburg 1679, i wydanie niemieckie z 1683 roku, oba w SUB Göttingen. Ustalenie w A23 (PL i EN) nazywa ten druk najpewniejszym kandydatem i zaznacza, czego nie wiemy: języka wydań bez kart tytułowych, związku Christopha z Johannem Philippem Trefflerem i tego, czy Kochański druk znał. Nowe źródło „hamel-2024-bad1700”. Strony się nie zmieniają. O skany kart tytułowych prosimy Getyngę osobno.
+
+**Skutek:** pytanie Weihela ma prawdopodobną odpowiedź; A23 zostaje w toku.

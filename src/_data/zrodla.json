@@ -1626,5 +1626,18 @@
     "licencja": "karta obiektu muzeum; korzystamy tylko z podanej informacji, bez zdjęć",
     "frazy": [],
     "uwaga": "Odczytane 22 XII 2026. Zegar szafkowy Clementa datowany na około 1685 roku (w dawnym raporcie muzeum około 1689); w opisie mechanizmu wahadło przechodzi przez szczęki tylnego mostka na sprężynie zawieszenia."
+  },
+  "hamel-2024-bad1700": {
+    "autor": "Jürgen Hamel",
+    "tytul": "Bibliographie astronomischer Drucke bis 1700 (BAD1700)",
+    "w": null,
+    "rok": 2024,
+    "tom": null,
+    "strony": "hasło „Treffler, Christoph” (s. 539 pliku PDF)",
+    "instytucja": "Universitätsbibliothek Rostock, RosDok",
+    "url": "https://doi.org/10.18453/rosdok_id00004678",
+    "licencja": "publikacja otwarta w repozytorium; korzystamy tylko z danych bibliograficznych",
+    "frazy": [],
+    "uwaga": "Odczytane 22 XII 2026 z pliku PDF (wersja z grudnia 2024). Dwa wpisy: Christoph Treffler, „Machina coelestis, coeli ubique harmonica. Hoc est, automaton sphaericum, exhibens globum coelestem seipsum moventem…”, Augsburg: Jakob Koppmeyer, 1679, 8°, 1 k., 78 s., VD17 7:689637R, SUB Göttingen 8 Bibl. Uff. 181 (1); oraz „Ein neu=erfunden künstlich Uhr=Werck / Vermög dessen Die Himmels=Kugel mit allen Sternen und Planeten / ordentlich herum getrieben wird”, Augsburg: Jakob Koppmayer, 1683, 8°, 1 k., 88 s., VD17 7:689616V, SUB Göttingen 8 Bibl. Uff. 209. Trop podał kierownik projektu."
   }
 }
