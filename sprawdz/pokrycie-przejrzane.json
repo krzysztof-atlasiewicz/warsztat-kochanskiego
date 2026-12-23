@@ -948,6 +948,42 @@
       "plik": "src/_data/i18n.js (pz3.opis)",
       "opiera": "opis modelu zegara pierścieniowego; opiera się na „acta-1696-merkury” (s. 277), przypisanym na stronie Merkurego; wymiary oznaczone jako nasze",
       "przejrzal": "kierownik projektu, 22 grudnia 2026"
+    },
+    "a1aa17cf4e55": {
+      "akapit": "Klucz Kochańskiego: zakoduj i odkoduj",
+      "plik": "src/_data/i18n.js (kw.tytul)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
+    },
+    "b21aa0328c82": {
+      "akapit": "Ten sam klucz, który Kochański ogłosił w 1685 roku dla zapis",
+      "plik": "src/_data/i18n.js (kw.wstep)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
+    },
+    "f08fa2abcd8f": {
+      "akapit": "Kochański podał ten klucz dla liter i dla kroku 3. Przestawi",
+      "plik": "src/_data/i18n.js (kw.uwaga)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
+    },
+    "32a1753c0e17": {
+      "akapit": "Kochański’s key: encode and decode",
+      "plik": "src/_data/i18n.js (kw.tytul)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
+    },
+    "1035462fabaf": {
+      "akapit": "The same key Kochański published in 1685 for the record on p",
+      "plik": "src/_data/i18n.js (kw.wstep)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
+    },
+    "4028f0d3f89c": {
+      "akapit": "Kochański gave this key for letters and for step 3. Moving s",
+      "plik": "src/_data/i18n.js (kw.uwaga)",
+      "opiera": "opis kodera i dekodera klucza; opiera się na „acta-1685-perpendiculum” (s. 428–429), przypisanym na stronie szyfru przy zapisie ze s. 692; sylaby i inne kroki oznaczone jako możliwości narzędzia",
+      "przejrzal": "kierownik projektu, 23 grudnia 2026"
     }
   }
 }
