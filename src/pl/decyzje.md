@@ -1111,3 +1111,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** korpus wózka dostaje przesunięcie głębi (polygonOffset) bez zmiany wymiarów. Pręt wałka jest krótszy o 2 mm i kończy się wewnątrz tylnej płytki koła wyniku. Nie dodajemy wskazówek na tarczach: nad każdym kołem wyniku stoi już nieruchomy wskaźnik. Zachowanie modeli i opisy bez zmian.
 
 **Skutek:** obie powierzchnie rysują się czysto, środki tarcz nie migają.
+
+## 2026-12-23 — Cykl 277: A23, Weihel o tym, skąd Schott brał geometrię praktyczną
+
+**Kontekst:** w liście Michaela Weihla SJ z marca 1678 roku (rękopis Biblioteki Narodowej Rps III 3280, k. 15r–16v), odczytanym z obrazów kart, jest uwaga, że geometrię praktyczną Schott przejął prawie dosłownie z rękopisów wykładów ojca Lantza.
+
+**Decyzja:** dopisujemy ustalenie do pozycji A23 rejestru (PL i EN). Wiążemy je ze sposobem, w jaki Schott pisze księgę IX według pisma przyjaciela, i z rękopisem BN Rps 3428, oprawionym razem z drukiem Schotta, ale zaznaczamy, że tego związku nie sprawdzaliśmy. Strony przyrządów bez zmian; A23 pozostaje w toku.
+
+**Skutek:** rejestr pokazuje jeszcze jeden ślad metody Schotta, który przemawia za tym, że teksty przyjaciela w księdze IX mogą być przytoczone blisko oryginału.
