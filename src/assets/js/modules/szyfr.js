@@ -1,6 +1,7 @@
 import { ALFABET, KLUCZ, JAWNY, CZESTOSCI, przesun, uprosc, szyfruj, odszyfruj,
   ocenyPrzesuniec, najlepszePrzesuniecie,
-  ZAPIS_692, ZAPIS_827, coTrzeciWolny, wspakPrzeplot } from "./matematyka.js";
+  ZAPIS_692, ZAPIS_827, coTrzeciWolny, wspakPrzeplot,
+  odkodujWolne, zakodujWolne, jednostkiSzyfru } from "./matematyka.js";
 
 const NS = "http://www.w3.org/2000/svg";
 const SZYFROGRAM_1664 = przesun(JAWNY, KLUCZ);
@@ -269,6 +270,7 @@ export default function init(root) {
   if (zHasza) powiedz(n.zOdnosnika || "");
   odswiezWszystko();
   epoka(root);
+  kluczWolnych(root);
 }
 
 // ── dwa prawdziwe zapisy z „Technica curiosa” ───────────────────────────────
@@ -334,4 +336,31 @@ function epoka(root) {
   $("epokaWszystko").addEventListener("click", () => { krok = kroki.length; rysuj(); });
   $("epokaOdNowa").addEventListener("click", () => wybierz(klucz));
   wybierz("692");
+}
+
+// ── klucz „co k-te wolne miejsce”: koder i dekoder ─────────────────────────
+function kluczWolnych(root) {
+  const sekcja = root.querySelector(".klucz-wolne");
+  if (!sekcja) return;
+  const t = JSON.parse(sekcja.dataset.kw || "{}");
+  const $ = (id) => sekcja.querySelector(`#${id}`);
+  const podstaw = (wzor, dane) => String(wzor || "").replace(/\{(\w+)\}/g, (_, k) => dane[k] ?? "");
+  const krok = () => Math.min(9, Math.max(2, Math.round(Number($("kwKrok").value) || 3)));
+  const wykonaj = (wprzod) => {
+    const sylaby = $("kwJednostka").value === "sylaby";
+    const j = jednostkiSzyfru($("kwWejscie").value, sylaby);
+    if (!j.length) { $("kwWyjscie").value = ""; $("kwStan").textContent = t.pusto || ""; return; }
+    const k = krok();
+    $("kwKrok").value = String(k);
+    const wynik = wprzod ? zakodujWolne(j, k) : odkodujWolne(j, k);
+    $("kwWyjscie").value = sylaby ? wynik.join("-") : wynik.join("");
+    $("kwStan").textContent = podstaw(wprzod ? t.stanZakoduj : t.stanOdkoduj,
+      { n: j.length, k, j: sylaby ? t.sylaby : t.litery });
+  };
+  $("kwZakoduj").addEventListener("click", () => wykonaj(true));
+  $("kwOdkoduj").addEventListener("click", () => wykonaj(false));
+  $("kwZamien").addEventListener("click", () => {
+    if ($("kwWyjscie").value) { $("kwWejscie").value = $("kwWyjscie").value; $("kwWyjscie").value = ""; $("kwStan").textContent = ""; }
+  });
+  wykonaj(true);
 }

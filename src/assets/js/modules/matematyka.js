@@ -277,7 +277,8 @@ export function coTrzeciWolny(ciag, krok = 3) {
   const n = ciag.length;
   const wolne = [...Array(n).keys()];
   const kroki = [];
-  let poz = krok - 1;
+  // Liczenie idzie w kółko: przy mniej niż krok znakach pierwszy też się zawija.
+  let poz = n ? (krok - 1) % n : 0;
   for (let i = 0; i < n; i += 1) {
     if (i > 0) poz = (poz + krok) % wolne.length;
     kroki.push({ skad: i, dokad: wolne.splice(poz, 1)[0] });
@@ -287,6 +288,28 @@ export function coTrzeciWolny(ciag, krok = 3) {
   const wynik = Array(n);
   for (const k of kroki) wynik[k.dokad] = ciag[k.skad];
   return { kroki, tekst: wynik.join("") };
+}
+
+// Klucz „co k-te wolne miejsce” jako narzędzie w obie strony. Jednostką
+// może być litera albo sylaba (dowolny ciąg znaków). Odkodowanie to dokładnie
+// coTrzeciWolny; zakodowanie stawia na i-tym miejscu zapisu tę jednostkę
+// wiadomości, którą odkodowanie zaniosłoby z miejsca i.
+export function odkodujWolne(jednostki, krok = 3) {
+  const { kroki } = coTrzeciWolny([...jednostki], krok);
+  const wynik = Array(jednostki.length);
+  for (const k of kroki) wynik[k.dokad] = jednostki[k.skad];
+  return wynik;
+}
+export function zakodujWolne(jednostki, krok = 3) {
+  const { kroki } = coTrzeciWolny([...jednostki], krok);
+  return kroki.map((k) => jednostki[k.dokad]);
+}
+// Tekst na jednostki: litery (wszystko poza literami odpada) albo sylaby,
+// rozdzielone łącznikiem, spacją lub kropką.
+export function jednostkiSzyfru(tekst, sylaby = false) {
+  const t = String(tekst || "").toUpperCase();
+  if (sylaby) return t.split(/[\s\-–·.,;:]+/).map((x) => x.replace(/[^\p{L}]/gu, "")).filter(Boolean);
+  return [...t.replace(/[^\p{L}]/gu, "")];
 }
 
 // Księga X, s. 827. Rozwiązania druk nie podaje. Odczyt jest nasz (kwerenda

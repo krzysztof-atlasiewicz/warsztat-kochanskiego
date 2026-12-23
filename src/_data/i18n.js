@@ -836,6 +836,21 @@ export default {
         odnosnik: "Kopiuje adres tej strony z wpisanym zapisem. Odbiorca zobaczy szyfrogram, ale nie klucz — ten trzeba przekazać osobno.",
         historyczny: "Wstawia zapis odtwarzający ten, który Kochański ukrył w księdze IX z 1664 roku, i ustawia obrót na zero."
       },
+      kw: {
+        tytul: "Klucz Kochańskiego: zakoduj i odkoduj",
+        wstep: "Ten sam klucz, który Kochański ogłosił w 1685 roku dla zapisu ze s. 692, jako narzędzie w obie strony. Odkodowanie: rozmieścić tyle miejsc, ile jest znaków, i wpisywać znaki zapisu po kolei w co trzecie wolne miejsce, licząc od pierwszego. Zakodowanie robi to samo wstecz.",
+        wejscie: "Tekst",
+        wyjscie: "Wynik",
+        podpowiedz: "Przy literach liczą się same litery; spacje i znaki przestankowe odpadają. Przy sylabach rozdziel je łącznikiem albo spacją, np. MAG-NE-TIS.",
+        jednostka: "Przestawiane są",
+        litery: "litery", sylaby: "sylaby",
+        krok: "Co które wolne miejsce",
+        zakoduj: "Zakoduj", odkoduj: "Odkoduj", zamien: "Wynik do tekstu",
+        stanZakoduj: "Zakodowano. Jednostek: {n} ({j}), krok {k}.",
+        stanOdkoduj: "Odkodowano. Jednostek: {n} ({j}), krok {k}.",
+        pusto: "Wpisz tekst.",
+        uwaga: "Kochański podał ten klucz dla liter i dla kroku 3. Przestawianie sylab i inne kroki to możliwości tego narzędzia, nie reguła z epoki."
+      },
       epoka: {
         tytul: "Dwa prawdziwe zapisy z 1664 roku",
         wstep: "Tarcza wyżej pokazuje metodę z epoki na tekście odtworzonym. Tu stoją litery wydrukowane naprawdę w „Technica curiosa”. Oba zapisy są przestawieniami: litery zapisu to litery wiadomości, tylko w innej kolejności. Przestawiaj je krok po kroku.",
@@ -1777,6 +1792,21 @@ export default {
         kopiuj: "Copies the cipher text alone to the clipboard — no message, no key.",
         odnosnik: "Copies this page's address with the cipher text in it. The recipient sees the cipher but not the key; that has to travel separately.",
         historyczny: "Inserts a record reconstructing the one Kochański hid in book IX of 1664, and sets the rotation to zero."
+      },
+      kw: {
+        tytul: "Kochański’s key: encode and decode",
+        wstep: "The same key Kochański published in 1685 for the record on p. 692, as a tool that works both ways. Decoding: lay out as many places as there are signs and write the signs of the record in turn into every third free place, counting from the first. Encoding does the same backwards.",
+        wejscie: "Text",
+        wyjscie: "Result",
+        podpowiedz: "With letters only the letters count; spaces and punctuation are dropped. With syllables, separate them with a hyphen or a space, e.g. MAG-NE-TIS.",
+        jednostka: "What is moved",
+        litery: "letters", sylaby: "syllables",
+        krok: "Every which free place",
+        zakoduj: "Encode", odkoduj: "Decode", zamien: "Result to text",
+        stanZakoduj: "Encoded. Units: {n} ({j}), step {k}.",
+        stanOdkoduj: "Decoded. Units: {n} ({j}), step {k}.",
+        pusto: "Type a text.",
+        uwaga: "Kochański gave this key for letters and for step 3. Moving syllables and other steps are options of this tool, not a period rule."
       },
       epoka: {
         tytul: "Two real cryptograms of 1664",

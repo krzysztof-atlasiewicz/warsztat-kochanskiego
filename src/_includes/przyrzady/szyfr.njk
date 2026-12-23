@@ -113,3 +113,35 @@
 <p id="epokaStan" class="dim" aria-live="polite"></p>
 <p id="epokaOdczyt" class="note hide"></p>
 </section>
+
+<section class="epoka klucz-wolne" aria-labelledby="kw-tytul" data-kw='{{ s.szyfr.kw | dump }}'>
+<h3 id="kw-tytul">{{ s.szyfr.kw.tytul }}</h3>
+<p class="dim">{{ s.szyfr.kw.wstep }}</p>
+<div class="szyfr-pola">
+  <p class="pole">
+    <label for="kwWejscie">{{ s.szyfr.kw.wejscie }}</label>
+    <textarea id="kwWejscie" rows="2" spellcheck="false" aria-describedby="kwPodpowiedz">PER MAGNETIS TRACTIONEM</textarea>
+  </p>
+  <p class="pole">
+    <label for="kwWyjscie">{{ s.szyfr.kw.wyjscie }}</label>
+    <textarea id="kwWyjscie" rows="2" spellcheck="false" class="ciph" readonly></textarea>
+  </p>
+</div>
+<p id="kwPodpowiedz" class="dim małe">{{ s.szyfr.kw.podpowiedz }}</p>
+<div class="row">
+  <label class="wybor"><span>{{ s.szyfr.kw.jednostka }}</span>
+    <select id="kwJednostka">
+      <option value="litery" selected>{{ s.szyfr.kw.litery }}</option>
+      <option value="sylaby">{{ s.szyfr.kw.sylaby }}</option>
+    </select>
+  </label>
+  <label class="wybor"><span>{{ s.szyfr.kw.krok }}</span>
+    <input id="kwKrok" type="number" min="2" max="9" step="1" value="3" inputmode="numeric">
+  </label>
+  <button type="button" id="kwZakoduj">{{ s.szyfr.kw.zakoduj }}</button>
+  <button type="button" id="kwOdkoduj">{{ s.szyfr.kw.odkoduj }}</button>
+  <button type="button" id="kwZamien">{{ s.szyfr.kw.zamien }}</button>
+</div>
+<p id="kwStan" class="dim" aria-live="polite"></p>
+<p class="note">{{ s.szyfr.kw.uwaga }}</p>
+</section>
