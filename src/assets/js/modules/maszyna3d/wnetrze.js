@@ -132,7 +132,8 @@ export function createModel() {
       const z = dodaj(walek, new THREE.BoxGeometry(0.0024, 0.0034, 0.004), mosiadz, `Kolo${i + 1}Zab${t}`);
       const kat = t * KAT; z.position.set(0.0068 * Math.cos(kat), 0.0068 * Math.sin(kat), 0); z.rotation.z = kat - Math.PI / 2;
     }
-    dodaj(walek, osZ(0.0018, 0.16), mat("wynik", 0x9aa1a6), `Walek${i + 1}Pret`, [0, 0, -0.005]);
+    // Pręt kończy się wewnątrz tylnej płytki koła wyniku (z = 0,073), żeby nie przebijał tarczy z cyframi.
+    dodaj(walek, osZ(0.0018, 0.158), mat("wynik", 0x9aa1a6), `Walek${i + 1}Pret`, [0, 0, -0.006]);
     // Koło wyniku z cyframi z przodu.
     dodaj(walek, new THREE.CircleGeometry(0.017, 48), mat("wynik", 0xffffff, { map: tarczaTex, metalness: 0, roughness: 0.45 }), `Wynik${i + 1}`, [0, 0, 0.075]);
     dodaj(walek, new THREE.TorusGeometry(0.0172, 0.0012, 6, 48), mat("wynik", 0xc9a04a), `Wynik${i + 1}Obwodka`, [0, 0, 0.075]);
