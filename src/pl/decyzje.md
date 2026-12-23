@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1135,3 +1135,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** na stronie Cyrkiel (PL i EN) akapit o liście z 1670 roku dostaje zdania o twierdzeniu o spirali stożkowej, które Hancke uznaje za niewydane; zaznaczamy, że samego twierdzenia nie znamy. Na stronie Pytania o Chiny (PL i EN) akapit o wcześniejszych śladach zaczyna się od pogłoski z 1684 roku, a tabela drogi listów ma nowy pierwszy wiersz. Nowe źródło „bn-rps-3280-hancke-1684”.
 
 **Skutek:** obie strony pokazują wcześniejsze ślady tematów Kochańskiego: długość krzywych rok przed rozprawą z 1685 roku i Chiny pięć lat przed listem z Astrachania.
+
+## 2026-12-23 — Cykl 280: list Hanckego z 1671 roku o kwadraturze Gregory'ego na stronie Cyrkiel
+
+**Kontekst:** w przeglądzie pozostałych listów rękopisu Biblioteki Narodowej Rps III 3280 list Joannesa Hanckego SJ z Wrocławia z 6 lutego 1671 roku (k. 4r), odczytany z obrazu karty, ocenia kwadraturę koła „tego Szkota”: miarę koła i hiperboli zamyka między dwiema granicami, autor chlubi się dowodem niewspółmierności koła z kwadratem średnicy, a Hanckemu bardziej podobają się logarytmy z hiperboli.
+
+**Decyzja:** na stronie Cyrkiel (PL i EN) akapit o liście z 1670 roku dostaje zdania o tym liście; że chodzi o Jamesa Gregory'ego i jego Vera circuli et hyperbolae quadratura (1667), oznaczamy jako nasze wnioskowanie, bo list nie podaje nazwiska.
+
+**Skutek:** strona pokazuje, że pół roku po liście wiedeńskim Kochański znów wymieniał uwagi o kwadraturze koła, tym razem o najnowszej pracy z 1667 roku.
