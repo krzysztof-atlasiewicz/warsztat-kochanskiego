@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1233,3 +1233,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** pod częścią „Dwa prawdziwe zapisy z 1664 roku” (PL i EN) staje koder i dekoder: tekst, wybór liter albo sylab (rozdzielonych łącznikiem lub spacją), krok od 2 do 9, przyciski „Zakoduj”, „Odkoduj” i „Wynik do tekstu”. Ramka mówi, że Kochański podał klucz dla liter i kroku 3, a sylaby i inne kroki to możliwości narzędzia. Funkcja klucza dostała poprawkę: przy mniej znaków niż krok pierwsze liczenie się nie zawijało; odczyty ze s. 692 i 827 się nie zmieniają. Nowe testy: zakodowanie „Per magnetis tractionem” daje litery druku ze s. 692, a odkodowanie cofa zakodowanie dla każdej długości do 26 i kroków 2–9.
 
 **Skutek:** czytelnik może sam zaszyfrować wiadomość kluczem z epoki i sprawdzić, jak działa on na sylabach.
+
+## 2026-12-23 — Cykl 292: „Mathesis organica” i „Cinematometria”
+
+**Kontekst:** na s. 697 „Technica curiosa” autor zapowiada opisy zegarów w „Mathesis organica” albo w „Cinematometria speculativo-practica”, „si Deus vitam viresque suffecerit”. W cyklu 289 zapisaliśmy, że tych tytułów nie łączymy z Kochańskim.
+
+**Decyzja:** przeszukaliśmy warstwę tekstową całej „Technica curiosa” i „Analecta” w „Cursus mathematicus” (wydanie z 1677 roku). Oba tytuły są tylko na s. 697. Nie ma ich też wśród zamierzonych dzieł, które Dickstein (1935) wypisał z „Catalogus inventorum singularium”. Znaleźliśmy podobną formułę zapowiedzi. W „Analecta” (s. 648, sprawdzone na obrazie strony) autor pisze „ob angustias temporis” i „si Deus vitam largitus fuerit”. W „Acta Eruditorum” 1685 (s. 395, sprawdzone na obrazie strony) Kochański pisze „si DEUS vitam prorogaverit … destinavi”. Na stronie podajemy to jako podobieństwo stylu, nie jako dowód, bo takie zwroty były wtedy częste. Listów Kochańskiego w wydaniu akademickim Leibniza nie przeszukaliśmy pod tym kątem, bo tomy nie są teraz dla nas dostępne.
+
+**Skutek:** strona Mirabilia PL i EN ma po zapowiedzi z s. 697 kilka zdań o tym tropie; przyrząd i model bez zmian.
