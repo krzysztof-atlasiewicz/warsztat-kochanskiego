@@ -524,6 +524,19 @@
     "frazy": [],
     "uwaga": "Odczytane 23 XII 2026 z obrazów stron (plik PDF bez warstwy tekstowej). S. 255: „Facio in Tua ad Grimaldum epistola mentionem machinae Tuae arithmeticae, quam ut proxime in Actis Erud. Lipsiensibus conspicere mihi liceat, vehementer opto. Ego enim Grimaldo hic praesente et de simili Technasmate mentionem faciente, simile quiddam ab ejus tamen descriptione diversum animo conceperam. Id tamen ulteriorem limam desiderat: Ego enim cuperem machinam ejusmodi esse, quae multiplicationes ac divisiones (etiam complurium notarum) expedite conficeret. At hucusque non video, promtius quidquam esse posse virgulis Neperianis, in cylindro vel prismate decahedro dispositis […]. Abacus enim ita formatus operationibus praedictis maximo est adjumento, quale machina vix praestiterit, nisi eundem callem teneat”. Na tej samej stronie pytanie o nagrody Stanów Holandii za długości geograficzne i ruch wieczny oraz o „dena millia” dla Huygensa za wahadło."
   },
+  "dickstein-1902": {
+    "autor": "Samuel Dickstein (wyd.)",
+    "tytul": "Korespondencya Kochańskiego i Leibniza, według odpisów D-ra E. Bodemanna z oryginałów, znajdujących się w Bibliotece Królewskiej w Hanowerze (dokończenie)",
+    "w": "Prace Matematyczno-Fizyczne",
+    "rok": 1902,
+    "tom": "XIII",
+    "strony": "s. 237–283 (listy 16–39, 1693–1698); wątek chiński s. 244–245, 251–252, 265–266",
+    "instytucja": "Biblioteka Wirtualna Matematyki ICM (DML-PL)",
+    "url": "https://matwbn.icm.edu.pl/ksiazki/pmf/pmf13/pmf1316.pdf",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Odczytane 23 XII 2026 z obrazów stron (plik PDF bez warstwy tekstowej). S. 244: Leibniz: „A Grimaldo vestro […] literas Goà 6 Decemb. anni 1693 datas accepi”. S. 245, Kochański, Teplice 8 II 1696: „epistolam Tuam illam ad Grimaldum nostrum mihi commendatam et a me promotam in Moscoviam ac Persidem, ad illum perlatam fuisse”. S. 251, Kochański, Teplice 18 IV 1696: „accepi Varsaviá mihi transmissam epistolam nostri Patris Claudii Philippi Grimaldi, Goâ datam 5 Decemb. anno 1693”; cytat włoski o spotkaniu z Leibnizem w Rzymie. S. 265, Kochański, Teplice 19 V 1697: podziękowanie za Novissima Sinica; „ut occasionibus legationum Moscoviticarum uterentur ad aperiendam viam commercio saltem epistolari cum Tschinensibus”; „Clavis Sinensis ab Andrea Müller olim promissa”. Tom kończy się listem z 11 VI 1698; listu Bouveta z 1699 roku w nim nie ma."
+  },
   "dickstein-1935": {
     "autor": "Samuel Dickstein",
     "tytul": "Adam Adamandy Kochański, matematyk polski (1631–1700). Materjały i źródła do jego biografji",
