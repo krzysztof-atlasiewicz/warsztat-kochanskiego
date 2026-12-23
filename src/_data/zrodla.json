@@ -511,6 +511,19 @@
     "frazy": [],
     "uwaga": "Krytyczne wydanie pism i listów Leibniza. Daty, numery i strony listów wzięto ze spisów treści tomów; tekstów samych listów nie czytano. Każdy list w przyrządzie odsyła do spisu treści swojego tomu. Tom I,14 (maj–grudzień 1697) przejrzano w pełnym wydaniu w repozytorium, osobna pozycja w wykazie. Spis treści tomu I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera."
   },
+  "dickstein-1935": {
+    "autor": "Samuel Dickstein",
+    "tytul": "Adam Adamandy Kochański, matematyk polski (1631–1700). Materjały i źródła do jego biografji",
+    "w": "Comptes-rendus du deuxième Congrès des mathématiciens des pays slaves, Praha 1934, odbitka, Praga 1935",
+    "rok": 1935,
+    "tom": null,
+    "strony": "s. 245–246",
+    "instytucja": "Biblioteka Narodowa, sygn. II 227.494 (Polona)",
+    "url": "https://polona.pl/item-view/51370eea-8cf7-4f69-8f67-6d71e9433131",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 23 XII 2026 z obrazów stron. Streszczenie po francusku. Dickstein opisuje rękopisy Kochańskiego przechowywane wtedy w Bibliotece Narodowej w Warszawie, w tym niedokończony „Catalogus inventorum singularium in amoeniori mathesi et curiosis artibus”, i cytuje jego początek (s. 245): „Primum locum merito sibi vendicat theorema practicabile quod propter suam excellentiam et utilitatem in Astronomia ac etiam Theologia poterit appellari regium experimentum aut certe magna observatio polonica. Ejus enim optato successu habito demonstrative concludi poterit magna illa quaestio: an terra moveatur ab Occidente in Ortum motu diurnae vertiginis quem ad modum popularis noster ille Copernicus Thoranensis affirmabat cum Philolao et Pythagoreis. Indiget autem experimentum hoc auctoritate cujusdam Maecenatis qui pluribus imperare posset”. Rękopis zaginął; według R. Tatona większość rękopisów naukowych Kochańskiego zniszczono w czasie drugiej wojny światowej. Daty rękopisu Dickstein nie podaje."
+  },
   "dickstein-1896": {
     "autor": "Samuel Dickstein",
     "tytul": "Wiadomość o korespondencyi Kochańskiego z Leibnizem",
