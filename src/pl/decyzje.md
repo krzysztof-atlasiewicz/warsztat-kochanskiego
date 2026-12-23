@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1152,7 +1152,15 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 
 **Skutek:** strona omawia rozdział XI; przyrząd i model bez zmian.
 
-## 2026-12-23 — Cykl 282: zamknięcie A20 (odzew na list o obrocie Ziemi) A8 (Heweliusz i zegar w Wilanowie) oraz A16 (obserwacje dla „Journal des Sçavans”)
+## 2026-12-23 — Cykl 282: poszlaki autorstwa na stronie Mirabilia
+
+**Kontekst:** akapit o autorstwie księgi IX mówił, że sama księga daje dwie poszlaki (s. 624 i 625). Po cyklu 281 strona omawia też rozdział XI, w którym autor jeszcze dwa razy mówi o „Analecta” jak o swoim tekście (s. 713–714), a Schott w epilogu pisze, że pomysły przekazał mu Przyjaciel (s. 727). Akapit na górze strony i akapit niżej przestały się zgadzać.
+
+**Decyzja:** akapit o autorstwie mówi teraz o dwóch poszlakach na s. 624–625 i dalszych w rozdziale XI, z krótkim odesłaniem do akapitu o rozdziale XI. Nie dodajemy nowych twierdzeń: wszystkie miejsca są już cytowane na stronie, każde ze strony druku sprawdzonej na obrazie.
+
+**Skutek:** strona Mirabilia PL i EN mówi o poszlakach spójnie; przyrząd i model bez zmian.
+
+## 2026-12-23 — Cykl 283: zamknięcie A20 (odzew na list o obrocie Ziemi) A8 (Heweliusz i zegar w Wilanowie) oraz A16 (obserwacje dla „Journal des Sçavans”)
 
 **Kontekst:** A20 otworzyliśmy ponownie 22 grudnia dla listu Riccioliego z 27 lipca 1669 roku. Po odczytaniu okazało się, że to odpowiedź na wcześniejszy spór o spadanie ciał, a nie na list z 1685 roku. W całym rękopisie Biblioteki Narodowej Rps III 3280 (listy do Kochańskiego z lat 1669–1690) nie ma listu o eksperymencie z armatą ani o kierunkach drgań przy trzęsieniach ziemi.
 
