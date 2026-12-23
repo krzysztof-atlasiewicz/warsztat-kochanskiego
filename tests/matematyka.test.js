@@ -238,3 +238,23 @@ describe("kwadraty magiczne Kochańskiego (1686)", async () => {
     expect(m.ocenKwadrat(k.ROZWIAZANIE_6).odejmowanie).toBe(18);
   });
 });
+
+describe("przyrząd: klucz Kochańskiego w obie strony", async () => {
+  const m = await import("../src/assets/js/modules/matematyka.js");
+  it("zakodowanie wiadomości z 1685 roku daje litery z druku s. 692", () => {
+    const j = m.jednostkiSzyfru("Per magnetis tractionem");
+    expect(m.zakodujWolne(j).join("")).toBe(m.ZAPIS_692);
+    expect(m.odkodujWolne([...m.ZAPIS_692]).join("")).toBe("PERMAGNETISTRACTIONEM");
+  });
+  it("odkodowanie cofa zakodowanie dla liter, sylab i kroków 2–9", () => {
+    const tekst = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+    for (let k = 2; k <= 9; k += 1)
+      for (let n = 1; n <= tekst.length; n += 1) {
+        const j = tekst.slice(0, n);
+        expect(m.odkodujWolne(m.zakodujWolne(j, k), k)).toEqual(j);
+      }
+    const syl = m.jednostkiSzyfru("mag-ne-tis trac ti o nem", true);
+    expect(syl).toEqual(["MAG", "NE", "TIS", "TRAC", "TI", "O", "NEM"]);
+    expect(m.odkodujWolne(m.zakodujWolne(syl))).toEqual(syl);
+  });
+});
