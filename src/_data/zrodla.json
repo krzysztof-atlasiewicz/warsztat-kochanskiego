@@ -370,6 +370,19 @@
     "frazy": [],
     "uwaga": "Druk bez daty na karcie tytułowej, datowany katalogowo na 1666 (VD17 3:308608S); część tekstu pochodzi z ok. 1661, bo s. 114 nazywa 1660 „rokiem poprzednim”. Zdanie o Kochańskim przepisano z obrazu s. 112 dostarczonego przez kwerendę zewnętrzną z 4 XII 2026, która potwierdziła też adres; z naszej sieci e-rara się nie otwiera."
   },
+  "jds-1678-grillet": {
+    "autor": "Journal des Sçavans (notka redakcji)",
+    "tytul": "Nouvelle machine d’Arithmetique de l’invention du Sieur Grillet Horlogeur",
+    "w": "Journal des Sçavans, rok 1678, nr XIV; egzemplarz Bayerische Staatsbibliothek",
+    "rok": 1678,
+    "tom": null,
+    "strony": "s. 170–171; skany nr 200 i 203",
+    "instytucja": "Münchener DigitalisierungsZentrum (Bayerische Staatsbibliothek), bsb10539518",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb10539518?page=200",
+    "licencja": "No Copyright – Non-Commercial Use Only (rightsstatements.org NoC-NC 1.0); serwis tylko odsyła, obrazu nie pokazujemy",
+    "frazy": [],
+    "uwaga": "Odczytane 24 XII 2026 z obrazów stron. S. 171: „M. Petit a donné un Cylindre Arithmetique, autour duquel il fait couler des lames de Carton qui portent les Tables de Pythagore, n’estant ainsi proprement que les Bâtons de la Rhabdologie de Nepper liez tout autour d’un Cylindre”; „M. Grillet a mis chacune de ces mêmes lames de la Table Pythagorique sur des petits Cylindres”. Miejsce w czasopiśmie według indeksu C. à Beughem, La France sçavante (1683), s. 319: „vide Eph. XIV. 1678, p. 170”."
+  },
   "schott-1699-plansza-analecta": {
     "autor": "Adam Adamandy Kochański (ryciny do „Analecta”)",
     "tytul": "Plansza z figurami 1–44 do „Analecta. Theoreses mechanicae novae”",
