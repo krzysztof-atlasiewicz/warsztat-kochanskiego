@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1249,3 +1249,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** przeczytaliśmy s. 618 i 621–638 na obrazach stron egzemplarza Getty Research Institute. Na stronie są teraz cztery akapity: nazwy kół nadane według Schotta przez Przyjaciela (s. 621–622), definicje wahadła (s. 622–624), licznik wahnięć i propozycje III–VI, o których autor pisze „excogitavimus” i „inventionis nostrae” (s. 624–633), oraz wahadło przy zwykłym zegarze, propozycje VII–IX (s. 634–638). Przed napisaniem sprawdziliśmy wcześniejszy druk: Huygens w „Horologium” z 1658 roku opisuje ten sam kłopot z liczeniem wahnięć (s. 55) i przewiduje przerabianie dawnych zegarów (s. 71). Piszemy to wprost i nie przypisujemy księdze pierwszeństwa. Sławnego uczonego, który według s. 624 skarżył się na liczenie, nie identyfikujemy, bo autor go nie nazywa.
 
 **Skutek:** strona Mirabilia PL i EN ma cztery nowe akapity, a uwaga o porównaniu z obrazami stron obejmuje s. 621–650; przyrząd i model bez zmian.
+
+## 2026-12-23 — Cykl 294: Grimaldi i Müller na stronie „Pytania o Chiny”
+
+**Kontekst:** strona „Pytania o Chiny” przechodziła od listu Terpiłowskiego z 1689 roku od razu do pytań dla Bouveta z 1697 roku. Drugi tom wydania korespondencji Kochańskiego z Leibnizem przez Dicksteina (Prace Matematyczno-Fizyczne XIII, 1902) nie był czytany; szukaliśmy w nim listu Bouveta z 1699 roku do pozycji A21.
+
+**Decyzja:** przeczytaliśmy listy 16–39 (1693–1698) na obrazach stron. Tom kończy się listem z 11 czerwca 1698 roku, więc listu Bouveta w nim nie ma i A21 pozostaje bez zmian. Na stronie dopisaliśmy akapit o pośrednictwie Kochańskiego między Leibnizem a Grimaldim (s. 244–245, 251–252) i o liście z 19 maja 1697 roku: drogi listów do Chin przez Moskwę i słownik znaków chińskich wobec „klucza” Andreasa Müllera (s. 265–266), oraz dwa wiersze w tabeli listów.
+
+**Skutek:** strona „Pytania o Chiny” PL i EN ma nowy akapit i dwa wiersze tabeli ze źródłem dickstein-1902; przyrząd bez zmian.
