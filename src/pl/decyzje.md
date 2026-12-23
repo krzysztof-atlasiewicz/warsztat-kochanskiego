@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1119,3 +1119,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** dopisujemy ustalenie do pozycji A23 rejestru (PL i EN). Wiążemy je ze sposobem, w jaki Schott pisze księgę IX według pisma przyjaciela, i z rękopisem BN Rps 3428, oprawionym razem z drukiem Schotta, ale zaznaczamy, że tego związku nie sprawdzaliśmy. Strony przyrządów bez zmian; A23 pozostaje w toku.
 
 **Skutek:** rejestr pokazuje jeszcze jeden ślad metody Schotta, który przemawia za tym, że teksty przyjaciela w księdze IX mogą być przytoczone blisko oryginału.
+
+## 2026-12-23 — Cykl 278: tablica równania czasu z 1682 roku na stronie Merkury
+
+**Kontekst:** w liście Joannesa Hanckego SJ z Ołomuńca z 30 listopada 1682 roku (rękopis Biblioteki Narodowej Rps III 3280, k. 35r), odczytanym z obrazów kart, Hancke dziękuje Kochańskiemu za tablicę równania czasu do nastawiania zegara wahadłowego.
+
+**Decyzja:** w zakładce „Skąd to wiemy” strony Merkury (PL i EN), w akapicie o listach z 1682 roku, dochodzą zdania o tej tablicy, z cytatem i porównaniem z tablicami Heckera, Argolego i Ricciolego, które podaje Hancke. Zaznaczamy, że samej tablicy Kochańskiego nie znamy. Kometę z 1682 roku z tego listu pomijamy. Nowe źródło „bn-rps-3280-hancke-1682-xi”.
+
+**Skutek:** strona pokazuje, że Kochański już w 1682 roku przesyłał korespondentom pomoce do zegarów wahadłowych; czy tablicę sam ułożył, list nie mówi.
