@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1169,3 +1169,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** kierownik projektu zamknął 23 grudnia 2026 roku A20 (odzewu na list z 1685 roku nie znaleźliśmy) A8 (najstarszy ślad przypisania zegara Heweliuszowi to almanach z jesieni 1859 roku) i A16 (druku obserwacji z 1686 roku nie znaleźliśmy).
 
 **Skutek:** strony Obrót Ziemi, Gnomon i Miary się nie zmieniają, bo już mówią to samo; trzy pozycje w agendzie mają status „zamknięta” z ustaleniem zaczynającym się od „Rozstrzygnięta”.
+
+## 2026-12-23 — Cykl 284: nowe próby odczytu zapisu ze s. 625 (A24)
+
+**Kontekst:** zapis „Viode, Viole Neminne Tibraa Tirisalpon” ze s. 625 „Technica curiosa” jest jedynym nieodczytanym zapisem szyfrowym tej księgi. Kierownik projektu poprosił o ponowną próbę odczytu.
+
+**Decyzja:** w A24 dopisujemy ustalenie z 23 grudnia 2026 roku (PL i EN). Szersze przestawienia, około 1,6 mln wariantów, i szyfry podstawieniowe znane w epoce nie dają łaciny. Rozkład liter wskazuje na przestawienie liter. Słowo „vibrationes” podajemy tylko jako nasz domysł. W późniejszych drukach Kochańskiego, które przeszukaliśmy, nie ma dokładnego anagramu zapisu.
+
+**Skutek:** A24 zostaje nierozstrzygalna, ostatnie ustalenie bez zmian; strona Mirabilia się nie zmienia.
