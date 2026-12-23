@@ -211,7 +211,10 @@ export function createModel() {
   // Wózek E–F–G.
   const wozek = new THREE.Group(); wozek.name = "Wozek";
   g.add(wozek);
-  dodaj(wozek, new THREE.BoxGeometry(0.44, 0.098, 0.07), dab("wozek"), "WozekKorpus", [0.11, 0.063, 0.005]);
+  // Przód i boki korpusu leżą w tych samych płaszczyznach co tarcza z prawej (TarczaPlyta, TarczaBok);
+  // przesunięcie głębi korpusu do tyłu usuwa migotanie bez zmiany wymiarów.
+  const korpusMat = dab("wozek"); korpusMat.polygonOffset = true; korpusMat.polygonOffsetFactor = 1; korpusMat.polygonOffsetUnits = 4;
+  dodaj(wozek, new THREE.BoxGeometry(0.44, 0.098, 0.07), korpusMat, "WozekKorpus", [0.11, 0.063, 0.005]);
   dodaj(wozek, new THREE.BoxGeometry(0.444, 0.005, 0.074), mat("wozek", 0x3e2412, { roughness: 0.5 }), "WozekListwa", [0.11, 0.1145, 0.005]);
   // Prowadnica w podstawie (nieruchoma).
   dodaj(g, new THREE.BoxGeometry(0.66, 0.004, 0.01), stal("nieruchoma"), "Prowadnica", [0, 0.016, 0.03]);

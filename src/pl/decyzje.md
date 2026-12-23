@@ -1103,3 +1103,11 @@ Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuj
 **Decyzja:** w zakładce „Skąd to wiemy” strony Cyrkiel (PL i EN) dochodzi akapit przed uwagą o tym, czego w rozprawie nie ma. Akapit cytuje tylko to, co stoi w liście, a wniosek, że chodzi o spór o kwadraturę koła Grzegorza od św. Wincentego, oznacza jako nasz, bo list nie podaje tytułu. Podpis odczytujemy jako „Marcellinus Bautschner” z zastrzeżeniem. Nowe źródło „bn-rps-3280-wieden-1670”.
 
 **Skutek:** strona pokazuje, że Kochański szukał literatury o kwadraturze koła już w 1670 roku, piętnaście lat przed rozprawą w „Acta Eruditorum”.
+
+## 2026-12-23 — Cykl 276: migotanie w modelach maszyny liczącej
+
+**Kontekst:** przy nagrywaniu filmu o maszynie liczącej wyszły dwie usterki obrazu w modelach na stronie Maszyna rachunkowa. W modelu maszyny Leibniza przód korpusu wózka leżał w tej samej płaszczyźnie co tarcza z prawej, więc obie powierzchnie migotały. We wnętrzu pręt wałka kończył się dokładnie w płaszczyźnie koła wyniku i przebijał środek tarczy z cyframi.
+
+**Decyzja:** korpus wózka dostaje przesunięcie głębi (polygonOffset) bez zmiany wymiarów. Pręt wałka jest krótszy o 2 mm i kończy się wewnątrz tylnej płytki koła wyniku. Nie dodajemy wskazówek na tarczach: nad każdym kołem wyniku stoi już nieruchomy wskaźnik. Zachowanie modeli i opisy bez zmian.
+
+**Skutek:** obie powierzchnie rysują się czysto, środki tarcz nie migają.
