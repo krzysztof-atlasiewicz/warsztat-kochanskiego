@@ -1575,6 +1575,19 @@
     "frazy": [],
     "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Nagłówek „Herbipoli ad …” z datą urwany; list stoi w rękopisie między listami z 10 i 18 III 1682, rok 1682 przyjmujemy według tej kolejności. Podpis „MW. SJ”, jak w innym liście tego rękopisu podpisanym „MWeihel SJ”. Adres na k. 31v: Kochański we Wrocławiu. Treść: zjawisko na Słońcu w Mundelheim, „Cometographia” Heweliusza, zwierciadło wklęsłe w Norymberdze, książki; na k. 31r: „Colligo ex descriptione illius Machinamenti Athanasiani, illud à R.V. non reputari inter machinas perpetuo motu animatas, nisi ex vulgi sensu”, pytanie, czego trzeba, by maszynę uczcić mianem takiego ruchu, „si istiusmodi helices non assequantur tot tentamentis quaesitum Motum”, i prośba o dokładniejszy opis automatu z proporcjami części; na k. 31v: magnesy, burza w Würzburgu."
   },
+  "bn-rps-3280-hancke-1682-xi": {
+    "autor": "Joannes Hancke SJ",
+    "tytul": "List do Adama Adamandego Kochańskiego, Ołomuniec, 30 listopada 1682",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "rok": 1682,
+    "tom": null,
+    "strony": "k. 35r–35v (skany 0119–0120); w rękopisie nr 21",
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 23 XII 2026 z obrazów kart. „Gratias habeo pro tabella aequationum horologii penduli instruendi”: podziękowanie za tablicę równania czasu do nastawiania zegara wahadłowego; Hancke sądzi, że to ta sama tablica, którą astronomowie dają w efemerydach, by czas pozorny Słońca sprowadzić do średniego, i że jego własna, w „Tractatus astronomicus”, wzięta od Heckera, bardzo się różni od tablic Argolego, a jeszcze bardziej od Ricciolego, bo równania zmieniają się w ciągu stulecia. Dalej obserwacja komety 1682 (od 29 sierpnia), koniunkcja planet pod koniec października (tablice Rudolfińskie, Lansberg, F. Walthauser) i „Cursus mathematicus” Dechalesa. Samej tablicy Kochańskiego przy liście nie ma."
+  },
   "bn-rps-3280-hancke-1682": {
     "autor": "Joannes Hancke SJ",
     "tytul": "List do Adama Adamandego Kochańskiego, Ołomuniec, 9 marca 1682",
