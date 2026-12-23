@@ -1575,6 +1575,19 @@
     "frazy": [],
     "uwaga": "Odczytane 22 XII 2026 z obrazów kart. Nagłówek „Herbipoli ad …” z datą urwany; list stoi w rękopisie między listami z 10 i 18 III 1682, rok 1682 przyjmujemy według tej kolejności. Podpis „MW. SJ”, jak w innym liście tego rękopisu podpisanym „MWeihel SJ”. Adres na k. 31v: Kochański we Wrocławiu. Treść: zjawisko na Słońcu w Mundelheim, „Cometographia” Heweliusza, zwierciadło wklęsłe w Norymberdze, książki; na k. 31r: „Colligo ex descriptione illius Machinamenti Athanasiani, illud à R.V. non reputari inter machinas perpetuo motu animatas, nisi ex vulgi sensu”, pytanie, czego trzeba, by maszynę uczcić mianem takiego ruchu, „si istiusmodi helices non assequantur tot tentamentis quaesitum Motum”, i prośba o dokładniejszy opis automatu z proporcjami części; na k. 31v: magnesy, burza w Würzburgu."
   },
+  "bn-rps-3280-hancke-1684": {
+    "autor": "Joannes Hancke SJ",
+    "tytul": "List do Adama Adamandego Kochańskiego, Wrocław, 29 marca 1684",
+    "w": "[Korespondencja Adama Kochańskiego], rękopis",
+    "rok": 1684,
+    "tom": null,
+    "strony": "k. 41r–42v (skany 0139–0142); w rękopisie nr 25",
+    "instytucja": "Biblioteka Narodowa, Rps III 3280 (Polona)",
+    "url": "https://polona.pl/item-view/c6fbeff1-9d56-47e7-b55b-2750c2ddd0f8",
+    "licencja": "domena publiczna (Polona)",
+    "frazy": [],
+    "uwaga": "Odczytane 23 XII 2026 z obrazów kart; data i podpis „Joan. Hancke SJ” na k. 41v. K. 41r–41v: o spirali stożkowej Hancke zajrzał do Guidobalda i znalazł tylko, że spirala na stożku prostym zawiera trzecią część jego powierzchni; o tym, jak sama linia spiralna ma się do prostej albo okręgu, geometrzy wszędzie milczą, „ut proinde tuto illud Theorema ad me perscriptum inter anecphoneta [gr.] recensere possit”; w papierach Theodora Moretusa zapisano, że długo szukał tej proporcji i u autorów jej nie znalazł. Dodaje, że spirala walcowa z jednego obrotu równa się przekątnej prostokąta o bokach równych obwodowi podstawy i bokowi walca. K. 41v: „De conversione ad fidem Imperatoris Chinensis male informata est Reverentia Vestra”; listy z Filipin z początku roku dawały nadzieję z powodu życzliwości cesarza dla jezuitów, odesłano je do Wiednia. Poza tym logistyka Gottigniesa, Fardella, wieści wojenne."
+  },
   "bn-rps-3280-hancke-1682-xi": {
     "autor": "Joannes Hancke SJ",
     "tytul": "List do Adama Adamandego Kochańskiego, Ołomuniec, 30 listopada 1682",
