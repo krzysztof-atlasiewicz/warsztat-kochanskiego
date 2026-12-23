@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1193,3 +1193,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** w A24 dopisujemy ustalenie (PL i EN): wymyślone wyrazy zapisu ze s. 625 przypominają słowa zastępcze z 1696 roku, więc zapis mógłby być kodem słownym, a nie anagramem. Podajemy to jako naszą hipotezę, z dwoma zastrzeżeniami: słownik z 1696 roku nie zawiera żadnego wyrazu zapisu, a kod słowny wymaga klucza, którego druk z 1664 roku nie miał komu przekazać.
 
 **Skutek:** A24 zostaje nierozstrzygalna, ostatnie ustalenie bez zmian; strony Mirabilia i maszyny się nie zmieniają.
+
+## 2026-12-23 — Cykl 287: rozdział X, nowe zegary
+
+**Kontekst:** strona Mirabilia omawiała rozdziały IV, V, VIII i XI księgi IX. Rozdział X zawiera zegar z kołem piaskowym, koło z kulką, zegar walcowy na pochylni, stożek na spirali i zegar z bloczków.
+
+**Decyzja:** rozdział X odczytaliśmy z obrazów stron 705–712. Tabela podawała jego początek na s. 703, a nagłówek „Caput X” stoi na s. 705, więc poprawiliśmy tabelę. Przed napisaniem akapitu sprawdziliśmy wcześniejsze przykłady. Przy zegarze walcowym autor sam pisze, że to wynalazek niedawny i nieznanego autora, i że taki zegar widział. Historisches Museum Basel ma zegar walcowy z południowych Niemiec z ciężarem z datą 1660, według muzeum może późniejszy, i samo powołuje się na Schotta. Nie piszemy, kto był pierwszy.
+
+**Skutek:** strona Mirabilia PL i EN omawia rozdział X; nowe źródło hmb-zegar-walcowy; przyrząd i model bez zmian.
