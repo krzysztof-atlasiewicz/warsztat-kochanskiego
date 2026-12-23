@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1185,3 +1185,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** rozdział VIII odczytaliśmy z obrazów stron 690–695. Na stronie są propozycje XXX (dokładność, liczba wahnięć, rady warsztatowe) i XXXI (zegar przenośny: pierścienie jak w lampie i w puszce kompasu, drugi sposób tylko w anagramie), a reszta rozdziału jednym zdaniem. Autor odsyła na s. 693 do „Analecta”, rycina 39. Sprawdziliśmy to w wydaniu „Cursus mathematicus” z 1677 roku: na s. 654 są tam te same pierścienie, ale przy maszynie ruchu wiecznego (Pragmatia II), nie przy zegarze. Przed napisaniem akapitu sprawdziliśmy wcześniejsze przykłady. Huygens w „Horologium oscillatorium” (1673, s. 16–17) pisze, że dwa pierwsze zegary wahadłowe według jego wzoru popłynęły na okręcie w 1664 roku, w tym samym roku co druk Schotta, zawieszone na kuli, nie na pierścieniach. Nie piszemy, kto był pierwszy. Samo zawieszenie w pierścieniach autor przedstawia jako znane, przy lampach i kompasach. Poprawiliśmy też dwa zdania o odesłaniach do „Analecta” (akapit o autorstwie i akapit o rozdziale XI), bo s. 693 wypada przed s. 713.
 
 **Skutek:** strona Mirabilia PL i EN omawia rozdział VIII z odsyłaczami do stron Szyfr i Wahadło; przyrząd i model bez zmian.
+
+## 2026-12-23 — Cykl 286: słownik zasłon z 1696 roku jako trop do zapisu ze s. 625 (A24)
+
+**Kontekst:** kierownik projektu wskazał słownik słów zastępczych z listu Kochańskiego do Leibniza z 18 kwietnia 1696 roku (I,12 nr 352, s. 553–554), opisany na stronie maszyny rachunkowej.
+
+**Decyzja:** w A24 dopisujemy ustalenie (PL i EN): wymyślone wyrazy zapisu ze s. 625 przypominają słowa zastępcze z 1696 roku, więc zapis mógłby być kodem słownym, a nie anagramem. Podajemy to jako naszą hipotezę, z dwoma zastrzeżeniami: słownik z 1696 roku nie zawiera żadnego wyrazu zapisu, a kod słowny wymaga klucza, którego druk z 1664 roku nie miał komu przekazać.
+
+**Skutek:** A24 zostaje nierozstrzygalna, ostatnie ustalenie bez zmian; strony Mirabilia i maszyny się nie zmieniają.
