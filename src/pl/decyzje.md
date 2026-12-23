@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1265,3 +1265,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** przeczytaliśmy s. 651–667 na obrazach stron egzemplarza Getty Research Institute (s. 659 ma w druku błędny numer 645). Na stronie są trzy nowe akapity: wstęp i wskazówki kreślące dowolne figury (propozycje XV–XVI, s. 651–655), wskazówka prosta z trzema sposobami, w tym własnym autora („excogitavi”, s. 657–662), oraz wskazówka do zegara obustronnego, przegub krzyżakowy i wskazówki nocne (s. 662–667). Przy przegubie nie piszemy nic o pierwszeństwie: autor sam wychodzi od znanych pierścieni lampy. Dopisaliśmy, że jeden taki przegub pod kątem nie daje równomiernego obrotu, wbrew zdaniu autora. Zakończenie rozdziału używa zwrotu o braku czasu („temporis angustiae”), takiego jak na s. 697; zaznaczamy to bez wniosku o autorstwie.
 
 **Skutek:** strona Mirabilia PL i EN ma trzy nowe akapity, a uwaga o porównaniu z obrazami stron obejmuje s. 621–667; przyrząd i model bez zmian.
+
+## 2026-12-23 — Cykl 296: tematy dwóch listów i data listu z pytaniami o Chiny
+
+**Kontekst:** na osi strony Listy dwa listy Kochańskiego, z 1 sierpnia 1696 i 6 marca 1697 roku, nie miały tematów, bo przegląd opierał się na spisach treści wydania akademickiego. Pierwszy druk korespondencji (Dickstein, Prace Matematyczno-Fizyczne XII–XIII, 1901–1902) nie był wcześniej zestawiony z osią.
+
+**Decyzja:** przeczytaliśmy oba tomy na obrazach stron. Druk Dicksteina liczy 36 numerów i każdy z nich jest już na osi, która ma 38 listów według wydania akademickiego, więc nowych listów nie dodajemy. Tematy dwóch listów wzięliśmy z ich tekstu (s. 262–264). Dickstein datuje list z pytaniami o Chiny na 11 grudnia 1697 roku (s. 276), wydanie akademickie na 4 grudnia; zostawiamy datę wydania akademickiego i podajemy rozbieżność na stronach Listy i „Pytania o Chiny”.
+
+**Skutek:** strona Listy PL i EN ma tematy dwóch listów i akapit o pierwszym druku; strona „Pytania o Chiny” ma zdanie o dacie 11 grudnia. Przyrządy bez zmian.
