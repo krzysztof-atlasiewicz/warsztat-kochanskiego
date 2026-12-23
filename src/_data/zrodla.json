@@ -511,6 +511,19 @@
     "frazy": [],
     "uwaga": "Krytyczne wydanie pism i listów Leibniza. Daty, numery i strony listów wzięto ze spisów treści tomów; tekstów samych listów nie czytano. Każdy list w przyrządzie odsyła do spisu treści swojego tomu. Tom I,14 (maj–grudzień 1697) przejrzano w pełnym wydaniu w repozytorium, osobna pozycja w wykazie. Spis treści tomu I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera."
   },
+  "dickstein-1901": {
+    "autor": "Samuel Dickstein (wyd.)",
+    "tytul": "Korespondencya Kochańskiego i Leibniza, według odpisów D-ra E. Bodemanna z oryginałów, znajdujących się w Bibliotece Królewskiej w Hanowerze",
+    "w": "Prace Matematyczno-Fizyczne",
+    "rok": 1901,
+    "tom": "XII",
+    "strony": "s. 225–278; list nr 10, Kochański do Leibniza, Warszawa 30 V 1692, s. 253–256",
+    "instytucja": "Biblioteka Wirtualna Matematyki ICM (DML-PL)",
+    "url": "https://pldml.icm.edu.pl/pldml/element/bwmeta1.element.bwnjournal-article-pmfv12i1p8bwm",
+    "licencja": "domena publiczna",
+    "frazy": [],
+    "uwaga": "Odczytane 23 XII 2026 z obrazów stron (plik PDF bez warstwy tekstowej). S. 255: „Facio in Tua ad Grimaldum epistola mentionem machinae Tuae arithmeticae, quam ut proxime in Actis Erud. Lipsiensibus conspicere mihi liceat, vehementer opto. Ego enim Grimaldo hic praesente et de simili Technasmate mentionem faciente, simile quiddam ab ejus tamen descriptione diversum animo conceperam. Id tamen ulteriorem limam desiderat: Ego enim cuperem machinam ejusmodi esse, quae multiplicationes ac divisiones (etiam complurium notarum) expedite conficeret. At hucusque non video, promtius quidquam esse posse virgulis Neperianis, in cylindro vel prismate decahedro dispositis […]. Abacus enim ita formatus operationibus praedictis maximo est adjumento, quale machina vix praestiterit, nisi eundem callem teneat”. Na tej samej stronie pytanie o nagrody Stanów Holandii za długości geograficzne i ruch wieczny oraz o „dena millia” dla Huygensa za wahadło."
+  },
   "dickstein-1935": {
     "autor": "Samuel Dickstein",
     "tytul": "Adam Adamandy Kochański, matematyk polski (1631–1700). Materjały i źródła do jego biografji",
