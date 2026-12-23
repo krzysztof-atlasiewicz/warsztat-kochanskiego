@@ -1792,5 +1792,18 @@
     "licencja": "opis muzeum, bez zdjęć",
     "frazy": [],
     "uwaga": "Sprawdzone 23 XII 2026. Południowe Niemcy, datowany 1660 (ołowiany ciężar z datą), według muzeum styl wskazuje na późniejsze wykonanie; inw. 1982.1149, zapis Carla i Lini Nathan-Rupp. Muzeum łączy pomysł z drugą połową XVII wieku i z opisem Schotta w „Technica curiosa” (1664)."
+  },
+  "berkowitz-cook-leibniz-bouvet": {
+    "autor": "Alan Berkowitz, Daniel J. Cook (przekład i przypisy)",
+    "tytul": "Leibniz-Bouvet Correspondence. Translation and Annotations",
+    "w": "Swarthmore College Web Archive",
+    "rok": "2016–2018",
+    "tom": null,
+    "strony": "List H: Leibniz do Bouveta, Brunszwik, 15 lutego 1701 (Akademie-Ausgabe I,19, N. 202), s. 1–2 i 44–45 pliku PDF; list I: Bouvet do Leibniza, Pekin, 4 listopada 1701 (Akademie-Ausgabe I,20, N. 318), s. 1 i ok. 41 pliku PDF; list F, przypis 21: list Bouveta do Kochańskiego w wydaniu Widmaier 2006, s. 240–243",
+    "instytucja": "Swarthmore College",
+    "url": "https://archive.swarthmore.edu/leibniz-bouvet/index.html",
+    "licencja": "prawa zastrzeżone (Swarthmore College); cytujemy krótko i streszczamy",
+    "frazy": [],
+    "uwaga": "Przekład angielski z francuskich oryginałów w Hanowerze, sprawdzony z rękopisami. Oryginałów francuskich (Akademie-Ausgabe I,19 i I,20) nie czytaliśmy, bo repozytorium Leibniz-Archiv nie otwierało się z naszego środowiska; streszczamy według przekładu."
   }
 }
