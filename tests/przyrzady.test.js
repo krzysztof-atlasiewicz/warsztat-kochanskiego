@@ -618,6 +618,9 @@ describe.skipIf(!zbudowane)("poprawki zgłoszone 10 października", () => {
       root.querySelector("#rejsStart").dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
       expect(root.querySelector("#rejsStart").getAttribute("aria-pressed"), "kliknięcie nie przestawiło stanu").toBe("true");
       expect(root.querySelector(".ikona-kolo"), "koło zniknęło z dokumentu").toBeTruthy();
+      // Zatrzymujemy rejs, żeby zegar modułu nie tykał po zamknięciu dokumentu testu.
+      root.querySelector("#rejsStart").dispatchEvent(new window.MouseEvent("click", { bubbles: true }));
+      expect(root.querySelector("#rejsStart").getAttribute("aria-pressed"), "drugie kliknięcie nie zatrzymało rejsu").toBe("false");
     });
 
     it(`${plik} — odczyty błędu w kolorach swoich śladów, bez legendy pod mapą`, () => {
