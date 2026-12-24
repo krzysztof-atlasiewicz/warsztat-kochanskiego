@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1313,3 +1313,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** przeczytaliśmy na obrazach stron „Inwentarz rękopisów Biblioteki Załuskich w Cesarskiej Bibliotece Publicznej” (2013), udostępniony w Polonie. Wymienia pięć tomów prac Kochańskiego, które wróciły z Petersburga w 1922 i 1923 roku i nie mają dziś miejsca przechowywania, oraz tom listów do niego, który przetrwał jako BN Rps III 3280. Na stronie „Obrót Ziemi” dopisaliśmy zdanie o losie tomu z „Catalogus inventorum singularium”. A23 dostaje nowe ustalenie i pozostaje w toku, bo tytułu o chronometrii w spisie nie ma.
 
 **Skutek:** strona „Obrót Ziemi” PL i EN ma jedno nowe zdanie; nowe źródło inwentarz-zaluskich-2013; A23 ma nowe ustalenie PL i EN. Przyrządy bez zmian.
+
+## 2026-12-24 — Cykl 302: opis i rycina walca Petita na stronie Maszyna
+
+**Kontekst:** w cyklu 299 strona Maszyna wskazała, jako nasz wniosek, walec arytmetyczny Pierre’a Petita jako przyrząd, o którym Kochański pisał w 1697 roku, ale znała go tylko z notki w „Journal des Sçavans” z 1678 roku.
+
+**Decyzja:** znaleźliśmy własny druk Petita: „Dissertations académiques” (Paryż 1671) z częścią o budowie i użyciu walca, w egzemplarzu Bibliothèque interuniversitaire de santé udostępnionym na licencji Licence Ouverte. Na obrazach stron przeczytaliśmy opis budowy (s. 6–9) i obejrzeliśmy rycinę. Za zgodą kierownika projektu (karta z 24 grudnia 2026 roku) strona podaje opis budowy i pokazuje rycinę, wczytywaną dopiero po rozwinięciu.
+
+**Skutek:** strona Maszyna PL i EN ma zdanie o budowie walca według Petita, rycinę z podpisem i źródło petit-1671-cylindre; moduł strony wczytuje rycinę po rozwinięciu. Przyrządy i modele bez zmian.

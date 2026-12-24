@@ -127,6 +127,14 @@ export const ZASLONY = [
 const MAKS_A = 99999999, MAKS_B = 9999;
 
 export default function init(korzen) {
+  // Rycina Petita w zakładce „Skąd to wiemy” wczytuje się dopiero po
+  // rozwinięciu, żeby nie obciążać strony (budżet kontroli).
+  for (const d of document.querySelectorAll("details[data-brulion]")) {
+    d.addEventListener("toggle", () => {
+      const img = d.querySelector("img[data-obraz]");
+      if (d.open && img && !img.getAttribute("src")) img.src = img.dataset.obraz;
+    });
+  }
   const el = korzen.querySelector("[data-ms]") || korzen;
   const t = JSON.parse(el.dataset.ms || "{}");
   const $ = (id) => el.querySelector(`#${id}`);
