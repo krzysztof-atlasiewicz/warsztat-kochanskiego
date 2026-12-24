@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1305,3 +1305,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** przeczytaliśmy przekład angielski korespondencji Leibniza z Bouvetem, który przygotowali Alan Berkowitz i Daniel J. Cook (Swarthmore College): listy F, H i I. Leibniz pisze 15 lutego 1701 roku, że latem 1700 roku nie zastał Kochańskiego w Teplicach, list przekazał jezuitom z jego prowincji i prosi o odpowiedzi jako spadkobierca zmarłego; Bouvet odpowiada 4 listopada 1701 roku, że zachowuje pytania. Na stronie dodaliśmy akapit z zastrzeżeniem, że znamy te listy z przekładu. Druk samego listu do Kochańskiego (Widmaier 2006, s. 240–243) nie jest dostępny w otwartych bibliotekach cyfrowych, więc A21 pozostaje w toku.
 
 **Skutek:** strona „Pytania o Chiny” PL i EN ma nowy akapit i miejsce druku listu do Kochańskiego; nowe źródło berkowitz-cook-leibniz-bouvet; A21 ma nowe ustalenie. Przyrząd bez zmian.
+
+## 2026-12-24 — Cykl 301: rękopisy Kochańskiego w inwentarzu Biblioteki Załuskich (A23)
+
+**Kontekst:** Dickstein w 1934 roku opisał rękopisy Kochańskiego w Bibliotece Narodowej, w tym „Catalogus inventorum singularium”, a Taton pisał, że większość z nich zniszczono w czasie wojny. Nie mieliśmy źródła, które wymienia te tomy i ich losy po kolei (pozycja A23 agendy).
+
+**Decyzja:** przeczytaliśmy na obrazach stron „Inwentarz rękopisów Biblioteki Załuskich w Cesarskiej Bibliotece Publicznej” (2013), udostępniony w Polonie. Wymienia pięć tomów prac Kochańskiego, które wróciły z Petersburga w 1922 i 1923 roku i nie mają dziś miejsca przechowywania, oraz tom listów do niego, który przetrwał jako BN Rps III 3280. Na stronie „Obrót Ziemi” dopisaliśmy zdanie o losie tomu z „Catalogus inventorum singularium”. A23 dostaje nowe ustalenie i pozostaje w toku, bo tytułu o chronometrii w spisie nie ma.
+
+**Skutek:** strona „Obrót Ziemi” PL i EN ma jedno nowe zdanie; nowe źródło inwentarz-zaluskich-2013; A23 ma nowe ustalenie PL i EN. Przyrządy bez zmian.
