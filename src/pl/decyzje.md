@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1329,3 +1329,11 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** przejrzeliśmy Dicksteina (1935), artykuły z „Organonu” 14 (1978) i artykuł o rękopisach Załuskich w Petersburgu w „Roczniku Biblioteki Narodowej” 44. Innego opisu tych tomów nie ma. Zapisaliśmy w A23 dwie rzeczy: według Pawlikowskiej-Brożek rękopisy spłonęły razem z materiałami Dicksteina, a według Grzebienia listy do Kochańskiego są też w Bibliotece PAN w Krakowie (rkps 3576), czego nie czytaliśmy. Strony serwisu bez zmian.
 
 **Skutek:** A23 ma nowe ustalenie PL i EN i pozostaje w toku; nowe źródło pawlikowska-brozek-1978.
+
+## 2026-12-24 — Cykl 304: walce Napiera u Schotta na stronie Maszyna
+
+**Kontekst:** strona Maszyna opisywała paryskie walce z pałeczkami Napiera, Petita (1671) i Grilleta (1678), w związku z listem Kochańskiego z 6 marca 1697 roku. Nie sprawdzaliśmy, czy ten pomysł był znany wcześniej w kręgu Kochańskiego.
+
+**Decyzja:** przeczytaliśmy na obrazach stron „Organum mathematicum” Caspara Schotta (Würzburg 1668, egzemplarz Bayerische Staatsbibliothek). Na s. 134–136 Schott opisuje skrzynkę z walczykami, z których każdy niesie kolumnę Napiera, i wspomina pierścienie na jednym walcu. Za zgodą kierownika projektu (karta z 24 grudnia 2026 roku) strona podaje to jednym zdaniem. Przy okazji potwierdziliśmy zarzut Weihela z listu w rękopisie BN Rps III 3280 (k. 24r): Schott utożsamia rok narodzenia Chrystusa z 1 rokiem ery (s. 361); żadna strona nie dotyczy rachunku kalendarza, więc zostaje to w opisie źródła.
+
+**Skutek:** strona Maszyna PL i EN ma nowe zdanie i źródło schott-1668-organum; wniosek o walcu Petita bez zmian.

@@ -396,6 +396,19 @@
     "frazy": [],
     "uwaga": "Odczytane 24 XII 2026 z obrazów stron. S. 8: „je m’avisay encores pour un plus grand abregé de plier ces bandes en cercles bien égaux & de coler sur chacun d’iceux trois ou quatre petits boutons de bois de la grosseur d’une teste d’épingle, puis de les mettre sur un rouleau ou Cylindre de bois ou carton, sur lequel on les pût tourner par le moyen desdits boutons: & c’est pour cela que j’appelle cette petite machine Cylindre Arithmetique, qui est environ de la grosseur ou diametre d’un tambour d’enfant”. Wydawca: Paryż, Olivier de Varennes; rycina sygnowana „A Paris chez A. de Fer dans l’Isle du Palais a la Sphere Roy[ale]”."
   },
+  "schott-1668-organum": {
+    "autor": "Caspar Schott",
+    "tytul": "Organum mathematicum libris IX explicatum",
+    "w": null,
+    "rok": 1668,
+    "tom": null,
+    "strony": "księga I, rozdz. XII, s. 134–136 (skany 188–194); „Chronologicus”, s. 361 i 373 (skany 503 i 517)",
+    "instytucja": "Münchener DigitalisierungsZentrum (Bayerische Staatsbibliothek), bsb10525760",
+    "url": "https://www.digitale-sammlungen.de/en/view/bsb10525760?page=188",
+    "licencja": "No Copyright – Non-Commercial Use Only (rightsstatements.org NoC-NC 1.0); serwis tylko odsyła, obrazu nie pokazujemy",
+    "frazy": [],
+    "uwaga": "Odczytane 24 XII 2026 z obrazów stron. S. 134: walczyki („cylindruli”) z kolumnami tablicy Napiera w nowej skrzynce, obracane „manubriolis”. S. 136, Annotatio II: „Alii adhuc modi occurrunt disponendi Tabellas Neperianas, nempe in annulis circa cylindrum mobilibus; & in pluribus planis circularibus circa unum centrum in gyrum mobilibus”. S. 361: „anno Nativitatem Christi immediatè praecedente Aureus numerus erat 1, & ipso anno Nativitatis erat 2” (błąd, który wytyka Weihel w liście BN Rps III 3280, k. 24r). Würzburg, druk Jobus Hertz, nakład Endterów, wydanie pośmiertne."
+  },
   "schott-1699-plansza-analecta": {
     "autor": "Adam Adamandy Kochański (ryciny do „Analecta”)",
     "tytul": "Plansza z figurami 1–44 do „Analecta. Theoreses mechanicae novae”",
