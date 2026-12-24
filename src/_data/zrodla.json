@@ -1360,6 +1360,32 @@
     "frazy": [],
     "uwaga": "Skan ryciny obejrzany 12 XII 2026, rycina pokazana na stronie zegara od 16 XII 2026; tekst nauk przeczytany 16 XII 2026 z pliku PDF tego egzemplarza. Jedna tarcza ścienna dla wysokości bieguna 52°, łącząca godziny włoskie (linie ciągłe) i babilońskie (kropkowane), z dolnym polem godzin starożytnych z drugim gnomonem, z liniami dat ograniczonymi Koziorożcem i Rakiem. Nauki L–LII (s. 73–75) liczą dla 52°, ale tablica miast tej samej księgi (s. 27–28, według mapy Grodeckiego) daje Warszawie i Poznaniowi 52°30′, Krakowowi 49°55′, więc 52° to liczba okrągła. Nauka LI radzi godziny od zachodu malować na czerwono, od wschodu na zielono. W Wilanowie systemy godzin rozłożono na trzy osobne tarcze. Druk powstał po zegarze wilanowskim, więc zgodność nie mówi, kto od kogo przejął pomysł."
   },
+  "lisiak-2005-heweliusz": {
+    "autor": "Bogdan Lisiak",
+    "tytul": "Współpraca Adama Adamantego Kochańskiego z Janem Heweliuszem",
+    "w": "Analecta. Studia i Materiały z Dziejów Nauki",
+    "rok": 2005,
+    "tom": "14, z. 1–2 (27–28)",
+    "strony": "85–97, tu s. 89 i przypis 18",
+    "instytucja": "Bazhum (Muzeum Historii Polski)",
+    "url": "https://bazhum.muzhp.pl/media/texts/analecta-studia-i-materiay-z-dziejow-nauki/2005-tom-14-numer-1-2-27-28/analecta_studia_i_materialy_z_dziejow_nauki-r2005-t14-n1_2_27_28-s85-97.pdf",
+    "licencja": "serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Czytano PDF 24 XII 2026. S. 89: pierwszy list Kochańskiego z Warszawy do Heweliusza z 15 grudnia 1679 roku, ze współczuciem po pożarze z 26 września 1679 i zapowiedzią służby na dworze królewicza Jakuba; przypis 18: Warszawa, 15 XII 1679, wydanie Lisiaka i Grzebienia (2005) nr 58. Oryginału tego listu nie ma wśród skanów Obserwatorium Paryskiego."
+  },
+  "obspm-c1-14-100": {
+    "autor": "Jan Heweliusz",
+    "tytul": "List do Adama Adamandego Kochańskiego, Gdańsk, 3 stycznia 1680 (kopia w kopiariuszu)",
+    "w": "Correspondance de Johannes Hevelius, t. 14",
+    "rok": 1680,
+    "tom": "C1/14",
+    "strony": "C1/14-100, dwie strony; brudnopis tego samego listu: C1/14-46",
+    "instytucja": "Bibliothèque de l’Observatoire de Paris",
+    "url": "https://bibnum.obspm.fr/ark:/11287/2wNm6",
+    "licencja": "skan do użytku niekomercyjnego — serwis tylko odsyła",
+    "frazy": [],
+    "uwaga": "Odczytane ze skanu 24 XII 2026. Pod listem „Gedani st. n. 3 Jan. 1679”, ale treść (pożar obserwatorium, drukowany w Hamburgu list Capella o pożarze, życzenia na nowy rok) wskazuje 1680; katalog obserwatorium także datuje list na 3 stycznia 1680. Heweliusz dziękuje za „nuperrimis literis tuis”, prosi o pamięć u „Magnorum Patronorum, quos in Aula V[est]ra habere me scio” i o pozdrowienie wojewody pomorskiego Denhoffa."
+  },
   "lisiak-grzebien-2005": {
     "autor": "Bogdan Lisiak, Ludwik Grzebień (oprac.)",
     "tytul": "Korespondencja Adama Adamandego Kochańskiego SJ (1657–1699)",
