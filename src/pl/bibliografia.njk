@@ -10,7 +10,7 @@ permalink: /pl/zrodla/
 {%- for id, z in zrodla %}
 <div class="agenda-poz" id="{{ id }}">
   <h3>{{ z.autor }}, <em>{{ z.tytul }}</em></h3>
-  <p>{% if z.w %}{{ z.w }}{% if z.tom %} {{ z.tom }}{% endif %}, {% endif %}{{ z.rok }}{% if z.strony %}, s. {{ z.strony }}{% endif %}</p>
+  <p>{% if z.w %}{{ z.w }}{% endif %}{% if z.tom %}{% if z.w %}, {% endif %}t. {{ z.tom }}{% endif %}{% if z.rok %}{% if z.w or z.tom %}, {% endif %}{{ z.rok }}{% endif %}{% if z.strony %}{% if z.w or z.tom or z.rok %} · {% endif %}Lokalizacja: <span>{{ z.strony }}</span>{% endif %}</p>
   {%- if z.url %}
   <p><a href="{{ z.url }}" rel="noopener">{{ z.instytucja }}</a> · {{ z.licencja }}</p>
   {%- else %}

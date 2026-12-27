@@ -18,6 +18,10 @@ const ETYKIETY = {
         naglowekZ: "Settled question", zmienilo: "What changed", wynik: "What has been found so far" }
 };
 
+// Treść dymka i URL pochodzą z rejestru, nie z gotowego HTML.
+const atrybut = (wartosc) => String(wartosc).replace(/[&<>"']/g, (c) =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
 export default function (eleventyConfig) {
   eleventyConfig.addFilter("odcisk", (sciezka) => {
     if (odciski.has(sciezka)) return odciski.get(sciezka);
@@ -36,12 +40,13 @@ export default function (eleventyConfig) {
 
   // Odnośnik do źródła z rejestru. Bez ustalonego skanu zwraca sam tekst,
   // żeby nigdy nie powstał odnośnik prowadzący donikąd.
-  eleventyConfig.addShortcode("zrodlo", function (id, tekst = null) {
+  const odnosnikZrodla = (id, tekst, jezyk) => {
     const z = zrodla[id];
     if (!z) throw new Error(`Nieznane źródło: ${id}`);
-    const napis = tekst || z.w || z.tytul;
+    const napis = tekst || atrybut(z.w || z.tytul);
     if (!z.url) return napis;
-    const opis = [z.autor, z.tytul, z.w, z.rok, z.strony ? `s. ${z.strony}` : null]
+    const opis = [z.autor, z.tytul, z.w, z.tom ? `${jezyk === "en" ? "vol." : "t."} ${z.tom}` : null, z.rok,
+      z.strony ? `${jezyk === "en" ? "Locator" : "Lokalizacja"}: ${z.strony}` : null]
       .filter(Boolean).join(", ");
     // Skan z ustalonym osadzeniem otwiera się w okienku nad stroną; źródło bez
     // osadzenia — w osobnej karcie, żeby czytelnik nie tracił miejsca w przyrządzie.
@@ -53,12 +58,15 @@ export default function (eleventyConfig) {
     // która z tych dwóch rzeczy go czeka, więc odnośniki różnią się klasą
     // i tytułem, a ten drugi niesie widoczny znak wyjścia na zewnątrz.
     const osadz = z.osadzenie
-      ? ` data-osadzenie="${z.osadzenie}" data-opis="${opis}"`
+      ? ` data-osadzenie="${atrybut(z.osadzenie)}" data-opis="${atrybut(opis)}"`
       : ` target="_blank"`;
     const klasa = z.osadzenie ? "zrodlo zrodlo-skan" : "zrodlo zrodlo-obca";
-    const e = ETYKIETY[this.ctx?.jezyk] || ETYKIETY.pl;
+    const e = ETYKIETY[jezyk] || ETYKIETY.pl;
     const tytul = z.osadzenie ? `${opis} — ${e.otworzTutaj}` : `${opis} — ${e.otworzUWydawcy}`;
-    return `<a class="${klasa}" href="${z.url}" rel="noopener" title="${tytul}"${osadz}>${napis}</a>`;
+    return `<a class="${klasa}" href="${atrybut(z.url)}" rel="noopener" title="${atrybut(tytul)}"${osadz}>${napis}</a>`;
+  };
+  eleventyConfig.addShortcode("zrodlo", function (id, tekst = null) {
+    return odnosnikZrodla(id, tekst, this.ctx?.jezyk);
   });
 
   // Objaśnienie: odnośnik, który mówi, CZYM jest rzecz wspomniana w zdaniu,
@@ -74,19 +82,36 @@ export default function (eleventyConfig) {
       ` title="${tytul}">${tekst}</a>`;
   });
 
-  // Automatyczne podlinkowanie wzmianek w tekście pochodzącym z danych.
-  eleventyConfig.addFilter("podlinkuj", (tekst) => {
-    if (!tekst) return tekst;
-    let out = String(tekst);
-    for (const z of Object.values(zrodla)) {
-      if (!z.url || !z.frazy?.length) continue;
-      for (const fraza of z.frazy) {
-        if (!out.includes(fraza)) continue;
-        const opis = [z.autor, z.tytul, z.w, z.rok].filter(Boolean).join(", ");
-        out = out.replace(fraza, `<a class="zrodlo" href="${z.url}" rel="noopener" title="${opis}">${fraza}</a>`);
-      }
+  // Agenda przekazuje tu zwykły tekst. Najdłuższe rozpoznane frazy mają
+  // pierwszeństwo; fraza wspólna dla wielu źródeł nie rozstrzyga, o które chodzi.
+  // Pojedynczy przebieg nie skanuje wygenerowanego HTML (atrybutów ani linków).
+  const frazyZrodel = new Map();
+  for (const [id, z] of Object.entries(zrodla)) {
+    if (!z.url) continue;
+    for (const fraza of z.frazy || []) {
+      if (!fraza) continue;
+      if (!frazyZrodel.has(fraza)) frazyZrodel.set(fraza, new Set());
+      frazyZrodel.get(fraza).add(id);
     }
-    return out;
+  }
+  const frazy = [...frazyZrodel.keys()].sort((a, b) => b.length - a.length);
+  const wzorzec = frazy.length
+    ? new RegExp(frazy.map((f) => f.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "g")
+    : null;
+  eleventyConfig.addFilter("podlinkuj", (tekst, jezyk = "pl") => {
+    if (!tekst) return tekst;
+    const wejscie = String(tekst);
+    if (!wzorzec) return atrybut(wejscie);
+    let out = "", koniec = 0;
+    for (const m of wejscie.matchAll(wzorzec)) {
+      out += atrybut(wejscie.slice(koniec, m.index));
+      const ids = frazyZrodel.get(m[0]);
+      out += ids.size === 1
+        ? odnosnikZrodla([...ids][0], atrybut(m[0]), jezyk)
+        : atrybut(m[0]);
+      koniec = m.index + m[0].length;
+    }
+    return out + atrybut(wejscie.slice(koniec));
   });
 
   // Zakładka strony przyrządu. Bez skryptu wszystkie trzy zostają widoczne

@@ -12,7 +12,7 @@ Każda decyzja merytoryczna: data, treść, uzasadnienie, skutek. Dokument publi
 
 Rejestr jest pełną kroniką: obok decyzji o twierdzeniach i źródłach opisuje też decyzje o wyglądzie i kodzie. Skrót reguł z przykładami stoi na stronie [Metoda](/pl/metoda/). Tu stoją wpisy od cyklu 160. Cykle 90–159, od 3 do 18 grudnia 2026 roku, są w [drugiej części archiwum](/pl/decyzje/archiwum-2/), a wcześniejsze, od 14 września do 3 grudnia 2026 roku, w [pierwszej części archiwum](/pl/decyzje/archiwum/).
 
-<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306,307,308,309" hidden>
+<div class="filtr-decyzji" data-filtr-decyzji data-merytoryczne="160,161,162,163,164,165,166,167,168,169,170,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,260,261,262,263,265,266,268,269,270,272,273,274,275,278,279,280,281,282,283,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,301,302,303,304,305,306,307,308,309,310" hidden>
 <button type="button" data-tryb="wszystkie" aria-pressed="true">Wszystkie</button>
 <button type="button" data-tryb="merytoryczne" aria-pressed="false">Tylko merytoryczne</button>
 <span class="licznik" data-licznik aria-live="polite"></span>
@@ -1382,3 +1382,16 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 **Decyzja:** data 19 maja stoi tylko w nagłówku wydawcy u Dicksteina (1902, s. 265). Pod samym listem jest „Teplitii 29 Maji st. n. 1697” (s. 268), a tę samą datę ma wydanie akademickie (I,14 nr 136). Za zgodą kierownika projektu strona PL i EN oraz opis źródła podają 29 maja 1697 roku. Wpis cyklu 294 zostaje w rejestrze bez zmian.
 
 **Skutek:** wszystkie strony datują ten list tak samo.
+
+## 2026-12-27 — Cykl 310: przegląd przypisów
+
+**Kontekst:** kierownik projektu przekazał przegląd wszystkich przypisów PL i EN z gotową poprawką. Uwagi porównaliśmy ze stroną, a te, do których źródła dało się otworzyć, także ze źródłami.
+
+**Decyzja:**
+- List Leibniza do Kochańskiego z 16 maja 1696 roku ma w wydaniu akademickim (I,12) nr 382, nie 383. Strona 591 zostaje: zapowiedź o maszynie stoi pod koniec listu (Dickstein 1902, s. 259), a nr 383 zaczyna się na tej samej stronie. Samego tomu I,12 tym razem nie udało się otworzyć.
+- Agenda prowadziła przy nazwie „Acta Eruditorum” do przypadkowego rocznika, zwykle do 1687, a kod odnośników był uszkodzony. Teraz odnośnik powstaje tylko tam, gdzie wiadomo, o które dzieło chodzi. Kontrola źródeł nadal wymaga, żeby strona z nazwą czasopisma prowadziła do któregoś rocznika.
+- Relacja Richera z 1679 roku prowadzi do karty całej książki, a nie do obrazu strony 3. Artykuł Fuksia prowadzi do pełnego tekstu; w opisie są oba jego numery DOI.
+- Zegar Huygensa: podajemy osobno strony druku z 1673 roku i wydania zbiorowego. Tom I,15 wydania akademickiego ma rok 1998, nie 1997.
+- W wykazie źródeł przed numerami listów, kart i zapisek nie stoi już „s.”, a przy każdym źródle widać tom.
+
+**Skutek:** nowe testy pilnują, żeby strony PL i EN cytowały te same źródła i strony. Stałego spisu wszystkich przypisów z przekazanej poprawki nie przyjęliśmy, bo każda zmiana treści wymagałaby jego przepisania.

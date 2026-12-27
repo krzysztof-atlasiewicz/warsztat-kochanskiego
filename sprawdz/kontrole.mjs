@@ -214,12 +214,16 @@ const KONTROLE = {
     // otwierany na stronie 692 i odnośnik do całego tomu prowadzą do tego samego
     // egzemplarza, a starsze wpisy w rejestrze decyzji mają prawo wskazywać tom.
     const bezStrony = (u) => u.split("/page/")[0];
+    // Tytuł czasopisma dzieli kilka roczników, więc nie jest frazą żadnego z nich:
+    // wzmianka jest w porządku, gdy strona prowadzi do któregokolwiek rocznika.
+    const roczniki = Object.entries(zrodla)
+      .filter(([id, z]) => /^acta-1\d{3}/.test(id) && z.url).map(([, z]) => bezStrony(z.url));
     for (const p of zbudowane()) {
       if (p.includes("/zrodla/") || p.includes("/sources/")) continue;
       const t = czytaj(p);
       const tekst = t.replace(/<[^>]+>/g, " ");
-      // Tytuł czasopisma („Acta Eruditorum”) dzieli kilka roczników: wzmianka jest
-      // w porządku, gdy strona prowadzi do któregokolwiek rocznika z tą frazą.
+      if (tekst.includes("Acta Eruditorum") && !roczniki.some((u) => t.includes(u)))
+        bledy.push(`${p}: wzmianka „Acta Eruditorum” bez odnośnika do żadnego rocznika`);
       const zLinkiem = (fraza) => Object.values(zrodla).some((z) =>
         z.url && z.frazy?.includes(fraza) && t.includes(bezStrony(z.url)));
       for (const [id, z] of Object.entries(zrodla)) {
