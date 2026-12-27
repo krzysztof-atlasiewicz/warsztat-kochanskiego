@@ -21,7 +21,7 @@ permalink: /en/agenda/
   <p lang="pl">{{ p.dlaczego }}</p>
   <p><strong>Concerns:</strong> <span lang="pl">{{ p.dotyczy }}</span></p>
   <p><strong>What will change:</strong> <span lang="pl">{{ p.zmieni }}</span></p>
-  <p><strong>Where to look:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj | safe }}</span></p>
+  <p><strong>Where to look:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj(jezyk) | safe }}</span></p>
   {%- if p.ustalenia %}
   <div class="ustalenia">
     <p><strong>What has been established:</strong></p>
@@ -41,7 +41,7 @@ permalink: /en/agenda/
   <p lang="pl">{{ p.dlaczego }}</p>
   <p><strong>Concerns:</strong> <span lang="pl">{{ p.dotyczy }}</span></p>
   <p><strong>What changed:</strong> <span lang="pl">{{ p.zmieni }}</span></p>
-  <p><strong>Where we looked:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj | safe }}</span></p>
+  <p><strong>Where we looked:</strong> <span lang="pl">{{ p.zrodlo | podlinkuj(jezyk) | safe }}</span></p>
   {%- if p.ustalenia %}
   <div class="ustalenia">
     <p><strong>What was established:</strong></p>

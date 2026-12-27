@@ -10,12 +10,12 @@ permalink: /en/sources/
 {%- for id, z in zrodla %}
 <div class="agenda-poz" id="{{ id }}">
   <h3>{{ z.autor }}, <em>{{ z.tytul }}</em></h3>
-  <p>{% if z.w %}{{ z.w }}{% if z.tom %} {{ z.tom }}{% endif %}, {% endif %}{{ z.rok }}{% if z.strony %}, pp. {{ z.strony }}{% endif %}</p>
+  <p>{% if z.w %}{{ z.w }}{% endif %}{% if z.tom %}{% if z.w %}, {% endif %}vol. {{ z.tom }}{% endif %}{% if z.rok %}{% if z.w or z.tom %}, {% endif %}{{ z.rok }}{% endif %}{% if z.strony %}{% if z.w or z.tom or z.rok %} · {% endif %}Locator: <span lang="pl">{{ z.strony }}</span>{% endif %}</p>
   {%- if z.url %}
   <p><a href="{{ z.url }}" rel="noopener">{{ z.instytucja }}</a> · {{ z.licencja }}</p>
   {%- else %}
   <p><span class="status">scan not located</span></p>
   {%- endif %}
-  {%- if z.uwaga %}<p class="dim">{{ z.uwaga }}</p>{% endif %}
+  {%- if z.uwaga %}<p class="dim" lang="pl">{{ z.uwaga }}</p>{% endif %}
 </div>
 {%- endfor %}

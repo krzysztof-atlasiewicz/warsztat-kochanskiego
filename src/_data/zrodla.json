@@ -10,7 +10,7 @@
     "url": "https://archive.org/details/s1id13206510/page/394/mode/2up",
     "licencja": "Public Domain Mark 1.0",
     "frazy": [
-      "Acta Eruditorum"
+      "Acta Eruditorum 1685, Observationes cyclometricae"
     ],
     "uwaga": "Skan rocznika 1685. Odnośnik otwiera się na stronie 394. Egzemplarz ma odnotowany błąd paginacji w dalszej części tomu, więc otwarcie trzeba sprawdzić wzrokowo przed powołaniem się na konkretną stronę. S. 394–398 to obrazy 0418–0422; tablice stosunków ze s. 395–396, konstrukcję ze s. 397 i rachunek ze s. 398 porównano z obrazami stron 21 XII 2026.",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/394/mode/2up"
@@ -34,11 +34,11 @@
     "rok": 2015,
     "tom": 9,
     "strony": "31–65",
-    "instytucja": "Polskie Towarzystwo Matematyczne / geodesic.mathdoc.fr",
-    "url": "https://geodesic.mathdoc.fr/articles/10.14708/am.v9i0.803",
+    "instytucja": "Polskie Towarzystwo Matematyczne / Biblioteka Nauki",
+    "url": "https://bibliotekanauki.pl/articles/749656.pdf#page=1",
     "licencja": "do ustalenia",
     "frazy": [],
-    "uwaga": "Przekład z łaciny na angielski z komentarzem trzech rozpraw Kochańskiego z „Acta Eruditorum”: Solutio theorematum (1682), Observationes cyclometricae (1685) i Considerationes o kwadratach magicznych (1686). Wcześniejsza wersja przekładu Observationes cyclometricae jest w arXiv pod numerem 1106.1808. Tytuł wpisu poprawiono w cyklu 128: dotąd podawał tytuł samego preprintu o Observationes."
+    "uwaga": "Przekład z łaciny na angielski z komentarzem trzech rozpraw Kochańskiego z „Acta Eruditorum”: Solutio theorematum (1682), Observationes cyclometricae (1685) i Considerationes o kwadratach magicznych (1686). Wcześniejsza wersja przekładu Observationes cyclometricae jest w arXiv pod numerem 1106.1808. Tytuł wpisu poprawiono w cyklu 128: dotąd podawał tytuł samego preprintu o Observationes. Pierwsza strona artykułu ma DOI 10.14708/am.v9i1.806, a katalog i bibliografia autora podają 10.14708/am.v9i0.803. Do cyklu 310 odnośnik prowadził do katalogu geodesic.mathdoc.fr."
   },
   "technica-curiosa": {
     "autor": "Caspar Schott (księgę IX przypisał sobie Adam Adamandy Kochański w liście ogłoszonym w „Acta Eruditorum” 1685; w druku z 1664 mowa wyłącznie o bezimiennym „Amicusie”)",
@@ -46,7 +46,7 @@
     "w": null,
     "rok": 1664,
     "tom": null,
-    "strony": "620–725 (księga IX); zapis szyfrowy na s. 692, drugi na s. 587–588",
+    "strony": "617–619 (wprowadzenie); 620–725 (księga IX); zapis szyfrowy na s. 692, drugi na s. 587–588",
     "instytucja": "Getty Research Institute / Internet Archive",
     "url": "https://archive.org/details/gri_pgasparissch00scho/page/n826/mode/2up",
     "osadzenie": "https://archive.org/embed/gri_pgasparissch00scho/page/n826",
@@ -147,7 +147,9 @@
     "instytucja": "Internet Archive",
     "url": "https://archive.org/details/s1id13206510/page/501/mode/2up",
     "licencja": "domena publiczna (druk z 1685 roku)",
-    "frazy": [],
+    "frazy": [
+      "Acta Eruditorum” XI 1685, s. 501–505"
+    ],
     "uwaga": "Ten sam skan co przy odpowiedzi Kochańskiego. S. 502 to obraz 0544, s. 504 obraz 0546. Liczby ze s. 504 (3/5 i 2/5, 10/13 i 3/13) porównano z obrazem strony 13 XII 2026; resztę czytano w warstwie tekstowej. Inicjały G. G. L. odczytujemy jako Leibniza, bo brulion o tym samym tytule jest w jego spuściźnie (Akademie-Ausgabe VIII,4, nr 60, według agendy A19).",
     "osadzenie": "https://archive.org/embed/s1id13206510/page/501/mode/2up"
   },
@@ -193,7 +195,7 @@
     "tytul": "Investigatio momentorum quibus gravia tendunt deorsum",
     "w": "Rzym, D. A. Hercules",
     "rok": 1693,
-    "strony": "scholion 94–95",
+    "strony": "propositio XLVIII s. 93 (cytowana na stronie Równie); scholion 94–95",
     "instytucja": "Göttinger Digitalisierungszentrum (SUB Göttingen)",
     "url": "https://gdz.sub.uni-goettingen.de/id/PPN623026171",
     "licencja": "Public Domain Mark 1.0",
@@ -262,8 +264,7 @@
     "url": "https://archive.org/details/s1id13206520/page/391/mode/2up",
     "licencja": "Public Domain Mark 1.0",
     "frazy": [
-      "Quadrata & Cubos Magicos",
-      "Acta Eruditorum"
+      "Quadrata & Cubos Magicos"
     ],
     "uwaga": "List do wydawców, podpisany „Serenissimi Poloniarum Regis Mathematicus”. Początek artykułu na s. 391 według indeksu rocznika. Tekst czytano w warstwie tekstowej dwóch skanów Internet Archive (s1id13206520, bub_gb_mDJkNTHAF10C); s. 394–395 i indeks porównano z obrazami stron przysłanymi przez kierownika projektu 4 XII 2026. Cztery kwadraty 4×4 ze s. 394 odczytano z obrazu i sprawdzono rachunkiem. Wszystkie tabele ze s. 392–395 przepisano ze zrzutów przysłanych 5 XII 2026 i sprawdzono rachunkiem; ułamki kwadratu odejmowania 4×4 z rokiem 1686 poprawiono 6 XII 2026 według kwerendy zewnętrznej, która porównała egzemplarze madrycki i Wellcome. Kwadrat dodawania 5×5 z rokiem 1686 jest błędny w obu egzemplarzach."
   },
@@ -311,12 +312,12 @@
     "w": "Akademie-Ausgabe",
     "rok": 1990,
     "tom": "I,12",
-    "strony": "N. 138, 271, 305, 335, 352, 383, 451: listy z lat 1695–1696 (o maszynie rachunkowej s. 184, 412, 470, 519, 553–554, 591, 702); N. 352, s. 547–554: list Kochańskiego z Teplic z 18 kwietnia 1696; o ruchu wiecznym s. 549–552",
+    "strony": "N. 138, 271, 305, 335, 352, 382, 451: listy z lat 1695–1696 (o maszynie rachunkowej s. 184, 412, 470, 519, 553–554, 591, 702); N. 352, s. 547–554: list Kochańskiego z Teplic z 18 kwietnia 1696; o ruchu wiecznym s. 549–552",
     "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
     "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI12.pdf",
     "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
     "frazy": [],
-    "uwaga": "Pełny tom w otwartym repozytorium. Cytaty wzięto z warstwy tekstowej pliku: s. 549, w. 6 (zapowiedź rozważań), s. 551, w. 14–16 (wieczny spoczynek), s. 551, w. 23 i 27–28 (własna maszyna, opis zatrzymany), s. 552, w. 1–4 (budowa z mechanikiem z Polski). Wydanie odtwarza też trzy rysunki z autografu (LBr. 487, k. 46)."
+    "uwaga": "Pełny tom w otwartym repozytorium. Cytaty wzięto z warstwy tekstowej pliku: s. 549, w. 6 (zapowiedź rozważań), s. 551, w. 14–16 (wieczny spoczynek), s. 551, w. 23 i 27–28 (własna maszyna, opis zatrzymany), s. 552, w. 1–4 (budowa z mechanikiem z Polski). Wydanie odtwarza też trzy rysunki z autografu (LBr. 487, k. 46). Przegląd 27 XII 2026: list Leibniza do Kochańskiego z 6/16 maja 1696 roku to nr 382 (początek s. 589), nie 383; nr 383 to list Gabriela d’Artis do Leibniza, który zaczyna się na tej samej s. 591, gdzie kończy się nr 382. Zapowiedź o maszynie stoi pod koniec listu (Dickstein 1902, s. 259)."
   },
   "aa-i-11": {
     "autor": "Gottfried Wilhelm Leibniz",
@@ -354,7 +355,9 @@
     "instytucja": "Getty Research Institute / Internet Archive",
     "url": "https://archive.org/details/gri_pgasparissch00scho/page/820/mode/2up",
     "licencja": "domena publiczna",
-    "frazy": [],
+    "frazy": [
+      "Technica curiosa 1664, s. 747–771 i 820–828"
+    ],
     "uwaga": "Ten sam skan co przy księdze IX. Odczytano warstwę tekstową skanu; zapis szyfrowy ze s. 827 (obraz 0973: „Etp, npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”) porównano z obrazem strony 21 XII 2026 i zgadza się z ciągiem w przyrządzie szyfru, a otwarcie odnośnika trzeba sprawdzić wzrokowo. Utożsamienie Amicusa z Kochańskim zatwierdził kierownik projektu 4 grudnia 2026 jako wnioskowanie (pozycja A13 agendy). 18 XII 2026 na obrazie ryciny Iconismus XIII odczytano w kartuszu u stóp kolumny podpis „A·A·K·S·I· Inven: & Delineavit”; rozwinięcie inicjałów (Adamus Adamandus Kochański Societatis Iesu) jest nasze. Na s. 827 stoi zapis zagadkowy z rozwiązaniem drugiego paradoksu. Jego litery („Etp. npa. alplme, apupqa. mma. anniah, icmaim. erh. enp.”) porównano z obrazem strony w egzemplarzu ETH-Bibliothek Zürich (Rar 1182, e-rara) i z obrazem przysłanym przez kierownika projektu 4 XII 2026. Odczyt „Per machinam quam Pappenheimianam appellant” (odwrócenie ciągu, potem litery z miejsc nieparzystych i parzystych) dała kwerenda zewnętrzna z 4 XII 2026; powtórzono go u nas. Dawnej publikacji rozwiązania nie znamy."
   },
   "schott-1666-joco": {
@@ -515,14 +518,14 @@
     "autor": "Gottfried Wilhelm Leibniz",
     "tytul": "Sämtliche Schriften und Briefe, Reihe I: Allgemeiner, politischer und historischer Briefwechsel, Band 15",
     "w": "Akademie-Ausgabe",
-    "rok": 1997,
+    "rok": 1998,
     "tom": "I,15",
     "strony": "N. 367, s. 570–573: list Charles’a Le Gobiena z 15 maja 1698; N. 390: list Leibniza z 29 maja 1698; N. 410, s. 634: list Kochańskiego z 11 czerwca 1698; N. 411, s. 636–640: list Kochańskiego do Le Gobiena z 11 czerwca 1698",
     "instytucja": "Gottfried Wilhelm Leibniz Bibliothek, repozytorium Leibniz-Archiv",
     "url": "https://www.gwlb.de/fileadmin/Leibniz/repositorium-des-leibniz-archivs/LAA-BdI15.pdf",
     "licencja": "CC BY-NC 4.0 (Akademie der Wissenschaften zu Göttingen)",
     "frazy": [],
-    "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tom I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera."
+    "uwaga": "Pełny tom (styczeń–wrzesień 1698, wydany w 1998) w otwartym repozytorium. Datę i numer ostatniego znanego listu Kochańskiego do Leibniza wzięto ze spisu treści. Spisy treści tomów I,17 i I,18 (rok 1700) Kochańskiego nie wymieniają; tom I,16 (od października 1698) listów między Kochańskim a Leibnizem nie zawiera. Chodzi o brak listów między Leibnizem a Kochańskim, nie o brak wzmianek o nim (por. wpis aa-i-17)."
   },
   "aa-i-17": {
     "autor": "Gottfried Wilhelm Leibniz",
@@ -686,10 +689,10 @@
     "rok": 1679,
     "strony": "s. 3 (dwa zegary Thureta), s. 66 (rozdz. X, art. I: długość wahadła sekundowego w Kajennie)",
     "instytucja": "e-rara",
-    "url": "https://www.e-rara.ch/i3f/v20/1951487/full/!1100,1500/0/default.jpg",
+    "url": "https://www.e-rara.ch/doi/10.3931/e-rara-7548",
     "licencja": "domena publiczna",
     "frazy": [],
-    "uwaga": "Pierwsze wydanie relacji. Strony 3 i 66 odczytał z obrazów skanu kierownik projektu 8 grudnia 2026: na s. 3 dwa zegary wahadłowe Isaaca Thureta, jeden wybijający sekundy, drugi półsekundy; na s. 66 wahadło sekundowe krótsze w Kajennie niż w Paryżu. Serwer e-rara nie wpuszcza naszych narzędzi, więc odnośnik do obrazu s. 3 podajemy za kierownikiem projektu; obraz s. 66: https://www.e-rara.ch/i3f/v20/1951550/full/!1100,1500/0/default.jpg. Obraz s. 66 porównano ponownie 21 XII 2026: tekst artykułu I jest ten sam co w wydaniu z 1729 roku (s. 320), łącznie z „3. pieds 8. lignes 3/5”; artykuł nie mówi, że zegar wahadłowy w Kajennie chodził wolniej, tylko że wahnięcia prostego wahadła, wyraźne do 52 minut, porównywano z bardzo dobrym zegarem sekundowym."
+    "uwaga": "Pierwsze wydanie relacji. Strony 3 i 66 odczytał z obrazów skanu kierownik projektu 8 grudnia 2026: na s. 3 dwa zegary wahadłowe Isaaca Thureta, jeden wybijający sekundy, drugi półsekundy; na s. 66 wahadło sekundowe krótsze w Kajennie niż w Paryżu. Serwer e-rara nie wpuszcza naszych narzędzi, więc adresy obrazów podajemy za kierownikiem projektu; obraz s. 66: https://www.e-rara.ch/i3f/v20/1951550/full/!1100,1500/0/default.jpg. Obraz s. 66 porównano ponownie 21 XII 2026: tekst artykułu I jest ten sam co w wydaniu z 1729 roku (s. 320), łącznie z „3. pieds 8. lignes 3/5”; artykuł nie mówi, że zegar wahadłowy w Kajennie chodził wolniej, tylko że wahnięcia prostego wahadła, wyraźne do 52 minut, porównywano z bardzo dobrym zegarem sekundowym. Od cyklu 310 odnośnik prowadzi do karty całej książki w ETH-Bibliothek, bo ten sam wpis cytujemy przy s. 3 i s. 66; obraz s. 3: https://www.e-rara.ch/i3f/v20/1951487/full/!1100,1500/0/default.jpg."
   },
   "richer-1672-cassini": {
     "autor": "Jean Richer",
@@ -817,12 +820,12 @@
     "tytul": "Horologium oscillatorium, część I: opis zegara (Oeuvres complètes, t. XVIII)",
     "w": "Oeuvres complètes de Christiaan Huygens, t. XVIII, 1934, w bibliotece cyfrowej DBNL",
     "rok": 1673,
-    "strony": "93–98",
+    "strony": "Oeuvres complètes XVIII: 93–99 (opis mechanizmu i sznura), 114–117 (zegary morskie); w druku z 1673: 8–9, 16–17",
     "instytucja": "DBNL",
     "url": "https://www.dbnl.org/tekst/huyg003oeuv18_01/huyg003oeuv18_01_0012.php",
     "licencja": "domena publiczna",
     "frazy": [],
-    "uwaga": "Sprawdzone 8 XII 2026 (tekst łaciński z przekładem francuskim). Koło wychwytowe z piętnastoma zębami („dentes quindecim”), widełki z podłużnym otworem obejmującym żelazny pręt wahadła, podwójna nić między łukami, sznur bez końca z ciężarem na krążku i kolczastym krążkiem do nakręcania. Wzór szczegółów mechanizmu w modelach 3D zegarów Thureta; nie opis zegarów Richera."
+    "uwaga": "Sprawdzone 8 XII 2026 (tekst łaciński z przekładem francuskim). Koło wychwytowe z piętnastoma zębami („dentes quindecim”), widełki z podłużnym otworem obejmującym żelazny pręt wahadła, podwójna nić między łukami, sznur bez końca z ciężarem na krążku i kolczastym krążkiem do nakręcania. Wzór szczegółów mechanizmu w modelach 3D zegarów Thureta; nie opis zegarów Richera. Sznur bez końca: s. 98–99; zegary na morzu od 1664 roku: s. 114–117 (strony parzyste po francusku, nieparzyste po łacinie), porównane z DBNL 27 XII 2026."
   },
   "huygens-1675": {
     "autor": "Christiaan Huygens",
@@ -1026,9 +1029,7 @@
     "instytucja": "Google Books / Internet Archive",
     "url": "https://archive.org/details/bub_gb_g6MUxiW3dUgC/page/n271/mode/2up",
     "licencja": "domena publiczna (druk z 1682 roku)",
-    "frazy": [
-      "Acta Eruditorum"
-    ],
+    "frazy": [],
     "uwaga": "Skan rocznika 1682 bez mapy paginacji: s. 230 to obraz n271, tablica XII to n272, s. 235–236 to n278–n279. Tytuły, cytaty i rysunki porównano z obrazami stron 10 XII 2026. Podpis: „data ab Adamo Adamando Kochanski S. J. quondam Pragensi Mathematico”.",
     "osadzenie": "https://archive.org/embed/bub_gb_g6MUxiW3dUgC/page/n271/mode/2up"
   },
@@ -1092,9 +1093,7 @@
     "instytucja": "Wellcome Collection / Internet Archive",
     "url": "https://archive.org/details/s1id13206530/page/259/mode/2up",
     "licencja": "domena publiczna (druk z 1687 roku)",
-    "frazy": [
-      "Acta Eruditorum"
-    ],
+    "frazy": [],
     "uwaga": "Rocznik 1687 z Wellcome Collection; s. 259 to obraz 0275, s. 266 to obraz 0282. Cytaty i liczby w tablicy papierów porównano z obrazami stron 10 XII 2026; tekst rozpoznany maszynowo przekręca cyfry tablicy. Podpis: „Adami Adamandi Kochanski e Soc. Jesu, Sereniss. Poloniae Regis Mathematici”.",
     "osadzenie": "https://archive.org/embed/s1id13206530/page/259/mode/2up"
   },
@@ -1827,7 +1826,7 @@
     "tytul": "Horologium (Haga 1658), tekst łaciński z przekładem francuskim (Oeuvres complètes, t. XVII)",
     "w": "Oeuvres complètes de Christiaan Huygens, t. XVII, 1932, w bibliotece cyfrowej DBNL",
     "rok": 1658,
-    "strony": "64–65, 73 (przyp. 1), 39 (przyp. 1)",
+    "strony": "Oeuvres complètes XVII: 55, 64–65 (fig. 8), 71, 73 (przyp. 1), 39 (przyp. 1 w odrębnym rozdziale tomu)",
     "instytucja": "DBNL",
     "url": "https://www.dbnl.org/tekst/huyg003oeuv17_01/huyg003oeuv17_01_0007.php",
     "licencja": "domena publiczna",
