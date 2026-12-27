@@ -117,7 +117,7 @@ export function walec(a, b) {
 // Słownik zasłon z listu Kochańskiego z 18 IV 1696 (I,12 s. 553–554).
 export const ZASLONY = [
   { co: { pl: "koło (rota)", en: "wheel (rota)" }, slowo: "periodus, peri" },
-  { co: { pl: "walec żłobkowany, zębnik (Trieb)", en: "grooved cylinder, pinion (Trieb)" }, slowo: "Nentrum, Kent" },
+  { co: { pl: "walec żłobkowany, zębnik (Trieb)", en: "grooved cylinder, pinion (Trieb)" }, slowo: "Kentrum, Kent" },
   { co: { pl: "mnożenie", en: "multiplication" }, slowo: "Generatio, Prolificatio" },
   { co: { pl: "dzielenie", en: "division" }, slowo: "Amputatio, Applicatio, Sectio, Mensuratio" },
   { co: { pl: "zęby kół", en: "teeth of the wheels" }, slowo: "Passus, Cubiti, Spithamae" },
