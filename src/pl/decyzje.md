@@ -1402,3 +1402,8 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 - Biografia PL i EN: zdanie o 17 maja mówi teraz, skąd ta data pochodzi. A10 (zamknięta) dostaje ustalenie; rozstrzygnięcie się nie zmienia.
 
 **Czego nie twierdzimy:** że Elter jest jedynym źródłem tej daty w literaturze; jest najwcześniejszym znanym nam, które wskazuje swój dokument.
+
+## 2026-12-28 — Cykl 312: wyjazd do Cieplic w 1695 roku na osi biografii
+
+- Biografia PL i EN: nowy wiersz 1695. List z Warszawy z 18 sierpnia 1695 (AA I,11 nr 429) zapowiada kurację w Cieplicach; od 2 grudnia 1695 (AA I,12 nr 138) Kochański pisze z Cieplic, z pałacu hrabiego Jana Marka Clary.
+- Za Elterem (1954, s. 236): obawa lekarzy przed paraliżem i hrabia jako stary przyjaciel i mecenas z praskich lat. Oba szczegóły podajemy jako relację Eltera; tekstu listu w tej sprawie nie czytaliśmy ponownie, bo repozytorium wydania akademickiego jest dziś dla nas nieosiągalne.
