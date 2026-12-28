@@ -1407,3 +1407,13 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 
 - Biografia PL i EN: nowy wiersz 1695. List z Warszawy z 18 sierpnia 1695 (AA I,11 nr 429) zapowiada kurację w Cieplicach; od 2 grudnia 1695 (AA I,12 nr 138) Kochański pisze z Cieplic, z pałacu hrabiego Jana Marka Clary.
 - Za Elterem (1954, s. 236): obawa lekarzy przed paraliżem i hrabia jako stary przyjaciel i mecenas z praskich lat. Oba szczegóły podajemy jako relację Eltera; tekstu listu w tej sprawie nie czytaliśmy ponownie, bo repozytorium wydania akademickiego jest dziś dla nas nieosiągalne.
+
+## 2026-12-28 — Cykl 313: Dickstein szukał spuścizny w Cieplicach (1911) i dopisek listu z 6 marca 1697 roku
+
+**Kontekst:** kierownik projektu przekazał kwerendę o Cieplicach. Do serwisu weszło to, co sprawdziliśmy na obrazach stron.
+
+**Decyzja:**
+- Nowe źródło dickstein-1911: streszczenie referatu z 15 lipca 1911 roku. Od 1903 roku Dickstein bezskutecznie starał się zbadać spuściznę, która według jego przypuszczeń leżała na zamku Clary-Aldringenów w Cieplicach. Pozycja A23 dostaje ustalenie, jej status się nie zmienia.
+- List z 6 marca 1697 roku ma dopisek (Dickstein 1902, s. 264): Bartłomiej Mencelius z Cieplic pyta przez Kochańskiego, czy w Hanowerze mieszkają Krafft i Harprecht. Oś Listy PL i EN dostaje ten temat, a opis źródła dostaje cytat.
+
+**Czego nie twierdzimy:** że spuścizna w Cieplicach istniała albo istnieje, ani kim był Mencelius. Kochański nazywa go „noster hic Hermes”, ale nie podaje jego zawodu.
