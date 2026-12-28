@@ -1395,3 +1395,10 @@ W A8 sprawdziliśmy wszystkie trzy źródła, które Skimborowicz podaje, i pier
 - W wykazie źródeł przed numerami listów, kart i zapisek nie stoi już „s.”, a przy każdym źródle widać tom.
 
 **Skutek:** nowe testy pilnują, żeby strony PL i EN cytowały te same źródła i strony. Stałego spisu wszystkich przypisów z przekazanej poprawki nie przyjęliśmy, bo każda zmiana treści wymagałaby jego przepisania.
+
+## 2026-12-28 — Cykl 311: skąd data 17 maja (Elter 1954)
+
+- Nowe źródło elter-1954: „Sacrum Poloniae Millennium” t. I, s. 236, kopia z Biblioteki Narodowej. Elter podaje 17 maja i odsyła do „ASJ, Lith., 49 f. 25r”, czyli do karty ARSI Hist. Soc. 49, k. 25r, na której stoi „19. Maij”.
+- Biografia PL i EN: zdanie o 17 maja mówi teraz, skąd ta data pochodzi. A10 (zamknięta) dostaje ustalenie; rozstrzygnięcie się nie zmienia.
+
+**Czego nie twierdzimy:** że Elter jest jedynym źródłem tej daty w literaturze; jest najwcześniejszym znanym nam, które wskazuje swój dokument.
