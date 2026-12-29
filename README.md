@@ -1,4 +1,8 @@
+![Warsztat Kochańskiego: konstrukcja rektyfikacji okręgu. Żółty odcinek ma w przybliżeniu długość πr.](.github/baner.png)
+
 # Warsztat Kochańskiego
+
+**[Otwórz serwis: warsztat.adamandy.pl](https://warsztat.adamandy.pl/pl/)**
 
 Serwis interaktywny o Adamie Adamandym Kochańskim (1631–1700) — matematyku, fizyku i zegarmistrzu na dworze Jana III Sobieskiego. Cztery przyrządy do samodzielnego uruchomienia: konstrukcja rektyfikacji okręgu, porównanie wahadła ze sprężyną na trasie rejsu, tarcza szyfrowa i zegar słoneczny z Wilanowa.
 
